@@ -5,7 +5,7 @@
 from . import auth_utils
 from .security_token_container import SecurityTokenContainer
 from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
-from cryptography.hazmat.primitives.hashes import SHA1
+from cryptography.hazmat.primitives.hashes import SHA256
 
 from oci._vendor import requests
 
@@ -211,7 +211,8 @@ class X509FederationClient(object):
     def _get_security_token_from_auth_service(self):
         request_payload = {
             'certificate': auth_utils.sanitize_certificate_string(self.leaf_certificate_retriever.get_certificate_raw()),
-            'publicKey': auth_utils.sanitize_certificate_string(self.session_key_supplier.get_key_pair()['public'].public_bytes(Encoding.PEM, PublicFormat.SubjectPublicKeyInfo))
+            'publicKey': auth_utils.sanitize_certificate_string(self.session_key_supplier.get_key_pair()['public'].public_bytes(Encoding.PEM, PublicFormat.SubjectPublicKeyInfo)),
+            'fingerprintAlgorithm': 'SHA256'
         }
         # The default (instance principal) purpose is None
         if self.purpose is not None:
@@ -225,7 +226,7 @@ class X509FederationClient(object):
             request_payload['intermediateCertificates'] = retrieved_certs
 
         certificate = self.leaf_certificate_retriever.get_certificate_as_certificate()
-        fingerprint = ":".join("{:02X}".format(ch) for ch in bytearray(certificate.fingerprint(SHA1())))
+        fingerprint = ":".join("{:02x}".format(ch) for ch in bytearray(certificate.fingerprint(SHA256())))
         signer = AuthTokenRequestSigner(self.tenancy_id, fingerprint, self.leaf_certificate_retriever)
 
         self.logger.debug("Requesting token from : %s " % self.federation_endpoint)
@@ -295,7 +296,7 @@ class AuthTokenRequestSigner(oci.signer.AbstractBaseSigner):
     """
 
     def __init__(self, tenancy_id, fingerprint, private_key_certificate_retriever):
-        self.api_key = '{}/fed-x509/{}'.format(tenancy_id, fingerprint)
+        self.api_key = '{}/fed-x509-sha256/{}'.format(tenancy_id, fingerprint)
         self.private_key_certificate_retriever = private_key_certificate_retriever
 
         generic_headers = ["date", "(request-target)"]
