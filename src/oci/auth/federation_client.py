@@ -226,7 +226,6 @@ class X509FederationClient(object):
             request_payload['intermediateCertificates'] = retrieved_certs
 
         certificate = self.leaf_certificate_retriever.get_certificate_as_certificate()
-        # The hash used here must match the fingerprintAlgorithm in the request payload and the keyId format in AuthTokenRequestSigner
         fingerprint = ":".join("{:02x}".format(ch) for ch in bytearray(certificate.fingerprint(SHA256())))
         signer = AuthTokenRequestSigner(self.tenancy_id, fingerprint, self.leaf_certificate_retriever)
 
