@@ -117,6 +117,7 @@ from .node_backup import NodeBackup
 from .node_backup_configuration import NodeBackupConfiguration
 from .node_backup_configuration_summary import NodeBackupConfigurationSummary
 from .node_backup_summary import NodeBackupSummary
+from .node_based_patching_configs import NodeBasedPatchingConfigs
 from .node_level_details import NodeLevelDetails
 from .node_level_manage_bds_certificate_details import NodeLevelManageBdsCertificateDetails
 from .node_replace_configuration import NodeReplaceConfiguration
@@ -297,6 +298,7 @@ bds_type_mapping = {
     "NodeBackupConfiguration": NodeBackupConfiguration,
     "NodeBackupConfigurationSummary": NodeBackupConfigurationSummary,
     "NodeBackupSummary": NodeBackupSummary,
+    "NodeBasedPatchingConfigs": NodeBasedPatchingConfigs,
     "NodeLevelDetails": NodeLevelDetails,
     "NodeLevelManageBdsCertificateDetails": NodeLevelManageBdsCertificateDetails,
     "NodeReplaceConfiguration": NodeReplaceConfiguration,

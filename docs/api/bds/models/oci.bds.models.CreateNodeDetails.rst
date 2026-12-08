@@ -1,4 +1,4 @@
-CreateNodeDetails
+﻿CreateNodeDetails
 =================
 
 .. currentmodule:: oci.bds.models

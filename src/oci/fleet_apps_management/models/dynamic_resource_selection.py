@@ -23,7 +23,8 @@ class DynamicResourceSelection(ResourceSelection):
 
         :param resource_selection_type:
             The value to assign to the resource_selection_type property of this DynamicResourceSelection.
-            Allowed values for this property are: "DYNAMIC", "MANUAL"
+            Allowed values for this property are: "DYNAMIC", "MANUAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type resource_selection_type: str
 
         :param rule_selection_criteria:

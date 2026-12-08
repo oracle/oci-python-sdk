@@ -1,4 +1,4 @@
-UpdateAuditProfileDetails
+﻿UpdateAuditProfileDetails
 =========================
 
 .. currentmodule:: oci.data_safe.models

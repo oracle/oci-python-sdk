@@ -1,4 +1,4 @@
-DefaultConfigurationCollection
+﻿DefaultConfigurationCollection
 ==============================
 
 .. currentmodule:: oci.psql.models

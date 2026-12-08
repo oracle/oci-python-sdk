@@ -202,6 +202,8 @@ class AdminPublisher(object):
 
         :param publisher_type:
             The value to assign to the publisher_type property of this AdminPublisher.
+            Allowed values for this property are: "INTERNAL", "EXTERNAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type publisher_type: str
 
         :param is_app_publisher:
@@ -1135,6 +1137,9 @@ class AdminPublisher(object):
         **[Required]** Gets the publisher_type of this AdminPublisher.
         publisher type.
 
+        Allowed values for this property are: "INTERNAL", "EXTERNAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The publisher_type of this AdminPublisher.
         :rtype: str
@@ -1151,6 +1156,9 @@ class AdminPublisher(object):
         :param publisher_type: The publisher_type of this AdminPublisher.
         :type: str
         """
+        allowed_values = ["INTERNAL", "EXTERNAL"]
+        if not value_allowed_none_or_none_sentinel(publisher_type, allowed_values):
+            publisher_type = 'UNKNOWN_ENUM_VALUE'
         self._publisher_type = publisher_type
 
     @property

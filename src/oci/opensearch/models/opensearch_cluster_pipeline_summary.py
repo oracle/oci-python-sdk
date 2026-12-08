@@ -66,10 +66,14 @@ class OpensearchClusterPipelineSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OpensearchClusterPipelineSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param pipeline_mode:
             The value to assign to the pipeline_mode property of this OpensearchClusterPipelineSummary.
+            Allowed values for this property are: "RUNNING", "STOPPED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type pipeline_mode: str
 
         :param time_created:
@@ -422,6 +426,9 @@ class OpensearchClusterPipelineSummary(object):
         **[Required]** Gets the lifecycle_state of this OpensearchClusterPipelineSummary.
         The current state of the cluster pipeline.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OpensearchClusterPipelineSummary.
         :rtype: str
@@ -438,6 +445,9 @@ class OpensearchClusterPipelineSummary(object):
         :param lifecycle_state: The lifecycle_state of this OpensearchClusterPipelineSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -445,6 +455,9 @@ class OpensearchClusterPipelineSummary(object):
         """
         **[Required]** Gets the pipeline_mode of this OpensearchClusterPipelineSummary.
         The current state of the pipeline.
+
+        Allowed values for this property are: "RUNNING", "STOPPED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The pipeline_mode of this OpensearchClusterPipelineSummary.
@@ -462,6 +475,9 @@ class OpensearchClusterPipelineSummary(object):
         :param pipeline_mode: The pipeline_mode of this OpensearchClusterPipelineSummary.
         :type: str
         """
+        allowed_values = ["RUNNING", "STOPPED"]
+        if not value_allowed_none_or_none_sentinel(pipeline_mode, allowed_values):
+            pipeline_mode = 'UNKNOWN_ENUM_VALUE'
         self._pipeline_mode = pipeline_mode
 
     @property

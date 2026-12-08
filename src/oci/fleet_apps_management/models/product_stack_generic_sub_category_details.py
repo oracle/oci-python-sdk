@@ -23,7 +23,8 @@ class ProductStackGenericSubCategoryDetails(ProductStackSubCategoryDetails):
 
         :param sub_category:
             The value to assign to the sub_category property of this ProductStackGenericSubCategoryDetails.
-            Allowed values for this property are: "PRODUCT_STACK_GENERIC", "PRODUCT_STACK_AS_PRODUCT"
+            Allowed values for this property are: "PRODUCT_STACK_GENERIC", "PRODUCT_STACK_AS_PRODUCT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type sub_category: str
 
         """

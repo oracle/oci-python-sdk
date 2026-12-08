@@ -1,4 +1,4 @@
-IdentityConfiguration
+﻿IdentityConfiguration
 =====================
 
 .. currentmodule:: oci.bds.models

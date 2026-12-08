@@ -23,7 +23,8 @@ class IamAuthenticationMode(AuthenticationMode):
 
         :param authentication_type:
             The value to assign to the authentication_type property of this IamAuthenticationMode.
-            Allowed values for this property are: "IAM", "PASSWORD"
+            Allowed values for this property are: "IAM", "PASSWORD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_type: str
 
         """

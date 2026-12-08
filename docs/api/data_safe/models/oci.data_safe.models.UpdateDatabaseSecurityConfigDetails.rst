@@ -1,4 +1,4 @@
-UpdateDatabaseSecurityConfigDetails
+﻿UpdateDatabaseSecurityConfigDetails
 ===================================
 
 .. currentmodule:: oci.data_safe.models

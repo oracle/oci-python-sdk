@@ -1,4 +1,4 @@
-ShapeConfigDetails
+﻿ShapeConfigDetails
 ==================
 
 .. currentmodule:: oci.bds.models

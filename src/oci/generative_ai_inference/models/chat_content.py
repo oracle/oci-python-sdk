@@ -23,6 +23,18 @@ class ChatContent(object):
     #: This constant has a value of "IMAGE"
     TYPE_IMAGE = "IMAGE"
 
+    #: A constant which can be used with the type property of a ChatContent.
+    #: This constant has a value of "VIDEO"
+    TYPE_VIDEO = "VIDEO"
+
+    #: A constant which can be used with the type property of a ChatContent.
+    #: This constant has a value of "AUDIO"
+    TYPE_AUDIO = "AUDIO"
+
+    #: A constant which can be used with the type property of a ChatContent.
+    #: This constant has a value of "DOCUMENT"
+    TYPE_DOCUMENT = "DOCUMENT"
+
     def __init__(self, **kwargs):
         """
         Initializes a new ChatContent object with values from keyword arguments. This class has the following subclasses and if you are using this class as input
@@ -38,7 +50,7 @@ class ChatContent(object):
 
         :param type:
             The value to assign to the type property of this ChatContent.
-            Allowed values for this property are: "TEXT", "IMAGE", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "TEXT", "IMAGE", "VIDEO", "AUDIO", "DOCUMENT", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
@@ -82,7 +94,7 @@ class ChatContent(object):
         **[Required]** Gets the type of this ChatContent.
         The type of the content.
 
-        Allowed values for this property are: "TEXT", "IMAGE", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "TEXT", "IMAGE", "VIDEO", "AUDIO", "DOCUMENT", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -101,7 +113,7 @@ class ChatContent(object):
         :param type: The type of this ChatContent.
         :type: str
         """
-        allowed_values = ["TEXT", "IMAGE"]
+        allowed_values = ["TEXT", "IMAGE", "VIDEO", "AUDIO", "DOCUMENT"]
         if not value_allowed_none_or_none_sentinel(type, allowed_values):
             type = 'UNKNOWN_ENUM_VALUE'
         self._type = type

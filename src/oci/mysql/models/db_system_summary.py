@@ -90,6 +90,8 @@ class DbSystemSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DbSystemSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param mysql_version:
@@ -142,10 +144,14 @@ class DbSystemSummary(object):
 
         :param database_mode:
             The value to assign to the database_mode property of this DbSystemSummary.
+            Allowed values for this property are: "READ_WRITE", "READ_ONLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_mode: str
 
         :param access_mode:
             The value to assign to the access_mode property of this DbSystemSummary.
+            Allowed values for this property are: "UNRESTRICTED", "RESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type access_mode: str
 
         :param read_endpoint:
@@ -568,6 +574,9 @@ class DbSystemSummary(object):
         **[Required]** Gets the lifecycle_state of this DbSystemSummary.
         The current state of the DB System.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DbSystemSummary.
         :rtype: str
@@ -584,6 +593,9 @@ class DbSystemSummary(object):
         :param lifecycle_state: The lifecycle_state of this DbSystemSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -880,6 +892,9 @@ class DbSystemSummary(object):
           - READ_WRITE: allow running read and write statements on the DB system;
           - READ_ONLY: only allow running read statements on the DB system.
 
+        Allowed values for this property are: "READ_WRITE", "READ_ONLY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The database_mode of this DbSystemSummary.
         :rtype: str
@@ -900,6 +915,9 @@ class DbSystemSummary(object):
         :param database_mode: The database_mode of this DbSystemSummary.
         :type: str
         """
+        allowed_values = ["READ_WRITE", "READ_ONLY"]
+        if not value_allowed_none_or_none_sentinel(database_mode, allowed_values):
+            database_mode = 'UNKNOWN_ENUM_VALUE'
         self._database_mode = database_mode
 
     @property
@@ -914,6 +932,9 @@ class DbSystemSummary(object):
            `offline_mode`__ to ON.
 
         __ https://dev.mysql.com/doc/en/server-system-variables.html#sysvar_offline_mode
+
+        Allowed values for this property are: "UNRESTRICTED", "RESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The access_mode of this DbSystemSummary.
@@ -938,6 +959,9 @@ class DbSystemSummary(object):
         :param access_mode: The access_mode of this DbSystemSummary.
         :type: str
         """
+        allowed_values = ["UNRESTRICTED", "RESTRICTED"]
+        if not value_allowed_none_or_none_sentinel(access_mode, allowed_values):
+            access_mode = 'UNKNOWN_ENUM_VALUE'
         self._access_mode = access_mode
 
     @property

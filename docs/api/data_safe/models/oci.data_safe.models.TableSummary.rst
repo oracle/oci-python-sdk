@@ -1,4 +1,4 @@
-TableSummary
+﻿TableSummary
 ============
 
 .. currentmodule:: oci.data_safe.models

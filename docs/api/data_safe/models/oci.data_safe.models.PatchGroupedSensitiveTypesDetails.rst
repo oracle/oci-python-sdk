@@ -1,4 +1,4 @@
-PatchGroupedSensitiveTypesDetails
+﻿PatchGroupedSensitiveTypesDetails
 =================================
 
 .. currentmodule:: oci.data_safe.models

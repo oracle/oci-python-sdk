@@ -1,4 +1,4 @@
-DateTimeRangeCapability
+﻿DateTimeRangeCapability
 =======================
 
 .. currentmodule:: oci.psql.models

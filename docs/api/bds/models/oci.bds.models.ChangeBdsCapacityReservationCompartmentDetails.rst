@@ -1,4 +1,4 @@
-ChangeBdsCapacityReservationCompartmentDetails
+﻿ChangeBdsCapacityReservationCompartmentDetails
 ==============================================
 
 .. currentmodule:: oci.bds.models

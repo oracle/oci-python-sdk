@@ -23,10 +23,14 @@ class ApplyJobOperationDetailsSummary(JobOperationDetailsSummary):
 
         :param operation:
             The value to assign to the operation property of this ApplyJobOperationDetailsSummary.
+            Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation: str
 
         :param execution_plan_strategy:
             The value to assign to the execution_plan_strategy property of this ApplyJobOperationDetailsSummary.
+            Allowed values for this property are: "FROM_PLAN_JOB_ID", "FROM_LATEST_PLAN_JOB", "AUTO_APPROVED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type execution_plan_strategy: str
 
         :param execution_plan_job_id:
@@ -56,6 +60,9 @@ class ApplyJobOperationDetailsSummary(JobOperationDetailsSummary):
         Specifies the source of the execution plan to apply.
         Use `AUTO_APPROVED` to run the job without an execution plan.
 
+        Allowed values for this property are: "FROM_PLAN_JOB_ID", "FROM_LATEST_PLAN_JOB", "AUTO_APPROVED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The execution_plan_strategy of this ApplyJobOperationDetailsSummary.
         :rtype: str
@@ -73,6 +80,9 @@ class ApplyJobOperationDetailsSummary(JobOperationDetailsSummary):
         :param execution_plan_strategy: The execution_plan_strategy of this ApplyJobOperationDetailsSummary.
         :type: str
         """
+        allowed_values = ["FROM_PLAN_JOB_ID", "FROM_LATEST_PLAN_JOB", "AUTO_APPROVED"]
+        if not value_allowed_none_or_none_sentinel(execution_plan_strategy, allowed_values):
+            execution_plan_strategy = 'UNKNOWN_ENUM_VALUE'
         self._execution_plan_strategy = execution_plan_strategy
 
     @property

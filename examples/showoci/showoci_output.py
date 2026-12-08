@@ -23,7 +23,7 @@ import sys
 
 
 class ShowOCIOutput(object):
-    version = "26.10.27"
+    version = "26.12.10"
 
     ##########################################################################
     # spaces for align
@@ -10780,6 +10780,8 @@ class ShowOCICSV(object):
                     'trace_config_is_enabled': ar['trace_config_is_enabled'],
                     'trace_config_domain_id': ar['trace_config_domain_id'],
                     'image_policy_is_enabled': ar['image_policy_is_enabled'],
+                    'image_policy_kms_key_ids': self.__csv_list_to_str(ar.get('image_policy_key_details') or [], 'kms_key_id'),
+                    'image_policy_kms_key_names': self.__csv_list_to_str(ar.get('image_policy_key_details') or [], 'kms_key_name'),
                     'time_created': ar['time_created'],
                     'time_updated': ar['time_updated'],
                     'functions': self.__csv_list_to_str(ar['functions'], 'display_name'),

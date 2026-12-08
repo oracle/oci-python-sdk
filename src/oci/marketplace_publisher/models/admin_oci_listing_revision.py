@@ -55,7 +55,8 @@ class AdminOciListingRevision(AdminListingRevision):
 
         :param listing_type:
             The value to assign to the listing_type property of this AdminOciListingRevision.
-            Allowed values for this property are: "OCI_APPLICATION", "LEAD_GENERATION", "SERVICE"
+            Allowed values for this property are: "OCI_APPLICATION", "LEAD_GENERATION", "SERVICE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type listing_type: str
 
         :param revision_number:
@@ -120,6 +121,8 @@ class AdminOciListingRevision(AdminListingRevision):
 
         :param status:
             The value to assign to the status property of this AdminOciListingRevision.
+            Allowed values for this property are: "NEW", "PENDING_REVIEW", "REVIEW_IN_PROGRESS", "REJECTED", "APPROVED", "PUBLISH_IN_PROGRESS", "PUBLISH_FAILED", "PUBLISHED", "PUBLISH_AS_PRIVATE_FAILED", "PUBLISHED_AS_PRIVATE", "PUBLISH_AS_PRIVATE_IN_PROGRESS", "UNPUBLISH_IN_PROGRESS", "UNPUBLISHED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param status_notes:
@@ -128,11 +131,14 @@ class AdminOciListingRevision(AdminListingRevision):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminOciListingRevision.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param package_type:
             The value to assign to the package_type property of this AdminOciListingRevision.
-            Allowed values for this property are: "CONTAINER_IMAGE", "HELM_CHART", "MACHINE_IMAGE", "STACK", "NONE"
+            Allowed values for this property are: "CONTAINER_IMAGE", "HELM_CHART", "MACHINE_IMAGE", "STACK", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type package_type: str
 
         :param extended_metadata:
@@ -157,6 +163,8 @@ class AdminOciListingRevision(AdminListingRevision):
 
         :param pricing_type:
             The value to assign to the pricing_type property of this AdminOciListingRevision.
+            Allowed values for this property are: "FREE", "BYOL", "PAYGO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type pricing_type: str
 
         :param system_requirements:
@@ -378,6 +386,9 @@ class AdminOciListingRevision(AdminListingRevision):
         Gets the pricing_type of this AdminOciListingRevision.
         The pricing model for the listing revision.
 
+        Allowed values for this property are: "FREE", "BYOL", "PAYGO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The pricing_type of this AdminOciListingRevision.
         :rtype: str
@@ -394,6 +405,9 @@ class AdminOciListingRevision(AdminListingRevision):
         :param pricing_type: The pricing_type of this AdminOciListingRevision.
         :type: str
         """
+        allowed_values = ["FREE", "BYOL", "PAYGO"]
+        if not value_allowed_none_or_none_sentinel(pricing_type, allowed_values):
+            pricing_type = 'UNKNOWN_ENUM_VALUE'
         self._pricing_type = pricing_type
 
     @property

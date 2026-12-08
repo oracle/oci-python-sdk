@@ -314,8 +314,7 @@ class AuditEventAggregationDimensions(object):
         :type: list[str]
         """
         allowed_values = ["DATABASE"]
-        if target_class:
-            target_class[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in target_class]
+        target_class = (target_class if target_class is None or target_class is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in target_class])
         self._target_class = target_class
 
     @property
@@ -440,8 +439,7 @@ class AuditEventAggregationDimensions(object):
         :type: list[str]
         """
         allowed_values = ["STANDARD", "FINE_GRAINED", "XS", "DATABASE_VAULT", "LABEL_SECURITY", "RMAN", "DATAPUMP", "DIRECT_PATH_API"]
-        if audit_type:
-            audit_type[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in audit_type]
+        audit_type = (audit_type if audit_type is None or audit_type is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in audit_type])
         self._audit_type = audit_type
 
     @property

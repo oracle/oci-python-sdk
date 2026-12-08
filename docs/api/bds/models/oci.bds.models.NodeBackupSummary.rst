@@ -1,4 +1,4 @@
-NodeBackupSummary
+﻿NodeBackupSummary
 =================
 
 .. currentmodule:: oci.bds.models

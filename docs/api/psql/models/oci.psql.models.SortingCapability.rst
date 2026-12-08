@@ -1,4 +1,4 @@
-SortingCapability
+﻿SortingCapability
 =================
 
 .. currentmodule:: oci.psql.models

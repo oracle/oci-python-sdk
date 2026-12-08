@@ -138,6 +138,11 @@ from .tool_choice_none import ToolChoiceNone
 from .tool_choice_required import ToolChoiceRequired
 from .tool_definition import ToolDefinition
 from .tool_message import ToolMessage
+from .topic_configuration import TopicConfiguration
+from .topic_definition import TopicDefinition
+from .topic_moderation_example import TopicModerationExample
+from .topic_moderation_result import TopicModerationResult
+from .topic_moderation_topic_result import TopicModerationTopicResult
 from .url_citation import UrlCitation
 from .usage import Usage
 from .user_message import UserMessage
@@ -279,6 +284,11 @@ generative_ai_inference_type_mapping = {
     "ToolChoiceRequired": ToolChoiceRequired,
     "ToolDefinition": ToolDefinition,
     "ToolMessage": ToolMessage,
+    "TopicConfiguration": TopicConfiguration,
+    "TopicDefinition": TopicDefinition,
+    "TopicModerationExample": TopicModerationExample,
+    "TopicModerationResult": TopicModerationResult,
+    "TopicModerationTopicResult": TopicModerationTopicResult,
     "UrlCitation": UrlCitation,
     "Usage": Usage,
     "UserMessage": UserMessage,

@@ -23,7 +23,8 @@ class DefaultModelDeploymentEnvironmentConfigurationDetails(ModelDeploymentEnvir
 
         :param environment_configuration_type:
             The value to assign to the environment_configuration_type property of this DefaultModelDeploymentEnvironmentConfigurationDetails.
-            Allowed values for this property are: "DEFAULT", "OCIR_CONTAINER"
+            Allowed values for this property are: "DEFAULT", "OCIR_CONTAINER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type environment_configuration_type: str
 
         :param environment_variables:

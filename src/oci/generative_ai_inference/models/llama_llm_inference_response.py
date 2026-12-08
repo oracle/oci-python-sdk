@@ -23,7 +23,8 @@ class LlamaLlmInferenceResponse(LlmInferenceResponse):
 
         :param runtime_type:
             The value to assign to the runtime_type property of this LlamaLlmInferenceResponse.
-            Allowed values for this property are: "COHERE", "LLAMA"
+            Allowed values for this property are: "COHERE", "LLAMA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type runtime_type: str
 
         :param created:

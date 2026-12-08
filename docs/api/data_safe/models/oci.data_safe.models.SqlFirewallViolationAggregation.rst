@@ -1,4 +1,4 @@
-SqlFirewallViolationAggregation
+﻿SqlFirewallViolationAggregation
 ===============================
 
 .. currentmodule:: oci.data_safe.models

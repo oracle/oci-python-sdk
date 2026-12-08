@@ -30,7 +30,8 @@ class ChangeDisasterRecoveryConfigurationDetails(object):
 
         :param disaster_recovery_type:
             The value to assign to the disaster_recovery_type property of this ChangeDisasterRecoveryConfigurationDetails.
-            Allowed values for this property are: "ADG", "BACKUP_BASED"
+            Allowed values for this property are: "ADG", "BACKUP_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type disaster_recovery_type: str
 
         :param time_snapshot_standby_enabled_till:
@@ -71,7 +72,8 @@ class ChangeDisasterRecoveryConfigurationDetails(object):
         Autonomous Data Guard (ADG) DR type provides business critical DR with a faster recovery time objective (RTO) during failover or switchover.
         Backup-based DR type provides lower cost DR with a slower RTO during failover or switchover.
 
-        Allowed values for this property are: "ADG", "BACKUP_BASED"
+        Allowed values for this property are: "ADG", "BACKUP_BASED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The disaster_recovery_type of this ChangeDisasterRecoveryConfigurationDetails.
@@ -93,9 +95,7 @@ class ChangeDisasterRecoveryConfigurationDetails(object):
         """
         allowed_values = ["ADG", "BACKUP_BASED"]
         if not value_allowed_none_or_none_sentinel(disaster_recovery_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `disaster_recovery_type`, must be None or one of {allowed_values}"
-            )
+            disaster_recovery_type = 'UNKNOWN_ENUM_VALUE'
         self._disaster_recovery_type = disaster_recovery_type
 
     @property

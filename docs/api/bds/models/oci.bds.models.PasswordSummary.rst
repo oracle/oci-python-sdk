@@ -1,4 +1,4 @@
-PasswordSummary
+﻿PasswordSummary
 ===============
 
 .. currentmodule:: oci.bds.models

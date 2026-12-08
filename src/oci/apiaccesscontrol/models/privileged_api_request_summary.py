@@ -78,10 +78,14 @@ class PrivilegedApiRequestSummary(object):
 
         :param state:
             The value to assign to the state property of this PrivilegedApiRequestSummary.
+            Allowed values for this property are: "CREATED", "APPROVAL_WAITING", "APPROVED", "APPROVED_FOR_FUTURE", "REJECTED", "DEPLOYED", "DEPLOY_FAILED", "CLOSE_FAILED", "REVOKE_FAILED", "EXPIRY_FAILED", "REVOKING", "REVOKED", "CLOSING", "CLOSED", "EXPIRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type state: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this PrivilegedApiRequestSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -437,6 +441,9 @@ class PrivilegedApiRequestSummary(object):
         Gets the state of this PrivilegedApiRequestSummary.
         The current state of the Access Request.
 
+        Allowed values for this property are: "CREATED", "APPROVAL_WAITING", "APPROVED", "APPROVED_FOR_FUTURE", "REJECTED", "DEPLOYED", "DEPLOY_FAILED", "CLOSE_FAILED", "REVOKE_FAILED", "EXPIRY_FAILED", "REVOKING", "REVOKED", "CLOSING", "CLOSED", "EXPIRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The state of this PrivilegedApiRequestSummary.
         :rtype: str
@@ -453,6 +460,9 @@ class PrivilegedApiRequestSummary(object):
         :param state: The state of this PrivilegedApiRequestSummary.
         :type: str
         """
+        allowed_values = ["CREATED", "APPROVAL_WAITING", "APPROVED", "APPROVED_FOR_FUTURE", "REJECTED", "DEPLOYED", "DEPLOY_FAILED", "CLOSE_FAILED", "REVOKE_FAILED", "EXPIRY_FAILED", "REVOKING", "REVOKED", "CLOSING", "CLOSED", "EXPIRED"]
+        if not value_allowed_none_or_none_sentinel(state, allowed_values):
+            state = 'UNKNOWN_ENUM_VALUE'
         self._state = state
 
     @property
@@ -460,6 +470,9 @@ class PrivilegedApiRequestSummary(object):
         """
         Gets the lifecycle_state of this PrivilegedApiRequestSummary.
         The current state of the PrivilegedApiRequest.
+
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this PrivilegedApiRequestSummary.
@@ -477,6 +490,9 @@ class PrivilegedApiRequestSummary(object):
         :param lifecycle_state: The lifecycle_state of this PrivilegedApiRequestSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

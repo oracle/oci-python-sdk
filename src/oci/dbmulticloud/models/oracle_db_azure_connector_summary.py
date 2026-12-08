@@ -62,6 +62,8 @@ class OracleDbAzureConnectorSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OracleDbAzureConnectorSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_state_details:
@@ -70,10 +72,14 @@ class OracleDbAzureConnectorSummary(object):
 
         :param azure_identity_mechanism:
             The value to assign to the azure_identity_mechanism property of this OracleDbAzureConnectorSummary.
+            Allowed values for this property are: "ARC_AGENT", "SERVICE_PRINCIPAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type azure_identity_mechanism: str
 
         :param azure_identity_connectivity_status:
             The value to assign to the azure_identity_connectivity_status property of this OracleDbAzureConnectorSummary.
+            Allowed values for this property are: "CONNECTED", "DISCONNECTED", "PARTIALLY_CONNECTED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type azure_identity_connectivity_status: str
 
         :param time_created:
@@ -424,6 +430,9 @@ class OracleDbAzureConnectorSummary(object):
         Gets the lifecycle_state of this OracleDbAzureConnectorSummary.
         The current lifecycle state of the Oracle DB Azure Connector resource.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OracleDbAzureConnectorSummary.
         :rtype: str
@@ -440,6 +449,9 @@ class OracleDbAzureConnectorSummary(object):
         :param lifecycle_state: The lifecycle_state of this OracleDbAzureConnectorSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -472,6 +484,9 @@ class OracleDbAzureConnectorSummary(object):
         Gets the azure_identity_mechanism of this OracleDbAzureConnectorSummary.
         Azure Identity mechanism.
 
+        Allowed values for this property are: "ARC_AGENT", "SERVICE_PRINCIPAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The azure_identity_mechanism of this OracleDbAzureConnectorSummary.
         :rtype: str
@@ -488,6 +503,9 @@ class OracleDbAzureConnectorSummary(object):
         :param azure_identity_mechanism: The azure_identity_mechanism of this OracleDbAzureConnectorSummary.
         :type: str
         """
+        allowed_values = ["ARC_AGENT", "SERVICE_PRINCIPAL"]
+        if not value_allowed_none_or_none_sentinel(azure_identity_mechanism, allowed_values):
+            azure_identity_mechanism = 'UNKNOWN_ENUM_VALUE'
         self._azure_identity_mechanism = azure_identity_mechanism
 
     @property
@@ -495,6 +513,9 @@ class OracleDbAzureConnectorSummary(object):
         """
         Gets the azure_identity_connectivity_status of this OracleDbAzureConnectorSummary.
         The current lifecycle state of the Oracle DB Azure Identity Connector resource.
+
+        Allowed values for this property are: "CONNECTED", "DISCONNECTED", "PARTIALLY_CONNECTED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The azure_identity_connectivity_status of this OracleDbAzureConnectorSummary.
@@ -512,6 +533,9 @@ class OracleDbAzureConnectorSummary(object):
         :param azure_identity_connectivity_status: The azure_identity_connectivity_status of this OracleDbAzureConnectorSummary.
         :type: str
         """
+        allowed_values = ["CONNECTED", "DISCONNECTED", "PARTIALLY_CONNECTED", "UNKNOWN"]
+        if not value_allowed_none_or_none_sentinel(azure_identity_connectivity_status, allowed_values):
+            azure_identity_connectivity_status = 'UNKNOWN_ENUM_VALUE'
         self._azure_identity_connectivity_status = azure_identity_connectivity_status
 
     @property

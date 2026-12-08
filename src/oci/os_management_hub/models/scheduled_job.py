@@ -82,7 +82,9 @@ class ScheduledJob(object):
 
         :param locations:
             The value to assign to the locations property of this ScheduledJob.
-        :type locations: list[oci.os_management_hub.models.ManagedInstanceLocation]
+            Allowed values for items in this list are: "ON_PREMISE", "OCI_COMPUTE", "AZURE", "EC2", "GCP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type locations: list[str]
 
         :param time_next_execution:
             The value to assign to the time_next_execution property of this ScheduledJob.
@@ -177,7 +179,7 @@ class ScheduledJob(object):
             'compartment_id': 'str',
             'description': 'str',
             'schedule_type': 'str',
-            'locations': 'list[ManagedInstanceLocation]',
+            'locations': 'list[str]',
             'time_next_execution': 'datetime',
             'time_last_execution': 'datetime',
             'recurring_rule': 'str',
@@ -397,9 +399,12 @@ class ScheduledJob(object):
         Gets the locations of this ScheduledJob.
         The list of locations this scheduled job should operate on for a job targeting on compartments. (Empty list means apply to all locations). This can only be set when managedCompartmentIds is not empty.
 
+        Allowed values for items in this list are: "ON_PREMISE", "OCI_COMPUTE", "AZURE", "EC2", "GCP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The locations of this ScheduledJob.
-        :rtype: list[oci.os_management_hub.models.ManagedInstanceLocation]
+        :rtype: list[str]
         """
         return self._locations
 
@@ -411,8 +416,10 @@ class ScheduledJob(object):
 
 
         :param locations: The locations of this ScheduledJob.
-        :type: list[oci.os_management_hub.models.ManagedInstanceLocation]
+        :type: list[str]
         """
+        allowed_values = ["ON_PREMISE", "OCI_COMPUTE", "AZURE", "EC2", "GCP"]
+        locations = (locations if locations is None or locations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in locations])
         self._locations = locations
 
     @property

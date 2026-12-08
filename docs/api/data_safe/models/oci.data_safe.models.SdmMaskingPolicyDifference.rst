@@ -1,4 +1,4 @@
-SdmMaskingPolicyDifference
+﻿SdmMaskingPolicyDifference
 ==========================
 
 .. currentmodule:: oci.data_safe.models

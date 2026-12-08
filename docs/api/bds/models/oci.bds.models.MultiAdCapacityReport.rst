@@ -1,4 +1,4 @@
-MultiAdCapacityReport
+﻿MultiAdCapacityReport
 =====================
 
 .. currentmodule:: oci.bds.models

@@ -30,10 +30,14 @@ class MarketingBrandSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MarketingBrandSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this MarketingBrandSummary.
+            Allowed values for this property are: "NONE", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param fusion_environment_id:
@@ -143,6 +147,9 @@ class MarketingBrandSummary(object):
         **[Required]** Gets the lifecycle_state of this MarketingBrandSummary.
         lifecycle state of marketing brand
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this MarketingBrandSummary.
         :rtype: str
@@ -159,6 +166,9 @@ class MarketingBrandSummary(object):
         :param lifecycle_state: The lifecycle_state of this MarketingBrandSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -166,6 +176,9 @@ class MarketingBrandSummary(object):
         """
         Gets the lifecycle_details of this MarketingBrandSummary.
         Intermediate state for Marketing Brand
+
+        Allowed values for this property are: "NONE", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_details of this MarketingBrandSummary.
@@ -183,6 +196,9 @@ class MarketingBrandSummary(object):
         :param lifecycle_details: The lifecycle_details of this MarketingBrandSummary.
         :type: str
         """
+        allowed_values = ["NONE", "DISABLED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property

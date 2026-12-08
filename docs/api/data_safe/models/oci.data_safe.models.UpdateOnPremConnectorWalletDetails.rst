@@ -1,4 +1,4 @@
-UpdateOnPremConnectorWalletDetails
+﻿UpdateOnPremConnectorWalletDetails
 ==================================
 
 .. currentmodule:: oci.data_safe.models

@@ -24,7 +24,8 @@ class FailedJobsRollbackDetails(RollbackDetails):
 
         :param strategy:
             The value to assign to the strategy property of this FailedJobsRollbackDetails.
-            Allowed values for this property are: "FAILED_JOBS", "LIST_OF_TARGETS"
+            Allowed values for this property are: "FAILED_JOBS", "LIST_OF_TARGETS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy: str
 
         """

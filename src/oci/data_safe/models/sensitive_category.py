@@ -27,7 +27,8 @@ class SensitiveCategory(SensitiveType):
 
         :param entity_type:
             The value to assign to the entity_type property of this SensitiveCategory.
-            Allowed values for this property are: "SENSITIVE_TYPE", "SENSITIVE_CATEGORY"
+            Allowed values for this property are: "SENSITIVE_TYPE", "SENSITIVE_CATEGORY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_type: str
 
         :param display_name:
@@ -40,7 +41,8 @@ class SensitiveCategory(SensitiveType):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this SensitiveCategory.
-            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param short_name:
@@ -49,7 +51,8 @@ class SensitiveCategory(SensitiveType):
 
         :param source:
             The value to assign to the source property of this SensitiveCategory.
-            Allowed values for this property are: "ORACLE", "USER"
+            Allowed values for this property are: "ORACLE", "USER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source: str
 
         :param time_created:

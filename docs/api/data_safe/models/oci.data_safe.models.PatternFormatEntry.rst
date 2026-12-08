@@ -1,4 +1,4 @@
-PatternFormatEntry
+﻿PatternFormatEntry
 ==================
 
 .. currentmodule:: oci.data_safe.models

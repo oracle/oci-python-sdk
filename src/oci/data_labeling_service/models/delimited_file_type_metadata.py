@@ -23,7 +23,8 @@ class DelimitedFileTypeMetadata(TextFileTypeMetadata):
 
         :param format_type:
             The value to assign to the format_type property of this DelimitedFileTypeMetadata.
-            Allowed values for this property are: "DELIMITED"
+            Allowed values for this property are: "DELIMITED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type format_type: str
 
         :param column_name:

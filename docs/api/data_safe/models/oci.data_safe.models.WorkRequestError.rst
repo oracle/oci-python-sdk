@@ -1,4 +1,4 @@
-WorkRequestError
+﻿WorkRequestError
 ================
 
 .. currentmodule:: oci.data_safe.models

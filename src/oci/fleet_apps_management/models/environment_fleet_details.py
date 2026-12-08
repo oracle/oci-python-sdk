@@ -23,7 +23,8 @@ class EnvironmentFleetDetails(FleetDetails):
 
         :param fleet_type:
             The value to assign to the fleet_type property of this EnvironmentFleetDetails.
-            Allowed values for this property are: "GENERIC", "PRODUCT", "ENVIRONMENT", "GROUP"
+            Allowed values for this property are: "GENERIC", "PRODUCT", "ENVIRONMENT", "GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type fleet_type: str
 
         """

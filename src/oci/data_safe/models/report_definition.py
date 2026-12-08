@@ -156,6 +156,10 @@ class ReportDefinition(object):
             The value to assign to the scim_filter property of this ReportDefinition.
         :type scim_filter: str
 
+        :param attestations:
+            The value to assign to the attestations property of this ReportDefinition.
+        :type attestations: list[oci.data_safe.models.ReportDefinitionAttestation]
+
         :param column_info:
             The value to assign to the column_info property of this ReportDefinition.
         :type column_info: list[oci.data_safe.models.Column]
@@ -245,6 +249,7 @@ class ReportDefinition(object):
             'time_created': 'datetime',
             'time_updated': 'datetime',
             'scim_filter': 'str',
+            'attestations': 'list[ReportDefinitionAttestation]',
             'column_info': 'list[Column]',
             'column_filters': 'list[ColumnFilter]',
             'column_sortings': 'list[ColumnSorting]',
@@ -276,6 +281,7 @@ class ReportDefinition(object):
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
             'scim_filter': 'scimFilter',
+            'attestations': 'attestations',
             'column_info': 'columnInfo',
             'column_filters': 'columnFilters',
             'column_sortings': 'columnSortings',
@@ -306,6 +312,7 @@ class ReportDefinition(object):
         self._time_created = None
         self._time_updated = None
         self._scim_filter = None
+        self._attestations = None
         self._column_info = None
         self._column_filters = None
         self._column_sortings = None
@@ -600,6 +607,30 @@ class ReportDefinition(object):
         :type: str
         """
         self._scim_filter = scim_filter
+
+    @property
+    def attestations(self):
+        """
+        Gets the attestations of this ReportDefinition.
+        Ordered attestation statements to persist with the report definition.
+
+
+        :return: The attestations of this ReportDefinition.
+        :rtype: list[oci.data_safe.models.ReportDefinitionAttestation]
+        """
+        return self._attestations
+
+    @attestations.setter
+    def attestations(self, attestations):
+        """
+        Sets the attestations of this ReportDefinition.
+        Ordered attestation statements to persist with the report definition.
+
+
+        :param attestations: The attestations of this ReportDefinition.
+        :type: list[oci.data_safe.models.ReportDefinitionAttestation]
+        """
+        self._attestations = attestations
 
     @property
     def column_info(self):

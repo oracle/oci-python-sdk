@@ -1,4 +1,4 @@
-FindingAnalyticsSummary
+﻿FindingAnalyticsSummary
 =======================
 
 .. currentmodule:: oci.data_safe.models

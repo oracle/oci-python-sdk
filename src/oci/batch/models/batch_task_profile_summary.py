@@ -54,6 +54,8 @@ class BatchTaskProfileSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BatchTaskProfileSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -326,6 +328,9 @@ class BatchTaskProfileSummary(object):
         **[Required]** Gets the lifecycle_state of this BatchTaskProfileSummary.
         The current state of the batch task profile.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BatchTaskProfileSummary.
         :rtype: str
@@ -342,6 +347,9 @@ class BatchTaskProfileSummary(object):
         :param lifecycle_state: The lifecycle_state of this BatchTaskProfileSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

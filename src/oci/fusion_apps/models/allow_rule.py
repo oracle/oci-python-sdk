@@ -32,7 +32,8 @@ class AllowRule(Rule):
 
         :param action:
             The value to assign to the action property of this AllowRule.
-            Allowed values for this property are: "ALLOW"
+            Allowed values for this property are: "ALLOW", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action: str
 
         :param conditions:

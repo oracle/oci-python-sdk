@@ -1,4 +1,4 @@
-UpdateRegistrationPolicyDetails
+﻿UpdateRegistrationPolicyDetails
 ===============================
 
 .. currentmodule:: oci.data_safe.models

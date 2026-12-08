@@ -1,4 +1,4 @@
-UserAccessAnalyticsSummary
+﻿UserAccessAnalyticsSummary
 ==========================
 
 .. currentmodule:: oci.data_safe.models

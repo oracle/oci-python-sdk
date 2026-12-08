@@ -23,6 +23,8 @@ class SingleDeployStageRedeploymentSummary(DeploymentSummary):
 
         :param deployment_type:
             The value to assign to the deployment_type property of this SingleDeployStageRedeploymentSummary.
+            Allowed values for this property are: "PIPELINE_DEPLOYMENT", "PIPELINE_REDEPLOYMENT", "SINGLE_STAGE_DEPLOYMENT", "SINGLE_STAGE_REDEPLOYMENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type deployment_type: str
 
         :param id:
@@ -55,6 +57,8 @@ class SingleDeployStageRedeploymentSummary(DeploymentSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this SingleDeployStageRedeploymentSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param deployment_arguments:

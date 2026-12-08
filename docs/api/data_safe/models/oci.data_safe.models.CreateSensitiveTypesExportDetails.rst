@@ -1,4 +1,4 @@
-CreateSensitiveTypesExportDetails
+﻿CreateSensitiveTypesExportDetails
 =================================
 
 .. currentmodule:: oci.data_safe.models

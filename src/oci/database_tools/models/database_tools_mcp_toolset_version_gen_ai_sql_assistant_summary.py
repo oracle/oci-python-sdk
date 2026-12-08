@@ -23,7 +23,8 @@ class DatabaseToolsMcpToolsetVersionGenAiSqlAssistantSummary(DatabaseToolsMcpToo
 
         :param type:
             The value to assign to the type property of this DatabaseToolsMcpToolsetVersionGenAiSqlAssistantSummary.
-            Allowed values for this property are: "CUSTOM_SQL_TOOL", "BUILT_IN_SQL_TOOLS", "CUSTOMIZABLE_REPORTING_TOOLS", "GENAI_SQL_ASSISTANT"
+            Allowed values for this property are: "CUSTOM_SQL_TOOL", "BUILT_IN_SQL_TOOLS", "CUSTOMIZABLE_REPORTING_TOOLS", "GENAI_SQL_ASSISTANT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param default_version:

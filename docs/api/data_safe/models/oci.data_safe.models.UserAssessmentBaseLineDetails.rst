@@ -1,4 +1,4 @@
-UserAssessmentBaseLineDetails
+﻿UserAssessmentBaseLineDetails
 =============================
 
 .. currentmodule:: oci.data_safe.models

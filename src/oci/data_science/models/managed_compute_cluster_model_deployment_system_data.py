@@ -23,12 +23,14 @@ class ManagedComputeClusterModelDeploymentSystemData(ModelDeploymentSystemData):
 
         :param system_infra_type:
             The value to assign to the system_infra_type property of this ManagedComputeClusterModelDeploymentSystemData.
-            Allowed values for this property are: "INSTANCE_POOL", "MANAGED_COMPUTE_CLUSTER"
+            Allowed values for this property are: "INSTANCE_POOL", "MANAGED_COMPUTE_CLUSTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type system_infra_type: str
 
         :param model_type:
             The value to assign to the model_type property of this ManagedComputeClusterModelDeploymentSystemData.
-            Allowed values for this property are: "MANAGED_MODEL"
+            Allowed values for this property are: "MANAGED_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param current_instance_count:

@@ -1,4 +1,4 @@
-EmbedContent
+﻿EmbedContent
 ============
 
 .. currentmodule:: oci.generative_ai_inference.models

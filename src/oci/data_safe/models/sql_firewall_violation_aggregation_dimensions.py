@@ -383,8 +383,7 @@ class SqlFirewallViolationAggregationDimensions(object):
         :type: list[str]
         """
         allowed_values = ["USER_ISSUED_SQL", "ALL_SQL"]
-        if sql_level:
-            sql_level[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in sql_level]
+        sql_level = (sql_level if sql_level is None or sql_level is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_level])
         self._sql_level = sql_level
 
     def __repr__(self):

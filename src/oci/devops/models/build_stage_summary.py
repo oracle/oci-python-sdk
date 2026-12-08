@@ -43,6 +43,8 @@ class BuildStageSummary(BuildPipelineStageSummary):
 
         :param build_pipeline_stage_type:
             The value to assign to the build_pipeline_stage_type property of this BuildStageSummary.
+            Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_pipeline_stage_type: str
 
         :param time_created:
@@ -55,6 +57,8 @@ class BuildStageSummary(BuildPipelineStageSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BuildStageSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -83,6 +87,8 @@ class BuildStageSummary(BuildPipelineStageSummary):
 
         :param image:
             The value to assign to the image property of this BuildStageSummary.
+            Allowed values for this property are: "OL7_X86_64_STANDARD_10", "OL8_X86_64_STANDARD_10", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type image: str
 
         :param build_spec_file:
@@ -188,6 +194,9 @@ class BuildStageSummary(BuildPipelineStageSummary):
         **[Required]** Gets the image of this BuildStageSummary.
         Image for the build environment.
 
+        Allowed values for this property are: "OL7_X86_64_STANDARD_10", "OL8_X86_64_STANDARD_10", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The image of this BuildStageSummary.
         :rtype: str
@@ -204,6 +213,9 @@ class BuildStageSummary(BuildPipelineStageSummary):
         :param image: The image of this BuildStageSummary.
         :type: str
         """
+        allowed_values = ["OL7_X86_64_STANDARD_10", "OL8_X86_64_STANDARD_10"]
+        if not value_allowed_none_or_none_sentinel(image, allowed_values):
+            image = 'UNKNOWN_ENUM_VALUE'
         self._image = image
 
     @property

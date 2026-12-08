@@ -334,8 +334,7 @@ class AppCatalogListingResourceVersion(object):
         :type: list[str]
         """
         allowed_values = ["SNAPSHOT", "BOOT_VOLUME_DETACH", "PRESERVE_BOOT_VOLUME", "SERIAL_CONSOLE_ACCESS", "BOOT_RECOVERY", "BACKUP_BOOT_VOLUME", "CAPTURE_CONSOLE_HISTORY"]
-        if allowed_actions:
-            allowed_actions[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in allowed_actions]
+        allowed_actions = (allowed_actions if allowed_actions is None or allowed_actions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in allowed_actions])
         self._allowed_actions = allowed_actions
 
     def __repr__(self):

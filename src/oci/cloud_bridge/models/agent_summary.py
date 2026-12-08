@@ -34,6 +34,8 @@ class AgentSummary(object):
 
         :param agent_type:
             The value to assign to the agent_type property of this AgentSummary.
+            Allowed values for this property are: "APPLIANCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type agent_type: str
 
         :param agent_version:
@@ -58,6 +60,8 @@ class AgentSummary(object):
 
         :param heart_beat_status:
             The value to assign to the heart_beat_status property of this AgentSummary.
+            Allowed values for this property are: "HEALTHY", "UNHEALTHY", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type heart_beat_status: str
 
         :param environment_id:
@@ -66,6 +70,8 @@ class AgentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AgentSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -216,6 +222,9 @@ class AgentSummary(object):
         **[Required]** Gets the agent_type of this AgentSummary.
         Type of Agent.
 
+        Allowed values for this property are: "APPLIANCE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The agent_type of this AgentSummary.
         :rtype: str
@@ -232,6 +241,9 @@ class AgentSummary(object):
         :param agent_type: The agent_type of this AgentSummary.
         :type: str
         """
+        allowed_values = ["APPLIANCE"]
+        if not value_allowed_none_or_none_sentinel(agent_type, allowed_values):
+            agent_type = 'UNKNOWN_ENUM_VALUE'
         self._agent_type = agent_type
 
     @property
@@ -360,6 +372,9 @@ class AgentSummary(object):
         Gets the heart_beat_status of this AgentSummary.
         Current heartbeat status of the Agent based on its timeLastSyncReceived value.
 
+        Allowed values for this property are: "HEALTHY", "UNHEALTHY", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The heart_beat_status of this AgentSummary.
         :rtype: str
@@ -376,6 +391,9 @@ class AgentSummary(object):
         :param heart_beat_status: The heart_beat_status of this AgentSummary.
         :type: str
         """
+        allowed_values = ["HEALTHY", "UNHEALTHY", "FAILED", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(heart_beat_status, allowed_values):
+            heart_beat_status = 'UNKNOWN_ENUM_VALUE'
         self._heart_beat_status = heart_beat_status
 
     @property
@@ -408,6 +426,9 @@ class AgentSummary(object):
         **[Required]** Gets the lifecycle_state of this AgentSummary.
         The current state of the Agent.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AgentSummary.
         :rtype: str
@@ -424,6 +445,9 @@ class AgentSummary(object):
         :param lifecycle_state: The lifecycle_state of this AgentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "INACTIVE", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

@@ -27,12 +27,14 @@ class VaultMappedSecret(MappedSecret):
 
         :param source:
             The value to assign to the source property of this VaultMappedSecret.
-            Allowed values for this property are: "OCI_VAULT"
+            Allowed values for this property are: "OCI_VAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source: str
 
         :param type:
             The value to assign to the type property of this VaultMappedSecret.
-            Allowed values for this property are: "SSL_INBOUND_INSPECTION", "SSL_FORWARD_PROXY"
+            Allowed values for this property are: "SSL_INBOUND_INSPECTION", "SSL_FORWARD_PROXY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param parent_resource_id:

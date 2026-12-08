@@ -23,7 +23,8 @@ class FilterPush(PushDownOperation):
 
         :param model_type:
             The value to assign to the model_type property of this FilterPush.
-            Allowed values for this property are: "FILTER", "JOIN", "SELECT", "SORT", "QUERY"
+            Allowed values for this property are: "FILTER", "JOIN", "SELECT", "SORT", "QUERY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param filter_condition:

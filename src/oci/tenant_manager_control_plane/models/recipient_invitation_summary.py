@@ -82,7 +82,9 @@ class RecipientInvitationSummary(object):
 
         :param subjects:
             The value to assign to the subjects property of this RecipientInvitationSummary.
-        :type subjects: list[oci.tenant_manager_control_plane.models.InvitationSubject]
+            Allowed values for items in this list are: "LINK", "GOVERNANCE", "EXTENDED_FEATURES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type subjects: list[str]
 
         :param sender_invitation_id:
             The value to assign to the sender_invitation_id property of this RecipientInvitationSummary.
@@ -137,7 +139,7 @@ class RecipientInvitationSummary(object):
             'id': 'str',
             'compartment_id': 'str',
             'display_name': 'str',
-            'subjects': 'list[InvitationSubject]',
+            'subjects': 'list[str]',
             'sender_invitation_id': 'str',
             'sender_tenancy_id': 'str',
             'lifecycle_state': 'str',
@@ -261,9 +263,12 @@ class RecipientInvitationSummary(object):
         **[Required]** Gets the subjects of this RecipientInvitationSummary.
         The list of subjects the invitation contains.
 
+        Allowed values for items in this list are: "LINK", "GOVERNANCE", "EXTENDED_FEATURES", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The subjects of this RecipientInvitationSummary.
-        :rtype: list[oci.tenant_manager_control_plane.models.InvitationSubject]
+        :rtype: list[str]
         """
         return self._subjects
 
@@ -275,8 +280,10 @@ class RecipientInvitationSummary(object):
 
 
         :param subjects: The subjects of this RecipientInvitationSummary.
-        :type: list[oci.tenant_manager_control_plane.models.InvitationSubject]
+        :type: list[str]
         """
+        allowed_values = ["LINK", "GOVERNANCE", "EXTENDED_FEATURES"]
+        subjects = (subjects if subjects is None or subjects is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in subjects])
         self._subjects = subjects
 
     @property

@@ -1,4 +1,4 @@
-DatabaseDetails
+﻿DatabaseDetails
 ===============
 
 .. currentmodule:: oci.data_safe.models

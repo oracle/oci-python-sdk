@@ -1,4 +1,4 @@
-BatchingBasedOdhPatchingConfig
+﻿BatchingBasedOdhPatchingConfig
 ==============================
 
 .. currentmodule:: oci.bds.models

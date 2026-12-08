@@ -23,7 +23,8 @@ class NodeLevelDetails(LevelTypeDetails):
 
         :param level_type:
             The value to assign to the level_type property of this NodeLevelDetails.
-            Allowed values for this property are: "NODE_LEVEL", "NODE_TYPE_LEVEL"
+            Allowed values for this property are: "NODE_LEVEL", "NODE_TYPE_LEVEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type level_type: str
 
         :param node_host_name:

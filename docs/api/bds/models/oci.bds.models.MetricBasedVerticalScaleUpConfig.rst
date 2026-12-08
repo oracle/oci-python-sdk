@@ -1,4 +1,4 @@
-MetricBasedVerticalScaleUpConfig
+﻿MetricBasedVerticalScaleUpConfig
 ================================
 
 .. currentmodule:: oci.bds.models

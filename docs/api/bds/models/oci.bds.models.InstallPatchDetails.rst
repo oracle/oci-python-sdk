@@ -1,4 +1,4 @@
-InstallPatchDetails
+﻿InstallPatchDetails
 ===================
 
 .. currentmodule:: oci.bds.models

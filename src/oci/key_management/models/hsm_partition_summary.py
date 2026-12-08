@@ -30,6 +30,8 @@ class HsmPartitionSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this HsmPartitionSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "ACTIVATING", "ACTIVATION_REQUIRED", "SCHEDULING_DELETION", "PENDING_DELETION", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param compartment_id:
@@ -131,6 +133,9 @@ class HsmPartitionSummary(object):
 
         Example: `ACTIVE`
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", "ACTIVATING", "ACTIVATION_REQUIRED", "SCHEDULING_DELETION", "PENDING_DELETION", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this HsmPartitionSummary.
         :rtype: str
@@ -149,6 +154,9 @@ class HsmPartitionSummary(object):
         :param lifecycle_state: The lifecycle_state of this HsmPartitionSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE", "ACTIVATING", "ACTIVATION_REQUIRED", "SCHEDULING_DELETION", "PENDING_DELETION", "DELETING", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

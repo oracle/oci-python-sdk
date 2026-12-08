@@ -87,7 +87,7 @@ class CreateCrossRegionDisasterRecoveryDetails(CreateAutonomousDatabaseBase):
 
         :param db_workload:
             The value to assign to the db_workload property of this CreateCrossRegionDisasterRecoveryDetails.
-            Allowed values for this property are: "OLTP", "DW", "AJD", "APEX", "LH"
+            Allowed values for this property are: "OLTP", "DW", "AJD", "APEX", "LH", "VEC"
         :type db_workload: str
 
         :param data_storage_size_in_tbs:

@@ -23,7 +23,8 @@ class WorkflowGroupComponent(WorkflowComponent):
 
         :param type:
             The value to assign to the type property of this WorkflowGroupComponent.
-            Allowed values for this property are: "TASK", "PARALLEL_TASK_GROUP"
+            Allowed values for this property are: "TASK", "PARALLEL_TASK_GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param group_name:

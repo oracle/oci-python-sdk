@@ -47,6 +47,8 @@ class LoadBalancerTrafficShiftDeployStageSummary(DeployStageSummary):
 
         :param deploy_stage_type:
             The value to assign to the deploy_stage_type property of this LoadBalancerTrafficShiftDeployStageSummary.
+            Allowed values for this property are: "WAIT", "COMPUTE_INSTANCE_GROUP_ROLLING_DEPLOYMENT", "COMPUTE_INSTANCE_GROUP_BLUE_GREEN_DEPLOYMENT", "COMPUTE_INSTANCE_GROUP_BLUE_GREEN_TRAFFIC_SHIFT", "COMPUTE_INSTANCE_GROUP_CANARY_DEPLOYMENT", "COMPUTE_INSTANCE_GROUP_CANARY_TRAFFIC_SHIFT", "COMPUTE_INSTANCE_GROUP_CANARY_APPROVAL", "OKE_BLUE_GREEN_DEPLOYMENT", "OKE_BLUE_GREEN_TRAFFIC_SHIFT", "OKE_CANARY_DEPLOYMENT", "OKE_CANARY_TRAFFIC_SHIFT", "OKE_CANARY_APPROVAL", "OKE_DEPLOYMENT", "DEPLOY_FUNCTION", "INVOKE_FUNCTION", "LOAD_BALANCER_TRAFFIC_SHIFT", "MANUAL_APPROVAL", "OKE_HELM_CHART_DEPLOYMENT", "SHELL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type deploy_stage_type: str
 
         :param time_created:
@@ -59,6 +61,8 @@ class LoadBalancerTrafficShiftDeployStageSummary(DeployStageSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this LoadBalancerTrafficShiftDeployStageSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -91,6 +95,8 @@ class LoadBalancerTrafficShiftDeployStageSummary(DeployStageSummary):
 
         :param traffic_shift_target:
             The value to assign to the traffic_shift_target property of this LoadBalancerTrafficShiftDeployStageSummary.
+            Allowed values for this property are: "AUTO_SELECT", "BLUE", "GREEN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type traffic_shift_target: str
 
         :param rollout_policy:
@@ -221,6 +227,9 @@ class LoadBalancerTrafficShiftDeployStageSummary(DeployStageSummary):
         **[Required]** Gets the traffic_shift_target of this LoadBalancerTrafficShiftDeployStageSummary.
         Specifies the target or destination backend set. Example: BLUE - Traffic from the existing backends of managed Load Balance Listener to blue Backend IPs, as per rolloutPolicy. GREEN - Traffic from the existing backends of managed Load Balance Listener to blue Backend IPs as per rolloutPolicy.
 
+        Allowed values for this property are: "AUTO_SELECT", "BLUE", "GREEN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The traffic_shift_target of this LoadBalancerTrafficShiftDeployStageSummary.
         :rtype: str
@@ -237,6 +246,9 @@ class LoadBalancerTrafficShiftDeployStageSummary(DeployStageSummary):
         :param traffic_shift_target: The traffic_shift_target of this LoadBalancerTrafficShiftDeployStageSummary.
         :type: str
         """
+        allowed_values = ["AUTO_SELECT", "BLUE", "GREEN"]
+        if not value_allowed_none_or_none_sentinel(traffic_shift_target, allowed_values):
+            traffic_shift_target = 'UNKNOWN_ENUM_VALUE'
         self._traffic_shift_target = traffic_shift_target
 
     @property

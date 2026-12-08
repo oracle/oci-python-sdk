@@ -1,4 +1,4 @@
-VaultSecretPasswordDetails
+﻿VaultSecretPasswordDetails
 ==========================
 
 .. currentmodule:: oci.psql.models

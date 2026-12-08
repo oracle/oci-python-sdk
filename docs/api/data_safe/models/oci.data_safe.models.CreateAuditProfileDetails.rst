@@ -1,4 +1,4 @@
-CreateAuditProfileDetails
+﻿CreateAuditProfileDetails
 =========================
 
 .. currentmodule:: oci.data_safe.models

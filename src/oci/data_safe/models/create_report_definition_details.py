@@ -52,6 +52,10 @@ class CreateReportDefinitionDetails(object):
             The value to assign to the summary property of this CreateReportDefinitionDetails.
         :type summary: list[oci.data_safe.models.Summary]
 
+        :param attestations:
+            The value to assign to the attestations property of this CreateReportDefinitionDetails.
+        :type attestations: list[oci.data_safe.models.ReportDefinitionAttestation]
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this CreateReportDefinitionDetails.
         :type freeform_tags: dict(str, str)
@@ -70,6 +74,7 @@ class CreateReportDefinitionDetails(object):
             'column_filters': 'list[ColumnFilter]',
             'column_sortings': 'list[ColumnSorting]',
             'summary': 'list[Summary]',
+            'attestations': 'list[ReportDefinitionAttestation]',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -82,6 +87,7 @@ class CreateReportDefinitionDetails(object):
             'column_filters': 'columnFilters',
             'column_sortings': 'columnSortings',
             'summary': 'summary',
+            'attestations': 'attestations',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
@@ -93,6 +99,7 @@ class CreateReportDefinitionDetails(object):
         self._column_filters = None
         self._column_sortings = None
         self._summary = None
+        self._attestations = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -287,6 +294,30 @@ class CreateReportDefinitionDetails(object):
         :type: list[oci.data_safe.models.Summary]
         """
         self._summary = summary
+
+    @property
+    def attestations(self):
+        """
+        Gets the attestations of this CreateReportDefinitionDetails.
+        Ordered attestation statements to persist with the report definition.
+
+
+        :return: The attestations of this CreateReportDefinitionDetails.
+        :rtype: list[oci.data_safe.models.ReportDefinitionAttestation]
+        """
+        return self._attestations
+
+    @attestations.setter
+    def attestations(self, attestations):
+        """
+        Sets the attestations of this CreateReportDefinitionDetails.
+        Ordered attestation statements to persist with the report definition.
+
+
+        :param attestations: The attestations of this CreateReportDefinitionDetails.
+        :type: list[oci.data_safe.models.ReportDefinitionAttestation]
+        """
+        self._attestations = attestations
 
     @property
     def freeform_tags(self):

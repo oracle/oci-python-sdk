@@ -23,7 +23,8 @@ class ObjectStorageInputLocation(InputLocation):
 
         :param input_location_type:
             The value to assign to the input_location_type property of this ObjectStorageInputLocation.
-            Allowed values for this property are: "INLINE", "OBJECT_STORAGE_PREFIX"
+            Allowed values for this property are: "INLINE", "OBJECT_STORAGE_PREFIX", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type input_location_type: str
 
         :param namespace_name:

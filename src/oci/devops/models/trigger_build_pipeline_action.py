@@ -23,7 +23,8 @@ class TriggerBuildPipelineAction(TriggerAction):
 
         :param type:
             The value to assign to the type property of this TriggerBuildPipelineAction.
-            Allowed values for this property are: "TRIGGER_BUILD_PIPELINE"
+            Allowed values for this property are: "TRIGGER_BUILD_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param filter:

@@ -1,4 +1,4 @@
-AutoScalePolicyMetricRule
+﻿AutoScalePolicyMetricRule
 =========================
 
 .. currentmodule:: oci.bds.models

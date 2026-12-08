@@ -27,7 +27,8 @@ class CustomMetric(MetricBase):
 
         :param metric_source:
             The value to assign to the metric_source property of this CustomMetric.
-            Allowed values for this property are: "COMPUTE_AGENT", "CUSTOM_QUERY"
+            Allowed values for this property are: "COMPUTE_AGENT", "CUSTOM_QUERY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type metric_source: str
 
         :param query:

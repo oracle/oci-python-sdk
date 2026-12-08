@@ -1,4 +1,4 @@
-InstalledDatabaseDetails
+﻿InstalledDatabaseDetails
 ========================
 
 .. currentmodule:: oci.data_safe.models

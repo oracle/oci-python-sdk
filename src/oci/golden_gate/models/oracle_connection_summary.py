@@ -23,7 +23,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this OracleConnectionSummary.
-            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL"
+            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param id:
@@ -56,6 +57,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OracleConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -92,7 +95,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param routing_method:
             The value to assign to the routing_method property of this OracleConnectionSummary.
-            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT"
+            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type routing_method: str
 
         :param locks:
@@ -117,6 +121,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this OracleConnectionSummary.
+            Allowed values for this property are: "AMAZON_RDS_ORACLE", "OCI_AUTONOMOUS_DATABASE", "ORACLE_DATABASE", "ORACLE_EXADATA", "ORACLE_EXADATA_EXASCALE", "ORACLE_EXADATA_DATABASE_AT_AZURE", "ORACLE_EXADATA_EXASCALE_AT_AZURE", "ORACLE_AUTONOMOUS_DATABASE_AT_AZURE", "ORACLE_EXADATA_DATABASE_AT_GOOGLE_CLOUD", "ORACLE_EXADATA_EXASCALE_AT_GOOGLE_CLOUD", "ORACLE_AUTONOMOUS_DATABASE_AT_GOOGLE_CLOUD", "ORACLE_EXADATA_DATABASE_AT_AWS", "ORACLE_AUTONOMOUS_DATABASE_AT_AWS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param username:
@@ -129,10 +135,14 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param authentication_mode:
             The value to assign to the authentication_mode property of this OracleConnectionSummary.
+            Allowed values for this property are: "TLS", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_mode: str
 
         :param session_mode:
             The value to assign to the session_mode property of this OracleConnectionSummary.
+            Allowed values for this property are: "DIRECT", "REDIRECT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type session_mode: str
 
         :param private_ip:
@@ -260,6 +270,9 @@ class OracleConnectionSummary(ConnectionSummary):
         **[Required]** Gets the technology_type of this OracleConnectionSummary.
         The Oracle technology type.
 
+        Allowed values for this property are: "AMAZON_RDS_ORACLE", "OCI_AUTONOMOUS_DATABASE", "ORACLE_DATABASE", "ORACLE_EXADATA", "ORACLE_EXADATA_EXASCALE", "ORACLE_EXADATA_DATABASE_AT_AZURE", "ORACLE_EXADATA_EXASCALE_AT_AZURE", "ORACLE_AUTONOMOUS_DATABASE_AT_AZURE", "ORACLE_EXADATA_DATABASE_AT_GOOGLE_CLOUD", "ORACLE_EXADATA_EXASCALE_AT_GOOGLE_CLOUD", "ORACLE_AUTONOMOUS_DATABASE_AT_GOOGLE_CLOUD", "ORACLE_EXADATA_DATABASE_AT_AWS", "ORACLE_AUTONOMOUS_DATABASE_AT_AWS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this OracleConnectionSummary.
         :rtype: str
@@ -276,6 +289,9 @@ class OracleConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this OracleConnectionSummary.
         :type: str
         """
+        allowed_values = ["AMAZON_RDS_ORACLE", "OCI_AUTONOMOUS_DATABASE", "ORACLE_DATABASE", "ORACLE_EXADATA", "ORACLE_EXADATA_EXASCALE", "ORACLE_EXADATA_DATABASE_AT_AZURE", "ORACLE_EXADATA_EXASCALE_AT_AZURE", "ORACLE_AUTONOMOUS_DATABASE_AT_AZURE", "ORACLE_EXADATA_DATABASE_AT_GOOGLE_CLOUD", "ORACLE_EXADATA_EXASCALE_AT_GOOGLE_CLOUD", "ORACLE_AUTONOMOUS_DATABASE_AT_GOOGLE_CLOUD", "ORACLE_EXADATA_DATABASE_AT_AWS", "ORACLE_AUTONOMOUS_DATABASE_AT_AWS"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property
@@ -337,6 +353,9 @@ class OracleConnectionSummary(ConnectionSummary):
         Authentication mode. It can be provided at creation of Oracle Autonomous Database Serverless connections,
         when a databaseId is provided. The default value is MTLS.
 
+        Allowed values for this property are: "TLS", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The authentication_mode of this OracleConnectionSummary.
         :rtype: str
@@ -354,6 +373,9 @@ class OracleConnectionSummary(ConnectionSummary):
         :param authentication_mode: The authentication_mode of this OracleConnectionSummary.
         :type: str
         """
+        allowed_values = ["TLS", "MTLS"]
+        if not value_allowed_none_or_none_sentinel(authentication_mode, allowed_values):
+            authentication_mode = 'UNKNOWN_ENUM_VALUE'
         self._authentication_mode = authentication_mode
 
     @property
@@ -370,6 +392,9 @@ class OracleConnectionSummary(ConnectionSummary):
         In this case, the default is REDIRECT.
 
         Deprecated: Defaulting to the REDIRECT session mode will be removed after April 21, 2027.
+
+        Allowed values for this property are: "DIRECT", "REDIRECT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The session_mode of this OracleConnectionSummary.
@@ -396,6 +421,9 @@ class OracleConnectionSummary(ConnectionSummary):
         :param session_mode: The session_mode of this OracleConnectionSummary.
         :type: str
         """
+        allowed_values = ["DIRECT", "REDIRECT"]
+        if not value_allowed_none_or_none_sentinel(session_mode, allowed_values):
+            session_mode = 'UNKNOWN_ENUM_VALUE'
         self._session_mode = session_mode
 
     @property

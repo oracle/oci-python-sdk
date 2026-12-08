@@ -1,4 +1,4 @@
-CompareSecurityAssessmentDetails
+﻿CompareSecurityAssessmentDetails
 ================================
 
 .. currentmodule:: oci.data_safe.models

@@ -32,20 +32,27 @@ class GuardrailConfigs(object):
             The value to assign to the prompt_injection_config property of this GuardrailConfigs.
         :type prompt_injection_config: oci.generative_ai_inference.models.PromptInjectionConfiguration
 
+        :param topic_config:
+            The value to assign to the topic_config property of this GuardrailConfigs.
+        :type topic_config: oci.generative_ai_inference.models.TopicConfiguration
+
         """
         self.swagger_types = {
             'content_moderation_config': 'ContentModerationConfiguration',
             'personally_identifiable_information_config': 'PersonallyIdentifiableInformationConfiguration',
-            'prompt_injection_config': 'PromptInjectionConfiguration'
+            'prompt_injection_config': 'PromptInjectionConfiguration',
+            'topic_config': 'TopicConfiguration'
         }
         self.attribute_map = {
             'content_moderation_config': 'contentModerationConfig',
             'personally_identifiable_information_config': 'personallyIdentifiableInformationConfig',
-            'prompt_injection_config': 'promptInjectionConfig'
+            'prompt_injection_config': 'promptInjectionConfig',
+            'topic_config': 'topicConfig'
         }
         self._content_moderation_config = None
         self._personally_identifiable_information_config = None
         self._prompt_injection_config = None
+        self._topic_config = None
 
     @property
     def content_moderation_config(self):
@@ -106,6 +113,26 @@ class GuardrailConfigs(object):
         :type: oci.generative_ai_inference.models.PromptInjectionConfiguration
         """
         self._prompt_injection_config = prompt_injection_config
+
+    @property
+    def topic_config(self):
+        """
+        Gets the topic_config of this GuardrailConfigs.
+
+        :return: The topic_config of this GuardrailConfigs.
+        :rtype: oci.generative_ai_inference.models.TopicConfiguration
+        """
+        return self._topic_config
+
+    @topic_config.setter
+    def topic_config(self, topic_config):
+        """
+        Sets the topic_config of this GuardrailConfigs.
+
+        :param topic_config: The topic_config of this GuardrailConfigs.
+        :type: oci.generative_ai_inference.models.TopicConfiguration
+        """
+        self._topic_config = topic_config
 
     def __repr__(self):
         return formatted_flat_dict(self)

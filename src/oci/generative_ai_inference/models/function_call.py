@@ -27,7 +27,8 @@ class FunctionCall(ToolCall):
 
         :param type:
             The value to assign to the type property of this FunctionCall.
-            Allowed values for this property are: "FUNCTION"
+            Allowed values for this property are: "FUNCTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

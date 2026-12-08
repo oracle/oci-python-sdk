@@ -23,7 +23,8 @@ class AlarmSuppressionAlarmTarget(AlarmSuppressionTarget):
 
         :param target_type:
             The value to assign to the target_type property of this AlarmSuppressionAlarmTarget.
-            Allowed values for this property are: "ALARM", "COMPARTMENT"
+            Allowed values for this property are: "ALARM", "COMPARTMENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_type: str
 
         :param alarm_id:

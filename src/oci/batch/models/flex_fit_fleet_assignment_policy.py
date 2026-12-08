@@ -24,7 +24,8 @@ class FlexFitFleetAssignmentPolicy(FleetAssignmentPolicy):
 
         :param type:
             The value to assign to the type property of this FlexFitFleetAssignmentPolicy.
-            Allowed values for this property are: "BEST_FIT", "FLEX_FIT"
+            Allowed values for this property are: "BEST_FIT", "FLEX_FIT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param threshold:

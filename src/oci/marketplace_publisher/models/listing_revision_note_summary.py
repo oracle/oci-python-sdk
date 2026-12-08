@@ -34,6 +34,8 @@ class ListingRevisionNoteSummary(object):
 
         :param note_source:
             The value to assign to the note_source property of this ListingRevisionNoteSummary.
+            Allowed values for this property are: "PUBLISHER", "ADMINISTRATOR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type note_source: str
 
         :param note_details:
@@ -46,6 +48,8 @@ class ListingRevisionNoteSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ListingRevisionNoteSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -188,6 +192,9 @@ class ListingRevisionNoteSummary(object):
         **[Required]** Gets the note_source of this ListingRevisionNoteSummary.
         type of the note.
 
+        Allowed values for this property are: "PUBLISHER", "ADMINISTRATOR", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The note_source of this ListingRevisionNoteSummary.
         :rtype: str
@@ -204,6 +211,9 @@ class ListingRevisionNoteSummary(object):
         :param note_source: The note_source of this ListingRevisionNoteSummary.
         :type: str
         """
+        allowed_values = ["PUBLISHER", "ADMINISTRATOR"]
+        if not value_allowed_none_or_none_sentinel(note_source, allowed_values):
+            note_source = 'UNKNOWN_ENUM_VALUE'
         self._note_source = note_source
 
     @property
@@ -260,6 +270,9 @@ class ListingRevisionNoteSummary(object):
         Gets the lifecycle_state of this ListingRevisionNoteSummary.
         The current state of the note.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ListingRevisionNoteSummary.
         :rtype: str
@@ -276,6 +289,9 @@ class ListingRevisionNoteSummary(object):
         :param lifecycle_state: The lifecycle_state of this ListingRevisionNoteSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

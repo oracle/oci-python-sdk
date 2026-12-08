@@ -23,7 +23,8 @@ class SqlTypeDetails(RelatedObjectTypeDetails):
 
         :param type:
             The value to assign to the type property of this SqlTypeDetails.
-            Allowed values for this property are: "SCHEMA_OBJECT", "SQL", "DATABASE_PARAMETER"
+            Allowed values for this property are: "SCHEMA_OBJECT", "SQL", "DATABASE_PARAMETER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param sql_id:

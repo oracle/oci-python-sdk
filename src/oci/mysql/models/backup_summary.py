@@ -55,10 +55,14 @@ class BackupSummary(object):
 
         :param backup_preparation_status:
             The value to assign to the backup_preparation_status property of this BackupSummary.
+            Allowed values for this property are: "PREPARED", "NOT_PREPARED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_preparation_status: str
 
         :param validation_status:
             The value to assign to the validation_status property of this BackupSummary.
+            Allowed values for this property are: "NOT_VALIDATED", "VALIDATED", "NEEDS_ATTENTION", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type validation_status: str
 
         :param time_created:
@@ -67,6 +71,8 @@ class BackupSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BackupSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "DELETE_SCHEDULED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -75,10 +81,14 @@ class BackupSummary(object):
 
         :param backup_type:
             The value to assign to the backup_type property of this BackupSummary.
+            Allowed values for this property are: "FULL", "INCREMENTAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_type: str
 
         :param creation_type:
             The value to assign to the creation_type property of this BackupSummary.
+            Allowed values for this property are: "MANUAL", "AUTOMATIC", "OPERATOR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type creation_type: str
 
         :param db_system_id:
@@ -335,6 +345,9 @@ class BackupSummary(object):
         Gets the backup_preparation_status of this BackupSummary.
         Indicates whether the backup has been prepared successfully.
 
+        Allowed values for this property are: "PREPARED", "NOT_PREPARED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The backup_preparation_status of this BackupSummary.
         :rtype: str
@@ -351,6 +364,9 @@ class BackupSummary(object):
         :param backup_preparation_status: The backup_preparation_status of this BackupSummary.
         :type: str
         """
+        allowed_values = ["PREPARED", "NOT_PREPARED"]
+        if not value_allowed_none_or_none_sentinel(backup_preparation_status, allowed_values):
+            backup_preparation_status = 'UNKNOWN_ENUM_VALUE'
         self._backup_preparation_status = backup_preparation_status
 
     @property
@@ -358,6 +374,9 @@ class BackupSummary(object):
         """
         Gets the validation_status of this BackupSummary.
         Status of the backup validation.
+
+        Allowed values for this property are: "NOT_VALIDATED", "VALIDATED", "NEEDS_ATTENTION", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The validation_status of this BackupSummary.
@@ -375,6 +394,9 @@ class BackupSummary(object):
         :param validation_status: The validation_status of this BackupSummary.
         :type: str
         """
+        allowed_values = ["NOT_VALIDATED", "VALIDATED", "NEEDS_ATTENTION", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(validation_status, allowed_values):
+            validation_status = 'UNKNOWN_ENUM_VALUE'
         self._validation_status = validation_status
 
     @property
@@ -407,6 +429,9 @@ class BackupSummary(object):
         **[Required]** Gets the lifecycle_state of this BackupSummary.
         The state of the backup.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "DELETE_SCHEDULED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BackupSummary.
         :rtype: str
@@ -423,6 +448,9 @@ class BackupSummary(object):
         :param lifecycle_state: The lifecycle_state of this BackupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "DELETE_SCHEDULED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -455,6 +483,9 @@ class BackupSummary(object):
         **[Required]** Gets the backup_type of this BackupSummary.
         The type of backup.
 
+        Allowed values for this property are: "FULL", "INCREMENTAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The backup_type of this BackupSummary.
         :rtype: str
@@ -471,6 +502,9 @@ class BackupSummary(object):
         :param backup_type: The backup_type of this BackupSummary.
         :type: str
         """
+        allowed_values = ["FULL", "INCREMENTAL"]
+        if not value_allowed_none_or_none_sentinel(backup_type, allowed_values):
+            backup_type = 'UNKNOWN_ENUM_VALUE'
         self._backup_type = backup_type
 
     @property
@@ -478,6 +512,9 @@ class BackupSummary(object):
         """
         **[Required]** Gets the creation_type of this BackupSummary.
         If the backup was created automatically, or by a manual request.
+
+        Allowed values for this property are: "MANUAL", "AUTOMATIC", "OPERATOR", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The creation_type of this BackupSummary.
@@ -495,6 +532,9 @@ class BackupSummary(object):
         :param creation_type: The creation_type of this BackupSummary.
         :type: str
         """
+        allowed_values = ["MANUAL", "AUTOMATIC", "OPERATOR"]
+        if not value_allowed_none_or_none_sentinel(creation_type, allowed_values):
+            creation_type = 'UNKNOWN_ENUM_VALUE'
         self._creation_type = creation_type
 
     @property

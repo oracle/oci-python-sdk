@@ -23,11 +23,14 @@ class AmazonS3IcebergStorageSummary(IcebergStorageSummary):
 
         :param storage_type:
             The value to assign to the storage_type property of this AmazonS3IcebergStorageSummary.
-            Allowed values for this property are: "AMAZON_S3", "GOOGLE_CLOUD_STORAGE", "AZURE_DATA_LAKE_STORAGE", "NONE", "OCI_OBJECT_STORAGE_S3_API", "OCI_OBJECT_STORAGE_ACCESS_KEY", "AZURE_STORAGE", "ZFS"
+            Allowed values for this property are: "AMAZON_S3", "GOOGLE_CLOUD_STORAGE", "AZURE_DATA_LAKE_STORAGE", "NONE", "OCI_OBJECT_STORAGE_S3_API", "OCI_OBJECT_STORAGE_ACCESS_KEY", "AZURE_STORAGE", "ZFS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type storage_type: str
 
         :param scheme_type:
             The value to assign to the scheme_type property of this AmazonS3IcebergStorageSummary.
+            Allowed values for this property are: "S3", "S3A", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type scheme_type: str
 
         :param endpoint:
@@ -84,6 +87,9 @@ class AmazonS3IcebergStorageSummary(IcebergStorageSummary):
         **[Required]** Gets the scheme_type of this AmazonS3IcebergStorageSummary.
         The scheme of the storage.
 
+        Allowed values for this property are: "S3", "S3A", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The scheme_type of this AmazonS3IcebergStorageSummary.
         :rtype: str
@@ -100,6 +106,9 @@ class AmazonS3IcebergStorageSummary(IcebergStorageSummary):
         :param scheme_type: The scheme_type of this AmazonS3IcebergStorageSummary.
         :type: str
         """
+        allowed_values = ["S3", "S3A"]
+        if not value_allowed_none_or_none_sentinel(scheme_type, allowed_values):
+            scheme_type = 'UNKNOWN_ENUM_VALUE'
         self._scheme_type = scheme_type
 
     @property

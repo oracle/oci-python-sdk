@@ -24,7 +24,8 @@ class PartialBuildEnrichmentJobConfiguration(EnrichmentJobConfiguration):
 
         :param enrichment_job_type:
             The value to assign to the enrichment_job_type property of this PartialBuildEnrichmentJobConfiguration.
-            Allowed values for this property are: "FULL_BUILD", "PARTIAL_BUILD", "DELTA_REFRESH"
+            Allowed values for this property are: "FULL_BUILD", "PARTIAL_BUILD", "DELTA_REFRESH", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type enrichment_job_type: str
 
         :param schema_name:

@@ -1,4 +1,4 @@
-ChangeSecurityPolicyDeploymentCompartmentDetails
+﻿ChangeSecurityPolicyDeploymentCompartmentDetails
 ================================================
 
 .. currentmodule:: oci.data_safe.models

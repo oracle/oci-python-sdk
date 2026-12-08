@@ -23,7 +23,8 @@ class NoneProvisionedConcurrencyConfig(FunctionProvisionedConcurrencyConfig):
 
         :param strategy:
             The value to assign to the strategy property of this NoneProvisionedConcurrencyConfig.
-            Allowed values for this property are: "CONSTANT", "NONE"
+            Allowed values for this property are: "CONSTANT", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy: str
 
         """

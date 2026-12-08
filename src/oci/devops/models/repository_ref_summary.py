@@ -31,6 +31,8 @@ class RepositoryRefSummary(object):
 
         :param ref_type:
             The value to assign to the ref_type property of this RepositoryRefSummary.
+            Allowed values for this property are: "BRANCH", "TAG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ref_type: str
 
         :param full_ref_name:
@@ -140,6 +142,9 @@ class RepositoryRefSummary(object):
         **[Required]** Gets the ref_type of this RepositoryRefSummary.
         The type of reference (BRANCH or TAG).
 
+        Allowed values for this property are: "BRANCH", "TAG", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The ref_type of this RepositoryRefSummary.
         :rtype: str
@@ -156,6 +161,9 @@ class RepositoryRefSummary(object):
         :param ref_type: The ref_type of this RepositoryRefSummary.
         :type: str
         """
+        allowed_values = ["BRANCH", "TAG"]
+        if not value_allowed_none_or_none_sentinel(ref_type, allowed_values):
+            ref_type = 'UNKNOWN_ENUM_VALUE'
         self._ref_type = ref_type
 
     @property

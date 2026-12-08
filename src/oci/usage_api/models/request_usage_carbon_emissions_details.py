@@ -58,20 +58,17 @@ class RequestUsageCarbonEmissionsDetails(object):
 
         :param emission_calculation_method:
             The value to assign to the emission_calculation_method property of this RequestUsageCarbonEmissionsDetails.
-            Allowed values for this property are: "SPEND_BASED", "POWER_BASED", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "SPEND_BASED", "POWER_BASED"
         :type emission_calculation_method: str
 
         :param emission_type:
             The value to assign to the emission_type property of this RequestUsageCarbonEmissionsDetails.
-            Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED"
         :type emission_type: str
 
         :param granularity:
             The value to assign to the granularity property of this RequestUsageCarbonEmissionsDetails.
-            Allowed values for this property are: "DAILY", "MONTHLY", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "DAILY", "MONTHLY"
         :type granularity: str
 
         :param is_aggregate_by_time:
@@ -211,8 +208,7 @@ class RequestUsageCarbonEmissionsDetails(object):
         Gets the emission_calculation_method of this RequestUsageCarbonEmissionsDetails.
         Specifies the method used for emission calculation, such as POWER_BASED or SPEND_BASED
 
-        Allowed values for this property are: "SPEND_BASED", "POWER_BASED", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "SPEND_BASED", "POWER_BASED"
 
 
         :return: The emission_calculation_method of this RequestUsageCarbonEmissionsDetails.
@@ -232,7 +228,9 @@ class RequestUsageCarbonEmissionsDetails(object):
         """
         allowed_values = ["SPEND_BASED", "POWER_BASED"]
         if not value_allowed_none_or_none_sentinel(emission_calculation_method, allowed_values):
-            emission_calculation_method = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `emission_calculation_method`, must be None or one of {allowed_values}"
+            )
         self._emission_calculation_method = emission_calculation_method
 
     @property
@@ -241,8 +239,7 @@ class RequestUsageCarbonEmissionsDetails(object):
         Gets the emission_type of this RequestUsageCarbonEmissionsDetails.
         Specifies the type of emission, such as MARKET_BASED or LOCATION_BASED.
 
-        Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED"
 
 
         :return: The emission_type of this RequestUsageCarbonEmissionsDetails.
@@ -262,7 +259,9 @@ class RequestUsageCarbonEmissionsDetails(object):
         """
         allowed_values = ["MARKET_BASED", "LOCATION_BASED"]
         if not value_allowed_none_or_none_sentinel(emission_type, allowed_values):
-            emission_type = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `emission_type`, must be None or one of {allowed_values}"
+            )
         self._emission_type = emission_type
 
     @property
@@ -271,8 +270,7 @@ class RequestUsageCarbonEmissionsDetails(object):
         Gets the granularity of this RequestUsageCarbonEmissionsDetails.
         The carbon emission granularity. DAILY - Daily data aggregation. MONTHLY - Monthly data aggregation.
 
-        Allowed values for this property are: "DAILY", "MONTHLY", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "DAILY", "MONTHLY"
 
 
         :return: The granularity of this RequestUsageCarbonEmissionsDetails.
@@ -292,7 +290,9 @@ class RequestUsageCarbonEmissionsDetails(object):
         """
         allowed_values = ["DAILY", "MONTHLY"]
         if not value_allowed_none_or_none_sentinel(granularity, allowed_values):
-            granularity = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `granularity`, must be None or one of {allowed_values}"
+            )
         self._granularity = granularity
 
     @property

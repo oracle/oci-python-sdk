@@ -23,7 +23,8 @@ class DataObjectCustomColumnUnit(DataObjectColumnUnit):
 
         :param unit_category:
             The value to assign to the unit_category property of this DataObjectCustomColumnUnit.
-            Allowed values for this property are: "DATA_SIZE", "TIME", "POWER", "TEMPERATURE", "CORE", "RATE", "FREQUENCY", "OTHER_STANDARD", "CUSTOM"
+            Allowed values for this property are: "DATA_SIZE", "TIME", "POWER", "TEMPERATURE", "CORE", "RATE", "FREQUENCY", "OTHER_STANDARD", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type unit_category: str
 
         :param display_name:

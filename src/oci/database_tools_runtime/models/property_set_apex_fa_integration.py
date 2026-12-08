@@ -23,7 +23,8 @@ class PropertySetApexFaIntegration(PropertySet):
 
         :param key:
             The value to assign to the key property of this PropertySetApexFaIntegration.
-            Allowed values for this property are: "APEX_DOCUMENT_GENERATOR", "APEX", "APEX_FA_INTEGRATION", "ORACLE_DATABASE_EXTERNAL_AUTHENTICATION"
+            Allowed values for this property are: "APEX_DOCUMENT_GENERATOR", "APEX", "APEX_FA_INTEGRATION", "ORACLE_DATABASE_EXTERNAL_AUTHENTICATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type key: str
 
         :param is_mutable:

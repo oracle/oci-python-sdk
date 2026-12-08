@@ -23,7 +23,8 @@ class StringInputArgument(InputArgument):
 
         :param type:
             The value to assign to the type property of this StringInputArgument.
-            Allowed values for this property are: "STRING", "OUTPUT_VARIABLE", "FILE"
+            Allowed values for this property are: "STRING", "OUTPUT_VARIABLE", "FILE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

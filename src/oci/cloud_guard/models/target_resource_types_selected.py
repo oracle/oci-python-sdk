@@ -88,8 +88,7 @@ class TargetResourceTypesSelected(TargetSelected):
         :type: list[str]
         """
         allowed_values = ["COMPARTMENT", "ERPCLOUD", "HCMCLOUD", "SECURITY_ZONE"]
-        if values:
-            values[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in values]
+        values = (values if values is None or values is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in values])
         self._values = values
 
     def __repr__(self):

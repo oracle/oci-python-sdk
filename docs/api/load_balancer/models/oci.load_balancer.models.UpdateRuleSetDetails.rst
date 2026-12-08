@@ -1,4 +1,4 @@
-UpdateRuleSetDetails
+﻿UpdateRuleSetDetails
 ====================
 
 .. currentmodule:: oci.load_balancer.models

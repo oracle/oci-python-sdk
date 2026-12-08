@@ -1,4 +1,4 @@
-StopBdsInstanceDetails
+﻿StopBdsInstanceDetails
 ======================
 
 .. currentmodule:: oci.bds.models

@@ -1,4 +1,4 @@
-DeactivateUpstConfigurationDetails
+﻿DeactivateUpstConfigurationDetails
 ==================================
 
 .. currentmodule:: oci.bds.models

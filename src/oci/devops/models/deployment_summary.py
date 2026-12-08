@@ -29,6 +29,8 @@ class DeploymentSummary(object):
 
         :param deployment_type:
             The value to assign to the deployment_type property of this DeploymentSummary.
+            Allowed values for this property are: "PIPELINE_DEPLOYMENT", "PIPELINE_REDEPLOYMENT", "SINGLE_STAGE_DEPLOYMENT", "SINGLE_STAGE_REDEPLOYMENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type deployment_type: str
 
         :param id:
@@ -61,6 +63,8 @@ class DeploymentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DeploymentSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param deployment_arguments:
@@ -173,6 +177,9 @@ class DeploymentSummary(object):
         **[Required]** Gets the deployment_type of this DeploymentSummary.
         Specifies type for this deployment.
 
+        Allowed values for this property are: "PIPELINE_DEPLOYMENT", "PIPELINE_REDEPLOYMENT", "SINGLE_STAGE_DEPLOYMENT", "SINGLE_STAGE_REDEPLOYMENT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The deployment_type of this DeploymentSummary.
         :rtype: str
@@ -189,6 +196,9 @@ class DeploymentSummary(object):
         :param deployment_type: The deployment_type of this DeploymentSummary.
         :type: str
         """
+        allowed_values = ["PIPELINE_DEPLOYMENT", "PIPELINE_REDEPLOYMENT", "SINGLE_STAGE_DEPLOYMENT", "SINGLE_STAGE_REDEPLOYMENT"]
+        if not value_allowed_none_or_none_sentinel(deployment_type, allowed_values):
+            deployment_type = 'UNKNOWN_ENUM_VALUE'
         self._deployment_type = deployment_type
 
     @property
@@ -373,6 +383,9 @@ class DeploymentSummary(object):
         Gets the lifecycle_state of this DeploymentSummary.
         The current state of the deployment.
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DeploymentSummary.
         :rtype: str
@@ -389,6 +402,9 @@ class DeploymentSummary(object):
         :param lifecycle_state: The lifecycle_state of this DeploymentSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

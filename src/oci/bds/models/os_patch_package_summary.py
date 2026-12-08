@@ -43,6 +43,14 @@ class OsPatchPackageSummary(object):
     #: This constant has a value of "PIP3_8"
     PACKAGE_TYPE_PIP3_8 = "PIP3_8"
 
+    #: A constant which can be used with the package_type property of a OsPatchPackageSummary.
+    #: This constant has a value of "PIP3_9"
+    PACKAGE_TYPE_PIP3_9 = "PIP3_9"
+
+    #: A constant which can be used with the package_type property of a OsPatchPackageSummary.
+    #: This constant has a value of "PIP3_12"
+    PACKAGE_TYPE_PIP3_12 = "PIP3_12"
+
     def __init__(self, **kwargs):
         """
         Initializes a new OsPatchPackageSummary object with values from keyword arguments.
@@ -68,7 +76,7 @@ class OsPatchPackageSummary(object):
 
         :param package_type:
             The value to assign to the package_type property of this OsPatchPackageSummary.
-            Allowed values for this property are: "RPM", "PIP", "PIP3", "PIP3_8", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "RPM", "PIP", "PIP3", "PIP3_8", "PIP3_9", "PIP3_12", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type package_type: str
 
@@ -201,7 +209,7 @@ class OsPatchPackageSummary(object):
         Gets the package_type of this OsPatchPackageSummary.
         Package type based on package installation manager.
 
-        Allowed values for this property are: "RPM", "PIP", "PIP3", "PIP3_8", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "RPM", "PIP", "PIP3", "PIP3_8", "PIP3_9", "PIP3_12", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -220,7 +228,7 @@ class OsPatchPackageSummary(object):
         :param package_type: The package_type of this OsPatchPackageSummary.
         :type: str
         """
-        allowed_values = ["RPM", "PIP", "PIP3", "PIP3_8"]
+        allowed_values = ["RPM", "PIP", "PIP3", "PIP3_8", "PIP3_9", "PIP3_12"]
         if not value_allowed_none_or_none_sentinel(package_type, allowed_values):
             package_type = 'UNKNOWN_ENUM_VALUE'
         self._package_type = package_type

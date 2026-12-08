@@ -23,7 +23,8 @@ class ExadataDiskgroupStatisticsSummary(ExadataInsightResourceStatisticsAggregat
 
         :param exadata_resource_type:
             The value to assign to the exadata_resource_type property of this ExadataDiskgroupStatisticsSummary.
-            Allowed values for this property are: "DATABASE", "HOST", "STORAGE_SERVER", "DISKGROUP"
+            Allowed values for this property are: "DATABASE", "HOST", "STORAGE_SERVER", "DISKGROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type exadata_resource_type: str
 
         :param resource_details:

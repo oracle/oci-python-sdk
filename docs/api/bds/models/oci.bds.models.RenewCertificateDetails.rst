@@ -1,4 +1,4 @@
-RenewCertificateDetails
+﻿RenewCertificateDetails
 =======================
 
 .. currentmodule:: oci.bds.models

@@ -1,4 +1,4 @@
-SqlCollectionAnalyticsCollection
+﻿SqlCollectionAnalyticsCollection
 ================================
 
 .. currentmodule:: oci.data_safe.models

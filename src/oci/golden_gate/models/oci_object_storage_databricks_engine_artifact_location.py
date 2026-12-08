@@ -23,7 +23,8 @@ class OciObjectStorageDatabricksEngineArtifactLocation(DatabricksEngineArtifactL
 
         :param location_type:
             The value to assign to the location_type property of this OciObjectStorageDatabricksEngineArtifactLocation.
-            Allowed values for this property are: "UC_VOLUME", "OCI_OBJECT_STORAGE", "AZURE_DATE_LAKE_STORAGE"
+            Allowed values for this property are: "UC_VOLUME", "OCI_OBJECT_STORAGE", "AZURE_DATE_LAKE_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type location_type: str
 
         :param should_overwrite_existing:

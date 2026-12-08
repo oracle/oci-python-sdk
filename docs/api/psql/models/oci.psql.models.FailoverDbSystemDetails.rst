@@ -1,4 +1,4 @@
-FailoverDbSystemDetails
+﻿FailoverDbSystemDetails
 =======================
 
 .. currentmodule:: oci.psql.models

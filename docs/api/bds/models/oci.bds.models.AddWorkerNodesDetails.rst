@@ -1,4 +1,4 @@
-AddWorkerNodesDetails
+﻿AddWorkerNodesDetails
 =====================
 
 .. currentmodule:: oci.bds.models

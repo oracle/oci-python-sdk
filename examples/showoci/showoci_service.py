@@ -40,8 +40,8 @@ import threading
 # class ShowOCIService
 ##########################################################################
 class ShowOCIService(object):
-    version = "26.10.27"
-    oci_compatible_version = "2.165.1"
+    version = "26.12.10"
+    oci_compatible_version = "2.193.0"
     thread_lock = threading.Lock()
     collection_ljust = 40
 
@@ -14666,6 +14666,10 @@ class ShowOCIService(object):
                         'trace_config_is_enabled': self.get_value(app.trace_config.is_enabled) if app.trace_config else "",
                         'trace_config_domain_id': self.get_value(app.trace_config.domain_id) if app.trace_config else "",
                         'image_policy_is_enabled': self.get_value(app.image_policy_config.is_policy_enabled) if app.image_policy_config else "",
+                        'image_policy_key_details': [
+                            {'kms_key_id': self.get_value(key.kms_key_id)}
+                            for key in (getattr(app.image_policy_config, 'key_details', None) or [])
+                        ],
                         'time_created': self.get_date(app.time_created),
                         'time_updated': self.get_date(app.time_updated),
                         'compartment_name': str(compartment['name']),
@@ -14716,18 +14720,27 @@ class ShowOCIService(object):
                 compartment_id = self.get_value(fun.compartment_id)
                 compartment = self.get_compartment_by_id(compartment_id)
 
+                source_details = getattr(fun, 'source_details', None)
+                source_type = self.get_value(source_details.source_type) if source_details else ""
+                # Older SDKs expose image fields directly on FunctionSummary.
+                image_source = None
+                if source_details is None:
+                    image_source = fun
+                elif source_type == 'CONTAINER_IMAGE':
+                    image_source = source_details
+
                 val = {
                     'id': self.get_value(fun.id),
                     'display_name': self.get_value(fun.display_name),
                     'lifecycle_state': self.get_value(fun.lifecycle_state),
-                    'image': self.get_value(fun.image),
-                    'image_digest': self.get_value(fun.image_digest),
+                    'image': self.get_value(getattr(image_source, 'image', None)),
+                    'image_digest': self.get_value(getattr(image_source, 'image_digest', None)),
                     'memory_in_mbs': self.get_value(fun.memory_in_mbs),
                     'timeout_in_seconds': self.get_value(fun.timeout_in_seconds),
                     'invoke_endpoint': self.get_value(fun.invoke_endpoint),
                     'time_created': self.get_date(fun.time_created),
                     'time_updated': self.get_date(fun.time_updated),
-                    'source_type': self.get_value(fun.source_details.source_type) if fun.source_details else "",
+                    'source_type': source_type,
                     'provisioned_strategy': self.get_value(fun.provisioned_concurrency_config.strategy) if fun.provisioned_concurrency_config else "",
                     'trace_config_is_enabled': self.get_value(fun.trace_config.is_enabled) if fun.trace_config else "",
                     'shape': self.get_value(fun.shape),

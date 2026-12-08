@@ -39,7 +39,8 @@ class PrivateApplicationStackPackage(PrivateApplicationPackage):
 
         :param package_type:
             The value to assign to the package_type property of this PrivateApplicationStackPackage.
-            Allowed values for this property are: "STACK", "IMAGE"
+            Allowed values for this property are: "STACK", "IMAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type package_type: str
 
         :param time_created:

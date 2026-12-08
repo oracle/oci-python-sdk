@@ -23,7 +23,8 @@ class VideoContent(ChatContent):
 
         :param type:
             The value to assign to the type property of this VideoContent.
-            Allowed values for this property are: "TEXT", "IMAGE"
+            Allowed values for this property are: "TEXT", "IMAGE", "VIDEO", "AUDIO", "DOCUMENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param video_url:

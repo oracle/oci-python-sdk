@@ -47,10 +47,14 @@ class OccCustomerGroupSummary(object):
 
         :param status:
             The value to assign to the status property of this OccCustomerGroupSummary.
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccCustomerGroupSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -261,6 +265,9 @@ class OccCustomerGroupSummary(object):
         **[Required]** Gets the status of this OccCustomerGroupSummary.
         The status (enabled/disabled) of the customer group.
 
+        Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this OccCustomerGroupSummary.
         :rtype: str
@@ -277,6 +284,9 @@ class OccCustomerGroupSummary(object):
         :param status: The status of this OccCustomerGroupSummary.
         :type: str
         """
+        allowed_values = ["ENABLED", "DISABLED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property
@@ -284,6 +294,9 @@ class OccCustomerGroupSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this OccCustomerGroupSummary.
         The current lifecycle state of the customer group.
+
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this OccCustomerGroupSummary.
@@ -301,6 +314,9 @@ class OccCustomerGroupSummary(object):
         :param lifecycle_state: The lifecycle_state of this OccCustomerGroupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

@@ -1,4 +1,4 @@
-StartBdsInstanceDetails
+﻿StartBdsInstanceDetails
 =======================
 
 .. currentmodule:: oci.bds.models

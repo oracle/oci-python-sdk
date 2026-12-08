@@ -397,8 +397,7 @@ class FastConnectProviderService(object):
         :type: list[str]
         """
         allowed_values = ["PUBLIC", "PRIVATE"]
-        if supported_virtual_circuit_types:
-            supported_virtual_circuit_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in supported_virtual_circuit_types]
+        supported_virtual_circuit_types = (supported_virtual_circuit_types if supported_virtual_circuit_types is None or supported_virtual_circuit_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_virtual_circuit_types])
         self._supported_virtual_circuit_types = supported_virtual_circuit_types
 
     @property

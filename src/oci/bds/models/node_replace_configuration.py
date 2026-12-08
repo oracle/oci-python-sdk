@@ -78,6 +78,10 @@ class NodeReplaceConfiguration(object):
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
+        :param shape:
+            The value to assign to the shape property of this NodeReplaceConfiguration.
+        :type shape: str
+
         :param time_created:
             The value to assign to the time_created property of this NodeReplaceConfiguration.
         :type time_created: datetime
@@ -104,6 +108,7 @@ class NodeReplaceConfiguration(object):
             'secret_id': 'str',
             'level_type_details': 'LevelTypeDetails',
             'lifecycle_state': 'str',
+            'shape': 'str',
             'time_created': 'datetime',
             'time_updated': 'datetime',
             'metric_type': 'str',
@@ -116,6 +121,7 @@ class NodeReplaceConfiguration(object):
             'secret_id': 'secretId',
             'level_type_details': 'levelTypeDetails',
             'lifecycle_state': 'lifecycleState',
+            'shape': 'shape',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
             'metric_type': 'metricType',
@@ -127,6 +133,7 @@ class NodeReplaceConfiguration(object):
         self._secret_id = None
         self._level_type_details = None
         self._lifecycle_state = None
+        self._shape = None
         self._time_created = None
         self._time_updated = None
         self._metric_type = None
@@ -277,6 +284,30 @@ class NodeReplaceConfiguration(object):
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
             lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
+
+    @property
+    def shape(self):
+        """
+        Gets the shape of this NodeReplaceConfiguration.
+        Shape to be used for node replacement
+
+
+        :return: The shape of this NodeReplaceConfiguration.
+        :rtype: str
+        """
+        return self._shape
+
+    @shape.setter
+    def shape(self, shape):
+        """
+        Sets the shape of this NodeReplaceConfiguration.
+        Shape to be used for node replacement
+
+
+        :param shape: The shape of this NodeReplaceConfiguration.
+        :type: str
+        """
+        self._shape = shape
 
     @property
     def time_created(self):

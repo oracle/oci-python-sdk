@@ -1,4 +1,4 @@
-BdsApiKeySummary
+﻿BdsApiKeySummary
 ================
 
 .. currentmodule:: oci.bds.models

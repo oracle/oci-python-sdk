@@ -1,4 +1,4 @@
-LibraryMaskingFormatEntry
+﻿LibraryMaskingFormatEntry
 =========================
 
 .. currentmodule:: oci.data_safe.models

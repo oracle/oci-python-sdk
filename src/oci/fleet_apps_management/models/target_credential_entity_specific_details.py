@@ -23,7 +23,8 @@ class TargetCredentialEntitySpecificDetails(CredentialEntitySpecificDetails):
 
         :param credential_level:
             The value to assign to the credential_level property of this TargetCredentialEntitySpecificDetails.
-            Allowed values for this property are: "FLEET", "RESOURCE", "TARGET"
+            Allowed values for this property are: "FLEET", "RESOURCE", "TARGET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type credential_level: str
 
         :param resource_id:

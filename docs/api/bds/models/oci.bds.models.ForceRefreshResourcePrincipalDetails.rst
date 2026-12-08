@@ -1,4 +1,4 @@
-ForceRefreshResourcePrincipalDetails
+﻿ForceRefreshResourcePrincipalDetails
 ====================================
 
 .. currentmodule:: oci.bds.models

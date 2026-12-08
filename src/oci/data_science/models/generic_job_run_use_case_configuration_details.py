@@ -23,7 +23,8 @@ class GenericJobRunUseCaseConfigurationDetails(JobRunUseCaseConfigurationDetails
 
         :param use_case_type:
             The value to assign to the use_case_type property of this GenericJobRunUseCaseConfigurationDetails.
-            Allowed values for this property are: "GENERIC"
+            Allowed values for this property are: "GENERIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type use_case_type: str
 
         :param additional_configurations:

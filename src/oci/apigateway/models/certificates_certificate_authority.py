@@ -23,7 +23,8 @@ class CertificatesCertificateAuthority(CaBundle):
 
         :param type:
             The value to assign to the type property of this CertificatesCertificateAuthority.
-            Allowed values for this property are: "CA_BUNDLE", "CERTIFICATE_AUTHORITY"
+            Allowed values for this property are: "CA_BUNDLE", "CERTIFICATE_AUTHORITY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param certificate_authority_id:

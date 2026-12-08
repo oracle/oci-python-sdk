@@ -23,7 +23,8 @@ class PipelineDefaultStepParameterDetails(PipelineStepParameterDetails):
 
         :param parameter_type:
             The value to assign to the parameter_type property of this PipelineDefaultStepParameterDetails.
-            Allowed values for this property are: "DEFAULT"
+            Allowed values for this property are: "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type parameter_type: str
 
         :param output:

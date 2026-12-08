@@ -23,7 +23,8 @@ class LiteralArgument(Argument):
 
         :param type:
             The value to assign to the type property of this LiteralArgument.
-            Allowed values for this property are: "FIELD", "LITERAL"
+            Allowed values for this property are: "FIELD", "LITERAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param data_type:

@@ -1,4 +1,4 @@
-DeactivateIamUserSyncConfigurationDetails
+﻿DeactivateIamUserSyncConfigurationDetails
 =========================================
 
 .. currentmodule:: oci.bds.models

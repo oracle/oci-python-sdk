@@ -23,7 +23,8 @@ class PublicEndpointDetails(NetworkEndpointDetails):
 
         :param network_endpoint_type:
             The value to assign to the network_endpoint_type property of this PublicEndpointDetails.
-            Allowed values for this property are: "PUBLIC", "PRIVATE"
+            Allowed values for this property are: "PUBLIC", "PRIVATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type network_endpoint_type: str
 
         :param allowlisted_http_ips:

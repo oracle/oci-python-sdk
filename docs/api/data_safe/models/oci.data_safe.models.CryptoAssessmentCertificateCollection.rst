@@ -1,4 +1,4 @@
-CryptoAssessmentCertificateCollection
+﻿CryptoAssessmentCertificateCollection
 =====================================
 
 .. currentmodule:: oci.data_safe.models

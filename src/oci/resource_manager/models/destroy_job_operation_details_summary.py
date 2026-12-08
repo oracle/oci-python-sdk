@@ -23,10 +23,14 @@ class DestroyJobOperationDetailsSummary(JobOperationDetailsSummary):
 
         :param operation:
             The value to assign to the operation property of this DestroyJobOperationDetailsSummary.
+            Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation: str
 
         :param execution_plan_strategy:
             The value to assign to the execution_plan_strategy property of this DestroyJobOperationDetailsSummary.
+            Allowed values for this property are: "AUTO_APPROVED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type execution_plan_strategy: str
 
         """
@@ -50,6 +54,9 @@ class DestroyJobOperationDetailsSummary(JobOperationDetailsSummary):
         Currently, only `AUTO_APPROVED` is allowed, which indicates that the job
         will be run without an execution plan.
 
+        Allowed values for this property are: "AUTO_APPROVED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The execution_plan_strategy of this DestroyJobOperationDetailsSummary.
         :rtype: str
@@ -68,6 +75,9 @@ class DestroyJobOperationDetailsSummary(JobOperationDetailsSummary):
         :param execution_plan_strategy: The execution_plan_strategy of this DestroyJobOperationDetailsSummary.
         :type: str
         """
+        allowed_values = ["AUTO_APPROVED"]
+        if not value_allowed_none_or_none_sentinel(execution_plan_strategy, allowed_values):
+            execution_plan_strategy = 'UNKNOWN_ENUM_VALUE'
         self._execution_plan_strategy = execution_plan_strategy
 
     def __repr__(self):

@@ -39,6 +39,8 @@ class CccUpgradeScheduleSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this CccUpgradeScheduleSummary.
+            Allowed values for this property are: "ACTIVE", "NEEDS_ATTENTION", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -200,6 +202,9 @@ class CccUpgradeScheduleSummary(object):
         The current state of the Compute Cloud@Customer
         upgrade schedule.
 
+        Allowed values for this property are: "ACTIVE", "NEEDS_ATTENTION", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this CccUpgradeScheduleSummary.
         :rtype: str
@@ -217,6 +222,9 @@ class CccUpgradeScheduleSummary(object):
         :param lifecycle_state: The lifecycle_state of this CccUpgradeScheduleSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "NEEDS_ATTENTION", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

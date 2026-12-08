@@ -1,4 +1,4 @@
-GenerateSubsettingHealthReportDetails
+﻿GenerateSubsettingHealthReportDetails
 =====================================
 
 .. currentmodule:: oci.data_safe.models

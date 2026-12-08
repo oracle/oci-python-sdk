@@ -1,4 +1,4 @@
-RegistrationPolicyTargetDatabaseSummary
+﻿RegistrationPolicyTargetDatabaseSummary
 =======================================
 
 .. currentmodule:: oci.data_safe.models

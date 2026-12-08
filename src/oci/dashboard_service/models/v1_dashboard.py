@@ -45,7 +45,8 @@ class V1Dashboard(Dashboard):
 
         :param schema_version:
             The value to assign to the schema_version property of this V1Dashboard.
-            Allowed values for this property are: "V1"
+            Allowed values for this property are: "V1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type schema_version: str
 
         :param time_created:
@@ -58,7 +59,8 @@ class V1Dashboard(Dashboard):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this V1Dashboard.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:

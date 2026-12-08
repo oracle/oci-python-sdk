@@ -23,7 +23,8 @@ class PrivateEndpoint(ConnectionOption):
 
         :param connection_type:
             The value to assign to the connection_type property of this PrivateEndpoint.
-            Allowed values for this property are: "PRIVATE_ENDPOINT", "ONPREM_CONNECTOR"
+            Allowed values for this property are: "PRIVATE_ENDPOINT", "ONPREM_CONNECTOR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param datasafe_private_endpoint_id:

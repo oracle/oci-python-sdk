@@ -12,7 +12,8 @@ from oci.decorators import init_model_state_from_kwargs
 @init_model_state_from_kwargs
 class Usage(object):
     """
-    Usage statistics for the completion request.
+    Token usage statistics for a model inference request. Token counts can represent text
+    or media, depending on the model.
     """
 
     def __init__(self, **kwargs):
@@ -65,7 +66,7 @@ class Usage(object):
     def completion_tokens(self):
         """
         Gets the completion_tokens of this Usage.
-        Number of tokens in the generated completion.
+        Number of tokens in the generated completion, including text and media tokens when reported by the model.
 
 
         :return: The completion_tokens of this Usage.
@@ -77,7 +78,7 @@ class Usage(object):
     def completion_tokens(self, completion_tokens):
         """
         Sets the completion_tokens of this Usage.
-        Number of tokens in the generated completion.
+        Number of tokens in the generated completion, including text and media tokens when reported by the model.
 
 
         :param completion_tokens: The completion_tokens of this Usage.
@@ -89,7 +90,7 @@ class Usage(object):
     def prompt_tokens(self):
         """
         Gets the prompt_tokens of this Usage.
-        Number of tokens in the prompt.
+        Number of tokens in the prompt, including text and media tokens when reported by the model.
 
 
         :return: The prompt_tokens of this Usage.
@@ -101,7 +102,7 @@ class Usage(object):
     def prompt_tokens(self, prompt_tokens):
         """
         Sets the prompt_tokens of this Usage.
-        Number of tokens in the prompt.
+        Number of tokens in the prompt, including text and media tokens when reported by the model.
 
 
         :param prompt_tokens: The prompt_tokens of this Usage.

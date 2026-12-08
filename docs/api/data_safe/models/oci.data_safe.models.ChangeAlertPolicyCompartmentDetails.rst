@@ -1,4 +1,4 @@
-ChangeAlertPolicyCompartmentDetails
+﻿ChangeAlertPolicyCompartmentDetails
 ===================================
 
 .. currentmodule:: oci.data_safe.models

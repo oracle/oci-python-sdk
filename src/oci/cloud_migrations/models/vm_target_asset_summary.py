@@ -31,6 +31,8 @@ class VmTargetAssetSummary(TargetAssetSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this VmTargetAssetSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param migration_plan_id:
@@ -47,7 +49,8 @@ class VmTargetAssetSummary(TargetAssetSummary):
 
         :param type:
             The value to assign to the type property of this VmTargetAssetSummary.
-            Allowed values for this property are: "INSTANCE", "OLVM_INSTANCE"
+            Allowed values for this property are: "INSTANCE", "OLVM_INSTANCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param is_excluded_from_execution:
@@ -84,6 +87,8 @@ class VmTargetAssetSummary(TargetAssetSummary):
 
         :param preferred_shape_type:
             The value to assign to the preferred_shape_type property of this VmTargetAssetSummary.
+            Allowed values for this property are: "VM", "VM_INTEL", "VM_INTEL_Standard", "VM_INTEL_DensIO", "VM_INTEL_GPU", "VM_INTEL_Optimized", "VM_AMD", "VM_AMD_Standard", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type preferred_shape_type: str
 
         :param block_volumes_performance:
@@ -175,6 +180,9 @@ class VmTargetAssetSummary(TargetAssetSummary):
         **[Required]** Gets the preferred_shape_type of this VmTargetAssetSummary.
         The preferred VM shape type that you provide.
 
+        Allowed values for this property are: "VM", "VM_INTEL", "VM_INTEL_Standard", "VM_INTEL_DensIO", "VM_INTEL_GPU", "VM_INTEL_Optimized", "VM_AMD", "VM_AMD_Standard", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The preferred_shape_type of this VmTargetAssetSummary.
         :rtype: str
@@ -191,6 +199,9 @@ class VmTargetAssetSummary(TargetAssetSummary):
         :param preferred_shape_type: The preferred_shape_type of this VmTargetAssetSummary.
         :type: str
         """
+        allowed_values = ["VM", "VM_INTEL", "VM_INTEL_Standard", "VM_INTEL_DensIO", "VM_INTEL_GPU", "VM_INTEL_Optimized", "VM_AMD", "VM_AMD_Standard"]
+        if not value_allowed_none_or_none_sentinel(preferred_shape_type, allowed_values):
+            preferred_shape_type = 'UNKNOWN_ENUM_VALUE'
         self._preferred_shape_type = preferred_shape_type
 
     @property

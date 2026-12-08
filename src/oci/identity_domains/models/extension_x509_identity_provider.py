@@ -989,8 +989,7 @@ class ExtensionX509IdentityProvider(object):
         :type: list[str]
         """
         allowed_values = ["SERVER_AUTH", "CLIENT_AUTH", "CODE_SIGNING", "EMAIL_PROTECTION", "TIME_STAMPING", "OCSP_SIGNING"]
-        if eku_values:
-            eku_values[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in eku_values]
+        eku_values = (eku_values if eku_values is None or eku_values is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in eku_values])
         self._eku_values = eku_values
 
     def __repr__(self):

@@ -1,4 +1,4 @@
-HorizontalScalingScheduleDetails
+﻿HorizontalScalingScheduleDetails
 ================================
 
 .. currentmodule:: oci.bds.models

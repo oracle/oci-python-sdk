@@ -1,4 +1,4 @@
-ComputeCapacityReservations
+﻿ComputeCapacityReservations
 ===========================
 
 .. currentmodule:: oci.bds.models

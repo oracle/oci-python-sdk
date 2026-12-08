@@ -27,7 +27,8 @@ class DatabaseToolsDatabaseApiGatewayConfigDefault(DatabaseToolsDatabaseApiGatew
 
         :param type:
             The value to assign to the type property of this DatabaseToolsDatabaseApiGatewayConfigDefault.
-            Allowed values for this property are: "DEFAULT"
+            Allowed values for this property are: "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param compartment_id:
@@ -40,12 +41,14 @@ class DatabaseToolsDatabaseApiGatewayConfigDefault(DatabaseToolsDatabaseApiGatew
 
         :param metadata_source:
             The value to assign to the metadata_source property of this DatabaseToolsDatabaseApiGatewayConfigDefault.
-            Allowed values for this property are: "DATABASE", "CLOUD"
+            Allowed values for this property are: "DATABASE", "CLOUD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type metadata_source: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DatabaseToolsDatabaseApiGatewayConfigDefault.
-            Allowed values for this property are: "ACTIVE", "DELETED"
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

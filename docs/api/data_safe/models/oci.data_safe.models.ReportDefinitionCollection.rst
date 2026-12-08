@@ -1,4 +1,4 @@
-ReportDefinitionCollection
+﻿ReportDefinitionCollection
 ==========================
 
 .. currentmodule:: oci.data_safe.models

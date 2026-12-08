@@ -42,6 +42,8 @@ class ImportedPackageSummary(object):
 
         :param status:
             The value to assign to the status property of this ImportedPackageSummary.
+            Allowed values for this property are: "READY", "OPERATION_PENDING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -222,6 +224,9 @@ class ImportedPackageSummary(object):
         **[Required]** Gets the status of this ImportedPackageSummary.
         Status of the imported package.
 
+        Allowed values for this property are: "READY", "OPERATION_PENDING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this ImportedPackageSummary.
         :rtype: str
@@ -238,6 +243,9 @@ class ImportedPackageSummary(object):
         :param status: The status of this ImportedPackageSummary.
         :type: str
         """
+        allowed_values = ["READY", "OPERATION_PENDING", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

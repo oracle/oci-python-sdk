@@ -23,7 +23,8 @@ class CatalogTemplateResultConfig(CatalogResultPayload):
 
         :param config_result_type:
             The value to assign to the config_result_type property of this CatalogTemplateResultConfig.
-            Allowed values for this property are: "PAR_RESULT_CONFIG", "TEMPLATE_RESULT_CONFIG", "GIT_RESULT_CONFIG"
+            Allowed values for this property are: "PAR_RESULT_CONFIG", "TEMPLATE_RESULT_CONFIG", "GIT_RESULT_CONFIG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_result_type: str
 
         :param working_directory:

@@ -1,4 +1,4 @@
-CohereChatResponseV2
+﻿CohereChatResponseV2
 ====================
 
 .. currentmodule:: oci.generative_ai_inference.models

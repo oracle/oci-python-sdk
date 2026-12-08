@@ -1,4 +1,4 @@
-ColumnSorting
+﻿ColumnSorting
 =============
 
 .. currentmodule:: oci.data_safe.models

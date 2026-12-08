@@ -1,4 +1,4 @@
-FindingAnalyticsDimensions
+﻿FindingAnalyticsDimensions
 ==========================
 
 .. currentmodule:: oci.data_safe.models

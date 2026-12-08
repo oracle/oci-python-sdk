@@ -665,8 +665,7 @@ class VirtualCircuit(object):
         :type: list[str]
         """
         allowed_values = ["ORACLE_SERVICE_NETWORK", "REGIONAL", "MARKET_LEVEL", "GLOBAL"]
-        if routing_policy:
-            routing_policy[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in routing_policy]
+        routing_policy = (routing_policy if routing_policy is None or routing_policy is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in routing_policy])
         self._routing_policy = routing_policy
 
     @property

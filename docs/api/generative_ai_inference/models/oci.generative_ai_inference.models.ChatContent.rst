@@ -1,4 +1,4 @@
-ChatContent
+﻿ChatContent
 ===========
 
 .. currentmodule:: oci.generative_ai_inference.models

@@ -31,7 +31,8 @@ class ResolverForwardRule(ResolverRule):
 
         :param action:
             The value to assign to the action property of this ResolverForwardRule.
-            Allowed values for this property are: "FORWARD"
+            Allowed values for this property are: "FORWARD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action: str
 
         :param destination_addresses:

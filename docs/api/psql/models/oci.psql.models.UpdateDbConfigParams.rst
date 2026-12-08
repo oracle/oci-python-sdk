@@ -1,4 +1,4 @@
-UpdateDbConfigParams
+﻿UpdateDbConfigParams
 ====================
 
 .. currentmodule:: oci.psql.models

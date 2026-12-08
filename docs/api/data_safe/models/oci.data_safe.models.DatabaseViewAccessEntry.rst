@@ -1,4 +1,4 @@
-DatabaseViewAccessEntry
+﻿DatabaseViewAccessEntry
 =======================
 
 .. currentmodule:: oci.data_safe.models

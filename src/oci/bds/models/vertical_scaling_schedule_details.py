@@ -26,6 +26,8 @@ class VerticalScalingScheduleDetails(object):
 
         :param schedule_type:
             The value to assign to the schedule_type property of this VerticalScalingScheduleDetails.
+            Allowed values for this property are: "DAY_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type schedule_type: str
 
         """
@@ -56,6 +58,9 @@ class VerticalScalingScheduleDetails(object):
         Gets the schedule_type of this VerticalScalingScheduleDetails.
         The type of schedule.
 
+        Allowed values for this property are: "DAY_BASED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The schedule_type of this VerticalScalingScheduleDetails.
         :rtype: str
@@ -72,6 +77,9 @@ class VerticalScalingScheduleDetails(object):
         :param schedule_type: The schedule_type of this VerticalScalingScheduleDetails.
         :type: str
         """
+        allowed_values = ["DAY_BASED"]
+        if not value_allowed_none_or_none_sentinel(schedule_type, allowed_values):
+            schedule_type = 'UNKNOWN_ENUM_VALUE'
         self._schedule_type = schedule_type
 
     def __repr__(self):

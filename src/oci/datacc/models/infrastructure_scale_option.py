@@ -22,11 +22,13 @@ class InfrastructureScaleOption(object):
 
         :param possible_ssd_configurations:
             The value to assign to the possible_ssd_configurations property of this InfrastructureScaleOption.
-        :type possible_ssd_configurations: list[oci.datacc.models.ShapeEnum]
+            Allowed values for items in this list are: "SIX_SSDS", "TWELVE_SSDS", "EIGHTEEN_SSDS", "TWENTY_FOUR_SSDS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type possible_ssd_configurations: list[str]
 
         """
         self.swagger_types = {
-            'possible_ssd_configurations': 'list[ShapeEnum]'
+            'possible_ssd_configurations': 'list[str]'
         }
         self.attribute_map = {
             'possible_ssd_configurations': 'possibleSsdConfigurations'
@@ -39,9 +41,12 @@ class InfrastructureScaleOption(object):
         **[Required]** Gets the possible_ssd_configurations of this InfrastructureScaleOption.
         The available scale options for the infrastructure.
 
+        Allowed values for items in this list are: "SIX_SSDS", "TWELVE_SSDS", "EIGHTEEN_SSDS", "TWENTY_FOUR_SSDS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The possible_ssd_configurations of this InfrastructureScaleOption.
-        :rtype: list[oci.datacc.models.ShapeEnum]
+        :rtype: list[str]
         """
         return self._possible_ssd_configurations
 
@@ -53,8 +58,10 @@ class InfrastructureScaleOption(object):
 
 
         :param possible_ssd_configurations: The possible_ssd_configurations of this InfrastructureScaleOption.
-        :type: list[oci.datacc.models.ShapeEnum]
+        :type: list[str]
         """
+        allowed_values = ["SIX_SSDS", "TWELVE_SSDS", "EIGHTEEN_SSDS", "TWENTY_FOUR_SSDS"]
+        possible_ssd_configurations = (possible_ssd_configurations if possible_ssd_configurations is None or possible_ssd_configurations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in possible_ssd_configurations])
         self._possible_ssd_configurations = possible_ssd_configurations
 
     def __repr__(self):

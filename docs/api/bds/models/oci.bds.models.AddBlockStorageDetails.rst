@@ -1,4 +1,4 @@
-AddBlockStorageDetails
+﻿AddBlockStorageDetails
 ======================
 
 .. currentmodule:: oci.bds.models

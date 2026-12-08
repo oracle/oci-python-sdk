@@ -1,4 +1,4 @@
-PercentSubsetRuleEntry
+﻿PercentSubsetRuleEntry
 ======================
 
 .. currentmodule:: oci.data_safe.models

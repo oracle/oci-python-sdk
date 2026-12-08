@@ -30,8 +30,7 @@ class PeerRole(object):
 
         :param role:
             The value to assign to the role property of this PeerRole.
-            Allowed values for this property are: "MEMBER", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "MEMBER", "ADMIN"
         :type role: str
 
         """
@@ -49,8 +48,7 @@ class PeerRole(object):
         Gets the role of this PeerRole.
         Peer role names
 
-        Allowed values for this property are: "MEMBER", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "MEMBER", "ADMIN"
 
 
         :return: The role of this PeerRole.
@@ -70,7 +68,9 @@ class PeerRole(object):
         """
         allowed_values = ["MEMBER", "ADMIN"]
         if not value_allowed_none_or_none_sentinel(role, allowed_values):
-            role = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `role`, must be None or one of {allowed_values}"
+            )
         self._role = role
 
     def __repr__(self):

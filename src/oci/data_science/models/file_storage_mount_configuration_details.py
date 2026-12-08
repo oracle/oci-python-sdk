@@ -23,7 +23,8 @@ class FileStorageMountConfigurationDetails(StorageMountConfigurationDetails):
 
         :param storage_type:
             The value to assign to the storage_type property of this FileStorageMountConfigurationDetails.
-            Allowed values for this property are: "FILE_STORAGE", "OBJECT_STORAGE"
+            Allowed values for this property are: "FILE_STORAGE", "OBJECT_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type storage_type: str
 
         :param destination_directory_name:

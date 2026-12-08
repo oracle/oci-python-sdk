@@ -1,4 +1,4 @@
-OdhPatchingConfig
+﻿OdhPatchingConfig
 =================
 
 .. currentmodule:: oci.bds.models

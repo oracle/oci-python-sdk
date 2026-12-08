@@ -1,4 +1,4 @@
-BulkCreateUnifiedAuditPolicyDetails
+﻿BulkCreateUnifiedAuditPolicyDetails
 ===================================
 
 .. currentmodule:: oci.data_safe.models

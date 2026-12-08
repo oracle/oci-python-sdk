@@ -27,7 +27,8 @@ class MySqlMigrationSummary(MigrationSummary):
 
         :param database_combination:
             The value to assign to the database_combination property of this MySqlMigrationSummary.
-            Allowed values for this property are: "MYSQL", "ORACLE"
+            Allowed values for this property are: "MYSQL", "ORACLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_combination: str
 
         :param display_name:
@@ -40,7 +41,8 @@ class MySqlMigrationSummary(MigrationSummary):
 
         :param type:
             The value to assign to the type property of this MySqlMigrationSummary.
-            Allowed values for this property are: "ONLINE", "OFFLINE"
+            Allowed values for this property are: "ONLINE", "OFFLINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param source_database_connection_id:
@@ -73,12 +75,14 @@ class MySqlMigrationSummary(MigrationSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MySqlMigrationSummary.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "IN_PROGRESS", "ACCEPTED", "SUCCEEDED", "CANCELED", "WAITING", "NEEDS_ATTENTION", "INACTIVE", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "IN_PROGRESS", "ACCEPTED", "SUCCEEDED", "CANCELED", "WAITING", "NEEDS_ATTENTION", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this MySqlMigrationSummary.
-            Allowed values for this property are: "READY", "ABORTING", "VALIDATING", "VALIDATED", "ASSESSED", "WAITING", "MIGRATING", "DONE"
+            Allowed values for this property are: "READY", "ABORTING", "VALIDATING", "VALIDATED", "ASSESSED", "WAITING", "MIGRATING", "DONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param freeform_tags:

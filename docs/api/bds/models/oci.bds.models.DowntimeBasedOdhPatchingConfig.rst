@@ -1,4 +1,4 @@
-DowntimeBasedOdhPatchingConfig
+﻿DowntimeBasedOdhPatchingConfig
 ==============================
 
 .. currentmodule:: oci.bds.models

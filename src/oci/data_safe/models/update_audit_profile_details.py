@@ -36,6 +36,10 @@ class UpdateAuditProfileDetails(object):
             The value to assign to the is_override_global_paid_usage property of this UpdateAuditProfileDetails.
         :type is_override_global_paid_usage: bool
 
+        :param is_audit_trail_collection_continued_after_member_removal:
+            The value to assign to the is_audit_trail_collection_continued_after_member_removal property of this UpdateAuditProfileDetails.
+        :type is_audit_trail_collection_continued_after_member_removal: bool
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this UpdateAuditProfileDetails.
         :type freeform_tags: dict(str, str)
@@ -50,6 +54,7 @@ class UpdateAuditProfileDetails(object):
             'display_name': 'str',
             'is_paid_usage_enabled': 'bool',
             'is_override_global_paid_usage': 'bool',
+            'is_audit_trail_collection_continued_after_member_removal': 'bool',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -58,6 +63,7 @@ class UpdateAuditProfileDetails(object):
             'display_name': 'displayName',
             'is_paid_usage_enabled': 'isPaidUsageEnabled',
             'is_override_global_paid_usage': 'isOverrideGlobalPaidUsage',
+            'is_audit_trail_collection_continued_after_member_removal': 'isAuditTrailCollectionContinuedAfterMemberRemoval',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
@@ -65,6 +71,7 @@ class UpdateAuditProfileDetails(object):
         self._display_name = None
         self._is_paid_usage_enabled = None
         self._is_override_global_paid_usage = None
+        self._is_audit_trail_collection_continued_after_member_removal = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -175,6 +182,34 @@ class UpdateAuditProfileDetails(object):
         :type: bool
         """
         self._is_override_global_paid_usage = is_override_global_paid_usage
+
+    @property
+    def is_audit_trail_collection_continued_after_member_removal(self):
+        """
+        Gets the is_audit_trail_collection_continued_after_member_removal of this UpdateAuditProfileDetails.
+        Indicates whether audit collection should continue on a target database audit trail
+        after the target database is removed from this target database group.
+        This property applies only to target database group audit profiles.
+
+
+        :return: The is_audit_trail_collection_continued_after_member_removal of this UpdateAuditProfileDetails.
+        :rtype: bool
+        """
+        return self._is_audit_trail_collection_continued_after_member_removal
+
+    @is_audit_trail_collection_continued_after_member_removal.setter
+    def is_audit_trail_collection_continued_after_member_removal(self, is_audit_trail_collection_continued_after_member_removal):
+        """
+        Sets the is_audit_trail_collection_continued_after_member_removal of this UpdateAuditProfileDetails.
+        Indicates whether audit collection should continue on a target database audit trail
+        after the target database is removed from this target database group.
+        This property applies only to target database group audit profiles.
+
+
+        :param is_audit_trail_collection_continued_after_member_removal: The is_audit_trail_collection_continued_after_member_removal of this UpdateAuditProfileDetails.
+        :type: bool
+        """
+        self._is_audit_trail_collection_continued_after_member_removal = is_audit_trail_collection_continued_after_member_removal
 
     @property
     def freeform_tags(self):

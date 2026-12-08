@@ -108,7 +108,9 @@ class SoftwarePackage(object):
 
         :param os_families:
             The value to assign to the os_families property of this SoftwarePackage.
-        :type os_families: list[oci.os_management_hub.models.OsFamily]
+            Allowed values for items in this list are: "ORACLE_LINUX_10", "ORACLE_LINUX_9", "ORACLE_LINUX_8", "ORACLE_LINUX_7", "ORACLE_LINUX_6", "WINDOWS_SERVER_2016", "WINDOWS_SERVER_2019", "WINDOWS_SERVER_2022", "WINDOWS_SERVER_2025", "WINDOWS_11", "ALL", "UBUNTU_20_04", "UBUNTU_22_04", "UBUNTU_24_04", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type os_families: list[str]
 
         """
         self.swagger_types = {
@@ -126,7 +128,7 @@ class SoftwarePackage(object):
             'files': 'list[SoftwarePackageFile]',
             'software_sources': 'list[SoftwareSourceDetails]',
             'is_latest': 'bool',
-            'os_families': 'list[OsFamily]'
+            'os_families': 'list[str]'
         }
         self.attribute_map = {
             'display_name': 'displayName',
@@ -513,9 +515,12 @@ class SoftwarePackage(object):
         Gets the os_families of this SoftwarePackage.
         The OS families the package belongs to.
 
+        Allowed values for items in this list are: "ORACLE_LINUX_10", "ORACLE_LINUX_9", "ORACLE_LINUX_8", "ORACLE_LINUX_7", "ORACLE_LINUX_6", "WINDOWS_SERVER_2016", "WINDOWS_SERVER_2019", "WINDOWS_SERVER_2022", "WINDOWS_SERVER_2025", "WINDOWS_11", "ALL", "UBUNTU_20_04", "UBUNTU_22_04", "UBUNTU_24_04", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The os_families of this SoftwarePackage.
-        :rtype: list[oci.os_management_hub.models.OsFamily]
+        :rtype: list[str]
         """
         return self._os_families
 
@@ -527,8 +532,10 @@ class SoftwarePackage(object):
 
 
         :param os_families: The os_families of this SoftwarePackage.
-        :type: list[oci.os_management_hub.models.OsFamily]
+        :type: list[str]
         """
+        allowed_values = ["ORACLE_LINUX_10", "ORACLE_LINUX_9", "ORACLE_LINUX_8", "ORACLE_LINUX_7", "ORACLE_LINUX_6", "WINDOWS_SERVER_2016", "WINDOWS_SERVER_2019", "WINDOWS_SERVER_2022", "WINDOWS_SERVER_2025", "WINDOWS_11", "ALL", "UBUNTU_20_04", "UBUNTU_22_04", "UBUNTU_24_04"]
+        os_families = (os_families if os_families is None or os_families is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in os_families])
         self._os_families = os_families
 
     def __repr__(self):

@@ -23,7 +23,8 @@ class GuestOsGoalSoftwareComponentDetails(GoalSoftwareComponentDetails):
 
         :param component_type:
             The value to assign to the component_type property of this GuestOsGoalSoftwareComponentDetails.
-            Allowed values for this property are: "GI", "GUEST_OS"
+            Allowed values for this property are: "GI", "GUEST_OS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type component_type: str
 
         :param goal_version_details:

@@ -1,4 +1,4 @@
-PreserveOriginalDataFormatEntry
+﻿PreserveOriginalDataFormatEntry
 ===============================
 
 .. currentmodule:: oci.data_safe.models

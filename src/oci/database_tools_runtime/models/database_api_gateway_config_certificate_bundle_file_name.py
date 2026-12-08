@@ -23,7 +23,8 @@ class DatabaseApiGatewayConfigCertificateBundleFileName(DatabaseApiGatewayConfig
 
         :param type:
             The value to assign to the type property of this DatabaseApiGatewayConfigCertificateBundleFileName.
-            Allowed values for this property are: "FILENAME", "SELF_SIGNED"
+            Allowed values for this property are: "FILENAME", "SELF_SIGNED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param certificate_public:

@@ -1,4 +1,4 @@
-CryptoAssessmentFindingSummary
+﻿CryptoAssessmentFindingSummary
 ==============================
 
 .. currentmodule:: oci.data_safe.models

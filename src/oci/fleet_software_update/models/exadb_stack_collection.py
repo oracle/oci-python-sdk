@@ -33,12 +33,14 @@ class ExadbStackCollection(FsuCollection):
 
         :param type:
             The value to assign to the type property of this ExadbStackCollection.
-            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK"
+            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param service_type:
             The value to assign to the service_type property of this ExadbStackCollection.
-            Allowed values for this property are: "EXACS", "EXACC", "EXADBXS"
+            Allowed values for this property are: "EXACS", "EXACC", "EXADBXS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_type: str
 
         :param compartment_id:
@@ -63,7 +65,8 @@ class ExadbStackCollection(FsuCollection):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ExadbStackCollection.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

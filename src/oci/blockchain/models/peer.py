@@ -38,6 +38,8 @@ class Peer(object):
 
         :param role:
             The value to assign to the role property of this Peer.
+            Allowed values for this property are: "MEMBER", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type role: str
 
         :param alias:
@@ -54,6 +56,8 @@ class Peer(object):
 
         :param ad:
             The value to assign to the ad property of this Peer.
+            Allowed values for this property are: "AD1", "AD2", "AD3", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ad: str
 
         :param lifecycle_state:
@@ -119,6 +123,9 @@ class Peer(object):
         **[Required]** Gets the role of this Peer.
         Peer role
 
+        Allowed values for this property are: "MEMBER", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The role of this Peer.
         :rtype: str
@@ -135,6 +142,9 @@ class Peer(object):
         :param role: The role of this Peer.
         :type: str
         """
+        allowed_values = ["MEMBER", "ADMIN"]
+        if not value_allowed_none_or_none_sentinel(role, allowed_values):
+            role = 'UNKNOWN_ENUM_VALUE'
         self._role = role
 
     @property
@@ -211,6 +221,9 @@ class Peer(object):
         **[Required]** Gets the ad of this Peer.
         Availability Domain of peer
 
+        Allowed values for this property are: "AD1", "AD2", "AD3", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The ad of this Peer.
         :rtype: str
@@ -227,6 +240,9 @@ class Peer(object):
         :param ad: The ad of this Peer.
         :type: str
         """
+        allowed_values = ["AD1", "AD2", "AD3"]
+        if not value_allowed_none_or_none_sentinel(ad, allowed_values):
+            ad = 'UNKNOWN_ENUM_VALUE'
         self._ad = ad
 
     @property

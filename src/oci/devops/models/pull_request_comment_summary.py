@@ -46,6 +46,8 @@ class PullRequestCommentSummary(object):
 
         :param file_type:
             The value to assign to the file_type property of this PullRequestCommentSummary.
+            Allowed values for this property are: "SOURCE", "DESTINATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type file_type: str
 
         :param line_number:
@@ -58,6 +60,8 @@ class PullRequestCommentSummary(object):
 
         :param status:
             The value to assign to the status property of this PullRequestCommentSummary.
+            Allowed values for this property are: "ACTIVE", "OUTDATED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -78,6 +82,8 @@ class PullRequestCommentSummary(object):
 
         :param context_status:
             The value to assign to the context_status property of this PullRequestCommentSummary.
+            Allowed values for this property are: "PROCESSED", "NEEDS_PROCESSING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type context_status: str
 
         :param comment_context:
@@ -288,6 +294,9 @@ class PullRequestCommentSummary(object):
         Gets the file_type of this PullRequestCommentSummary.
         File path in the target commit
 
+        Allowed values for this property are: "SOURCE", "DESTINATION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The file_type of this PullRequestCommentSummary.
         :rtype: str
@@ -304,6 +313,9 @@ class PullRequestCommentSummary(object):
         :param file_type: The file_type of this PullRequestCommentSummary.
         :type: str
         """
+        allowed_values = ["SOURCE", "DESTINATION"]
+        if not value_allowed_none_or_none_sentinel(file_type, allowed_values):
+            file_type = 'UNKNOWN_ENUM_VALUE'
         self._file_type = file_type
 
     @property
@@ -356,6 +368,9 @@ class PullRequestCommentSummary(object):
         **[Required]** Gets the status of this PullRequestCommentSummary.
         Status of the Comment
 
+        Allowed values for this property are: "ACTIVE", "OUTDATED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this PullRequestCommentSummary.
         :rtype: str
@@ -372,6 +387,9 @@ class PullRequestCommentSummary(object):
         :param status: The status of this PullRequestCommentSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "OUTDATED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property
@@ -476,6 +494,9 @@ class PullRequestCommentSummary(object):
         Gets the context_status of this PullRequestCommentSummary.
         Shows the status of an inline comments context
 
+        Allowed values for this property are: "PROCESSED", "NEEDS_PROCESSING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The context_status of this PullRequestCommentSummary.
         :rtype: str
@@ -492,6 +513,9 @@ class PullRequestCommentSummary(object):
         :param context_status: The context_status of this PullRequestCommentSummary.
         :type: str
         """
+        allowed_values = ["PROCESSED", "NEEDS_PROCESSING"]
+        if not value_allowed_none_or_none_sentinel(context_status, allowed_values):
+            context_status = 'UNKNOWN_ENUM_VALUE'
         self._context_status = context_status
 
     @property

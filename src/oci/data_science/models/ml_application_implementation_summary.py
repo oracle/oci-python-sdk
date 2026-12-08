@@ -62,6 +62,8 @@ class MlApplicationImplementationSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MlApplicationImplementationSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "NEEDS_ATTENTION", "FAILED", "DELETING", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -370,6 +372,9 @@ class MlApplicationImplementationSummary(object):
         **[Required]** Gets the lifecycle_state of this MlApplicationImplementationSummary.
         The current state of the ML Application Implementation.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "NEEDS_ATTENTION", "FAILED", "DELETING", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this MlApplicationImplementationSummary.
         :rtype: str
@@ -386,6 +391,9 @@ class MlApplicationImplementationSummary(object):
         :param lifecycle_state: The lifecycle_state of this MlApplicationImplementationSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "NEEDS_ATTENTION", "FAILED", "DELETING", "UPDATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

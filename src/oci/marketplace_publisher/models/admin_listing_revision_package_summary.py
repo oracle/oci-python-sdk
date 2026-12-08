@@ -80,10 +80,14 @@ class AdminListingRevisionPackageSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminListingRevisionPackageSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param status:
             The value to assign to the status property of this AdminListingRevisionPackageSummary.
+            Allowed values for this property are: "NEW", "PUBLISH_IN_PROGRESS", "UNPUBLISH_IN_PROGRESS", "PUBLISH_FAILED", "PUBLISHED", "PUBLISHED_AS_PRIVATE", "UNPUBLISHED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -388,6 +392,9 @@ class AdminListingRevisionPackageSummary(object):
         **[Required]** Gets the lifecycle_state of this AdminListingRevisionPackageSummary.
         The current state of the Package.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AdminListingRevisionPackageSummary.
         :rtype: str
@@ -404,6 +411,9 @@ class AdminListingRevisionPackageSummary(object):
         :param lifecycle_state: The lifecycle_state of this AdminListingRevisionPackageSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -411,6 +421,9 @@ class AdminListingRevisionPackageSummary(object):
         """
         **[Required]** Gets the status of this AdminListingRevisionPackageSummary.
         The current status of the package.
+
+        Allowed values for this property are: "NEW", "PUBLISH_IN_PROGRESS", "UNPUBLISH_IN_PROGRESS", "PUBLISH_FAILED", "PUBLISHED", "PUBLISHED_AS_PRIVATE", "UNPUBLISHED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The status of this AdminListingRevisionPackageSummary.
@@ -428,6 +441,9 @@ class AdminListingRevisionPackageSummary(object):
         :param status: The status of this AdminListingRevisionPackageSummary.
         :type: str
         """
+        allowed_values = ["NEW", "PUBLISH_IN_PROGRESS", "UNPUBLISH_IN_PROGRESS", "PUBLISH_FAILED", "PUBLISHED", "PUBLISHED_AS_PRIVATE", "UNPUBLISHED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

@@ -649,8 +649,7 @@ class TranscriptionJob(object):
         :type: list[str]
         """
         allowed_values = ["SRT"]
-        if additional_transcription_formats:
-            additional_transcription_formats[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in additional_transcription_formats]
+        additional_transcription_formats = (additional_transcription_formats if additional_transcription_formats is None or additional_transcription_formats is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in additional_transcription_formats])
         self._additional_transcription_formats = additional_transcription_formats
 
     @property

@@ -23,7 +23,8 @@ class InsightTypeLoggingQueryDetails(LoggingQueryDetails):
 
         :param logging_query_type:
             The value to assign to the logging_query_type property of this InsightTypeLoggingQueryDetails.
-            Allowed values for this property are: "INSIGHT"
+            Allowed values for this property are: "INSIGHT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type logging_query_type: str
 
         :param key_entities_count:

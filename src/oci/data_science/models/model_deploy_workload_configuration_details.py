@@ -23,7 +23,8 @@ class ModelDeployWorkloadConfigurationDetails(WorkloadConfigurationDetails):
 
         :param workload_type:
             The value to assign to the workload_type property of this ModelDeployWorkloadConfigurationDetails.
-            Allowed values for this property are: "MODEL_DEPLOYMENT", "JOB_RUN"
+            Allowed values for this property are: "MODEL_DEPLOYMENT", "JOB_RUN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type workload_type: str
 
         :param cmd:

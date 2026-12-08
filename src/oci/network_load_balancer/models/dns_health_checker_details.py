@@ -72,7 +72,9 @@ class DnsHealthCheckerDetails(object):
 
         :param rcodes:
             The value to assign to the rcodes property of this DnsHealthCheckerDetails.
-        :type rcodes: list[oci.network_load_balancer.models.DnsHealthCheckRCodes]
+            Allowed values for items in this list are: "NOERROR", "SERVFAIL", "NXDOMAIN", "REFUSED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type rcodes: list[str]
 
         """
         self.swagger_types = {
@@ -80,7 +82,7 @@ class DnsHealthCheckerDetails(object):
             'domain_name': 'str',
             'query_class': 'str',
             'query_type': 'str',
-            'rcodes': 'list[DnsHealthCheckRCodes]'
+            'rcodes': 'list[str]'
         }
         self.attribute_map = {
             'transport_protocol': 'transportProtocol',
@@ -230,9 +232,12 @@ class DnsHealthCheckerDetails(object):
         An array that represents accepetable RCODE values for DNS query response.
         Example: [\"NOERROR\", \"NXDOMAIN\"]
 
+        Allowed values for items in this list are: "NOERROR", "SERVFAIL", "NXDOMAIN", "REFUSED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The rcodes of this DnsHealthCheckerDetails.
-        :rtype: list[oci.network_load_balancer.models.DnsHealthCheckRCodes]
+        :rtype: list[str]
         """
         return self._rcodes
 
@@ -245,8 +250,10 @@ class DnsHealthCheckerDetails(object):
 
 
         :param rcodes: The rcodes of this DnsHealthCheckerDetails.
-        :type: list[oci.network_load_balancer.models.DnsHealthCheckRCodes]
+        :type: list[str]
         """
+        allowed_values = ["NOERROR", "SERVFAIL", "NXDOMAIN", "REFUSED"]
+        rcodes = (rcodes if rcodes is None or rcodes is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in rcodes])
         self._rcodes = rcodes
 
     def __repr__(self):

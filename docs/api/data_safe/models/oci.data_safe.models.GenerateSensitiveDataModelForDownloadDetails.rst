@@ -1,4 +1,4 @@
-GenerateSensitiveDataModelForDownloadDetails
+﻿GenerateSensitiveDataModelForDownloadDetails
 ============================================
 
 .. currentmodule:: oci.data_safe.models

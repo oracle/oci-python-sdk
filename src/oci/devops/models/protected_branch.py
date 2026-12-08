@@ -114,8 +114,7 @@ class ProtectedBranch(object):
         :type: list[str]
         """
         allowed_values = ["READ_ONLY", "PULL_REQUEST_MERGE_ONLY"]
-        if protection_levels:
-            protection_levels[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in protection_levels]
+        protection_levels = (protection_levels if protection_levels is None or protection_levels is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in protection_levels])
         self._protection_levels = protection_levels
 
     @property

@@ -24,7 +24,8 @@ class InlineJobOutput(JobOutput):
 
         :param job_output_location:
             The value to assign to the job_output_location property of this InlineJobOutput.
-            Allowed values for this property are: "INLINE"
+            Allowed values for this property are: "INLINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type job_output_location: str
 
         :param content:

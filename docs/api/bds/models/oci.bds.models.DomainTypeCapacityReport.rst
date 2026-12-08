@@ -1,4 +1,4 @@
-DomainTypeCapacityReport
+﻿DomainTypeCapacityReport
 ========================
 
 .. currentmodule:: oci.bds.models

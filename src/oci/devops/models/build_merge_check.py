@@ -23,7 +23,8 @@ class BuildMergeCheck(MergeCheck):
 
         :param type:
             The value to assign to the type property of this BuildMergeCheck.
-            Allowed values for this property are: "CONFLICT", "APPROVAL_RULE", "BUILD"
+            Allowed values for this property are: "CONFLICT", "APPROVAL_RULE", "BUILD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param pipeline_id:

@@ -1,4 +1,4 @@
-CreateIdentityConfigurationDetails
+﻿CreateIdentityConfigurationDetails
 ==================================
 
 .. currentmodule:: oci.bds.models

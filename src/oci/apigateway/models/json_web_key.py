@@ -190,8 +190,7 @@ class JsonWebKey(StaticPublicKey):
         :type: list[str]
         """
         allowed_values = ["verify"]
-        if key_ops:
-            key_ops[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in key_ops]
+        key_ops = (key_ops if key_ops is None or key_ops is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in key_ops])
         self._key_ops = key_ops
 
     @property

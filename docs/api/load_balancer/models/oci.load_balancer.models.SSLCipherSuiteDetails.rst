@@ -1,4 +1,4 @@
-SSLCipherSuiteDetails
+﻿SSLCipherSuiteDetails
 =====================
 
 .. currentmodule:: oci.load_balancer.models

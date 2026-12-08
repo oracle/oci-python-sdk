@@ -23,7 +23,8 @@ class StreamPackagingConfigEncryptionAes128(StreamPackagingConfigEncryption):
 
         :param algorithm:
             The value to assign to the algorithm property of this StreamPackagingConfigEncryptionAes128.
-            Allowed values for this property are: "NONE", "AES128"
+            Allowed values for this property are: "NONE", "AES128", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type algorithm: str
 
         :param kms_key_id:

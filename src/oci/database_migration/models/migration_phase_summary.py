@@ -134,13 +134,15 @@ class MigrationPhaseSummary(object):
 
         :param supported_actions:
             The value to assign to the supported_actions property of this MigrationPhaseSummary.
-        :type supported_actions: list[oci.database_migration.models.OdmsPhaseActions]
+            Allowed values for items in this list are: "WAIT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type supported_actions: list[str]
 
         """
         self.swagger_types = {
             'name': 'str',
             'recommended_action': 'str',
-            'supported_actions': 'list[OdmsPhaseActions]'
+            'supported_actions': 'list[str]'
         }
         self.attribute_map = {
             'name': 'name',
@@ -217,9 +219,12 @@ class MigrationPhaseSummary(object):
         **[Required]** Gets the supported_actions of this MigrationPhaseSummary.
         Array of actions for the corresponding phase. Empty array would indicate there is no supported action for the phase.
 
+        Allowed values for items in this list are: "WAIT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The supported_actions of this MigrationPhaseSummary.
-        :rtype: list[oci.database_migration.models.OdmsPhaseActions]
+        :rtype: list[str]
         """
         return self._supported_actions
 
@@ -231,8 +236,10 @@ class MigrationPhaseSummary(object):
 
 
         :param supported_actions: The supported_actions of this MigrationPhaseSummary.
-        :type: list[oci.database_migration.models.OdmsPhaseActions]
+        :type: list[str]
         """
+        allowed_values = ["WAIT"]
+        supported_actions = (supported_actions if supported_actions is None or supported_actions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_actions])
         self._supported_actions = supported_actions
 
     def __repr__(self):

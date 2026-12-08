@@ -23,7 +23,8 @@ class ZfsWarehouseStorageSummary(WarehouseStorageSummary):
 
         :param storage_type:
             The value to assign to the storage_type property of this ZfsWarehouseStorageSummary.
-            Allowed values for this property are: "OCI_OBJECT_STORAGE_ACCESS_KEY", "ZFS", "AZURE_STORAGE"
+            Allowed values for this property are: "OCI_OBJECT_STORAGE_ACCESS_KEY", "ZFS", "AZURE_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type storage_type: str
 
         :param access_key_id:

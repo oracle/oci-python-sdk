@@ -23,7 +23,8 @@ class ObjectStorageLocations(InputLocation):
 
         :param source_type:
             The value to assign to the source_type property of this ObjectStorageLocations.
-            Allowed values for this property are: "OBJECT_STORAGE_LOCATIONS", "INLINE_DOCUMENT_CONTENT"
+            Allowed values for this property are: "OBJECT_STORAGE_LOCATIONS", "INLINE_DOCUMENT_CONTENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param object_locations:

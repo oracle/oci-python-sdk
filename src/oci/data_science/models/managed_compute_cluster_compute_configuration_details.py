@@ -23,7 +23,8 @@ class ManagedComputeClusterComputeConfigurationDetails(ComputeConfigurationDetai
 
         :param compute_type:
             The value to assign to the compute_type property of this ManagedComputeClusterComputeConfigurationDetails.
-            Allowed values for this property are: "MANAGED_COMPUTE_CLUSTER"
+            Allowed values for this property are: "MANAGED_COMPUTE_CLUSTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type compute_type: str
 
         :param instance_configuration:

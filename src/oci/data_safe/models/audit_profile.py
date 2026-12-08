@@ -140,6 +140,10 @@ class AuditProfile(object):
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_type: str
 
+        :param is_audit_trail_collection_continued_after_member_removal:
+            The value to assign to the is_audit_trail_collection_continued_after_member_removal property of this AuditProfile.
+        :type is_audit_trail_collection_continued_after_member_removal: bool
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this AuditProfile.
         :type freeform_tags: dict(str, str)
@@ -174,6 +178,7 @@ class AuditProfile(object):
             'offline_months_source': 'str',
             'paid_usage_source': 'str',
             'target_type': 'str',
+            'is_audit_trail_collection_continued_after_member_removal': 'bool',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'system_tags': 'dict(str, dict(str, object))'
@@ -199,6 +204,7 @@ class AuditProfile(object):
             'offline_months_source': 'offlineMonthsSource',
             'paid_usage_source': 'paidUsageSource',
             'target_type': 'targetType',
+            'is_audit_trail_collection_continued_after_member_removal': 'isAuditTrailCollectionContinuedAfterMemberRemoval',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'system_tags': 'systemTags'
@@ -223,6 +229,7 @@ class AuditProfile(object):
         self._offline_months_source = None
         self._paid_usage_source = None
         self._target_type = None
+        self._is_audit_trail_collection_continued_after_member_removal = None
         self._freeform_tags = None
         self._defined_tags = None
         self._system_tags = None
@@ -586,7 +593,8 @@ class AuditProfile(object):
         """
         **[Required]** Gets the is_override_global_retention_setting of this AuditProfile.
         Indicates whether audit retention settings like online and offline months set at the
-        target level override both the global settings and the target group level audit retention settings.
+        target level override both the global settings and the target group level audit retention settings or
+        audit retention settings set at target database group level override the global settings.
 
 
         :return: The is_override_global_retention_setting of this AuditProfile.
@@ -599,7 +607,8 @@ class AuditProfile(object):
         """
         Sets the is_override_global_retention_setting of this AuditProfile.
         Indicates whether audit retention settings like online and offline months set at the
-        target level override both the global settings and the target group level audit retention settings.
+        target level override both the global settings and the target group level audit retention settings or
+        audit retention settings set at target database group level override the global settings.
 
 
         :param is_override_global_retention_setting: The is_override_global_retention_setting of this AuditProfile.
@@ -740,6 +749,34 @@ class AuditProfile(object):
         if not value_allowed_none_or_none_sentinel(target_type, allowed_values):
             target_type = 'UNKNOWN_ENUM_VALUE'
         self._target_type = target_type
+
+    @property
+    def is_audit_trail_collection_continued_after_member_removal(self):
+        """
+        Gets the is_audit_trail_collection_continued_after_member_removal of this AuditProfile.
+        Indicates whether audit collection should continue on a target database audit trail
+        after the target database is removed from this target database group.
+        This property applies only to target database group audit profiles.
+
+
+        :return: The is_audit_trail_collection_continued_after_member_removal of this AuditProfile.
+        :rtype: bool
+        """
+        return self._is_audit_trail_collection_continued_after_member_removal
+
+    @is_audit_trail_collection_continued_after_member_removal.setter
+    def is_audit_trail_collection_continued_after_member_removal(self, is_audit_trail_collection_continued_after_member_removal):
+        """
+        Sets the is_audit_trail_collection_continued_after_member_removal of this AuditProfile.
+        Indicates whether audit collection should continue on a target database audit trail
+        after the target database is removed from this target database group.
+        This property applies only to target database group audit profiles.
+
+
+        :param is_audit_trail_collection_continued_after_member_removal: The is_audit_trail_collection_continued_after_member_removal of this AuditProfile.
+        :type: bool
+        """
+        self._is_audit_trail_collection_continued_after_member_removal = is_audit_trail_collection_continued_after_member_removal
 
     @property
     def freeform_tags(self):

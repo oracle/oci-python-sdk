@@ -1,4 +1,4 @@
-NetworkConfig
+﻿NetworkConfig
 =============
 
 .. currentmodule:: oci.bds.models

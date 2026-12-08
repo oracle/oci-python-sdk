@@ -31,7 +31,8 @@ class StaticTextHttpResponseBody(HttpResponseBody):
 
         :param type:
             The value to assign to the type property of this StaticTextHttpResponseBody.
-            Allowed values for this property are: "STATIC_TEXT", "DYNAMIC"
+            Allowed values for this property are: "STATIC_TEXT", "DYNAMIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param text:

@@ -70,6 +70,8 @@ class DistributedAutonomousDatabaseSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DistributedAutonomousDatabaseSummary.
+            Allowed values for this property are: "ACTIVE", "FAILED", "NEEDS_ATTENTION", "INACTIVE", "DELETING", "DELETED", "UPDATING", "CREATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -90,6 +92,8 @@ class DistributedAutonomousDatabaseSummary(object):
 
         :param db_workload_type:
             The value to assign to the db_workload_type property of this DistributedAutonomousDatabaseSummary.
+            Allowed values for this property are: "OLTP", "DW", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type db_workload_type: str
 
         :param character_set:
@@ -410,6 +414,9 @@ class DistributedAutonomousDatabaseSummary(object):
         **[Required]** Gets the lifecycle_state of this DistributedAutonomousDatabaseSummary.
         Lifecycle state of sharded database.
 
+        Allowed values for this property are: "ACTIVE", "FAILED", "NEEDS_ATTENTION", "INACTIVE", "DELETING", "DELETED", "UPDATING", "CREATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DistributedAutonomousDatabaseSummary.
         :rtype: str
@@ -426,6 +433,9 @@ class DistributedAutonomousDatabaseSummary(object):
         :param lifecycle_state: The lifecycle_state of this DistributedAutonomousDatabaseSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "FAILED", "NEEDS_ATTENTION", "INACTIVE", "DELETING", "DELETED", "UPDATING", "CREATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -540,6 +550,9 @@ class DistributedAutonomousDatabaseSummary(object):
         **[Required]** Gets the db_workload_type of this DistributedAutonomousDatabaseSummary.
         The workload type for the database.
 
+        Allowed values for this property are: "OLTP", "DW", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The db_workload_type of this DistributedAutonomousDatabaseSummary.
         :rtype: str
@@ -556,6 +569,9 @@ class DistributedAutonomousDatabaseSummary(object):
         :param db_workload_type: The db_workload_type of this DistributedAutonomousDatabaseSummary.
         :type: str
         """
+        allowed_values = ["OLTP", "DW"]
+        if not value_allowed_none_or_none_sentinel(db_workload_type, allowed_values):
+            db_workload_type = 'UNKNOWN_ENUM_VALUE'
         self._db_workload_type = db_workload_type
 
     @property

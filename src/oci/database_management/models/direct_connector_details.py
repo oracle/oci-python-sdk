@@ -23,7 +23,8 @@ class DirectConnectorDetails(ConnectorDetails):
 
         :param connector_type:
             The value to assign to the connector_type property of this DirectConnectorDetails.
-            Allowed values for this property are: "PE", "MACS", "EXTERNAL", "DIRECT"
+            Allowed values for this property are: "PE", "MACS", "EXTERNAL", "DIRECT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connector_type: str
 
         """

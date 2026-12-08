@@ -23,7 +23,8 @@ class HomogeneousModelGroupDetails(ModelGroupDetails):
 
         :param type:
             The value to assign to the type property of this HomogeneousModelGroupDetails.
-            Allowed values for this property are: "HOMOGENEOUS", "HETEROGENEOUS", "STACKED"
+            Allowed values for this property are: "HOMOGENEOUS", "HETEROGENEOUS", "STACKED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param custom_metadata_list:

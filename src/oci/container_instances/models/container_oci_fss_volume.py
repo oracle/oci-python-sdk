@@ -28,7 +28,8 @@ class ContainerOciFssVolume(ContainerVolume):
 
         :param volume_type:
             The value to assign to the volume_type property of this ContainerOciFssVolume.
-            Allowed values for this property are: "EMPTYDIR", "CONFIGFILE", "OCI_FSS_FILE_SYSTEM"
+            Allowed values for this property are: "EMPTYDIR", "CONFIGFILE", "OCI_FSS_FILE_SYSTEM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type volume_type: str
 
         :param mount_target:

@@ -26,6 +26,8 @@ class WlsDomainCredentialSummary(object):
 
         :param strategy:
             The value to assign to the strategy property of this WlsDomainCredentialSummary.
+            Allowed values for this property are: "USE_DOMAIN_CONFIG", "USE_NODE_MANAGER_CONFIG", "USE_SECRETS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy: str
 
         """
@@ -70,6 +72,9 @@ class WlsDomainCredentialSummary(object):
         Gets the strategy of this WlsDomainCredentialSummary.
         The strategy for passing new WebLogic credential.
 
+        Allowed values for this property are: "USE_DOMAIN_CONFIG", "USE_NODE_MANAGER_CONFIG", "USE_SECRETS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The strategy of this WlsDomainCredentialSummary.
         :rtype: str
@@ -86,6 +91,9 @@ class WlsDomainCredentialSummary(object):
         :param strategy: The strategy of this WlsDomainCredentialSummary.
         :type: str
         """
+        allowed_values = ["USE_DOMAIN_CONFIG", "USE_NODE_MANAGER_CONFIG", "USE_SECRETS"]
+        if not value_allowed_none_or_none_sentinel(strategy, allowed_values):
+            strategy = 'UNKNOWN_ENUM_VALUE'
         self._strategy = strategy
 
     def __repr__(self):

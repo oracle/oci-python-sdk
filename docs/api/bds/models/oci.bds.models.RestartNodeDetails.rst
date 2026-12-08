@@ -1,4 +1,4 @@
-RestartNodeDetails
+﻿RestartNodeDetails
 ==================
 
 .. currentmodule:: oci.bds.models

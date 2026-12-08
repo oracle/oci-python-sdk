@@ -54,14 +54,20 @@ class OciCacheBackupSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OciCacheBackupSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param cluster_mode:
             The value to assign to the cluster_mode property of this OciCacheBackupSummary.
+            Allowed values for this property are: "SHARDED", "NONSHARDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_mode: str
 
         :param backup_source:
             The value to assign to the backup_source property of this OciCacheBackupSummary.
+            Allowed values for this property are: "REPLICA", "PRIMARY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_source: str
 
         :param retention_period_in_days:
@@ -299,6 +305,9 @@ class OciCacheBackupSummary(object):
         **[Required]** Gets the lifecycle_state of this OciCacheBackupSummary.
         The current state of the backup.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OciCacheBackupSummary.
         :rtype: str
@@ -315,6 +324,9 @@ class OciCacheBackupSummary(object):
         :param lifecycle_state: The lifecycle_state of this OciCacheBackupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -322,6 +334,9 @@ class OciCacheBackupSummary(object):
         """
         **[Required]** Gets the cluster_mode of this OciCacheBackupSummary.
         Specifies whether the cluster is sharded or non-sharded.
+
+        Allowed values for this property are: "SHARDED", "NONSHARDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The cluster_mode of this OciCacheBackupSummary.
@@ -339,6 +354,9 @@ class OciCacheBackupSummary(object):
         :param cluster_mode: The cluster_mode of this OciCacheBackupSummary.
         :type: str
         """
+        allowed_values = ["SHARDED", "NONSHARDED"]
+        if not value_allowed_none_or_none_sentinel(cluster_mode, allowed_values):
+            cluster_mode = 'UNKNOWN_ENUM_VALUE'
         self._cluster_mode = cluster_mode
 
     @property
@@ -346,6 +364,9 @@ class OciCacheBackupSummary(object):
         """
         Gets the backup_source of this OciCacheBackupSummary.
         Specifies whether the backup was created from a replica or primary node
+
+        Allowed values for this property are: "REPLICA", "PRIMARY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The backup_source of this OciCacheBackupSummary.
@@ -363,6 +384,9 @@ class OciCacheBackupSummary(object):
         :param backup_source: The backup_source of this OciCacheBackupSummary.
         :type: str
         """
+        allowed_values = ["REPLICA", "PRIMARY"]
+        if not value_allowed_none_or_none_sentinel(backup_source, allowed_values):
+            backup_source = 'UNKNOWN_ENUM_VALUE'
         self._backup_source = backup_source
 
     @property

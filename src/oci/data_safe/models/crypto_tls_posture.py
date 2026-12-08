@@ -120,6 +120,8 @@ class CryptoTlsPosture(object):
 
         :param fips_mode_configured:
             The value to assign to the fips_mode_configured property of this CryptoTlsPosture.
+            Allowed values for this property are: "FIPS_140_2", "FIPS_140_3", "NOT_CONFIGURED", "NOT_APPLICABLE", "NOT_SUPPORTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type fips_mode_configured: str
 
         :param wallet_location:
@@ -333,6 +335,9 @@ class CryptoTlsPosture(object):
         Gets the fips_mode_configured of this CryptoTlsPosture.
         FIPS mode configured for TLS when the target uses legacy per-feature FIPS configuration.
 
+        Allowed values for this property are: "FIPS_140_2", "FIPS_140_3", "NOT_CONFIGURED", "NOT_APPLICABLE", "NOT_SUPPORTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The fips_mode_configured of this CryptoTlsPosture.
         :rtype: str
@@ -349,6 +354,9 @@ class CryptoTlsPosture(object):
         :param fips_mode_configured: The fips_mode_configured of this CryptoTlsPosture.
         :type: str
         """
+        allowed_values = ["FIPS_140_2", "FIPS_140_3", "NOT_CONFIGURED", "NOT_APPLICABLE", "NOT_SUPPORTED"]
+        if not value_allowed_none_or_none_sentinel(fips_mode_configured, allowed_values):
+            fips_mode_configured = 'UNKNOWN_ENUM_VALUE'
         self._fips_mode_configured = fips_mode_configured
 
     @property

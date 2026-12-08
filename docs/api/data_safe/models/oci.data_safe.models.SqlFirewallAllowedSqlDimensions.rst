@@ -1,4 +1,4 @@
-SqlFirewallAllowedSqlDimensions
+﻿SqlFirewallAllowedSqlDimensions
 ===============================
 
 .. currentmodule:: oci.data_safe.models

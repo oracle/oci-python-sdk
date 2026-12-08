@@ -23,7 +23,8 @@ class PipelineJsonStepOutputParameterDetails(PipelineStepOutputParameterDetails)
 
         :param output_parameter_type:
             The value to assign to the output_parameter_type property of this PipelineJsonStepOutputParameterDetails.
-            Allowed values for this property are: "JSON"
+            Allowed values for this property are: "JSON", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type output_parameter_type: str
 
         :param parameter_names:

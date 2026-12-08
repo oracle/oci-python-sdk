@@ -1,4 +1,4 @@
-ConditionSubsetRuleEntry
+﻿ConditionSubsetRuleEntry
 ========================
 
 .. currentmodule:: oci.data_safe.models

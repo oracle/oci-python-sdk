@@ -27,7 +27,8 @@ class PrometheusEmitterDataSourceSummaryItem(DataSourceSummaryItem):
 
         :param type:
             The value to assign to the type property of this PrometheusEmitterDataSourceSummaryItem.
-            Allowed values for this property are: "KUBERNETES_CLUSTER", "PROMETHEUS_EMITTER"
+            Allowed values for this property are: "KUBERNETES_CLUSTER", "PROMETHEUS_EMITTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

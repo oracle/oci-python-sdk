@@ -42,14 +42,20 @@ class OpaInstanceSummary(object):
 
         :param consumption_model:
             The value to assign to the consumption_model property of this OpaInstanceSummary.
+            Allowed values for this property are: "UCM", "GOV", "SAAS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type consumption_model: str
 
         :param shape_name:
             The value to assign to the shape_name property of this OpaInstanceSummary.
+            Allowed values for this property are: "DEVELOPMENT", "PRODUCTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type shape_name: str
 
         :param metering_type:
             The value to assign to the metering_type property of this OpaInstanceSummary.
+            Allowed values for this property are: "EXECUTION_PACK", "USERS", "EMPLOYEE", "NAMED_USER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type metering_type: str
 
         :param time_created:
@@ -62,6 +68,8 @@ class OpaInstanceSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OpaInstanceSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param is_breakglass_enabled:
@@ -257,6 +265,9 @@ class OpaInstanceSummary(object):
         Gets the consumption_model of this OpaInstanceSummary.
         Parameter specifying which entitlement to use for billing purposes
 
+        Allowed values for this property are: "UCM", "GOV", "SAAS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The consumption_model of this OpaInstanceSummary.
         :rtype: str
@@ -273,6 +284,9 @@ class OpaInstanceSummary(object):
         :param consumption_model: The consumption_model of this OpaInstanceSummary.
         :type: str
         """
+        allowed_values = ["UCM", "GOV", "SAAS"]
+        if not value_allowed_none_or_none_sentinel(consumption_model, allowed_values):
+            consumption_model = 'UNKNOWN_ENUM_VALUE'
         self._consumption_model = consumption_model
 
     @property
@@ -280,6 +294,9 @@ class OpaInstanceSummary(object):
         """
         **[Required]** Gets the shape_name of this OpaInstanceSummary.
         Shape of the instance.
+
+        Allowed values for this property are: "DEVELOPMENT", "PRODUCTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The shape_name of this OpaInstanceSummary.
@@ -297,6 +314,9 @@ class OpaInstanceSummary(object):
         :param shape_name: The shape_name of this OpaInstanceSummary.
         :type: str
         """
+        allowed_values = ["DEVELOPMENT", "PRODUCTION"]
+        if not value_allowed_none_or_none_sentinel(shape_name, allowed_values):
+            shape_name = 'UNKNOWN_ENUM_VALUE'
         self._shape_name = shape_name
 
     @property
@@ -304,6 +324,9 @@ class OpaInstanceSummary(object):
         """
         Gets the metering_type of this OpaInstanceSummary.
         MeteringType Identifier
+
+        Allowed values for this property are: "EXECUTION_PACK", "USERS", "EMPLOYEE", "NAMED_USER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The metering_type of this OpaInstanceSummary.
@@ -321,6 +344,9 @@ class OpaInstanceSummary(object):
         :param metering_type: The metering_type of this OpaInstanceSummary.
         :type: str
         """
+        allowed_values = ["EXECUTION_PACK", "USERS", "EMPLOYEE", "NAMED_USER"]
+        if not value_allowed_none_or_none_sentinel(metering_type, allowed_values):
+            metering_type = 'UNKNOWN_ENUM_VALUE'
         self._metering_type = metering_type
 
     @property
@@ -377,6 +403,9 @@ class OpaInstanceSummary(object):
         **[Required]** Gets the lifecycle_state of this OpaInstanceSummary.
         The current state of the OpaInstance.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OpaInstanceSummary.
         :rtype: str
@@ -393,6 +422,9 @@ class OpaInstanceSummary(object):
         :param lifecycle_state: The lifecycle_state of this OpaInstanceSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

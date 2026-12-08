@@ -23,7 +23,8 @@ class ScheduleHttpAction(ScheduleAction):
 
         :param action_type:
             The value to assign to the action_type property of this ScheduleHttpAction.
-            Allowed values for this property are: "HTTP"
+            Allowed values for this property are: "HTTP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action_type: str
 
         :param action_details:

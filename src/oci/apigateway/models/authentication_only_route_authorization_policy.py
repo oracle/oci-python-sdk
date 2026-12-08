@@ -23,7 +23,8 @@ class AuthenticationOnlyRouteAuthorizationPolicy(RouteAuthorizationPolicy):
 
         :param type:
             The value to assign to the type property of this AuthenticationOnlyRouteAuthorizationPolicy.
-            Allowed values for this property are: "ANONYMOUS", "ANY_OF", "AUTHENTICATION_ONLY"
+            Allowed values for this property are: "ANONYMOUS", "ANY_OF", "AUTHENTICATION_ONLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """

@@ -56,12 +56,14 @@ class MergeSettings(object):
 
         :param allowed_merge_strategies:
             The value to assign to the allowed_merge_strategies property of this MergeSettings.
-        :type allowed_merge_strategies: list[oci.devops.models.MergeStrategy]
+            Allowed values for items in this list are: "MERGE_COMMIT", "FAST_FORWARD", "FAST_FORWARD_ONLY", "REBASE_AND_MERGE", "REBASE_AND_FAST_FORWARD", "SQUASH", "SQUASH_FAST_FORWARD_ONLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type allowed_merge_strategies: list[str]
 
         """
         self.swagger_types = {
             'default_merge_strategy': 'str',
-            'allowed_merge_strategies': 'list[MergeStrategy]'
+            'allowed_merge_strategies': 'list[str]'
         }
         self.attribute_map = {
             'default_merge_strategy': 'defaultMergeStrategy',
@@ -106,9 +108,12 @@ class MergeSettings(object):
         Gets the allowed_merge_strategies of this MergeSettings.
         List of merge strategies which are allowed for a Project or Repository.
 
+        Allowed values for items in this list are: "MERGE_COMMIT", "FAST_FORWARD", "FAST_FORWARD_ONLY", "REBASE_AND_MERGE", "REBASE_AND_FAST_FORWARD", "SQUASH", "SQUASH_FAST_FORWARD_ONLY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The allowed_merge_strategies of this MergeSettings.
-        :rtype: list[oci.devops.models.MergeStrategy]
+        :rtype: list[str]
         """
         return self._allowed_merge_strategies
 
@@ -120,8 +125,10 @@ class MergeSettings(object):
 
 
         :param allowed_merge_strategies: The allowed_merge_strategies of this MergeSettings.
-        :type: list[oci.devops.models.MergeStrategy]
+        :type: list[str]
         """
+        allowed_values = ["MERGE_COMMIT", "FAST_FORWARD", "FAST_FORWARD_ONLY", "REBASE_AND_MERGE", "REBASE_AND_FAST_FORWARD", "SQUASH", "SQUASH_FAST_FORWARD_ONLY"]
+        allowed_merge_strategies = (allowed_merge_strategies if allowed_merge_strategies is None or allowed_merge_strategies is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in allowed_merge_strategies])
         self._allowed_merge_strategies = allowed_merge_strategies
 
     def __repr__(self):

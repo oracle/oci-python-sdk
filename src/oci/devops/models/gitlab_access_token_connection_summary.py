@@ -44,6 +44,8 @@ class GitlabAccessTokenConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this GitlabAccessTokenConnectionSummary.
+            Allowed values for this property are: "GITHUB_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITLAB_SERVER_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "BITBUCKET_CLOUD_APP_PASSWORD", "VBS_ACCESS_TOKEN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param time_created:
@@ -64,6 +66,8 @@ class GitlabAccessTokenConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this GitlabAccessTokenConnectionSummary.
+            Allowed values for this property are: "ACTIVE", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:

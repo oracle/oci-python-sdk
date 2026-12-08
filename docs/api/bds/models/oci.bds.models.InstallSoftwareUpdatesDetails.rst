@@ -1,4 +1,4 @@
-InstallSoftwareUpdatesDetails
+﻿InstallSoftwareUpdatesDetails
 =============================
 
 .. currentmodule:: oci.bds.models

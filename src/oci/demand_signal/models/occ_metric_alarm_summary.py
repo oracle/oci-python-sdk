@@ -50,6 +50,8 @@ class OccMetricAlarmSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccMetricAlarmSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param compartment_id:
@@ -66,6 +68,8 @@ class OccMetricAlarmSummary(object):
 
         :param frequency:
             The value to assign to the frequency property of this OccMetricAlarmSummary.
+            Allowed values for this property are: "DAILY", "WEEKLY", "MONTHLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type frequency: str
 
         :param threshold:
@@ -274,6 +278,9 @@ class OccMetricAlarmSummary(object):
         **[Required]** Gets the lifecycle_state of this OccMetricAlarmSummary.
         The current lifecycle state of the resource.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OccMetricAlarmSummary.
         :rtype: str
@@ -290,6 +297,9 @@ class OccMetricAlarmSummary(object):
         :param lifecycle_state: The lifecycle_state of this OccMetricAlarmSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -370,6 +380,9 @@ class OccMetricAlarmSummary(object):
         **[Required]** Gets the frequency of this OccMetricAlarmSummary.
         Frequency at which notifications should be sent.
 
+        Allowed values for this property are: "DAILY", "WEEKLY", "MONTHLY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The frequency of this OccMetricAlarmSummary.
         :rtype: str
@@ -386,6 +399,9 @@ class OccMetricAlarmSummary(object):
         :param frequency: The frequency of this OccMetricAlarmSummary.
         :type: str
         """
+        allowed_values = ["DAILY", "WEEKLY", "MONTHLY"]
+        if not value_allowed_none_or_none_sentinel(frequency, allowed_values):
+            frequency = 'UNKNOWN_ENUM_VALUE'
         self._frequency = frequency
 
     @property

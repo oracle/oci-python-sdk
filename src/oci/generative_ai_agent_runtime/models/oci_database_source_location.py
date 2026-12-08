@@ -23,7 +23,8 @@ class OciDatabaseSourceLocation(SourceLocation):
 
         :param source_location_type:
             The value to assign to the source_location_type property of this OciDatabaseSourceLocation.
-            Allowed values for this property are: "OCI_OBJECT_STORAGE", "OCI_OPEN_SEARCH", "OCI_DATABASE"
+            Allowed values for this property are: "OCI_OBJECT_STORAGE", "OCI_OPEN_SEARCH", "OCI_DATABASE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_location_type: str
 
         :param id:

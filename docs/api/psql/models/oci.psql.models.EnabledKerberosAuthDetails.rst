@@ -1,4 +1,4 @@
-EnabledKerberosAuthDetails
+﻿EnabledKerberosAuthDetails
 ==========================
 
 .. currentmodule:: oci.psql.models

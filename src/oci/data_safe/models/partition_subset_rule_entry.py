@@ -23,7 +23,8 @@ class PartitionSubsetRuleEntry(SubsetRuleEntry):
 
         :param rule_type:
             The value to assign to the rule_type property of this PartitionSubsetRuleEntry.
-            Allowed values for this property are: "PERCENT", "CONDITION", "PARTITION"
+            Allowed values for this property are: "PERCENT", "CONDITION", "PARTITION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rule_type: str
 
         :param partitions_list:

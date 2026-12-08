@@ -1,4 +1,4 @@
-LBCookieSessionPersistenceConfigurationDetails
+﻿LBCookieSessionPersistenceConfigurationDetails
 ==============================================
 
 .. currentmodule:: oci.load_balancer.models

@@ -1,4 +1,4 @@
-CreateReplicationConfigDetails
+﻿CreateReplicationConfigDetails
 ==============================
 
 .. currentmodule:: oci.psql.models

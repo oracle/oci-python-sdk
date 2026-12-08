@@ -24,7 +24,8 @@ class DirectArchiveSourceDetails(ArchiveSourceDetails):
 
         :param archive_source_type:
             The value to assign to the archive_source_type property of this DirectArchiveSourceDetails.
-            Allowed values for this property are: "OBJECT_STORAGE_ARCHIVE", "DIRECT_ARCHIVE"
+            Allowed values for this property are: "OBJECT_STORAGE_ARCHIVE", "DIRECT_ARCHIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type archive_source_type: str
 
         """

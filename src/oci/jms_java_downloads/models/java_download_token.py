@@ -110,7 +110,9 @@ class JavaDownloadToken(object):
 
         :param license_type:
             The value to assign to the license_type property of this JavaDownloadToken.
-        :type license_type: list[oci.jms_java_downloads.models.LicenseType]
+            Allowed values for items in this list are: "OTN", "NFTC", "BCL", "RESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type license_type: list[str]
 
         :param is_default:
             The value to assign to the is_default property of this JavaDownloadToken.
@@ -154,7 +156,7 @@ class JavaDownloadToken(object):
             'time_last_used': 'datetime',
             'time_expires': 'datetime',
             'java_version': 'str',
-            'license_type': 'list[LicenseType]',
+            'license_type': 'list[str]',
             'is_default': 'bool',
             'lifecycle_state': 'str',
             'lifecycle_details': 'str',
@@ -513,9 +515,12 @@ class JavaDownloadToken(object):
         Gets the license_type of this JavaDownloadToken.
         The license type(s) associated with the JavaDownloadToken.
 
+        Allowed values for items in this list are: "OTN", "NFTC", "BCL", "RESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The license_type of this JavaDownloadToken.
-        :rtype: list[oci.jms_java_downloads.models.LicenseType]
+        :rtype: list[str]
         """
         return self._license_type
 
@@ -527,8 +532,10 @@ class JavaDownloadToken(object):
 
 
         :param license_type: The license_type of this JavaDownloadToken.
-        :type: list[oci.jms_java_downloads.models.LicenseType]
+        :type: list[str]
         """
+        allowed_values = ["OTN", "NFTC", "BCL", "RESTRICTED"]
+        license_type = (license_type if license_type is None or license_type is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in license_type])
         self._license_type = license_type
 
     @property

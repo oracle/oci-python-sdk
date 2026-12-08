@@ -1,4 +1,4 @@
-TemplateAssociationAnalyticsDimensions
+﻿TemplateAssociationAnalyticsDimensions
 ======================================
 
 .. currentmodule:: oci.data_safe.models

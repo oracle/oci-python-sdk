@@ -1,4 +1,4 @@
-UpdateStorageDetailsParams
+﻿UpdateStorageDetailsParams
 ==========================
 
 .. currentmodule:: oci.psql.models

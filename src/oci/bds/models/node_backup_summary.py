@@ -38,14 +38,20 @@ class NodeBackupSummary(object):
 
         :param backup_trigger_type:
             The value to assign to the backup_trigger_type property of this NodeBackupSummary.
+            Allowed values for this property are: "MANUAL", "SCHEDULED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_trigger_type: str
 
         :param backup_type:
             The value to assign to the backup_type property of this NodeBackupSummary.
+            Allowed values for this property are: "FULL", "INCREMENTAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this NodeBackupSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "PARTIAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -184,6 +190,9 @@ class NodeBackupSummary(object):
         **[Required]** Gets the backup_trigger_type of this NodeBackupSummary.
         type based on how backup action was initiated.
 
+        Allowed values for this property are: "MANUAL", "SCHEDULED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The backup_trigger_type of this NodeBackupSummary.
         :rtype: str
@@ -200,6 +209,9 @@ class NodeBackupSummary(object):
         :param backup_trigger_type: The backup_trigger_type of this NodeBackupSummary.
         :type: str
         """
+        allowed_values = ["MANUAL", "SCHEDULED"]
+        if not value_allowed_none_or_none_sentinel(backup_trigger_type, allowed_values):
+            backup_trigger_type = 'UNKNOWN_ENUM_VALUE'
         self._backup_trigger_type = backup_trigger_type
 
     @property
@@ -207,6 +219,9 @@ class NodeBackupSummary(object):
         """
         **[Required]** Gets the backup_type of this NodeBackupSummary.
         Incremental backup type includes only the changes since the last backup. Full backup type includes all changes since the volume was created
+
+        Allowed values for this property are: "FULL", "INCREMENTAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The backup_type of this NodeBackupSummary.
@@ -224,6 +239,9 @@ class NodeBackupSummary(object):
         :param backup_type: The backup_type of this NodeBackupSummary.
         :type: str
         """
+        allowed_values = ["FULL", "INCREMENTAL"]
+        if not value_allowed_none_or_none_sentinel(backup_type, allowed_values):
+            backup_type = 'UNKNOWN_ENUM_VALUE'
         self._backup_type = backup_type
 
     @property
@@ -231,6 +249,9 @@ class NodeBackupSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this NodeBackupSummary.
         The state of NodeBackup.
+
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "PARTIAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this NodeBackupSummary.
@@ -248,6 +269,9 @@ class NodeBackupSummary(object):
         :param lifecycle_state: The lifecycle_state of this NodeBackupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "PARTIAL"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

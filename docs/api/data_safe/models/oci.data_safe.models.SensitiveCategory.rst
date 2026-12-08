@@ -1,4 +1,4 @@
-SensitiveCategory
+﻿SensitiveCategory
 =================
 
 .. currentmodule:: oci.data_safe.models

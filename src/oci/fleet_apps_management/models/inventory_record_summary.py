@@ -82,6 +82,8 @@ class InventoryRecordSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this InventoryRecordSummary.
+            Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param parent_target_name:
@@ -511,6 +513,9 @@ class InventoryRecordSummary(object):
         Gets the lifecycle_state of this InventoryRecordSummary.
         The current state of the Inventory target.
 
+        Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this InventoryRecordSummary.
         :rtype: str
@@ -527,6 +532,9 @@ class InventoryRecordSummary(object):
         :param lifecycle_state: The lifecycle_state of this InventoryRecordSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

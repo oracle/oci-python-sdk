@@ -1,4 +1,4 @@
-InsightLimits
+﻿InsightLimits
 =============
 
 .. currentmodule:: oci.psql.models

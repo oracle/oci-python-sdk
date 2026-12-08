@@ -1,4 +1,4 @@
-BulkCreateSqlFirewallAllowedSqlsDetails
+﻿BulkCreateSqlFirewallAllowedSqlsDetails
 =======================================
 
 .. currentmodule:: oci.data_safe.models

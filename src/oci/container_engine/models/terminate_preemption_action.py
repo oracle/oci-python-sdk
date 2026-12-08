@@ -23,7 +23,8 @@ class TerminatePreemptionAction(PreemptionAction):
 
         :param type:
             The value to assign to the type property of this TerminatePreemptionAction.
-            Allowed values for this property are: "TERMINATE"
+            Allowed values for this property are: "TERMINATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param is_preserve_boot_volume:

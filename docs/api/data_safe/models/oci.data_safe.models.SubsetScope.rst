@@ -1,4 +1,4 @@
-SubsetScope
+﻿SubsetScope
 ===========
 
 .. currentmodule:: oci.data_safe.models

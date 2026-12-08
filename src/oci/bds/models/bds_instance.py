@@ -75,6 +75,10 @@ class BdsInstance(object):
     #: This constant has a value of "ODH2_0"
     CLUSTER_VERSION_ODH2_0 = "ODH2_0"
 
+    #: A constant which can be used with the cluster_version property of a BdsInstance.
+    #: This constant has a value of "ODH3_0"
+    CLUSTER_VERSION_ODH3_0 = "ODH3_0"
+
     #: A constant which can be used with the cluster_profile property of a BdsInstance.
     #: This constant has a value of "HADOOP_EXTENDED"
     CLUSTER_PROFILE_HADOOP_EXTENDED = "HADOOP_EXTENDED"
@@ -128,7 +132,7 @@ class BdsInstance(object):
 
         :param cluster_version:
             The value to assign to the cluster_version property of this BdsInstance.
-            Allowed values for this property are: "CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", "ODH3_0", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_version: str
 
@@ -424,7 +428,7 @@ class BdsInstance(object):
         Gets the cluster_version of this BdsInstance.
         Version of the Hadoop distribution.
 
-        Allowed values for this property are: "CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", "ODH3_0", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -443,7 +447,7 @@ class BdsInstance(object):
         :param cluster_version: The cluster_version of this BdsInstance.
         :type: str
         """
-        allowed_values = ["CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0"]
+        allowed_values = ["CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", "ODH3_0"]
         if not value_allowed_none_or_none_sentinel(cluster_version, allowed_values):
             cluster_version = 'UNKNOWN_ENUM_VALUE'
         self._cluster_version = cluster_version

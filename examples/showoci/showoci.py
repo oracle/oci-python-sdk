@@ -126,7 +126,7 @@ import contextlib
 import os
 import time
 
-version = "26.10.27"
+version = "26.12.10"
 
 ##########################################################################
 # check OCI version

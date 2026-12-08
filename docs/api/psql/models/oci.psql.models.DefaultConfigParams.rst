@@ -1,4 +1,4 @@
-DefaultConfigParams
+﻿DefaultConfigParams
 ===================
 
 .. currentmodule:: oci.psql.models

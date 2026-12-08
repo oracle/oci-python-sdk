@@ -1,4 +1,4 @@
-CryptoAssessmentFindingTargetCollection
+﻿CryptoAssessmentFindingTargetCollection
 =======================================
 
 .. currentmodule:: oci.data_safe.models

@@ -62,7 +62,9 @@ class MySqlInitialLoadSettings(object):
 
         :param compatibility:
             The value to assign to the compatibility property of this MySqlInitialLoadSettings.
-        :type compatibility: list[oci.database_migration.models.CompatibilityOption]
+            Allowed values for items in this list are: "FORCE_INNODB", "SKIP_INVALID_ACCOUNTS", "STRIP_DEFINERS", "STRIP_RESTRICTED_GRANTS", "STRIP_TABLESPACES", "IGNORE_WILDCARD_GRANTS", "STRIP_INVALID_GRANTS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type compatibility: list[str]
 
         :param primary_key_compatibility:
             The value to assign to the primary_key_compatibility property of this MySqlInitialLoadSettings.
@@ -90,7 +92,7 @@ class MySqlInitialLoadSettings(object):
         self.swagger_types = {
             'is_consistent': 'bool',
             'is_tz_utc': 'bool',
-            'compatibility': 'list[CompatibilityOption]',
+            'compatibility': 'list[str]',
             'primary_key_compatibility': 'str',
             'is_ignore_existing_objects': 'bool',
             'handle_grant_errors': 'str',
@@ -168,9 +170,12 @@ class MySqlInitialLoadSettings(object):
         Apply the specified requirements for compatibility with MySQL Database Service for all tables in the dump
         output, altering the dump files as necessary.
 
+        Allowed values for items in this list are: "FORCE_INNODB", "SKIP_INVALID_ACCOUNTS", "STRIP_DEFINERS", "STRIP_RESTRICTED_GRANTS", "STRIP_TABLESPACES", "IGNORE_WILDCARD_GRANTS", "STRIP_INVALID_GRANTS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The compatibility of this MySqlInitialLoadSettings.
-        :rtype: list[oci.database_migration.models.CompatibilityOption]
+        :rtype: list[str]
         """
         return self._compatibility
 
@@ -183,8 +188,10 @@ class MySqlInitialLoadSettings(object):
 
 
         :param compatibility: The compatibility of this MySqlInitialLoadSettings.
-        :type: list[oci.database_migration.models.CompatibilityOption]
+        :type: list[str]
         """
+        allowed_values = ["FORCE_INNODB", "SKIP_INVALID_ACCOUNTS", "STRIP_DEFINERS", "STRIP_RESTRICTED_GRANTS", "STRIP_TABLESPACES", "IGNORE_WILDCARD_GRANTS", "STRIP_INVALID_GRANTS"]
+        compatibility = (compatibility if compatibility is None or compatibility is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in compatibility])
         self._compatibility = compatibility
 
     @property

@@ -1,4 +1,4 @@
-UpdateResourcePrincipalConfigurationDetails
+﻿UpdateResourcePrincipalConfigurationDetails
 ===========================================
 
 .. currentmodule:: oci.bds.models

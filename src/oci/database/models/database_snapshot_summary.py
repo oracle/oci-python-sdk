@@ -30,6 +30,8 @@ class DatabaseSnapshotSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DatabaseSnapshotSummary.
+            Allowed values for this property are: "CREATING", "AVAILABLE", "TERMINATING", "TERMINATED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param name:
@@ -165,6 +167,9 @@ class DatabaseSnapshotSummary(object):
         Gets the lifecycle_state of this DatabaseSnapshotSummary.
         The current state of the Exadata Database Snapshot.
 
+        Allowed values for this property are: "CREATING", "AVAILABLE", "TERMINATING", "TERMINATED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DatabaseSnapshotSummary.
         :rtype: str
@@ -181,6 +186,9 @@ class DatabaseSnapshotSummary(object):
         :param lifecycle_state: The lifecycle_state of this DatabaseSnapshotSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "AVAILABLE", "TERMINATING", "TERMINATED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

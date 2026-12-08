@@ -72,6 +72,8 @@ class ExadataInfrastructureUsageMetrics(object):
 
         :param state:
             The value to assign to the state property of this ExadataInfrastructureUsageMetrics.
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type state: str
 
         :param number_of_db_systems:
@@ -241,6 +243,9 @@ class ExadataInfrastructureUsageMetrics(object):
         Gets the state of this ExadataInfrastructureUsageMetrics.
         The lifecycle state of the Exadata infrastructure.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The state of this ExadataInfrastructureUsageMetrics.
         :rtype: str
@@ -257,6 +262,9 @@ class ExadataInfrastructureUsageMetrics(object):
         :param state: The state of this ExadataInfrastructureUsageMetrics.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "UNKNOWN"]
+        if not value_allowed_none_or_none_sentinel(state, allowed_values):
+            state = 'UNKNOWN_ENUM_VALUE'
         self._state = state
 
     @property

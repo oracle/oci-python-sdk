@@ -46,6 +46,8 @@ class AdvancedClusterFileSystemSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdvancedClusterFileSystemSummary.
+            Allowed values for this property are: "AVAILABLE", "CREATING", "FAILED", "UPDATING", "DELETED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -306,6 +308,9 @@ class AdvancedClusterFileSystemSummary(object):
         **[Required]** Gets the lifecycle_state of this AdvancedClusterFileSystemSummary.
         The current state of the advanced cluster file system.
 
+        Allowed values for this property are: "AVAILABLE", "CREATING", "FAILED", "UPDATING", "DELETED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AdvancedClusterFileSystemSummary.
         :rtype: str
@@ -322,6 +327,9 @@ class AdvancedClusterFileSystemSummary(object):
         :param lifecycle_state: The lifecycle_state of this AdvancedClusterFileSystemSummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "CREATING", "FAILED", "UPDATING", "DELETED", "DELETING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

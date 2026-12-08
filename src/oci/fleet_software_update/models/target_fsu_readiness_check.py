@@ -35,7 +35,8 @@ class TargetFsuReadinessCheck(FsuReadinessCheck):
 
         :param type:
             The value to assign to the type property of this TargetFsuReadinessCheck.
-            Allowed values for this property are: "TARGET"
+            Allowed values for this property are: "TARGET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param issue_count:
@@ -60,7 +61,8 @@ class TargetFsuReadinessCheck(FsuReadinessCheck):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this TargetFsuReadinessCheck.
-            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "NEEDS_ATTENTION", "SUCCEEDED", "WAITING", "CANCELING", "CANCELED", "DELETING", "DELETED"
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "NEEDS_ATTENTION", "SUCCEEDED", "WAITING", "CANCELING", "CANCELED", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

@@ -1,4 +1,4 @@
-MaskingAnalyticsCollection
+﻿MaskingAnalyticsCollection
 ==========================
 
 .. currentmodule:: oci.data_safe.models

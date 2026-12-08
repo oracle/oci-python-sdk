@@ -23,7 +23,8 @@ class GcpKeyDetails(AutonomousDatabaseEncryptionKeyDetails):
 
         :param provider:
             The value to assign to the provider property of this GcpKeyDetails.
-            Allowed values for this property are: "AWS", "AZURE", "OCI", "ORACLE_MANAGED", "OKV"
+            Allowed values for this property are: "AWS", "AZURE", "OCI", "ORACLE_MANAGED", "OKV", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type provider: str
 
         :param key_name:

@@ -1,4 +1,4 @@
-CreateLoadBalancerDetails
+﻿CreateLoadBalancerDetails
 =========================
 
 .. currentmodule:: oci.load_balancer.models

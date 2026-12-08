@@ -23,7 +23,8 @@ class OracleRMStack(DvpStackDetails):
 
         :param dvp_stack_type:
             The value to assign to the dvp_stack_type property of this OracleRMStack.
-            Allowed values for this property are: "ORACLE_RM_STACK"
+            Allowed values for this property are: "ORACLE_RM_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dvp_stack_type: str
 
         :param dvp_version:

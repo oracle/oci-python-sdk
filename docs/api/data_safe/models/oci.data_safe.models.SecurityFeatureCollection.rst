@@ -1,4 +1,4 @@
-SecurityFeatureCollection
+﻿SecurityFeatureCollection
 =========================
 
 .. currentmodule:: oci.data_safe.models

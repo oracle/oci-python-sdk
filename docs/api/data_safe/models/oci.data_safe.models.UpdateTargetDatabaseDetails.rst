@@ -1,4 +1,4 @@
-UpdateTargetDatabaseDetails
+﻿UpdateTargetDatabaseDetails
 ===========================
 
 .. currentmodule:: oci.data_safe.models

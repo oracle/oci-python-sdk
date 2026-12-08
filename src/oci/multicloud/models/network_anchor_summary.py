@@ -128,6 +128,8 @@ class NetworkAnchorSummary(object):
 
         :param network_anchor_lifecycle_state:
             The value to assign to the network_anchor_lifecycle_state property of this NetworkAnchorSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type network_anchor_lifecycle_state: str
 
         :param lifecycle_details:
@@ -570,6 +572,9 @@ class NetworkAnchorSummary(object):
         **[Required]** Gets the network_anchor_lifecycle_state of this NetworkAnchorSummary.
         The current state of the NetworkAnchor.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The network_anchor_lifecycle_state of this NetworkAnchorSummary.
         :rtype: str
@@ -586,6 +591,9 @@ class NetworkAnchorSummary(object):
         :param network_anchor_lifecycle_state: The network_anchor_lifecycle_state of this NetworkAnchorSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(network_anchor_lifecycle_state, allowed_values):
+            network_anchor_lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._network_anchor_lifecycle_state = network_anchor_lifecycle_state
 
     @property

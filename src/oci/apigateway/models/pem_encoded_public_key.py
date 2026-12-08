@@ -27,7 +27,8 @@ class PemEncodedPublicKey(StaticPublicKey):
 
         :param format:
             The value to assign to the format property of this PemEncodedPublicKey.
-            Allowed values for this property are: "JSON_WEB_KEY", "PEM"
+            Allowed values for this property are: "JSON_WEB_KEY", "PEM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type format: str
 
         :param key:

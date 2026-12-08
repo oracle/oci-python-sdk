@@ -30,6 +30,8 @@ class CatalogItemSummary(object):
 
         :param config_source_type:
             The value to assign to the config_source_type property of this CatalogItemSummary.
+            Allowed values for this property are: "PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_source_type: str
 
         :param description:
@@ -58,10 +60,14 @@ class CatalogItemSummary(object):
 
         :param package_type:
             The value to assign to the package_type property of this CatalogItemSummary.
+            Allowed values for this property are: "TF_PACKAGE", "NON_TF_PACKAGE", "CONFIG_FILE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type package_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this CatalogItemSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -235,6 +241,9 @@ class CatalogItemSummary(object):
         **[Required]** Gets the config_source_type of this CatalogItemSummary.
         Config source type Eg: STACK_TEMPLATE_CATALOG_SOURCE, PAR_CATALOG_SOURCE, GIT_CATALOG_SOURCE, MARKETPLACE_CATALOG_SOURCE.
 
+        Allowed values for this property are: "PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The config_source_type of this CatalogItemSummary.
         :rtype: str
@@ -251,6 +260,9 @@ class CatalogItemSummary(object):
         :param config_source_type: The config_source_type of this CatalogItemSummary.
         :type: str
         """
+        allowed_values = ["PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE"]
+        if not value_allowed_none_or_none_sentinel(config_source_type, allowed_values):
+            config_source_type = 'UNKNOWN_ENUM_VALUE'
         self._config_source_type = config_source_type
 
     @property
@@ -395,6 +407,9 @@ class CatalogItemSummary(object):
         **[Required]** Gets the package_type of this CatalogItemSummary.
         Config package type Eg: BASE_PACKAGE, EXTENSION_PACKAGE.
 
+        Allowed values for this property are: "TF_PACKAGE", "NON_TF_PACKAGE", "CONFIG_FILE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The package_type of this CatalogItemSummary.
         :rtype: str
@@ -411,6 +426,9 @@ class CatalogItemSummary(object):
         :param package_type: The package_type of this CatalogItemSummary.
         :type: str
         """
+        allowed_values = ["TF_PACKAGE", "NON_TF_PACKAGE", "CONFIG_FILE"]
+        if not value_allowed_none_or_none_sentinel(package_type, allowed_values):
+            package_type = 'UNKNOWN_ENUM_VALUE'
         self._package_type = package_type
 
     @property
@@ -418,6 +436,9 @@ class CatalogItemSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this CatalogItemSummary.
         The current state of the CatalogItem.
+
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this CatalogItemSummary.
@@ -435,6 +456,9 @@ class CatalogItemSummary(object):
         :param lifecycle_state: The lifecycle_state of this CatalogItemSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

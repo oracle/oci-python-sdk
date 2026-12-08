@@ -32637,7 +32637,7 @@ class DatabaseClient(object):
         :param str db_workload: (optional)
             A filter to return only Autonomous AI Database resources that match the specified workload type.
 
-            Allowed values are: "OLTP", "DW", "AJD", "APEX", "LH"
+            Allowed values are: "OLTP", "DW", "AJD", "APEX", "LH", "VEC"
 
         :param str db_version: (optional)
             A filter to return only Autonomous AI Database resources that match the specified dbVersion.
@@ -32760,7 +32760,7 @@ class DatabaseClient(object):
                 )
 
         if 'db_workload' in kwargs:
-            db_workload_allowed_values = ["OLTP", "DW", "AJD", "APEX", "LH"]
+            db_workload_allowed_values = ["OLTP", "DW", "AJD", "APEX", "LH", "VEC"]
             if kwargs['db_workload'] not in db_workload_allowed_values:
                 raise ValueError(
                     f"Invalid value for `db_workload`, must be one of { db_workload_allowed_values }"
@@ -33112,7 +33112,7 @@ class DatabaseClient(object):
         :param str db_workload: (optional)
             A filter to return only Autonomous AI Database resources that match the specified workload type.
 
-            Allowed values are: "OLTP", "DW", "AJD", "APEX", "LH"
+            Allowed values are: "OLTP", "DW", "AJD", "APEX", "LH", "VEC"
 
         :param str sort_order: (optional)
             The sort order to use, either ascending (`ASC`) or descending (`DESC`).
@@ -33165,7 +33165,7 @@ class DatabaseClient(object):
                 f"list_autonomous_db_versions got unknown kwargs: {extra_kwargs!r}")
 
         if 'db_workload' in kwargs:
-            db_workload_allowed_values = ["OLTP", "DW", "AJD", "APEX", "LH"]
+            db_workload_allowed_values = ["OLTP", "DW", "AJD", "APEX", "LH", "VEC"]
             if kwargs['db_workload'] not in db_workload_allowed_values:
                 raise ValueError(
                     f"Invalid value for `db_workload`, must be one of { db_workload_allowed_values }"

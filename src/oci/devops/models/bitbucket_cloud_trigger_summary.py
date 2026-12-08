@@ -43,6 +43,8 @@ class BitbucketCloudTriggerSummary(TriggerSummary):
 
         :param trigger_source:
             The value to assign to the trigger_source property of this BitbucketCloudTriggerSummary.
+            Allowed values for this property are: "GITHUB", "GITLAB", "GITLAB_SERVER", "BITBUCKET_CLOUD", "BITBUCKET_SERVER", "VBS", "DEVOPS_CODE_REPOSITORY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type trigger_source: str
 
         :param time_created:
@@ -55,6 +57,8 @@ class BitbucketCloudTriggerSummary(TriggerSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BitbucketCloudTriggerSummary.
+            Allowed values for this property are: "ACTIVE", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

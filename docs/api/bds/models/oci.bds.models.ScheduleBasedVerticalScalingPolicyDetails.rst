@@ -1,4 +1,4 @@
-ScheduleBasedVerticalScalingPolicyDetails
+﻿ScheduleBasedVerticalScalingPolicyDetails
 =========================================
 
 .. currentmodule:: oci.bds.models

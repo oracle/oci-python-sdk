@@ -23,7 +23,8 @@ class NodeSourceViaImageOption(NodeSourceOption):
 
         :param source_type:
             The value to assign to the source_type property of this NodeSourceViaImageOption.
-            Allowed values for this property are: "IMAGE"
+            Allowed values for this property are: "IMAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param source_name:

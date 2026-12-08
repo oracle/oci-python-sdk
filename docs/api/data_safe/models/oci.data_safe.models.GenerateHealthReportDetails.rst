@@ -1,4 +1,4 @@
-GenerateHealthReportDetails
+﻿GenerateHealthReportDetails
 ===========================
 
 .. currentmodule:: oci.data_safe.models

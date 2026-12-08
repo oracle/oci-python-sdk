@@ -23,7 +23,8 @@ class ObjectListInlineInputLocation(InputLocation):
 
         :param location_type:
             The value to assign to the location_type property of this ObjectListInlineInputLocation.
-            Allowed values for this property are: "OBJECT_LIST_INLINE_INPUT_LOCATION", "OBJECT_LIST_FILE_INPUT_LOCATION"
+            Allowed values for this property are: "OBJECT_LIST_INLINE_INPUT_LOCATION", "OBJECT_LIST_FILE_INPUT_LOCATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type location_type: str
 
         :param object_locations:

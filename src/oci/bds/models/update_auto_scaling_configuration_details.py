@@ -36,6 +36,10 @@ class UpdateAutoScalingConfigurationDetails(object):
             The value to assign to the secret_id property of this UpdateAutoScalingConfigurationDetails.
         :type secret_id: str
 
+        :param shape:
+            The value to assign to the shape property of this UpdateAutoScalingConfigurationDetails.
+        :type shape: str
+
         :param policy:
             The value to assign to the policy property of this UpdateAutoScalingConfigurationDetails.
         :type policy: oci.bds.models.AutoScalePolicy
@@ -50,6 +54,7 @@ class UpdateAutoScalingConfigurationDetails(object):
             'is_enabled': 'bool',
             'cluster_admin_password': 'str',
             'secret_id': 'str',
+            'shape': 'str',
             'policy': 'AutoScalePolicy',
             'policy_details': 'UpdateAutoScalePolicyDetails'
         }
@@ -58,6 +63,7 @@ class UpdateAutoScalingConfigurationDetails(object):
             'is_enabled': 'isEnabled',
             'cluster_admin_password': 'clusterAdminPassword',
             'secret_id': 'secretId',
+            'shape': 'shape',
             'policy': 'policy',
             'policy_details': 'policyDetails'
         }
@@ -68,6 +74,7 @@ class UpdateAutoScalingConfigurationDetails(object):
         self._is_enabled = None
         self._cluster_admin_password = None
         self._secret_id = None
+        self._shape = None
         self._policy = None
         self._policy_details = None
 
@@ -166,6 +173,30 @@ class UpdateAutoScalingConfigurationDetails(object):
         :type: str
         """
         self._secret_id = secret_id
+
+    @property
+    def shape(self):
+        """
+        Gets the shape of this UpdateAutoScalingConfigurationDetails.
+        Shape to be used for autoscale
+
+
+        :return: The shape of this UpdateAutoScalingConfigurationDetails.
+        :rtype: str
+        """
+        return self._shape
+
+    @shape.setter
+    def shape(self, shape):
+        """
+        Sets the shape of this UpdateAutoScalingConfigurationDetails.
+        Shape to be used for autoscale
+
+
+        :param shape: The shape of this UpdateAutoScalingConfigurationDetails.
+        :type: str
+        """
+        self._shape = shape
 
     @property
     def policy(self):

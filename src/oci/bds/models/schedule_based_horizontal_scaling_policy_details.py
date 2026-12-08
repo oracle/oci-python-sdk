@@ -25,17 +25,20 @@ class ScheduleBasedHorizontalScalingPolicyDetails(AutoScalePolicyDetails):
 
         :param policy_type:
             The value to assign to the policy_type property of this ScheduleBasedHorizontalScalingPolicyDetails.
-            Allowed values for this property are: "METRIC_BASED_VERTICAL_SCALING_POLICY", "METRIC_BASED_HORIZONTAL_SCALING_POLICY", "SCHEDULE_BASED_VERTICAL_SCALING_POLICY", "SCHEDULE_BASED_HORIZONTAL_SCALING_POLICY"
+            Allowed values for this property are: "METRIC_BASED_VERTICAL_SCALING_POLICY", "METRIC_BASED_HORIZONTAL_SCALING_POLICY", "SCHEDULE_BASED_VERTICAL_SCALING_POLICY", "SCHEDULE_BASED_HORIZONTAL_SCALING_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type policy_type: str
 
         :param trigger_type:
             The value to assign to the trigger_type property of this ScheduleBasedHorizontalScalingPolicyDetails.
-            Allowed values for this property are: "METRIC_BASED", "SCHEDULE_BASED"
+            Allowed values for this property are: "METRIC_BASED", "SCHEDULE_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type trigger_type: str
 
         :param action_type:
             The value to assign to the action_type property of this ScheduleBasedHorizontalScalingPolicyDetails.
-            Allowed values for this property are: "VERTICAL_SCALING", "HORIZONTAL_SCALING"
+            Allowed values for this property are: "VERTICAL_SCALING", "HORIZONTAL_SCALING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action_type: str
 
         :param timezone:

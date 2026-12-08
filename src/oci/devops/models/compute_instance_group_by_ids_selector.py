@@ -23,7 +23,8 @@ class ComputeInstanceGroupByIdsSelector(ComputeInstanceGroupSelector):
 
         :param selector_type:
             The value to assign to the selector_type property of this ComputeInstanceGroupByIdsSelector.
-            Allowed values for this property are: "INSTANCE_IDS", "INSTANCE_QUERY"
+            Allowed values for this property are: "INSTANCE_IDS", "INSTANCE_QUERY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type selector_type: str
 
         :param compute_instance_ids:

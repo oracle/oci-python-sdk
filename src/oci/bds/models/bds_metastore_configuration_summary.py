@@ -30,6 +30,8 @@ class BdsMetastoreConfigurationSummary(object):
 
         :param metastore_type:
             The value to assign to the metastore_type property of this BdsMetastoreConfigurationSummary.
+            Allowed values for this property are: "LOCAL", "EXTERNAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type metastore_type: str
 
         :param metastore_id:
@@ -42,6 +44,8 @@ class BdsMetastoreConfigurationSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BdsMetastoreConfigurationSummary.
+            Allowed values for this property are: "CREATING", "ACTIVATING", "ACTIVE", "INACTIVE", "UPDATING", "FAILED", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -136,6 +140,9 @@ class BdsMetastoreConfigurationSummary(object):
         **[Required]** Gets the metastore_type of this BdsMetastoreConfigurationSummary.
         The type of the metastore in the metastore configuration.
 
+        Allowed values for this property are: "LOCAL", "EXTERNAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The metastore_type of this BdsMetastoreConfigurationSummary.
         :rtype: str
@@ -152,6 +159,9 @@ class BdsMetastoreConfigurationSummary(object):
         :param metastore_type: The metastore_type of this BdsMetastoreConfigurationSummary.
         :type: str
         """
+        allowed_values = ["LOCAL", "EXTERNAL"]
+        if not value_allowed_none_or_none_sentinel(metastore_type, allowed_values):
+            metastore_type = 'UNKNOWN_ENUM_VALUE'
         self._metastore_type = metastore_type
 
     @property
@@ -208,6 +218,9 @@ class BdsMetastoreConfigurationSummary(object):
         **[Required]** Gets the lifecycle_state of this BdsMetastoreConfigurationSummary.
         the lifecycle state of the metastore configuration.
 
+        Allowed values for this property are: "CREATING", "ACTIVATING", "ACTIVE", "INACTIVE", "UPDATING", "FAILED", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BdsMetastoreConfigurationSummary.
         :rtype: str
@@ -224,6 +237,9 @@ class BdsMetastoreConfigurationSummary(object):
         :param lifecycle_state: The lifecycle_state of this BdsMetastoreConfigurationSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVATING", "ACTIVE", "INACTIVE", "UPDATING", "FAILED", "DELETING", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

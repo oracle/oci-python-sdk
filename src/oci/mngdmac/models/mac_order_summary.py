@@ -50,6 +50,8 @@ class MacOrderSummary(object):
 
         :param shape:
             The value to assign to the shape property of this MacOrderSummary.
+            Allowed values for this property are: "M2_PRO_MAC_MINI_32GB_1TB", "M2_ULTRA_MAC_STUDIO_64GB_4TB", "M2_ULTRA_MAC_STUDIO_192GB_4TB", "M4_PRO_MAC_MINI_64GB_2TB", "M4_PRO_MAC_MINI_64GB_4TB", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type shape: str
 
         :param time_created:
@@ -62,6 +64,8 @@ class MacOrderSummary(object):
 
         :param commitment_term:
             The value to assign to the commitment_term property of this MacOrderSummary.
+            Allowed values for this property are: "YEARS_3", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type commitment_term: str
 
         :param time_billing_started:
@@ -74,10 +78,14 @@ class MacOrderSummary(object):
 
         :param order_status:
             The value to assign to the order_status property of this MacOrderSummary.
+            Allowed values for this property are: "SUBMITTED", "PENDING_DOCUSIGN", "ORDER_REVIEW", "CUSTOMER_REVIEW", "CUSTOMER_APPROVED", "FUNDING_APPROVED", "PROVISIONING", "CUSTOMER_ACCEPTED", "COMPLETED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type order_status: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MacOrderSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -320,6 +328,9 @@ class MacOrderSummary(object):
         **[Required]** Gets the shape of this MacOrderSummary.
         The requested shape for Macs in this MacOrder.
 
+        Allowed values for this property are: "M2_PRO_MAC_MINI_32GB_1TB", "M2_ULTRA_MAC_STUDIO_64GB_4TB", "M2_ULTRA_MAC_STUDIO_192GB_4TB", "M4_PRO_MAC_MINI_64GB_2TB", "M4_PRO_MAC_MINI_64GB_4TB", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The shape of this MacOrderSummary.
         :rtype: str
@@ -336,6 +347,9 @@ class MacOrderSummary(object):
         :param shape: The shape of this MacOrderSummary.
         :type: str
         """
+        allowed_values = ["M2_PRO_MAC_MINI_32GB_1TB", "M2_ULTRA_MAC_STUDIO_64GB_4TB", "M2_ULTRA_MAC_STUDIO_192GB_4TB", "M4_PRO_MAC_MINI_64GB_2TB", "M4_PRO_MAC_MINI_64GB_4TB"]
+        if not value_allowed_none_or_none_sentinel(shape, allowed_values):
+            shape = 'UNKNOWN_ENUM_VALUE'
         self._shape = shape
 
     @property
@@ -392,6 +406,9 @@ class MacOrderSummary(object):
         **[Required]** Gets the commitment_term of this MacOrderSummary.
         Enum indicating the agreed commitment term on the MacOrder.
 
+        Allowed values for this property are: "YEARS_3", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The commitment_term of this MacOrderSummary.
         :rtype: str
@@ -408,6 +425,9 @@ class MacOrderSummary(object):
         :param commitment_term: The commitment_term of this MacOrderSummary.
         :type: str
         """
+        allowed_values = ["YEARS_3"]
+        if not value_allowed_none_or_none_sentinel(commitment_term, allowed_values):
+            commitment_term = 'UNKNOWN_ENUM_VALUE'
         self._commitment_term = commitment_term
 
     @property
@@ -464,6 +484,9 @@ class MacOrderSummary(object):
         **[Required]** Gets the order_status of this MacOrderSummary.
         The current status of the MacOrder.
 
+        Allowed values for this property are: "SUBMITTED", "PENDING_DOCUSIGN", "ORDER_REVIEW", "CUSTOMER_REVIEW", "CUSTOMER_APPROVED", "FUNDING_APPROVED", "PROVISIONING", "CUSTOMER_ACCEPTED", "COMPLETED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The order_status of this MacOrderSummary.
         :rtype: str
@@ -480,6 +503,9 @@ class MacOrderSummary(object):
         :param order_status: The order_status of this MacOrderSummary.
         :type: str
         """
+        allowed_values = ["SUBMITTED", "PENDING_DOCUSIGN", "ORDER_REVIEW", "CUSTOMER_REVIEW", "CUSTOMER_APPROVED", "FUNDING_APPROVED", "PROVISIONING", "CUSTOMER_ACCEPTED", "COMPLETED", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(order_status, allowed_values):
+            order_status = 'UNKNOWN_ENUM_VALUE'
         self._order_status = order_status
 
     @property
@@ -487,6 +513,9 @@ class MacOrderSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this MacOrderSummary.
         The current state of the MacOrder.
+
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this MacOrderSummary.
@@ -504,6 +533,9 @@ class MacOrderSummary(object):
         :param lifecycle_state: The lifecycle_state of this MacOrderSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

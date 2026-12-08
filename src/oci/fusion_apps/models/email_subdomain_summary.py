@@ -38,26 +38,38 @@ class EmailSubdomainSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this EmailSubdomainSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this EmailSubdomainSummary.
+            Allowed values for this property are: "PENDING", "NONE", "CREATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_CREATION", "ACTIVATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_ACTIVATION", "ACTIVATING_HOSTNAME_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_HOSTNAME_ACTIVATION", "READY_FOR_MAIN_ACTIVATION", "ACTIVATING_HOSTNAME", "FAILURE_HOSTNAME_ACTIVATION", "SENDING_BRAND_EVENT", "FAILURE_BRAND_EVENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param dns_management:
             The value to assign to the dns_management property of this EmailSubdomainSummary.
+            Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dns_management: str
 
         :param dns_status:
             The value to assign to the dns_status property of this EmailSubdomainSummary.
+            Allowed values for this property are: "ACTIVE", "NOT_CONFIRMED", "PENDING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dns_status: str
 
         :param certificate_management:
             The value to assign to the certificate_management property of this EmailSubdomainSummary.
+            Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type certificate_management: str
 
         :param certificate_status:
             The value to assign to the certificate_status property of this EmailSubdomainSummary.
+            Allowed values for this property are: "ACTIVE", "NOT_CONFIRMED", "EXPIRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type certificate_status: str
 
         :param time_certificate_expiration:
@@ -233,6 +245,9 @@ class EmailSubdomainSummary(object):
         **[Required]** Gets the lifecycle_state of this EmailSubdomainSummary.
         email subdomain lifecyclestate
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this EmailSubdomainSummary.
         :rtype: str
@@ -249,6 +264,9 @@ class EmailSubdomainSummary(object):
         :param lifecycle_state: The lifecycle_state of this EmailSubdomainSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -256,6 +274,9 @@ class EmailSubdomainSummary(object):
         """
         Gets the lifecycle_details of this EmailSubdomainSummary.
         Intermediate state for Email subdomain
+
+        Allowed values for this property are: "PENDING", "NONE", "CREATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_CREATION", "ACTIVATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_ACTIVATION", "ACTIVATING_HOSTNAME_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_HOSTNAME_ACTIVATION", "READY_FOR_MAIN_ACTIVATION", "ACTIVATING_HOSTNAME", "FAILURE_HOSTNAME_ACTIVATION", "SENDING_BRAND_EVENT", "FAILURE_BRAND_EVENT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_details of this EmailSubdomainSummary.
@@ -273,6 +294,9 @@ class EmailSubdomainSummary(object):
         :param lifecycle_details: The lifecycle_details of this EmailSubdomainSummary.
         :type: str
         """
+        allowed_values = ["PENDING", "NONE", "CREATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_CREATION", "ACTIVATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_ACTIVATION", "ACTIVATING_HOSTNAME_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_HOSTNAME_ACTIVATION", "READY_FOR_MAIN_ACTIVATION", "ACTIVATING_HOSTNAME", "FAILURE_HOSTNAME_ACTIVATION", "SENDING_BRAND_EVENT", "FAILURE_BRAND_EVENT"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property
@@ -280,6 +304,9 @@ class EmailSubdomainSummary(object):
         """
         **[Required]** Gets the dns_management of this EmailSubdomainSummary.
         dns management type for email subdomain
+
+        Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The dns_management of this EmailSubdomainSummary.
@@ -297,6 +324,9 @@ class EmailSubdomainSummary(object):
         :param dns_management: The dns_management of this EmailSubdomainSummary.
         :type: str
         """
+        allowed_values = ["ORACLE_MANAGED", "CUSTOMER_MANAGED"]
+        if not value_allowed_none_or_none_sentinel(dns_management, allowed_values):
+            dns_management = 'UNKNOWN_ENUM_VALUE'
         self._dns_management = dns_management
 
     @property
@@ -304,6 +334,9 @@ class EmailSubdomainSummary(object):
         """
         **[Required]** Gets the dns_status of this EmailSubdomainSummary.
         dns status for email subdomain
+
+        Allowed values for this property are: "ACTIVE", "NOT_CONFIRMED", "PENDING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The dns_status of this EmailSubdomainSummary.
@@ -321,6 +354,9 @@ class EmailSubdomainSummary(object):
         :param dns_status: The dns_status of this EmailSubdomainSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "NOT_CONFIRMED", "PENDING"]
+        if not value_allowed_none_or_none_sentinel(dns_status, allowed_values):
+            dns_status = 'UNKNOWN_ENUM_VALUE'
         self._dns_status = dns_status
 
     @property
@@ -328,6 +364,9 @@ class EmailSubdomainSummary(object):
         """
         **[Required]** Gets the certificate_management of this EmailSubdomainSummary.
         dns management type for email subdomain
+
+        Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The certificate_management of this EmailSubdomainSummary.
@@ -345,6 +384,9 @@ class EmailSubdomainSummary(object):
         :param certificate_management: The certificate_management of this EmailSubdomainSummary.
         :type: str
         """
+        allowed_values = ["ORACLE_MANAGED", "CUSTOMER_MANAGED"]
+        if not value_allowed_none_or_none_sentinel(certificate_management, allowed_values):
+            certificate_management = 'UNKNOWN_ENUM_VALUE'
         self._certificate_management = certificate_management
 
     @property
@@ -352,6 +394,9 @@ class EmailSubdomainSummary(object):
         """
         **[Required]** Gets the certificate_status of this EmailSubdomainSummary.
         certificate status for email subdomain
+
+        Allowed values for this property are: "ACTIVE", "NOT_CONFIRMED", "EXPIRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The certificate_status of this EmailSubdomainSummary.
@@ -369,6 +414,9 @@ class EmailSubdomainSummary(object):
         :param certificate_status: The certificate_status of this EmailSubdomainSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "NOT_CONFIRMED", "EXPIRED"]
+        if not value_allowed_none_or_none_sentinel(certificate_status, allowed_values):
+            certificate_status = 'UNKNOWN_ENUM_VALUE'
         self._certificate_status = certificate_status
 
     @property

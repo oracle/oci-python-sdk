@@ -1,4 +1,4 @@
-ColumnSourceDetails
+﻿ColumnSourceDetails
 ===================
 
 .. currentmodule:: oci.data_safe.models

@@ -1,4 +1,4 @@
-ReplicationConfig
+﻿ReplicationConfig
 =================
 
 .. currentmodule:: oci.psql.models

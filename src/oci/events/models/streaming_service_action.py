@@ -23,7 +23,8 @@ class StreamingServiceAction(Action):
 
         :param action_type:
             The value to assign to the action_type property of this StreamingServiceAction.
-            Allowed values for this property are: "ONS", "OSS", "FAAS"
+            Allowed values for this property are: "ONS", "OSS", "FAAS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action_type: str
 
         :param id:
@@ -36,7 +37,8 @@ class StreamingServiceAction(Action):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this StreamingServiceAction.
-            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param is_enabled:

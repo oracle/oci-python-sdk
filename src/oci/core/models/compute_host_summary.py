@@ -78,10 +78,14 @@ class ComputeHostSummary(object):
 
         :param health:
             The value to assign to the health property of this ComputeHostSummary.
+            Allowed values for this property are: "HEALTHY", "UNHEALTHY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type health: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeHostSummary.
+            Allowed values for this property are: "AVAILABLE", "OCCUPIED", "PROVISIONING", "REPAIR", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param capacity_reservation_id:
@@ -575,6 +579,9 @@ class ComputeHostSummary(object):
         **[Required]** Gets the health of this ComputeHostSummary.
         The heathy state of the host
 
+        Allowed values for this property are: "HEALTHY", "UNHEALTHY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The health of this ComputeHostSummary.
         :rtype: str
@@ -591,6 +598,9 @@ class ComputeHostSummary(object):
         :param health: The health of this ComputeHostSummary.
         :type: str
         """
+        allowed_values = ["HEALTHY", "UNHEALTHY"]
+        if not value_allowed_none_or_none_sentinel(health, allowed_values):
+            health = 'UNKNOWN_ENUM_VALUE'
         self._health = health
 
     @property
@@ -598,6 +608,9 @@ class ComputeHostSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this ComputeHostSummary.
         The lifecycle state of the host
+
+        Allowed values for this property are: "AVAILABLE", "OCCUPIED", "PROVISIONING", "REPAIR", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this ComputeHostSummary.
@@ -615,6 +628,9 @@ class ComputeHostSummary(object):
         :param lifecycle_state: The lifecycle_state of this ComputeHostSummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "OCCUPIED", "PROVISIONING", "REPAIR", "UNAVAILABLE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

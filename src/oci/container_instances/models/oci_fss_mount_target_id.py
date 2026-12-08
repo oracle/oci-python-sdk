@@ -23,7 +23,8 @@ class OciFssMountTargetId(OciFssMountTarget):
 
         :param oci_fss_mount_target_type:
             The value to assign to the oci_fss_mount_target_type property of this OciFssMountTargetId.
-            Allowed values for this property are: "OCID"
+            Allowed values for this property are: "OCID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type oci_fss_mount_target_type: str
 
         :param id:

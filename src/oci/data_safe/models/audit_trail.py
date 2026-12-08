@@ -18,6 +18,14 @@ class AuditTrail(object):
     into the Data Safe repository.
     """
 
+    #: A constant which can be used with the target_type property of a AuditTrail.
+    #: This constant has a value of "TARGET_DATABASE"
+    TARGET_TYPE_TARGET_DATABASE = "TARGET_DATABASE"
+
+    #: A constant which can be used with the target_type property of a AuditTrail.
+    #: This constant has a value of "TARGET_DATABASE_GROUP"
+    TARGET_TYPE_TARGET_DATABASE_GROUP = "TARGET_DATABASE_GROUP"
+
     #: A constant which can be used with the lifecycle_state property of a AuditTrail.
     #: This constant has a value of "INACTIVE"
     LIFECYCLE_STATE_INACTIVE = "INACTIVE"
@@ -118,6 +126,12 @@ class AuditTrail(object):
         :param target_id:
             The value to assign to the target_id property of this AuditTrail.
         :type target_id: str
+
+        :param target_type:
+            The value to assign to the target_type property of this AuditTrail.
+            Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type target_type: str
 
         :param display_name:
             The value to assign to the display_name property of this AuditTrail.
@@ -220,6 +234,7 @@ class AuditTrail(object):
             'id': 'str',
             'audit_profile_id': 'str',
             'target_id': 'str',
+            'target_type': 'str',
             'display_name': 'str',
             'time_created': 'datetime',
             'time_updated': 'datetime',
@@ -247,6 +262,7 @@ class AuditTrail(object):
             'id': 'id',
             'audit_profile_id': 'auditProfileId',
             'target_id': 'targetId',
+            'target_type': 'targetType',
             'display_name': 'displayName',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
@@ -273,6 +289,7 @@ class AuditTrail(object):
         self._id = None
         self._audit_profile_id = None
         self._target_id = None
+        self._target_type = None
         self._display_name = None
         self._time_created = None
         self._time_updated = None
@@ -348,7 +365,7 @@ class AuditTrail(object):
     def target_id(self):
         """
         **[Required]** Gets the target_id of this AuditTrail.
-        The OCID of the Data Safe target for which the audit trail is created.
+        The OCID of the target database or target database group for which the audit trail is created.
 
 
         :return: The target_id of this AuditTrail.
@@ -360,13 +377,43 @@ class AuditTrail(object):
     def target_id(self, target_id):
         """
         Sets the target_id of this AuditTrail.
-        The OCID of the Data Safe target for which the audit trail is created.
+        The OCID of the target database or target database group for which the audit trail is created.
 
 
         :param target_id: The target_id of this AuditTrail.
         :type: str
         """
         self._target_id = target_id
+
+    @property
+    def target_type(self):
+        """
+        Gets the target_type of this AuditTrail.
+        The resource type that is represented by the audit trail.
+
+        Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The target_type of this AuditTrail.
+        :rtype: str
+        """
+        return self._target_type
+
+    @target_type.setter
+    def target_type(self, target_type):
+        """
+        Sets the target_type of this AuditTrail.
+        The resource type that is represented by the audit trail.
+
+
+        :param target_type: The target_type of this AuditTrail.
+        :type: str
+        """
+        allowed_values = ["TARGET_DATABASE", "TARGET_DATABASE_GROUP"]
+        if not value_allowed_none_or_none_sentinel(target_type, allowed_values):
+            target_type = 'UNKNOWN_ENUM_VALUE'
+        self._target_type = target_type
 
     @property
     def display_name(self):

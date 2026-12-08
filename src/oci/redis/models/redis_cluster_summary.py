@@ -36,6 +36,8 @@ class RedisClusterSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this RedisClusterSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -76,6 +78,8 @@ class RedisClusterSummary(object):
 
         :param software_version:
             The value to assign to the software_version property of this RedisClusterSummary.
+            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_version: str
 
         :param subnet_id:
@@ -96,6 +100,8 @@ class RedisClusterSummary(object):
 
         :param cluster_mode:
             The value to assign to the cluster_mode property of this RedisClusterSummary.
+            Allowed values for this property are: "SHARDED", "NONSHARDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_mode: str
 
         :param shard_count:
@@ -116,6 +122,8 @@ class RedisClusterSummary(object):
 
         :param cluster_role:
             The value to assign to the cluster_role property of this RedisClusterSummary.
+            Allowed values for this property are: "PRIMARY", "SECONDARY", "STANDALONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_role: str
 
         :param primary_cluster_id:
@@ -310,6 +318,9 @@ class RedisClusterSummary(object):
         Gets the lifecycle_state of this RedisClusterSummary.
         The current state of the cluster.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this RedisClusterSummary.
         :rtype: str
@@ -326,6 +337,9 @@ class RedisClusterSummary(object):
         :param lifecycle_state: The lifecycle_state of this RedisClusterSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -550,6 +564,9 @@ class RedisClusterSummary(object):
         **[Required]** Gets the software_version of this RedisClusterSummary.
         The OCI Cache engine version that the cluster is running.
 
+        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The software_version of this RedisClusterSummary.
         :rtype: str
@@ -566,6 +583,9 @@ class RedisClusterSummary(object):
         :param software_version: The software_version of this RedisClusterSummary.
         :type: str
         """
+        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+        if not value_allowed_none_or_none_sentinel(software_version, allowed_values):
+            software_version = 'UNKNOWN_ENUM_VALUE'
         self._software_version = software_version
 
     @property
@@ -682,6 +702,9 @@ class RedisClusterSummary(object):
         Gets the cluster_mode of this RedisClusterSummary.
         Specifies whether the cluster is sharded or non-sharded.
 
+        Allowed values for this property are: "SHARDED", "NONSHARDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cluster_mode of this RedisClusterSummary.
         :rtype: str
@@ -698,6 +721,9 @@ class RedisClusterSummary(object):
         :param cluster_mode: The cluster_mode of this RedisClusterSummary.
         :type: str
         """
+        allowed_values = ["SHARDED", "NONSHARDED"]
+        if not value_allowed_none_or_none_sentinel(cluster_mode, allowed_values):
+            cluster_mode = 'UNKNOWN_ENUM_VALUE'
         self._cluster_mode = cluster_mode
 
     @property
@@ -822,6 +848,9 @@ class RedisClusterSummary(object):
         Gets the cluster_role of this RedisClusterSummary.
         The current role of the cluster.
 
+        Allowed values for this property are: "PRIMARY", "SECONDARY", "STANDALONE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cluster_role of this RedisClusterSummary.
         :rtype: str
@@ -838,6 +867,9 @@ class RedisClusterSummary(object):
         :param cluster_role: The cluster_role of this RedisClusterSummary.
         :type: str
         """
+        allowed_values = ["PRIMARY", "SECONDARY", "STANDALONE"]
+        if not value_allowed_none_or_none_sentinel(cluster_role, allowed_values):
+            cluster_role = 'UNKNOWN_ENUM_VALUE'
         self._cluster_role = cluster_role
 
     @property

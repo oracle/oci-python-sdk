@@ -23,7 +23,8 @@ class InstanceAgentCommandSourceViaObjectStorageUriDetails(InstanceAgentCommandS
 
         :param source_type:
             The value to assign to the source_type property of this InstanceAgentCommandSourceViaObjectStorageUriDetails.
-            Allowed values for this property are: "TEXT", "OBJECT_STORAGE_URI", "OBJECT_STORAGE_TUPLE"
+            Allowed values for this property are: "TEXT", "OBJECT_STORAGE_URI", "OBJECT_STORAGE_TUPLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param source_uri:

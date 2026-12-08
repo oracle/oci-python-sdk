@@ -129,6 +129,7 @@ Bds
     oci.bds.models.NodeBackupConfiguration
     oci.bds.models.NodeBackupConfigurationSummary
     oci.bds.models.NodeBackupSummary
+    oci.bds.models.NodeBasedPatchingConfigs
     oci.bds.models.NodeLevelDetails
     oci.bds.models.NodeLevelManageBdsCertificateDetails
     oci.bds.models.NodeReplaceConfiguration

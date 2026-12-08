@@ -23,7 +23,8 @@ class AdditionalComputeCapabilityDetails(AdditionalCapabilityDetails):
 
         :param service_type:
             The value to assign to the service_type property of this AdditionalComputeCapabilityDetails.
-            Allowed values for this property are: "COMPUTE"
+            Allowed values for this property are: "COMPUTE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_type: str
 
         :param memory_in_gbs:

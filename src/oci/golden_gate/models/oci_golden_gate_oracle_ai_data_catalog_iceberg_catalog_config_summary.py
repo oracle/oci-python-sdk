@@ -23,7 +23,8 @@ class OciGoldenGateOracleAiDataCatalogIcebergCatalogConfigSummary(OracleAiDataCa
 
         :param catalog_config_type:
             The value to assign to the catalog_config_type property of this OciGoldenGateOracleAiDataCatalogIcebergCatalogConfigSummary.
-            Allowed values for this property are: "OCI_GOLDENGATE", "DB_CREDENTIALS"
+            Allowed values for this property are: "OCI_GOLDENGATE", "DB_CREDENTIALS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type catalog_config_type: str
 
         :param deployment_id:

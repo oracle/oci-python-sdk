@@ -1,4 +1,4 @@
-SensitiveDataModelSummary
+﻿SensitiveDataModelSummary
 =========================
 
 .. currentmodule:: oci.data_safe.models

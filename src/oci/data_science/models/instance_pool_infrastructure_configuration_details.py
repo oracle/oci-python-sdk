@@ -23,7 +23,8 @@ class InstancePoolInfrastructureConfigurationDetails(InfrastructureConfiguration
 
         :param infrastructure_type:
             The value to assign to the infrastructure_type property of this InstancePoolInfrastructureConfigurationDetails.
-            Allowed values for this property are: "INSTANCE_POOL"
+            Allowed values for this property are: "INSTANCE_POOL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type infrastructure_type: str
 
         :param instance_configuration:

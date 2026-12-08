@@ -23,7 +23,8 @@ class SecretReuseRule(SecretRule):
 
         :param rule_type:
             The value to assign to the rule_type property of this SecretReuseRule.
-            Allowed values for this property are: "SECRET_EXPIRY_RULE", "SECRET_REUSE_RULE"
+            Allowed values for this property are: "SECRET_EXPIRY_RULE", "SECRET_REUSE_RULE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rule_type: str
 
         :param is_enforced_on_deleted_secret_versions:

@@ -54,14 +54,20 @@ class InstanceMaintenanceEventSummary(object):
 
         :param maintenance_category:
             The value to assign to the maintenance_category property of this InstanceMaintenanceEventSummary.
+            Allowed values for this property are: "EMERGENCY", "MANDATORY", "FLEXIBLE", "OPTIONAL", "NOTIFICATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type maintenance_category: str
 
         :param maintenance_reason:
             The value to assign to the maintenance_reason property of this InstanceMaintenanceEventSummary.
+            Allowed values for this property are: "EVACUATION", "ENVIRONMENTAL_FACTORS", "DECOMMISSION", "HARDWARE_REPLACEMENT", "FIRMWARE_UPDATE", "SECURITY_UPDATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type maintenance_reason: str
 
         :param instance_action:
             The value to assign to the instance_action property of this InstanceMaintenanceEventSummary.
+            Allowed values for this property are: "REBOOT_MIGRATION", "TERMINATE", "STOP", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type instance_action: str
 
         :param alternative_resolution_actions:
@@ -104,10 +110,14 @@ class InstanceMaintenanceEventSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this InstanceMaintenanceEventSummary.
+            Allowed values for this property are: "SCHEDULED", "QUEUED", "STARTED", "PROCESSING", "SUCCEEDED", "FAILED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param created_by:
             The value to assign to the created_by property of this InstanceMaintenanceEventSummary.
+            Allowed values for this property are: "CUSTOMER", "SYSTEM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type created_by: str
 
         :param description:
@@ -371,6 +381,9 @@ class InstanceMaintenanceEventSummary(object):
 
         __ https://docs.oracle.com/iaas/Content/Compute/Tasks/placeholder.htm
 
+        Allowed values for this property are: "EMERGENCY", "MANDATORY", "FLEXIBLE", "OPTIONAL", "NOTIFICATION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The maintenance_category of this InstanceMaintenanceEventSummary.
         :rtype: str
@@ -392,6 +405,9 @@ class InstanceMaintenanceEventSummary(object):
         :param maintenance_category: The maintenance_category of this InstanceMaintenanceEventSummary.
         :type: str
         """
+        allowed_values = ["EMERGENCY", "MANDATORY", "FLEXIBLE", "OPTIONAL", "NOTIFICATION"]
+        if not value_allowed_none_or_none_sentinel(maintenance_category, allowed_values):
+            maintenance_category = 'UNKNOWN_ENUM_VALUE'
         self._maintenance_category = maintenance_category
 
     @property
@@ -402,6 +418,9 @@ class InstanceMaintenanceEventSummary(object):
         `Instance Maintenance`__ documentation for details.
 
         __ https://docs.oracle.com/iaas/Content/Compute/Tasks/placeholder.htm
+
+        Allowed values for this property are: "EVACUATION", "ENVIRONMENTAL_FACTORS", "DECOMMISSION", "HARDWARE_REPLACEMENT", "FIRMWARE_UPDATE", "SECURITY_UPDATE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The maintenance_reason of this InstanceMaintenanceEventSummary.
@@ -422,6 +441,9 @@ class InstanceMaintenanceEventSummary(object):
         :param maintenance_reason: The maintenance_reason of this InstanceMaintenanceEventSummary.
         :type: str
         """
+        allowed_values = ["EVACUATION", "ENVIRONMENTAL_FACTORS", "DECOMMISSION", "HARDWARE_REPLACEMENT", "FIRMWARE_UPDATE", "SECURITY_UPDATE"]
+        if not value_allowed_none_or_none_sentinel(maintenance_reason, allowed_values):
+            maintenance_reason = 'UNKNOWN_ENUM_VALUE'
         self._maintenance_reason = maintenance_reason
 
     @property
@@ -429,6 +451,9 @@ class InstanceMaintenanceEventSummary(object):
         """
         **[Required]** Gets the instance_action of this InstanceMaintenanceEventSummary.
         This is the action that will be performed on the Instance by OCI when the Maintenance begins.
+
+        Allowed values for this property are: "REBOOT_MIGRATION", "TERMINATE", "STOP", "NONE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The instance_action of this InstanceMaintenanceEventSummary.
@@ -446,6 +471,9 @@ class InstanceMaintenanceEventSummary(object):
         :param instance_action: The instance_action of this InstanceMaintenanceEventSummary.
         :type: str
         """
+        allowed_values = ["REBOOT_MIGRATION", "TERMINATE", "STOP", "NONE"]
+        if not value_allowed_none_or_none_sentinel(instance_action, allowed_values):
+            instance_action = 'UNKNOWN_ENUM_VALUE'
         self._instance_action = instance_action
 
     @property
@@ -474,8 +502,7 @@ class InstanceMaintenanceEventSummary(object):
         :type: list[str]
         """
         allowed_values = ["REBOOT_MIGRATION", "TERMINATE"]
-        if alternative_resolution_actions:
-            alternative_resolution_actions[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in alternative_resolution_actions]
+        alternative_resolution_actions = (alternative_resolution_actions if alternative_resolution_actions is None or alternative_resolution_actions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in alternative_resolution_actions])
         self._alternative_resolution_actions = alternative_resolution_actions
 
     @property
@@ -686,6 +713,9 @@ class InstanceMaintenanceEventSummary(object):
         **[Required]** Gets the lifecycle_state of this InstanceMaintenanceEventSummary.
         The current state of the maintenance event.
 
+        Allowed values for this property are: "SCHEDULED", "QUEUED", "STARTED", "PROCESSING", "SUCCEEDED", "FAILED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this InstanceMaintenanceEventSummary.
         :rtype: str
@@ -702,6 +732,9 @@ class InstanceMaintenanceEventSummary(object):
         :param lifecycle_state: The lifecycle_state of this InstanceMaintenanceEventSummary.
         :type: str
         """
+        allowed_values = ["SCHEDULED", "QUEUED", "STARTED", "PROCESSING", "SUCCEEDED", "FAILED", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -709,6 +742,9 @@ class InstanceMaintenanceEventSummary(object):
         """
         **[Required]** Gets the created_by of this InstanceMaintenanceEventSummary.
         The creator of the maintenance event.
+
+        Allowed values for this property are: "CUSTOMER", "SYSTEM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The created_by of this InstanceMaintenanceEventSummary.
@@ -726,6 +762,9 @@ class InstanceMaintenanceEventSummary(object):
         :param created_by: The created_by of this InstanceMaintenanceEventSummary.
         :type: str
         """
+        allowed_values = ["CUSTOMER", "SYSTEM"]
+        if not value_allowed_none_or_none_sentinel(created_by, allowed_values):
+            created_by = 'UNKNOWN_ENUM_VALUE'
         self._created_by = created_by
 
     @property

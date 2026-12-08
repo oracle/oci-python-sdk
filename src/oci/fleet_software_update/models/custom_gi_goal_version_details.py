@@ -23,7 +23,8 @@ class CustomGiGoalVersionDetails(GiGoalVersionDetails):
 
         :param goal_type:
             The value to assign to the goal_type property of this CustomGiGoalVersionDetails.
-            Allowed values for this property are: "GI_ORACLE_IMAGE", "GI_CUSTOM_IMAGE"
+            Allowed values for this property are: "GI_ORACLE_IMAGE", "GI_CUSTOM_IMAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type goal_type: str
 
         :param goal_software_image_id:

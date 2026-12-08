@@ -27,7 +27,8 @@ class SteeringPolicyLimitRule(SteeringPolicyRule):
 
         :param rule_type:
             The value to assign to the rule_type property of this SteeringPolicyLimitRule.
-            Allowed values for this property are: "FILTER", "HEALTH", "WEIGHTED", "PRIORITY", "LIMIT"
+            Allowed values for this property are: "FILTER", "HEALTH", "WEIGHTED", "PRIORITY", "LIMIT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rule_type: str
 
         :param cases:

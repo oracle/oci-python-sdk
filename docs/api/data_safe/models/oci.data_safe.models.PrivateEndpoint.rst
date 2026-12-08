@@ -1,4 +1,4 @@
-PrivateEndpoint
+﻿PrivateEndpoint
 ===============
 
 .. currentmodule:: oci.data_safe.models

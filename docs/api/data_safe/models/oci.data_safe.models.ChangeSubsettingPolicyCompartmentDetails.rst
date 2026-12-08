@@ -1,4 +1,4 @@
-ChangeSubsettingPolicyCompartmentDetails
+﻿ChangeSubsettingPolicyCompartmentDetails
 ========================================
 
 .. currentmodule:: oci.data_safe.models

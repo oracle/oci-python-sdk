@@ -1,4 +1,4 @@
-SQLExpressionFormatEntry
+﻿SQLExpressionFormatEntry
 ========================
 
 .. currentmodule:: oci.data_safe.models

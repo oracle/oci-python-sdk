@@ -1,4 +1,4 @@
-CapacityAvailability
+﻿CapacityAvailability
 ====================
 
 .. currentmodule:: oci.bds.models

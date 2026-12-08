@@ -23,7 +23,8 @@ class SchemaSourceFromTargetForSummary(SchemaSourceForSummary):
 
         :param schema_source:
             The value to assign to the schema_source property of this SchemaSourceFromTargetForSummary.
-            Allowed values for this property are: "TARGET", "SENSITIVE_DATA_MODEL"
+            Allowed values for this property are: "TARGET", "SENSITIVE_DATA_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type schema_source: str
 
         :param target_id:

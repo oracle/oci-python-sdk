@@ -23,7 +23,8 @@ class OpsiConfigurationBasicConfigurationItemSummary(OpsiConfigurationConfigurat
 
         :param config_item_type:
             The value to assign to the config_item_type property of this OpsiConfigurationBasicConfigurationItemSummary.
-            Allowed values for this property are: "BASIC"
+            Allowed values for this property are: "BASIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_item_type: str
 
         :param name:

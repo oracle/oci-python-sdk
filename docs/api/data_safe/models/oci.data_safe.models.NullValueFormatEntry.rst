@@ -1,4 +1,4 @@
-NullValueFormatEntry
+﻿NullValueFormatEntry
 ====================
 
 .. currentmodule:: oci.data_safe.models

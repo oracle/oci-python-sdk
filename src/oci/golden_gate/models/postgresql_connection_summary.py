@@ -23,7 +23,8 @@ class PostgresqlConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this PostgresqlConnectionSummary.
-            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL"
+            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param id:
@@ -56,6 +57,8 @@ class PostgresqlConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this PostgresqlConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -92,7 +95,8 @@ class PostgresqlConnectionSummary(ConnectionSummary):
 
         :param routing_method:
             The value to assign to the routing_method property of this PostgresqlConnectionSummary.
-            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT"
+            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type routing_method: str
 
         :param locks:
@@ -117,6 +121,8 @@ class PostgresqlConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this PostgresqlConnectionSummary.
+            Allowed values for this property are: "OCI_POSTGRESQL", "POSTGRESQL_SERVER", "AMAZON_AURORA_POSTGRESQL", "AMAZON_RDS_POSTGRESQL", "AZURE_POSTGRESQL", "AZURE_COSMOS_DB_FOR_POSTGRESQL", "EDB_POSTGRES_ADVANCED_SERVER", "GOOGLE_CLOUD_SQL_POSTGRESQL", "GOOGLE_ALLOY_DB_FOR_POSTGRESQL", "YUGABYTE_DB", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param database_name:
@@ -141,10 +147,14 @@ class PostgresqlConnectionSummary(ConnectionSummary):
 
         :param security_protocol:
             The value to assign to the security_protocol property of this PostgresqlConnectionSummary.
+            Allowed values for this property are: "PLAIN", "TLS", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_protocol: str
 
         :param ssl_mode:
             The value to assign to the ssl_mode property of this PostgresqlConnectionSummary.
+            Allowed values for this property are: "PREFER", "REQUIRE", "VERIFY_CA", "VERIFY_FULL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ssl_mode: str
 
         :param private_ip:
@@ -281,6 +291,9 @@ class PostgresqlConnectionSummary(ConnectionSummary):
         **[Required]** Gets the technology_type of this PostgresqlConnectionSummary.
         The PostgreSQL technology type.
 
+        Allowed values for this property are: "OCI_POSTGRESQL", "POSTGRESQL_SERVER", "AMAZON_AURORA_POSTGRESQL", "AMAZON_RDS_POSTGRESQL", "AZURE_POSTGRESQL", "AZURE_COSMOS_DB_FOR_POSTGRESQL", "EDB_POSTGRES_ADVANCED_SERVER", "GOOGLE_CLOUD_SQL_POSTGRESQL", "GOOGLE_ALLOY_DB_FOR_POSTGRESQL", "YUGABYTE_DB", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this PostgresqlConnectionSummary.
         :rtype: str
@@ -297,6 +310,9 @@ class PostgresqlConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this PostgresqlConnectionSummary.
         :type: str
         """
+        allowed_values = ["OCI_POSTGRESQL", "POSTGRESQL_SERVER", "AMAZON_AURORA_POSTGRESQL", "AMAZON_RDS_POSTGRESQL", "AZURE_POSTGRESQL", "AZURE_COSMOS_DB_FOR_POSTGRESQL", "EDB_POSTGRES_ADVANCED_SERVER", "GOOGLE_CLOUD_SQL_POSTGRESQL", "GOOGLE_ALLOY_DB_FOR_POSTGRESQL", "YUGABYTE_DB"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property
@@ -431,6 +447,9 @@ class PostgresqlConnectionSummary(ConnectionSummary):
         **[Required]** Gets the security_protocol of this PostgresqlConnectionSummary.
         Security protocol for PostgreSQL.
 
+        Allowed values for this property are: "PLAIN", "TLS", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The security_protocol of this PostgresqlConnectionSummary.
         :rtype: str
@@ -447,6 +466,9 @@ class PostgresqlConnectionSummary(ConnectionSummary):
         :param security_protocol: The security_protocol of this PostgresqlConnectionSummary.
         :type: str
         """
+        allowed_values = ["PLAIN", "TLS", "MTLS"]
+        if not value_allowed_none_or_none_sentinel(security_protocol, allowed_values):
+            security_protocol = 'UNKNOWN_ENUM_VALUE'
         self._security_protocol = security_protocol
 
     @property
@@ -454,6 +476,9 @@ class PostgresqlConnectionSummary(ConnectionSummary):
         """
         Gets the ssl_mode of this PostgresqlConnectionSummary.
         SSL modes for PostgreSQL.
+
+        Allowed values for this property are: "PREFER", "REQUIRE", "VERIFY_CA", "VERIFY_FULL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The ssl_mode of this PostgresqlConnectionSummary.
@@ -471,6 +496,9 @@ class PostgresqlConnectionSummary(ConnectionSummary):
         :param ssl_mode: The ssl_mode of this PostgresqlConnectionSummary.
         :type: str
         """
+        allowed_values = ["PREFER", "REQUIRE", "VERIFY_CA", "VERIFY_FULL"]
+        if not value_allowed_none_or_none_sentinel(ssl_mode, allowed_values):
+            ssl_mode = 'UNKNOWN_ENUM_VALUE'
         self._ssl_mode = ssl_mode
 
     @property

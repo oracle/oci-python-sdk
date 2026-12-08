@@ -1,4 +1,4 @@
-CryptoAssessmentWalletSummary
+﻿CryptoAssessmentWalletSummary
 =============================
 
 .. currentmodule:: oci.data_safe.models

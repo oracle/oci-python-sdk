@@ -1,4 +1,4 @@
-DownloadSubsettingLogDetails
+﻿DownloadSubsettingLogDetails
 ============================
 
 .. currentmodule:: oci.data_safe.models

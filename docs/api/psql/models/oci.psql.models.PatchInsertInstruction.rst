@@ -1,4 +1,4 @@
-PatchInsertInstruction
+﻿PatchInsertInstruction
 ======================
 
 .. currentmodule:: oci.psql.models

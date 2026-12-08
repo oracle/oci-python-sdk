@@ -27,7 +27,8 @@ class TargetConnectorPluginSummary(ConnectorPluginSummary):
 
         :param kind:
             The value to assign to the kind property of this TargetConnectorPluginSummary.
-            Allowed values for this property are: "SOURCE", "TARGET"
+            Allowed values for this property are: "SOURCE", "TARGET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param name:
@@ -40,12 +41,14 @@ class TargetConnectorPluginSummary(ConnectorPluginSummary):
 
         :param estimated_throughput:
             The value to assign to the estimated_throughput property of this TargetConnectorPluginSummary.
-            Allowed values for this property are: "LOW", "MEDIUM", "HIGH", "UNKNOWN"
+            Allowed values for this property are: "LOW", "MEDIUM", "HIGH", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type estimated_throughput: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this TargetConnectorPluginSummary.
-            Allowed values for this property are: "ACTIVE", "DELETED"
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param display_name:

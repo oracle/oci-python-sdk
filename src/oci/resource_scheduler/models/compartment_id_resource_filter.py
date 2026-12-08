@@ -23,7 +23,8 @@ class CompartmentIdResourceFilter(ResourceFilter):
 
         :param attribute:
             The value to assign to the attribute property of this CompartmentIdResourceFilter.
-            Allowed values for this property are: "COMPARTMENT_ID", "RESOURCE_TYPE", "DEFINED_TAGS", "TIME_CREATED", "LIFECYCLE_STATE"
+            Allowed values for this property are: "COMPARTMENT_ID", "RESOURCE_TYPE", "DEFINED_TAGS", "TIME_CREATED", "LIFECYCLE_STATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type attribute: str
 
         :param value:

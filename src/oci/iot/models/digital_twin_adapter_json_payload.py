@@ -27,7 +27,8 @@ class DigitalTwinAdapterJsonPayload(DigitalTwinAdapterPayload):
 
         :param data_format:
             The value to assign to the data_format property of this DigitalTwinAdapterJsonPayload.
-            Allowed values for this property are: "JSON"
+            Allowed values for this property are: "JSON", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type data_format: str
 
         :param data:

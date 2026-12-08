@@ -1,4 +1,4 @@
-RemoveHttpResponseHeaderRule
+﻿RemoveHttpResponseHeaderRule
 ============================
 
 .. currentmodule:: oci.load_balancer.models

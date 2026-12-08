@@ -1,4 +1,4 @@
-SqlCollection
+﻿SqlCollection
 =============
 
 .. currentmodule:: oci.data_safe.models

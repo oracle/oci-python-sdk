@@ -1,4 +1,4 @@
-TestBdsMetastoreConfigurationDetails
+﻿TestBdsMetastoreConfigurationDetails
 ====================================
 
 .. currentmodule:: oci.bds.models

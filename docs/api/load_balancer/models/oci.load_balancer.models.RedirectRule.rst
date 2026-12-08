@@ -1,4 +1,4 @@
-RedirectRule
+﻿RedirectRule
 ============
 
 .. currentmodule:: oci.load_balancer.models

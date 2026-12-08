@@ -73,6 +73,8 @@ class AiModelConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AiModelConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -135,6 +137,8 @@ class AiModelConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this AiModelConnectionSummary.
+            Allowed values for this property are: "AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param provider_type:
@@ -259,6 +263,9 @@ class AiModelConnectionSummary(ConnectionSummary):
         **[Required]** Gets the technology_type of this AiModelConnectionSummary.
         The AI Model technology type.
 
+        Allowed values for this property are: "AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this AiModelConnectionSummary.
         :rtype: str
@@ -275,6 +282,9 @@ class AiModelConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this AiModelConnectionSummary.
         :type: str
         """
+        allowed_values = ["AI_MODEL"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property

@@ -23,7 +23,8 @@ class CloudAsmConnectionInfo(CloudDbSystemConnectionInfo):
 
         :param component_type:
             The value to assign to the component_type property of this CloudAsmConnectionInfo.
-            Allowed values for this property are: "DATABASE", "ASM"
+            Allowed values for this property are: "DATABASE", "ASM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type component_type: str
 
         :param connection_string:

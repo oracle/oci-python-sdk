@@ -1,4 +1,4 @@
-UpdateConfigurationDetails
+﻿UpdateConfigurationDetails
 ==========================
 
 .. currentmodule:: oci.psql.models

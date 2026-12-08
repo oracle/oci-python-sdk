@@ -1,4 +1,4 @@
-CreateSqlCollectionDetails
+﻿CreateSqlCollectionDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

@@ -1,4 +1,4 @@
-UpdateLibraryMaskingFormatDetails
+﻿UpdateLibraryMaskingFormatDetails
 =================================
 
 .. currentmodule:: oci.data_safe.models

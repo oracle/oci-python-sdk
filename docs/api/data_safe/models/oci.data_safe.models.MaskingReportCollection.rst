@@ -1,4 +1,4 @@
-MaskingReportCollection
+﻿MaskingReportCollection
 =======================
 
 .. currentmodule:: oci.data_safe.models

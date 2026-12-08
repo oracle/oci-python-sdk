@@ -46,10 +46,14 @@ class FindingsChangeAuditLogSummary(object):
 
         :param severity:
             The value to assign to the severity property of this FindingsChangeAuditLogSummary.
+            Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type severity: str
 
         :param oracle_defined_severity:
             The value to assign to the oracle_defined_severity property of this FindingsChangeAuditLogSummary.
+            Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type oracle_defined_severity: str
 
         :param is_risk_deferred:
@@ -58,6 +62,8 @@ class FindingsChangeAuditLogSummary(object):
 
         :param previous_severity:
             The value to assign to the previous_severity property of this FindingsChangeAuditLogSummary.
+            Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type previous_severity: str
 
         :param justification:
@@ -271,6 +277,9 @@ class FindingsChangeAuditLogSummary(object):
         **[Required]** Gets the severity of this FindingsChangeAuditLogSummary.
         The original severity / risk level of the finding as determined by security assessment.
 
+        Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The severity of this FindingsChangeAuditLogSummary.
         :rtype: str
@@ -287,6 +296,9 @@ class FindingsChangeAuditLogSummary(object):
         :param severity: The severity of this FindingsChangeAuditLogSummary.
         :type: str
         """
+        allowed_values = ["HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED"]
+        if not value_allowed_none_or_none_sentinel(severity, allowed_values):
+            severity = 'UNKNOWN_ENUM_VALUE'
         self._severity = severity
 
     @property
@@ -294,6 +306,9 @@ class FindingsChangeAuditLogSummary(object):
         """
         **[Required]** Gets the oracle_defined_severity of this FindingsChangeAuditLogSummary.
         The severity of the finding as determined by security assessment by Oracle.
+
+        Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The oracle_defined_severity of this FindingsChangeAuditLogSummary.
@@ -311,6 +326,9 @@ class FindingsChangeAuditLogSummary(object):
         :param oracle_defined_severity: The oracle_defined_severity of this FindingsChangeAuditLogSummary.
         :type: str
         """
+        allowed_values = ["HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED"]
+        if not value_allowed_none_or_none_sentinel(oracle_defined_severity, allowed_values):
+            oracle_defined_severity = 'UNKNOWN_ENUM_VALUE'
         self._oracle_defined_severity = oracle_defined_severity
 
     @property
@@ -345,6 +363,9 @@ class FindingsChangeAuditLogSummary(object):
         **[Required]** Gets the previous_severity of this FindingsChangeAuditLogSummary.
         If the risk level is changed more than once, the previous modified value.
 
+        Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The previous_severity of this FindingsChangeAuditLogSummary.
         :rtype: str
@@ -361,6 +382,9 @@ class FindingsChangeAuditLogSummary(object):
         :param previous_severity: The previous_severity of this FindingsChangeAuditLogSummary.
         :type: str
         """
+        allowed_values = ["HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED"]
+        if not value_allowed_none_or_none_sentinel(previous_severity, allowed_values):
+            previous_severity = 'UNKNOWN_ENUM_VALUE'
         self._previous_severity = previous_severity
 
     @property

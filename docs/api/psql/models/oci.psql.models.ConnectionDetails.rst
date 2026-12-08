@@ -1,4 +1,4 @@
-ConnectionDetails
+﻿ConnectionDetails
 =================
 
 .. currentmodule:: oci.psql.models

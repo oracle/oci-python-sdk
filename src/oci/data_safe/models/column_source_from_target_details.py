@@ -23,7 +23,8 @@ class ColumnSourceFromTargetDetails(ColumnSourceDetails):
 
         :param column_source:
             The value to assign to the column_source property of this ColumnSourceFromTargetDetails.
-            Allowed values for this property are: "TARGET", "SENSITIVE_DATA_MODEL"
+            Allowed values for this property are: "TARGET", "SENSITIVE_DATA_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type column_source: str
 
         :param target_id:

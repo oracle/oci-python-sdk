@@ -66,7 +66,9 @@ class DataPumpParameters(object):
 
         :param exclude_parameters:
             The value to assign to the exclude_parameters property of this DataPumpParameters.
-        :type exclude_parameters: list[oci.database_migration.models.DataPumpExcludeParameters]
+            Allowed values for items in this list are: "INDEX", "MATERIALIZED_VIEW", "MATERIALIZED_VIEW_LOG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type exclude_parameters: list[str]
 
         :param import_parallelism_degree:
             The value to assign to the import_parallelism_degree property of this DataPumpParameters.
@@ -81,7 +83,7 @@ class DataPumpParameters(object):
             'is_cluster': 'bool',
             'estimate': 'str',
             'table_exists_action': 'str',
-            'exclude_parameters': 'list[DataPumpExcludeParameters]',
+            'exclude_parameters': 'list[str]',
             'import_parallelism_degree': 'int',
             'export_parallelism_degree': 'int'
         }
@@ -190,9 +192,12 @@ class DataPumpParameters(object):
         Gets the exclude_parameters of this DataPumpParameters.
         Exclude paratemers for Export and Import.
 
+        Allowed values for items in this list are: "INDEX", "MATERIALIZED_VIEW", "MATERIALIZED_VIEW_LOG", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The exclude_parameters of this DataPumpParameters.
-        :rtype: list[oci.database_migration.models.DataPumpExcludeParameters]
+        :rtype: list[str]
         """
         return self._exclude_parameters
 
@@ -204,8 +209,10 @@ class DataPumpParameters(object):
 
 
         :param exclude_parameters: The exclude_parameters of this DataPumpParameters.
-        :type: list[oci.database_migration.models.DataPumpExcludeParameters]
+        :type: list[str]
         """
+        allowed_values = ["INDEX", "MATERIALIZED_VIEW", "MATERIALIZED_VIEW_LOG"]
+        exclude_parameters = (exclude_parameters if exclude_parameters is None or exclude_parameters is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in exclude_parameters])
         self._exclude_parameters = exclude_parameters
 
     @property

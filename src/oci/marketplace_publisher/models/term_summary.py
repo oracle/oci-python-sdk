@@ -34,10 +34,14 @@ class TermSummary(object):
 
         :param author:
             The value to assign to the author property of this TermSummary.
+            Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type author: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this TermSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -174,6 +178,9 @@ class TermSummary(object):
         **[Required]** Gets the author of this TermSummary.
         Who authored the term. Publisher terms will be defaulted to as 'PARTNER'.
 
+        Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The author of this TermSummary.
         :rtype: str
@@ -190,6 +197,9 @@ class TermSummary(object):
         :param author: The author of this TermSummary.
         :type: str
         """
+        allowed_values = ["ORACLE", "PARTNER"]
+        if not value_allowed_none_or_none_sentinel(author, allowed_values):
+            author = 'UNKNOWN_ENUM_VALUE'
         self._author = author
 
     @property
@@ -197,6 +207,9 @@ class TermSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this TermSummary.
         The current state for the term version.
+
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this TermSummary.
@@ -214,6 +227,9 @@ class TermSummary(object):
         :param lifecycle_state: The lifecycle_state of this TermSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

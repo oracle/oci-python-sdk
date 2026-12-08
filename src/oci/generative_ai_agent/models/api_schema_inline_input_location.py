@@ -23,7 +23,8 @@ class ApiSchemaInlineInputLocation(ApiSchemaInputLocation):
 
         :param api_schema_input_location_type:
             The value to assign to the api_schema_input_location_type property of this ApiSchemaInlineInputLocation.
-            Allowed values for this property are: "INLINE", "OBJECT_STORAGE_LOCATION"
+            Allowed values for this property are: "INLINE", "OBJECT_STORAGE_LOCATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type api_schema_input_location_type: str
 
         :param content:

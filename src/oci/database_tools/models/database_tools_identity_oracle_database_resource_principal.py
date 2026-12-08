@@ -27,7 +27,8 @@ class DatabaseToolsIdentityOracleDatabaseResourcePrincipal(DatabaseToolsIdentity
 
         :param type:
             The value to assign to the type property of this DatabaseToolsIdentityOracleDatabaseResourcePrincipal.
-            Allowed values for this property are: "ORACLE_DATABASE_RESOURCE_PRINCIPAL"
+            Allowed values for this property are: "ORACLE_DATABASE_RESOURCE_PRINCIPAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param compartment_id:
@@ -44,7 +45,8 @@ class DatabaseToolsIdentityOracleDatabaseResourcePrincipal(DatabaseToolsIdentity
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DatabaseToolsIdentityOracleDatabaseResourcePrincipal.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

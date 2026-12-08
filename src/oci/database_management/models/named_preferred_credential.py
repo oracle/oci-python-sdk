@@ -23,7 +23,8 @@ class NamedPreferredCredential(PreferredCredential):
 
         :param type:
             The value to assign to the type property of this NamedPreferredCredential.
-            Allowed values for this property are: "BASIC", "NAMED_CREDENTIAL"
+            Allowed values for this property are: "BASIC", "NAMED_CREDENTIAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param credential_name:
@@ -32,7 +33,8 @@ class NamedPreferredCredential(PreferredCredential):
 
         :param status:
             The value to assign to the status property of this NamedPreferredCredential.
-            Allowed values for this property are: "SET", "NOT_SET"
+            Allowed values for this property are: "SET", "NOT_SET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param is_accessible:

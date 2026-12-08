@@ -1,4 +1,4 @@
-UpdateNetworkSecurityGroupsDetails
+﻿UpdateNetworkSecurityGroupsDetails
 ==================================
 
 .. currentmodule:: oci.load_balancer.models

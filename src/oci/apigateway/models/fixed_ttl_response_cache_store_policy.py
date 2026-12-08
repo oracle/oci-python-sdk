@@ -23,7 +23,8 @@ class FixedTTLResponseCacheStorePolicy(ResponseCacheStorePolicy):
 
         :param type:
             The value to assign to the type property of this FixedTTLResponseCacheStorePolicy.
-            Allowed values for this property are: "FIXED_TTL_STORE_POLICY"
+            Allowed values for this property are: "FIXED_TTL_STORE_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param time_to_live_in_seconds:

@@ -1,4 +1,4 @@
-CreateReportDefinitionDetails
+﻿CreateReportDefinitionDetails
 =============================
 
 .. currentmodule:: oci.data_safe.models

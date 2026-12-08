@@ -42,6 +42,8 @@ class OracleDbAwsKeyPoolSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OracleDbAwsKeyPoolSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_state_details:
@@ -251,6 +253,9 @@ class OracleDbAwsKeyPoolSummary(object):
         Gets the lifecycle_state of this OracleDbAwsKeyPoolSummary.
         The current lifecycle state of the Oracle DB AWS Key Pool resource.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OracleDbAwsKeyPoolSummary.
         :rtype: str
@@ -267,6 +272,9 @@ class OracleDbAwsKeyPoolSummary(object):
         :param lifecycle_state: The lifecycle_state of this OracleDbAwsKeyPoolSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

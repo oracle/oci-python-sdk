@@ -34,10 +34,14 @@ class SoftwareUpdateSummary(object):
 
         :param software_update_type:
             The value to assign to the software_update_type property of this SoftwareUpdateSummary.
+            Allowed values for this property are: "BDS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_update_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this SoftwareUpdateSummary.
+            Allowed values for this property are: "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         """
@@ -139,6 +143,9 @@ class SoftwareUpdateSummary(object):
         **[Required]** Gets the software_update_type of this SoftwareUpdateSummary.
         Type of current software update.
 
+        Allowed values for this property are: "BDS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The software_update_type of this SoftwareUpdateSummary.
         :rtype: str
@@ -155,6 +162,9 @@ class SoftwareUpdateSummary(object):
         :param software_update_type: The software_update_type of this SoftwareUpdateSummary.
         :type: str
         """
+        allowed_values = ["BDS"]
+        if not value_allowed_none_or_none_sentinel(software_update_type, allowed_values):
+            software_update_type = 'UNKNOWN_ENUM_VALUE'
         self._software_update_type = software_update_type
 
     @property
@@ -162,6 +172,9 @@ class SoftwareUpdateSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this SoftwareUpdateSummary.
         The lifecycle state of the software update.
+
+        Allowed values for this property are: "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this SoftwareUpdateSummary.
@@ -179,6 +192,9 @@ class SoftwareUpdateSummary(object):
         :param lifecycle_state: The lifecycle_state of this SoftwareUpdateSummary.
         :type: str
         """
+        allowed_values = ["WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     def __repr__(self):

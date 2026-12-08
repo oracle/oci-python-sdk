@@ -42,6 +42,8 @@ class BackupSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BackupSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -50,6 +52,8 @@ class BackupSummary(object):
 
         :param source_type:
             The value to assign to the source_type property of this BackupSummary.
+            Allowed values for this property are: "SCHEDULED", "MANUAL", "PITR", "COPIED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param time_created_precise:
@@ -288,6 +292,9 @@ class BackupSummary(object):
         **[Required]** Gets the lifecycle_state of this BackupSummary.
         The current state of the backup.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BackupSummary.
         :rtype: str
@@ -304,6 +311,9 @@ class BackupSummary(object):
         :param lifecycle_state: The lifecycle_state of this BackupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -336,6 +346,9 @@ class BackupSummary(object):
         Gets the source_type of this BackupSummary.
         Specifies whether the backup was created manually, taken on schedule defined in the a backup policy, or copied from the remote location.
 
+        Allowed values for this property are: "SCHEDULED", "MANUAL", "PITR", "COPIED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The source_type of this BackupSummary.
         :rtype: str
@@ -352,6 +365,9 @@ class BackupSummary(object):
         :param source_type: The source_type of this BackupSummary.
         :type: str
         """
+        allowed_values = ["SCHEDULED", "MANUAL", "PITR", "COPIED"]
+        if not value_allowed_none_or_none_sentinel(source_type, allowed_values):
+            source_type = 'UNKNOWN_ENUM_VALUE'
         self._source_type = source_type
 
     @property

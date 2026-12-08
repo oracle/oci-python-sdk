@@ -1,4 +1,4 @@
-UpdateIdentityConfigurationDetails
+﻿UpdateIdentityConfigurationDetails
 ==================================
 
 .. currentmodule:: oci.bds.models

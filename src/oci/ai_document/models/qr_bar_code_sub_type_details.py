@@ -30,7 +30,8 @@ class QrBarCodeSubTypeDetails(object):
 
         :param model_sub_type:
             The value to assign to the model_sub_type property of this QrBarCodeSubTypeDetails.
-            Allowed values for this property are: "QR_BAR_CODE", "SIGNATURE"
+            Allowed values for this property are: "QR_BAR_CODE", "SIGNATURE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_sub_type: str
 
         """
@@ -51,7 +52,8 @@ class QrBarCodeSubTypeDetails(object):
           - `QR_BAR_CODE`
           - `SIGNATURE`
 
-        Allowed values for this property are: "QR_BAR_CODE", "SIGNATURE"
+        Allowed values for this property are: "QR_BAR_CODE", "SIGNATURE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The model_sub_type of this QrBarCodeSubTypeDetails.
@@ -74,9 +76,7 @@ class QrBarCodeSubTypeDetails(object):
         """
         allowed_values = ["QR_BAR_CODE", "SIGNATURE"]
         if not value_allowed_none_or_none_sentinel(model_sub_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `model_sub_type`, must be None or one of {allowed_values}"
-            )
+            model_sub_type = 'UNKNOWN_ENUM_VALUE'
         self._model_sub_type = model_sub_type
 
     def __repr__(self):

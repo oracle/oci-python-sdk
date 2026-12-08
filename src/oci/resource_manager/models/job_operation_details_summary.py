@@ -31,6 +31,8 @@ class JobOperationDetailsSummary(object):
 
         :param operation:
             The value to assign to the operation property of this JobOperationDetailsSummary.
+            Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation: str
 
         """
@@ -76,6 +78,9 @@ class JobOperationDetailsSummary(object):
         **[Required]** Gets the operation of this JobOperationDetailsSummary.
         Terraform-specific operation to execute.
 
+        Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The operation of this JobOperationDetailsSummary.
         :rtype: str
@@ -92,6 +97,9 @@ class JobOperationDetailsSummary(object):
         :param operation: The operation of this JobOperationDetailsSummary.
         :type: str
         """
+        allowed_values = ["PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK"]
+        if not value_allowed_none_or_none_sentinel(operation, allowed_values):
+            operation = 'UNKNOWN_ENUM_VALUE'
         self._operation = operation
 
     def __repr__(self):

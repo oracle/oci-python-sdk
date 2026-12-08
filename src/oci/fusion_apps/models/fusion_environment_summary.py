@@ -54,6 +54,8 @@ class FusionEnvironmentSummary(object):
 
         :param fusion_environment_type:
             The value to assign to the fusion_environment_type property of this FusionEnvironmentSummary.
+            Allowed values for this property are: "PRODUCTION", "TEST", "DEVELOPMENT", "DEMO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type fusion_environment_type: str
 
         :param version:
@@ -94,6 +96,8 @@ class FusionEnvironmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this FusionEnvironmentSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -374,6 +378,9 @@ class FusionEnvironmentSummary(object):
         **[Required]** Gets the fusion_environment_type of this FusionEnvironmentSummary.
         Type of the FusionEnvironment.
 
+        Allowed values for this property are: "PRODUCTION", "TEST", "DEVELOPMENT", "DEMO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The fusion_environment_type of this FusionEnvironmentSummary.
         :rtype: str
@@ -390,6 +397,9 @@ class FusionEnvironmentSummary(object):
         :param fusion_environment_type: The fusion_environment_type of this FusionEnvironmentSummary.
         :type: str
         """
+        allowed_values = ["PRODUCTION", "TEST", "DEVELOPMENT", "DEMO"]
+        if not value_allowed_none_or_none_sentinel(fusion_environment_type, allowed_values):
+            fusion_environment_type = 'UNKNOWN_ENUM_VALUE'
         self._fusion_environment_type = fusion_environment_type
 
     @property
@@ -614,6 +624,9 @@ class FusionEnvironmentSummary(object):
         **[Required]** Gets the lifecycle_state of this FusionEnvironmentSummary.
         The current state of the FusionEnvironment.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this FusionEnvironmentSummary.
         :rtype: str
@@ -630,6 +643,9 @@ class FusionEnvironmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this FusionEnvironmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

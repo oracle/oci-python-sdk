@@ -1,4 +1,4 @@
-DownloadMaskingLogDetails
+﻿DownloadMaskingLogDetails
 =========================
 
 .. currentmodule:: oci.data_safe.models

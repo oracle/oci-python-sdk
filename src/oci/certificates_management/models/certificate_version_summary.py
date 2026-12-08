@@ -58,7 +58,9 @@ class CertificateVersionSummary(object):
 
         :param stages:
             The value to assign to the stages property of this CertificateVersionSummary.
-        :type stages: list[oci.certificates_management.models.VersionStage]
+            Allowed values for items in this list are: "CURRENT", "PENDING", "LATEST", "PREVIOUS", "DEPRECATED", "FAILED", "PENDING_ACTIVATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type stages: list[str]
 
         :param revocation_status:
             The value to assign to the revocation_status property of this CertificateVersionSummary.
@@ -75,7 +77,7 @@ class CertificateVersionSummary(object):
             'subject_alternative_names': 'list[CertificateSubjectAlternativeName]',
             'time_of_deletion': 'datetime',
             'validity': 'Validity',
-            'stages': 'list[VersionStage]',
+            'stages': 'list[str]',
             'revocation_status': 'RevocationStatus'
         }
         self.attribute_map = {
@@ -335,9 +337,12 @@ class CertificateVersionSummary(object):
         **[Required]** Gets the stages of this CertificateVersionSummary.
         A list of rotation states for this certificate version.
 
+        Allowed values for items in this list are: "CURRENT", "PENDING", "LATEST", "PREVIOUS", "DEPRECATED", "FAILED", "PENDING_ACTIVATION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The stages of this CertificateVersionSummary.
-        :rtype: list[oci.certificates_management.models.VersionStage]
+        :rtype: list[str]
         """
         return self._stages
 
@@ -349,8 +354,10 @@ class CertificateVersionSummary(object):
 
 
         :param stages: The stages of this CertificateVersionSummary.
-        :type: list[oci.certificates_management.models.VersionStage]
+        :type: list[str]
         """
+        allowed_values = ["CURRENT", "PENDING", "LATEST", "PREVIOUS", "DEPRECATED", "FAILED", "PENDING_ACTIVATION"]
+        stages = (stages if stages is None or stages is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in stages])
         self._stages = stages
 
     @property

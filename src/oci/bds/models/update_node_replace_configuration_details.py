@@ -36,23 +36,30 @@ class UpdateNodeReplaceConfigurationDetails(object):
             The value to assign to the duration_in_minutes property of this UpdateNodeReplaceConfigurationDetails.
         :type duration_in_minutes: int
 
+        :param shape:
+            The value to assign to the shape property of this UpdateNodeReplaceConfigurationDetails.
+        :type shape: str
+
         """
         self.swagger_types = {
             'level_type_details': 'LevelTypeDetails',
             'display_name': 'str',
             'metric_type': 'str',
-            'duration_in_minutes': 'int'
+            'duration_in_minutes': 'int',
+            'shape': 'str'
         }
         self.attribute_map = {
             'level_type_details': 'levelTypeDetails',
             'display_name': 'displayName',
             'metric_type': 'metricType',
-            'duration_in_minutes': 'durationInMinutes'
+            'duration_in_minutes': 'durationInMinutes',
+            'shape': 'shape'
         }
         self._level_type_details = None
         self._display_name = None
         self._metric_type = None
         self._duration_in_minutes = None
+        self._shape = None
 
     @property
     def level_type_details(self):
@@ -145,6 +152,30 @@ class UpdateNodeReplaceConfigurationDetails(object):
         :type: int
         """
         self._duration_in_minutes = duration_in_minutes
+
+    @property
+    def shape(self):
+        """
+        Gets the shape of this UpdateNodeReplaceConfigurationDetails.
+        Shape to be used for node replacement
+
+
+        :return: The shape of this UpdateNodeReplaceConfigurationDetails.
+        :rtype: str
+        """
+        return self._shape
+
+    @shape.setter
+    def shape(self, shape):
+        """
+        Sets the shape of this UpdateNodeReplaceConfigurationDetails.
+        Shape to be used for node replacement
+
+
+        :param shape: The shape of this UpdateNodeReplaceConfigurationDetails.
+        :type: str
+        """
+        self._shape = shape
 
     def __repr__(self):
         return formatted_flat_dict(self)

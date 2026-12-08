@@ -25,7 +25,8 @@ class CloudVmClusterTargetSummary(TargetDetails):
 
         :param entity_type:
             The value to assign to the entity_type property of this CloudVmClusterTargetSummary.
-            Allowed values for this property are: "DATABASE", "VMCLUSTER", "CLOUDVMCLUSTER", "EXADBVMCLUSTER"
+            Allowed values for this property are: "DATABASE", "VMCLUSTER", "CLOUDVMCLUSTER", "EXADBVMCLUSTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_type: str
 
         :param id:

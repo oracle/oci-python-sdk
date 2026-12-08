@@ -1,4 +1,4 @@
-NodeTypeShapeConfig
+﻿NodeTypeShapeConfig
 ===================
 
 .. currentmodule:: oci.bds.models

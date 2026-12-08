@@ -1,4 +1,4 @@
-MetricThresholdRule
+﻿MetricThresholdRule
 ===================
 
 .. currentmodule:: oci.bds.models

@@ -1,4 +1,4 @@
-UnsetUserAssessmentBaselineDetails
+﻿UnsetUserAssessmentBaselineDetails
 ==================================
 
 .. currentmodule:: oci.data_safe.models

@@ -23,7 +23,8 @@ class ObjectStorageDataset(CustomizationDatasetDetails):
 
         :param dataset_type:
             The value to assign to the dataset_type property of this ObjectStorageDataset.
-            Allowed values for this property are: "OBJECT_STORAGE", "ENTITY_LIST"
+            Allowed values for this property are: "OBJECT_STORAGE", "ENTITY_LIST", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dataset_type: str
 
         :param entity_type:

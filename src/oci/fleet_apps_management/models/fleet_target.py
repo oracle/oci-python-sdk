@@ -78,8 +78,7 @@ class FleetTarget(object):
 
         :param compliance_state:
             The value to assign to the compliance_state property of this FleetTarget.
-            Allowed values for this property are: "UNKNOWN", "COMPLIANT", "NON_COMPLIANT", "WARNING", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "UNKNOWN", "COMPLIANT", "NON_COMPLIANT", "WARNING"
         :type compliance_state: str
 
         :param time_of_last_successful_discovery:
@@ -96,8 +95,7 @@ class FleetTarget(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this FleetTarget.
-            Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "ACTIVE", "DELETED", "FAILED"
         :type lifecycle_state: str
 
         :param system_tags:
@@ -325,8 +323,7 @@ class FleetTarget(object):
         Gets the compliance_state of this FleetTarget.
         The last known compliance state of the target.
 
-        Allowed values for this property are: "UNKNOWN", "COMPLIANT", "NON_COMPLIANT", "WARNING", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "UNKNOWN", "COMPLIANT", "NON_COMPLIANT", "WARNING"
 
 
         :return: The compliance_state of this FleetTarget.
@@ -346,7 +343,9 @@ class FleetTarget(object):
         """
         allowed_values = ["UNKNOWN", "COMPLIANT", "NON_COMPLIANT", "WARNING"]
         if not value_allowed_none_or_none_sentinel(compliance_state, allowed_values):
-            compliance_state = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `compliance_state`, must be None or one of {allowed_values}"
+            )
         self._compliance_state = compliance_state
 
     @property
@@ -427,8 +426,7 @@ class FleetTarget(object):
         Gets the lifecycle_state of this FleetTarget.
         The current state of the FleetTarget.
 
-        Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "ACTIVE", "DELETED", "FAILED"
 
 
         :return: The lifecycle_state of this FleetTarget.
@@ -448,7 +446,9 @@ class FleetTarget(object):
         """
         allowed_values = ["ACTIVE", "DELETED", "FAILED"]
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
-            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `lifecycle_state`, must be None or one of {allowed_values}"
+            )
         self._lifecycle_state = lifecycle_state
 
     @property

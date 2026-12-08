@@ -1,4 +1,4 @@
-AuditProfileAnalyticCollection
+﻿AuditProfileAnalyticCollection
 ==============================
 
 .. currentmodule:: oci.data_safe.models

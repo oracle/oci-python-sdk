@@ -1,4 +1,4 @@
-CreateResourcePrincipalConfigurationDetails
+﻿CreateResourcePrincipalConfigurationDetails
 ===========================================
 
 .. currentmodule:: oci.bds.models

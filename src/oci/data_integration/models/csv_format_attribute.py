@@ -23,7 +23,8 @@ class CsvFormatAttribute(AbstractFormatAttribute):
 
         :param model_type:
             The value to assign to the model_type property of this CsvFormatAttribute.
-            Allowed values for this property are: "JSON_FORMAT", "CSV_FORMAT", "AVRO_FORMAT"
+            Allowed values for this property are: "JSON_FORMAT", "CSV_FORMAT", "AVRO_FORMAT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param is_file_pattern:

@@ -23,17 +23,20 @@ class AttributeSetCondition(PolicyCondition):
 
         :param entity_selection:
             The value to assign to the entity_selection property of this AttributeSetCondition.
-            Allowed values for this property are: "INCLUDE", "EXCLUDE"
+            Allowed values for this property are: "INCLUDE", "EXCLUDE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_selection: str
 
         :param entity_type:
             The value to assign to the entity_type property of this AttributeSetCondition.
-            Allowed values for this property are: "USER", "ROLE", "ALL_USERS", "ATTRIBUTE_SET"
+            Allowed values for this property are: "USER", "ROLE", "ALL_USERS", "ATTRIBUTE_SET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_type: str
 
         :param operation_status:
             The value to assign to the operation_status property of this AttributeSetCondition.
-            Allowed values for this property are: "SUCCESS", "FAILURE", "BOTH"
+            Allowed values for this property are: "SUCCESS", "FAILURE", "BOTH", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation_status: str
 
         :param attribute_set_id:

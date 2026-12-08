@@ -27,7 +27,8 @@ class DatabaseToolsSqlReportOracleDatabase(DatabaseToolsSqlReport):
 
         :param type:
             The value to assign to the type property of this DatabaseToolsSqlReportOracleDatabase.
-            Allowed values for this property are: "ORACLE_DATABASE"
+            Allowed values for this property are: "ORACLE_DATABASE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param compartment_id:
@@ -64,7 +65,8 @@ class DatabaseToolsSqlReportOracleDatabase(DatabaseToolsSqlReport):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DatabaseToolsSqlReportOracleDatabase.
-            Allowed values for this property are: "ACTIVE", "DELETED"
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

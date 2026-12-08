@@ -337,8 +337,7 @@ class Update(object):
         :type: list[str]
         """
         allowed_values = ["ROLLING_APPLY", "NON_ROLLING_APPLY", "PRECHECK", "ROLLBACK"]
-        if available_actions:
-            available_actions[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in available_actions]
+        available_actions = (available_actions if available_actions is None or available_actions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in available_actions])
         self._available_actions = available_actions
 
     @property
@@ -397,8 +396,7 @@ class Update(object):
         :type: list[str]
         """
         allowed_values = ["ONLINE_HIGHCVSS", "ONLINE_ALLCVSS", "ONLINE_ALL_UPDATES", "PENDING_UPDATES", "FULL_UPDATE"]
-        if available_update_modes:
-            available_update_modes[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in available_update_modes]
+        available_update_modes = (available_update_modes if available_update_modes is None or available_update_modes is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in available_update_modes])
         self._available_update_modes = available_update_modes
 
     @property

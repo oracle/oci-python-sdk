@@ -23,7 +23,8 @@ class GpuShapeTaskProfileExtendedInformation(BatchTaskProfileExtendedInformation
 
         :param type:
             The value to assign to the type property of this GpuShapeTaskProfileExtendedInformation.
-            Allowed values for this property are: "CPU_ARCHITECTURE_TASK_PROFILE_EXTENDED_INFORMATION", "CPU_SHAPE_TASK_PROFILE_EXTENDED_INFORMATION", "GPU_SHAPE_TASK_PROFILE_EXTENDED_INFORMATION"
+            Allowed values for this property are: "CPU_ARCHITECTURE_TASK_PROFILE_EXTENDED_INFORMATION", "CPU_SHAPE_TASK_PROFILE_EXTENDED_INFORMATION", "GPU_SHAPE_TASK_PROFILE_EXTENDED_INFORMATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param shape_name:

@@ -1,4 +1,4 @@
-SubsettingReportSummary
+﻿SubsettingReportSummary
 =======================
 
 .. currentmodule:: oci.data_safe.models

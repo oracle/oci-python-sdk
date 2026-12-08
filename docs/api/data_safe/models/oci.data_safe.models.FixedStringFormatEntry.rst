@@ -1,4 +1,4 @@
-FixedStringFormatEntry
+﻿FixedStringFormatEntry
 ======================
 
 .. currentmodule:: oci.data_safe.models

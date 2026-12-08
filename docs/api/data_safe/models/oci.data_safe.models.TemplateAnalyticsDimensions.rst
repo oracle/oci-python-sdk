@@ -1,4 +1,4 @@
-TemplateAnalyticsDimensions
+﻿TemplateAnalyticsDimensions
 ===========================
 
 .. currentmodule:: oci.data_safe.models

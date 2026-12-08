@@ -23,7 +23,8 @@ class CustomSemanticStoreModelSelection(SemanticStoreModelSelection):
 
         :param model_selection_type:
             The value to assign to the model_selection_type property of this CustomSemanticStoreModelSelection.
-            Allowed values for this property are: "DEFAULT", "CUSTOM"
+            Allowed values for this property are: "DEFAULT", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_selection_type: str
 
         :param model_id:

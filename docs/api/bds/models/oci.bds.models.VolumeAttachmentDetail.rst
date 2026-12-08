@@ -1,4 +1,4 @@
-VolumeAttachmentDetail
+﻿VolumeAttachmentDetail
 ======================
 
 .. currentmodule:: oci.bds.models

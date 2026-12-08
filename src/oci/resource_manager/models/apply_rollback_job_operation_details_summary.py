@@ -26,10 +26,14 @@ class ApplyRollbackJobOperationDetailsSummary(JobOperationDetailsSummary):
 
         :param operation:
             The value to assign to the operation property of this ApplyRollbackJobOperationDetailsSummary.
+            Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation: str
 
         :param execution_plan_rollback_strategy:
             The value to assign to the execution_plan_rollback_strategy property of this ApplyRollbackJobOperationDetailsSummary.
+            Allowed values for this property are: "FROM_PLAN_ROLLBACK_JOB_ID", "FROM_LATEST_PLAN_ROLLBACK_JOB_ID", "AUTO_APPROVED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type execution_plan_rollback_strategy: str
 
         :param execution_plan_rollback_job_id:
@@ -66,6 +70,9 @@ class ApplyRollbackJobOperationDetailsSummary(JobOperationDetailsSummary):
         Specifies the source of the execution plan for rollback to apply.
         Use `AUTO_APPROVED` to run the job without an execution plan for rollback.
 
+        Allowed values for this property are: "FROM_PLAN_ROLLBACK_JOB_ID", "FROM_LATEST_PLAN_ROLLBACK_JOB_ID", "AUTO_APPROVED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The execution_plan_rollback_strategy of this ApplyRollbackJobOperationDetailsSummary.
         :rtype: str
@@ -83,6 +90,9 @@ class ApplyRollbackJobOperationDetailsSummary(JobOperationDetailsSummary):
         :param execution_plan_rollback_strategy: The execution_plan_rollback_strategy of this ApplyRollbackJobOperationDetailsSummary.
         :type: str
         """
+        allowed_values = ["FROM_PLAN_ROLLBACK_JOB_ID", "FROM_LATEST_PLAN_ROLLBACK_JOB_ID", "AUTO_APPROVED"]
+        if not value_allowed_none_or_none_sentinel(execution_plan_rollback_strategy, allowed_values):
+            execution_plan_rollback_strategy = 'UNKNOWN_ENUM_VALUE'
         self._execution_plan_rollback_strategy = execution_plan_rollback_strategy
 
     @property

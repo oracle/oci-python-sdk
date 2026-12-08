@@ -24,7 +24,8 @@ class OracleAwsS3DataTransferMediumDetails(OracleDataTransferMediumDetails):
 
         :param type:
             The value to assign to the type property of this OracleAwsS3DataTransferMediumDetails.
-            Allowed values for this property are: "DBLINK", "OBJECT_STORAGE", "AWS_S3", "AZURE_BLOB", "GCS", "NFS"
+            Allowed values for this property are: "DBLINK", "OBJECT_STORAGE", "AWS_S3", "AZURE_BLOB", "GCS", "NFS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

@@ -74,7 +74,9 @@ class WindowsUpdate(object):
 
         :param installation_requirements:
             The value to assign to the installation_requirements property of this WindowsUpdate.
-        :type installation_requirements: list[oci.os_management_hub.models.InstallationRequirements]
+            Allowed values for items in this list are: "EULA_ACCEPTANCE_REQUIRED", "SOFTWARE_MEDIA_REQUIRED", "USER_INTERACTION_REQUIRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type installation_requirements: list[str]
 
         :param is_reboot_required_for_installation:
             The value to assign to the is_reboot_required_for_installation property of this WindowsUpdate.
@@ -92,7 +94,7 @@ class WindowsUpdate(object):
             'update_type': 'str',
             'size_in_bytes': 'int',
             'installable': 'str',
-            'installation_requirements': 'list[InstallationRequirements]',
+            'installation_requirements': 'list[str]',
             'is_reboot_required_for_installation': 'bool',
             'kb_article_ids': 'list[str]'
         }
@@ -281,9 +283,12 @@ class WindowsUpdate(object):
         Gets the installation_requirements of this WindowsUpdate.
         List of requirements for installing the update on the managed instance.
 
+        Allowed values for items in this list are: "EULA_ACCEPTANCE_REQUIRED", "SOFTWARE_MEDIA_REQUIRED", "USER_INTERACTION_REQUIRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The installation_requirements of this WindowsUpdate.
-        :rtype: list[oci.os_management_hub.models.InstallationRequirements]
+        :rtype: list[str]
         """
         return self._installation_requirements
 
@@ -295,8 +300,10 @@ class WindowsUpdate(object):
 
 
         :param installation_requirements: The installation_requirements of this WindowsUpdate.
-        :type: list[oci.os_management_hub.models.InstallationRequirements]
+        :type: list[str]
         """
+        allowed_values = ["EULA_ACCEPTANCE_REQUIRED", "SOFTWARE_MEDIA_REQUIRED", "USER_INTERACTION_REQUIRED"]
+        installation_requirements = (installation_requirements if installation_requirements is None or installation_requirements is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in installation_requirements])
         self._installation_requirements = installation_requirements
 
     @property

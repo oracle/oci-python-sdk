@@ -23,7 +23,8 @@ class TemplateZipUploadConfigSource(TemplateConfigSource):
 
         :param template_config_source_type:
             The value to assign to the template_config_source_type property of this TemplateZipUploadConfigSource.
-            Allowed values for this property are: "ZIP_UPLOAD"
+            Allowed values for this property are: "ZIP_UPLOAD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type template_config_source_type: str
 
         """

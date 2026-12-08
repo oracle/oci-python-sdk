@@ -35,7 +35,8 @@ class WebAppFirewallLoadBalancerSummary(WebAppFirewallSummary):
 
         :param backend_type:
             The value to assign to the backend_type property of this WebAppFirewallLoadBalancerSummary.
-            Allowed values for this property are: "LOAD_BALANCER"
+            Allowed values for this property are: "LOAD_BALANCER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backend_type: str
 
         :param web_app_firewall_policy_id:
@@ -52,6 +53,8 @@ class WebAppFirewallLoadBalancerSummary(WebAppFirewallSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this WebAppFirewallLoadBalancerSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

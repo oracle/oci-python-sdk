@@ -1,4 +1,4 @@
-ActivateBdsMetastoreConfigurationDetails
+﻿ActivateBdsMetastoreConfigurationDetails
 ========================================
 
 .. currentmodule:: oci.bds.models

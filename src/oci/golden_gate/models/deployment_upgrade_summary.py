@@ -120,6 +120,8 @@ class DeploymentUpgradeSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DeploymentUpgradeSummary.
+            Allowed values for this property are: "WAITING", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_sub_state:
@@ -599,6 +601,9 @@ class DeploymentUpgradeSummary(object):
         Gets the lifecycle_state of this DeploymentUpgradeSummary.
         Possible lifecycle states for a Deployment Upgrade.
 
+        Allowed values for this property are: "WAITING", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DeploymentUpgradeSummary.
         :rtype: str
@@ -615,6 +620,9 @@ class DeploymentUpgradeSummary(object):
         :param lifecycle_state: The lifecycle_state of this DeploymentUpgradeSummary.
         :type: str
         """
+        allowed_values = ["WAITING", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

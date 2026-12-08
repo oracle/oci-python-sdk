@@ -1,4 +1,4 @@
-MetricBasedHorizontalScaleOutConfig
+﻿MetricBasedHorizontalScaleOutConfig
 ===================================
 
 .. currentmodule:: oci.bds.models

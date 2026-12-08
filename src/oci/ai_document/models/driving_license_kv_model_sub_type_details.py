@@ -42,7 +42,8 @@ class DrivingLicenseKvModelSubTypeDetails(object):
 
         :param model_sub_type:
             The value to assign to the model_sub_type property of this DrivingLicenseKvModelSubTypeDetails.
-            Allowed values for this property are: "RECEIPT", "INVOICE", "PASSPORT", "DRIVER_LICENSE", "HEALTH_INSURANCE_ID"
+            Allowed values for this property are: "RECEIPT", "INVOICE", "PASSPORT", "DRIVER_LICENSE", "HEALTH_INSURANCE_ID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_sub_type: str
 
         """
@@ -66,7 +67,8 @@ class DrivingLicenseKvModelSubTypeDetails(object):
         - `DRIVER_LICENSE`
         - `HEALTH_INSURANCE_ID`
 
-        Allowed values for this property are: "RECEIPT", "INVOICE", "PASSPORT", "DRIVER_LICENSE", "HEALTH_INSURANCE_ID"
+        Allowed values for this property are: "RECEIPT", "INVOICE", "PASSPORT", "DRIVER_LICENSE", "HEALTH_INSURANCE_ID", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The model_sub_type of this DrivingLicenseKvModelSubTypeDetails.
@@ -92,9 +94,7 @@ class DrivingLicenseKvModelSubTypeDetails(object):
         """
         allowed_values = ["RECEIPT", "INVOICE", "PASSPORT", "DRIVER_LICENSE", "HEALTH_INSURANCE_ID"]
         if not value_allowed_none_or_none_sentinel(model_sub_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `model_sub_type`, must be None or one of {allowed_values}"
-            )
+            model_sub_type = 'UNKNOWN_ENUM_VALUE'
         self._model_sub_type = model_sub_type
 
     def __repr__(self):

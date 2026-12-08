@@ -1,4 +1,4 @@
-GroupedSensitiveTypeCollection
+﻿GroupedSensitiveTypeCollection
 ==============================
 
 .. currentmodule:: oci.data_safe.models

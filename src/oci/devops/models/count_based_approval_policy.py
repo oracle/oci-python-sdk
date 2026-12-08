@@ -23,7 +23,8 @@ class CountBasedApprovalPolicy(ApprovalPolicy):
 
         :param approval_policy_type:
             The value to assign to the approval_policy_type property of this CountBasedApprovalPolicy.
-            Allowed values for this property are: "COUNT_BASED_APPROVAL"
+            Allowed values for this property are: "COUNT_BASED_APPROVAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type approval_policy_type: str
 
         :param number_of_approvals_required:

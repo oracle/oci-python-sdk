@@ -31,7 +31,8 @@ class OpsiUxConfigurationSummary(OpsiConfigurationSummary):
 
         :param opsi_config_type:
             The value to assign to the opsi_config_type property of this OpsiUxConfigurationSummary.
-            Allowed values for this property are: "UX_CONFIGURATION"
+            Allowed values for this property are: "UX_CONFIGURATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type opsi_config_type: str
 
         :param display_name:
@@ -64,7 +65,8 @@ class OpsiUxConfigurationSummary(OpsiConfigurationSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OpsiUxConfigurationSummary.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

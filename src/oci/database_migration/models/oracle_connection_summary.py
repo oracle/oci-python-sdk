@@ -23,7 +23,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this OracleConnectionSummary.
-            Allowed values for this property are: "MYSQL", "ORACLE"
+            Allowed values for this property are: "MYSQL", "ORACLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param id:
@@ -56,6 +57,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OracleConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -92,6 +95,8 @@ class OracleConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this OracleConnectionSummary.
+            Allowed values for this property are: "AMAZON_RDS_ORACLE", "OCI_AUTONOMOUS_DATABASE", "ORACLE_DATABASE", "ORACLE_EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param connection_string:
@@ -175,6 +180,9 @@ class OracleConnectionSummary(ConnectionSummary):
         **[Required]** Gets the technology_type of this OracleConnectionSummary.
         The Oracle technology type.
 
+        Allowed values for this property are: "AMAZON_RDS_ORACLE", "OCI_AUTONOMOUS_DATABASE", "ORACLE_DATABASE", "ORACLE_EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this OracleConnectionSummary.
         :rtype: str
@@ -191,6 +199,9 @@ class OracleConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this OracleConnectionSummary.
         :type: str
         """
+        allowed_values = ["AMAZON_RDS_ORACLE", "OCI_AUTONOMOUS_DATABASE", "ORACLE_DATABASE", "ORACLE_EXADATA"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property

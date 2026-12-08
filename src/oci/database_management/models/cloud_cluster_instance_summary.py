@@ -62,6 +62,8 @@ class CloudClusterInstanceSummary(object):
 
         :param node_role:
             The value to assign to the node_role property of this CloudClusterInstanceSummary.
+            Allowed values for this property are: "HUB", "LEAF", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type node_role: str
 
         :param crs_base_directory:
@@ -74,6 +76,8 @@ class CloudClusterInstanceSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this CloudClusterInstanceSummary.
+            Allowed values for this property are: "CREATING", "NOT_CONNECTED", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -440,6 +444,9 @@ class CloudClusterInstanceSummary(object):
         Gets the node_role of this CloudClusterInstanceSummary.
         The role of the cluster node.
 
+        Allowed values for this property are: "HUB", "LEAF", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The node_role of this CloudClusterInstanceSummary.
         :rtype: str
@@ -456,6 +463,9 @@ class CloudClusterInstanceSummary(object):
         :param node_role: The node_role of this CloudClusterInstanceSummary.
         :type: str
         """
+        allowed_values = ["HUB", "LEAF"]
+        if not value_allowed_none_or_none_sentinel(node_role, allowed_values):
+            node_role = 'UNKNOWN_ENUM_VALUE'
         self._node_role = node_role
 
     @property
@@ -512,6 +522,9 @@ class CloudClusterInstanceSummary(object):
         **[Required]** Gets the lifecycle_state of this CloudClusterInstanceSummary.
         The current lifecycle state of the cloud cluster instance.
 
+        Allowed values for this property are: "CREATING", "NOT_CONNECTED", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this CloudClusterInstanceSummary.
         :rtype: str
@@ -528,6 +541,9 @@ class CloudClusterInstanceSummary(object):
         :param lifecycle_state: The lifecycle_state of this CloudClusterInstanceSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "NOT_CONNECTED", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

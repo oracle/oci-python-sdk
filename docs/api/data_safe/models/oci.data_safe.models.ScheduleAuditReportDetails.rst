@@ -1,4 +1,4 @@
-ScheduleAuditReportDetails
+﻿ScheduleAuditReportDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

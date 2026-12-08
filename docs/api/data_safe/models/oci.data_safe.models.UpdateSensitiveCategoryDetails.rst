@@ -1,4 +1,4 @@
-UpdateSensitiveCategoryDetails
+﻿UpdateSensitiveCategoryDetails
 ==============================
 
 .. currentmodule:: oci.data_safe.models

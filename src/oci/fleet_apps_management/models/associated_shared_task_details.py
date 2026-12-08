@@ -24,7 +24,8 @@ class AssociatedSharedTaskDetails(AssociatedTaskDetails):
 
         :param scope:
             The value to assign to the scope property of this AssociatedSharedTaskDetails.
-            Allowed values for this property are: "LOCAL", "SHARED"
+            Allowed values for this property are: "LOCAL", "SHARED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type scope: str
 
         :param task_record_id:

@@ -1,4 +1,4 @@
-DomainBasedPatchingConfigs
+﻿DomainBasedPatchingConfigs
 ==========================
 
 .. currentmodule:: oci.bds.models

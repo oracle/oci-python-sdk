@@ -30,6 +30,8 @@ class AlarmOverride(object):
 
         :param severity:
             The value to assign to the severity property of this AlarmOverride.
+            Allowed values for this property are: "CRITICAL", "ERROR", "WARNING", "INFO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type severity: str
 
         :param body:
@@ -125,6 +127,9 @@ class AlarmOverride(object):
 
         Example: `CRITICAL`
 
+        Allowed values for this property are: "CRITICAL", "ERROR", "WARNING", "INFO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The severity of this AlarmOverride.
         :rtype: str
@@ -143,6 +148,9 @@ class AlarmOverride(object):
         :param severity: The severity of this AlarmOverride.
         :type: str
         """
+        allowed_values = ["CRITICAL", "ERROR", "WARNING", "INFO"]
+        if not value_allowed_none_or_none_sentinel(severity, allowed_values):
+            severity = 'UNKNOWN_ENUM_VALUE'
         self._severity = severity
 
     @property

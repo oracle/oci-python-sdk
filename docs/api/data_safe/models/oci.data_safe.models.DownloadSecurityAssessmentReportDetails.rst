@@ -1,4 +1,4 @@
-DownloadSecurityAssessmentReportDetails
+﻿DownloadSecurityAssessmentReportDetails
 =======================================
 
 .. currentmodule:: oci.data_safe.models

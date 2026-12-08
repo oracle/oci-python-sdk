@@ -5,6 +5,38 @@ All notable changes to this project will be documented in this file.
 The format is based on `Keep a Changelog <http://keepachangelog.com/>`_.
 
 ====================
+2.194.0 - 2026-12-08
+====================
+
+Added 
+----- 
+* Support for the Vector database workload of Autonomous AI Database in the Database service 
+* Support for Select AI on Exadata and Database Cloud Services in the Database service 
+* Support for configuring workload identity on pluggable databases in the Database service 
+* Support for configuring Internet Control Message Protocol (ICMP) responses based on backend set health in the Load Balancer service 
+* Support for customer-provided capacity reservations during shape changes, autoscaling, and automatic node replacement in the Big Data service 
+* Support for generic shapes during autoscaling and automatic node replacement in the Big Data service 
+* Support for applying an operating system patch to a single customer-selected node in the Big Data service 
+* Support for Oracle Distribution including Apache Hadoop (ODH) 3.0 in the Big Data service 
+* Support for selecting 
+
+Security Technical Implementation Guide (STIG) or non-STIG images for an ODH version using the Enhance
+
+Security free-form tag in the Big Data service 
+* Support for summarizing protected database analytics in the Recovery service 
+* Support for requesting summarized protected database analytics in the Recovery service 
+* Support for managing audit trails for target database groups in the Data Safe service 
+* Support for metric-based read replica autoscaling for database systems in the PostgreSQL service 
+* Support for schedule-based read replica autoscaling for database systems in the PostgreSQL service 
+* Support for classifying text against customer-defined topics using ApplyGuardrails in the Generative AI service 
+* Support for forcibly detaching instances from instance pools in the Compute service 
+* Support for customer-initiated diagnostic reboot migration of DenseIO virtual machines in the Compute service  
+
+Breaking 
+-------- 
+* The property ``kms_key_id`` was removed from ``UpdateFusionEnvironmentDetails`` in the Fusion Applications service  
+
+====================
 2.193.0 - 2026-11-24
 ====================
 

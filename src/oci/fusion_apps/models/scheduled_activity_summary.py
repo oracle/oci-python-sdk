@@ -30,6 +30,8 @@ class ScheduledActivitySummary(object):
 
         :param run_cycle:
             The value to assign to the run_cycle property of this ScheduledActivitySummary.
+            Allowed values for this property are: "QUARTERLY", "MONTHLY", "ONEOFF", "VERTEX", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type run_cycle: str
 
         :param fusion_environment_id:
@@ -38,6 +40,8 @@ class ScheduledActivitySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ScheduledActivitySummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param actions:
@@ -62,6 +66,8 @@ class ScheduledActivitySummary(object):
 
         :param service_availability:
             The value to assign to the service_availability property of this ScheduledActivitySummary.
+            Allowed values for this property are: "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_availability: str
 
         :param time_accepted:
@@ -78,6 +84,8 @@ class ScheduledActivitySummary(object):
 
         :param scheduled_activity_phase:
             The value to assign to the scheduled_activity_phase property of this ScheduledActivitySummary.
+            Allowed values for this property are: "PRE_MAINTENANCE", "MAINTENANCE", "POST_MAINTENANCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type scheduled_activity_phase: str
 
         :param scheduled_activity_association_id:
@@ -206,6 +214,9 @@ class ScheduledActivitySummary(object):
         **[Required]** Gets the run_cycle of this ScheduledActivitySummary.
         The run cadence of this scheduled activity. Valid values are Quarterly, Monthly, OneOff, and Vertex.
 
+        Allowed values for this property are: "QUARTERLY", "MONTHLY", "ONEOFF", "VERTEX", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The run_cycle of this ScheduledActivitySummary.
         :rtype: str
@@ -222,6 +233,9 @@ class ScheduledActivitySummary(object):
         :param run_cycle: The run_cycle of this ScheduledActivitySummary.
         :type: str
         """
+        allowed_values = ["QUARTERLY", "MONTHLY", "ONEOFF", "VERTEX"]
+        if not value_allowed_none_or_none_sentinel(run_cycle, allowed_values):
+            run_cycle = 'UNKNOWN_ENUM_VALUE'
         self._run_cycle = run_cycle
 
     @property
@@ -254,6 +268,9 @@ class ScheduledActivitySummary(object):
         **[Required]** Gets the lifecycle_state of this ScheduledActivitySummary.
         The current state of the scheduled activity. Valid values are Scheduled, In progress , Failed, Completed.
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ScheduledActivitySummary.
         :rtype: str
@@ -270,6 +287,9 @@ class ScheduledActivitySummary(object):
         :param lifecycle_state: The lifecycle_state of this ScheduledActivitySummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -398,6 +418,9 @@ class ScheduledActivitySummary(object):
         **[Required]** Gets the service_availability of this ScheduledActivitySummary.
         Service availability / impact during scheduled activity execution, up down
 
+        Allowed values for this property are: "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The service_availability of this ScheduledActivitySummary.
         :rtype: str
@@ -414,6 +437,9 @@ class ScheduledActivitySummary(object):
         :param service_availability: The service_availability of this ScheduledActivitySummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "UNAVAILABLE"]
+        if not value_allowed_none_or_none_sentinel(service_availability, allowed_values):
+            service_availability = 'UNKNOWN_ENUM_VALUE'
         self._service_availability = service_availability
 
     @property
@@ -494,6 +520,9 @@ class ScheduledActivitySummary(object):
         **[Required]** Gets the scheduled_activity_phase of this ScheduledActivitySummary.
         A property describing the phase of the scheduled activity.
 
+        Allowed values for this property are: "PRE_MAINTENANCE", "MAINTENANCE", "POST_MAINTENANCE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The scheduled_activity_phase of this ScheduledActivitySummary.
         :rtype: str
@@ -510,6 +539,9 @@ class ScheduledActivitySummary(object):
         :param scheduled_activity_phase: The scheduled_activity_phase of this ScheduledActivitySummary.
         :type: str
         """
+        allowed_values = ["PRE_MAINTENANCE", "MAINTENANCE", "POST_MAINTENANCE"]
+        if not value_allowed_none_or_none_sentinel(scheduled_activity_phase, allowed_values):
+            scheduled_activity_phase = 'UNKNOWN_ENUM_VALUE'
         self._scheduled_activity_phase = scheduled_activity_phase
 
     @property

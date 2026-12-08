@@ -1,4 +1,4 @@
-CreateSSLCipherSuiteDetails
+﻿CreateSSLCipherSuiteDetails
 ===========================
 
 .. currentmodule:: oci.load_balancer.models

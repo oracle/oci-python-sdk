@@ -27,6 +27,8 @@ class DeliverArtifactStageRunProgress(BuildPipelineStageRunProgress):
 
         :param build_pipeline_stage_type:
             The value to assign to the build_pipeline_stage_type property of this DeliverArtifactStageRunProgress.
+            Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_pipeline_stage_type: str
 
         :param build_pipeline_stage_id:
@@ -43,7 +45,8 @@ class DeliverArtifactStageRunProgress(BuildPipelineStageRunProgress):
 
         :param status:
             The value to assign to the status property of this DeliverArtifactStageRunProgress.
-            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED"
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param build_pipeline_stage_predecessors:

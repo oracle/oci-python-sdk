@@ -42,6 +42,8 @@ class QuoteAttachmentSummary(object):
 
         :param type:
             The value to assign to the type property of this QuoteAttachmentSummary.
+            Allowed values for this property are: "CONTRACT_T_AND_C", "QUOTE", "EULA", "TERMS_OF_USE", "MISC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param time_created:
@@ -54,6 +56,8 @@ class QuoteAttachmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this QuoteAttachmentSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -66,6 +70,8 @@ class QuoteAttachmentSummary(object):
 
         :param recipient:
             The value to assign to the recipient property of this QuoteAttachmentSummary.
+            Allowed values for this property are: "RESELLER", "BUYER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type recipient: str
 
         :param freeform_tags:
@@ -257,6 +263,9 @@ class QuoteAttachmentSummary(object):
         **[Required]** Gets the type of this QuoteAttachmentSummary.
         The type of offer quote attachment.
 
+        Allowed values for this property are: "CONTRACT_T_AND_C", "QUOTE", "EULA", "TERMS_OF_USE", "MISC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this QuoteAttachmentSummary.
         :rtype: str
@@ -273,6 +282,9 @@ class QuoteAttachmentSummary(object):
         :param type: The type of this QuoteAttachmentSummary.
         :type: str
         """
+        allowed_values = ["CONTRACT_T_AND_C", "QUOTE", "EULA", "TERMS_OF_USE", "MISC"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property
@@ -329,6 +341,9 @@ class QuoteAttachmentSummary(object):
         **[Required]** Gets the lifecycle_state of this QuoteAttachmentSummary.
         The current state of the offer quote attachment.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this QuoteAttachmentSummary.
         :rtype: str
@@ -345,6 +360,9 @@ class QuoteAttachmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this QuoteAttachmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -401,6 +419,9 @@ class QuoteAttachmentSummary(object):
         Gets the recipient of this QuoteAttachmentSummary.
         The current state of the offer quote attachment.
 
+        Allowed values for this property are: "RESELLER", "BUYER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The recipient of this QuoteAttachmentSummary.
         :rtype: str
@@ -417,6 +438,9 @@ class QuoteAttachmentSummary(object):
         :param recipient: The recipient of this QuoteAttachmentSummary.
         :type: str
         """
+        allowed_values = ["RESELLER", "BUYER"]
+        if not value_allowed_none_or_none_sentinel(recipient, allowed_values):
+            recipient = 'UNKNOWN_ENUM_VALUE'
         self._recipient = recipient
 
     @property

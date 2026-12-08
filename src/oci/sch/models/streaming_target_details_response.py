@@ -26,7 +26,8 @@ class StreamingTargetDetailsResponse(TargetDetailsResponse):
 
         :param kind:
             The value to assign to the kind property of this StreamingTargetDetailsResponse.
-            Allowed values for this property are: "functions", "loggingAnalytics", "monitoring", "notifications", "objectStorage", "streaming"
+            Allowed values for this property are: "functions", "loggingAnalytics", "monitoring", "notifications", "objectStorage", "streaming", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param private_endpoint_metadata:

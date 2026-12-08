@@ -22,6 +22,8 @@ class PromptInjectionConfig(object):
 
         :param mode:
             The value to assign to the mode property of this PromptInjectionConfig.
+            Allowed values for this property are: "INFORM", "BLOCK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type mode: str
 
         :param model_id:
@@ -53,6 +55,9 @@ class PromptInjectionConfig(object):
         Gets the mode of this PromptInjectionConfig.
         The mode of operation for prompt injection detection.
 
+        Allowed values for this property are: "INFORM", "BLOCK", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The mode of this PromptInjectionConfig.
         :rtype: str
@@ -69,6 +74,9 @@ class PromptInjectionConfig(object):
         :param mode: The mode of this PromptInjectionConfig.
         :type: str
         """
+        allowed_values = ["INFORM", "BLOCK"]
+        if not value_allowed_none_or_none_sentinel(mode, allowed_values):
+            mode = 'UNKNOWN_ENUM_VALUE'
         self._mode = mode
 
     @property

@@ -1,4 +1,4 @@
-AddKafkaDetails
+﻿AddKafkaDetails
 ===============
 
 .. currentmodule:: oci.bds.models

@@ -32,6 +32,8 @@ class Filter(object):
 
         :param trigger_source:
             The value to assign to the trigger_source property of this Filter.
+            Allowed values for this property are: "GITHUB", "GITLAB", "GITLAB_SERVER", "BITBUCKET_CLOUD", "BITBUCKET_SERVER", "VBS", "DEVOPS_CODE_REPOSITORY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type trigger_source: str
 
         """
@@ -80,6 +82,9 @@ class Filter(object):
         **[Required]** Gets the trigger_source of this Filter.
         Source of the trigger. Allowed values are, GITHUB and GITLAB.
 
+        Allowed values for this property are: "GITHUB", "GITLAB", "GITLAB_SERVER", "BITBUCKET_CLOUD", "BITBUCKET_SERVER", "VBS", "DEVOPS_CODE_REPOSITORY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The trigger_source of this Filter.
         :rtype: str
@@ -96,6 +101,9 @@ class Filter(object):
         :param trigger_source: The trigger_source of this Filter.
         :type: str
         """
+        allowed_values = ["GITHUB", "GITLAB", "GITLAB_SERVER", "BITBUCKET_CLOUD", "BITBUCKET_SERVER", "VBS", "DEVOPS_CODE_REPOSITORY"]
+        if not value_allowed_none_or_none_sentinel(trigger_source, allowed_values):
+            trigger_source = 'UNKNOWN_ENUM_VALUE'
         self._trigger_source = trigger_source
 
     def __repr__(self):

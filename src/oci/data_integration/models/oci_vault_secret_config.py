@@ -23,7 +23,8 @@ class OciVaultSecretConfig(SecretConfig):
 
         :param model_type:
             The value to assign to the model_type property of this OciVaultSecretConfig.
-            Allowed values for this property are: "OCI_VAULT_SECRET_CONFIG"
+            Allowed values for this property are: "OCI_VAULT_SECRET_CONFIG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param secret_id:

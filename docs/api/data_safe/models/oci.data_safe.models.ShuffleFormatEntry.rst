@@ -1,4 +1,4 @@
-ShuffleFormatEntry
+﻿ShuffleFormatEntry
 ==================
 
 .. currentmodule:: oci.data_safe.models

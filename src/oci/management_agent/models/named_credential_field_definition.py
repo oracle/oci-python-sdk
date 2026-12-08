@@ -239,8 +239,7 @@ class NamedCredentialFieldDefinition(object):
         :type: list[str]
         """
         allowed_values = ["CLEAR_TEXT", "SECRET_IDENTIFIER", "ADB_IDENTIFIER", "ALLOWED_VALUE"]
-        if value_category:
-            value_category[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in value_category]
+        value_category = (value_category if value_category is None or value_category is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in value_category])
         self._value_category = value_category
 
     @property

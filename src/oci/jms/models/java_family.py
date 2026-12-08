@@ -69,7 +69,9 @@ class JavaFamily(object):
 
         :param license_types:
             The value to assign to the license_types property of this JavaFamily.
-        :type license_types: list[oci.jms.models.LicenseType]
+            Allowed values for items in this list are: "OTN", "NFTC", "RESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type license_types: list[str]
 
         """
         self.swagger_types = {
@@ -82,7 +84,7 @@ class JavaFamily(object):
             'latest_release_version': 'str',
             'is_supported_version': 'bool',
             'release_date': 'datetime',
-            'license_types': 'list[LicenseType]'
+            'license_types': 'list[str]'
         }
         self.attribute_map = {
             'latest_release_artifacts': 'latestReleaseArtifacts',
@@ -351,9 +353,12 @@ class JavaFamily(object):
         Gets the license_types of this JavaFamily.
         The license type(s) associated with the Java family.
 
+        Allowed values for items in this list are: "OTN", "NFTC", "RESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The license_types of this JavaFamily.
-        :rtype: list[oci.jms.models.LicenseType]
+        :rtype: list[str]
         """
         return self._license_types
 
@@ -365,8 +370,10 @@ class JavaFamily(object):
 
 
         :param license_types: The license_types of this JavaFamily.
-        :type: list[oci.jms.models.LicenseType]
+        :type: list[str]
         """
+        allowed_values = ["OTN", "NFTC", "RESTRICTED"]
+        license_types = (license_types if license_types is None or license_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in license_types])
         self._license_types = license_types
 
     def __repr__(self):

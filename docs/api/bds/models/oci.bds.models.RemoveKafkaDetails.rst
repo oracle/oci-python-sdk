@@ -1,4 +1,4 @@
-RemoveKafkaDetails
+﻿RemoveKafkaDetails
 ==================
 
 .. currentmodule:: oci.bds.models

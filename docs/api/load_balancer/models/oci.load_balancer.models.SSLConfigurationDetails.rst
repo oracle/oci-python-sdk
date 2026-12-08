@@ -1,4 +1,4 @@
-SSLConfigurationDetails
+﻿SSLConfigurationDetails
 =======================
 
 .. currentmodule:: oci.load_balancer.models

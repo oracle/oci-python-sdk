@@ -1,4 +1,4 @@
-CreateBdsCapacityReservationConfigurationDetails
+﻿CreateBdsCapacityReservationConfigurationDetails
 ================================================
 
 .. currentmodule:: oci.bds.models

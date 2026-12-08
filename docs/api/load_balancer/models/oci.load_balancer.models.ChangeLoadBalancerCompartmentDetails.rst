@@ -1,4 +1,4 @@
-ChangeLoadBalancerCompartmentDetails
+﻿ChangeLoadBalancerCompartmentDetails
 ====================================
 
 .. currentmodule:: oci.load_balancer.models

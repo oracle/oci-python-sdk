@@ -38,6 +38,8 @@ class InternalOccmDemandSignalSummary(object):
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this InternalOccmDemandSignalSummary.
+            Allowed values for this property are: "CREATED", "SUBMITTED", "DELETED", "IN_PROGRESS", "REJECTED", "COMPLETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param description:
@@ -46,6 +48,8 @@ class InternalOccmDemandSignalSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this InternalOccmDemandSignalSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -219,6 +223,9 @@ class InternalOccmDemandSignalSummary(object):
         REJECTED -> OCI can transition the demand signal to this state if all the demand signal items of that demand signal are declined.
         COMPLETED -> OCI will transition the demand signal to COMPLETED state once the quantities which OCI committed to deliver to you has been delivered.
 
+        Allowed values for this property are: "CREATED", "SUBMITTED", "DELETED", "IN_PROGRESS", "REJECTED", "COMPLETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_details of this InternalOccmDemandSignalSummary.
         :rtype: str
@@ -242,6 +249,9 @@ class InternalOccmDemandSignalSummary(object):
         :param lifecycle_details: The lifecycle_details of this InternalOccmDemandSignalSummary.
         :type: str
         """
+        allowed_values = ["CREATED", "SUBMITTED", "DELETED", "IN_PROGRESS", "REJECTED", "COMPLETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property
@@ -274,6 +284,9 @@ class InternalOccmDemandSignalSummary(object):
         **[Required]** Gets the lifecycle_state of this InternalOccmDemandSignalSummary.
         The current lifecycle state of the demand signal.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this InternalOccmDemandSignalSummary.
         :rtype: str
@@ -290,6 +303,9 @@ class InternalOccmDemandSignalSummary(object):
         :param lifecycle_state: The lifecycle_state of this InternalOccmDemandSignalSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

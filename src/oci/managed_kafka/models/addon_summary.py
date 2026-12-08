@@ -34,6 +34,8 @@ class AddonSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AddonSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -42,6 +44,8 @@ class AddonSummary(object):
 
         :param addon_type:
             The value to assign to the addon_type property of this AddonSummary.
+            Allowed values for this property are: "PUBLICCONNECTIVITY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type addon_type: str
 
         """
@@ -166,6 +170,9 @@ class AddonSummary(object):
         **[Required]** Gets the lifecycle_state of this AddonSummary.
         The current state of the KafkaClusterAddon.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AddonSummary.
         :rtype: str
@@ -182,6 +189,9 @@ class AddonSummary(object):
         :param lifecycle_state: The lifecycle_state of this AddonSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -216,6 +226,9 @@ class AddonSummary(object):
         **[Required]** Gets the addon_type of this AddonSummary.
         Addon Type
 
+        Allowed values for this property are: "PUBLICCONNECTIVITY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The addon_type of this AddonSummary.
         :rtype: str
@@ -232,6 +245,9 @@ class AddonSummary(object):
         :param addon_type: The addon_type of this AddonSummary.
         :type: str
         """
+        allowed_values = ["PUBLICCONNECTIVITY"]
+        if not value_allowed_none_or_none_sentinel(addon_type, allowed_values):
+            addon_type = 'UNKNOWN_ENUM_VALUE'
         self._addon_type = addon_type
 
     def __repr__(self):

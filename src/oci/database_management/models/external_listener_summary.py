@@ -50,10 +50,14 @@ class ExternalListenerSummary(object):
 
         :param listener_type:
             The value to assign to the listener_type property of this ExternalListenerSummary.
+            Allowed values for this property are: "ASM", "LOCAL", "SCAN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type listener_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ExternalListenerSummary.
+            Allowed values for this property are: "CREATING", "NOT_CONNECTED", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -325,6 +329,9 @@ class ExternalListenerSummary(object):
         Gets the listener_type of this ExternalListenerSummary.
         The type of listener.
 
+        Allowed values for this property are: "ASM", "LOCAL", "SCAN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The listener_type of this ExternalListenerSummary.
         :rtype: str
@@ -341,6 +348,9 @@ class ExternalListenerSummary(object):
         :param listener_type: The listener_type of this ExternalListenerSummary.
         :type: str
         """
+        allowed_values = ["ASM", "LOCAL", "SCAN"]
+        if not value_allowed_none_or_none_sentinel(listener_type, allowed_values):
+            listener_type = 'UNKNOWN_ENUM_VALUE'
         self._listener_type = listener_type
 
     @property
@@ -348,6 +358,9 @@ class ExternalListenerSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this ExternalListenerSummary.
         The current lifecycle state of the external listener.
+
+        Allowed values for this property are: "CREATING", "NOT_CONNECTED", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this ExternalListenerSummary.
@@ -365,6 +378,9 @@ class ExternalListenerSummary(object):
         :param lifecycle_state: The lifecycle_state of this ExternalListenerSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "NOT_CONNECTED", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

@@ -23,12 +23,14 @@ class BasicWorkItemDetails(WorkItemDetails):
 
         :param kind:
             The value to assign to the kind property of this BasicWorkItemDetails.
-            Allowed values for this property are: "BASIC", "JAVA_MIGRATION", "PERFORMANCE_TUNING"
+            Allowed values for this property are: "BASIC", "JAVA_MIGRATION", "PERFORMANCE_TUNING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param work_item_type:
             The value to assign to the work_item_type property of this BasicWorkItemDetails.
-            Allowed values for this property are: "PERFORMANCE_TUNING", "JAVA_MIGRATION"
+            Allowed values for this property are: "PERFORMANCE_TUNING", "JAVA_MIGRATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type work_item_type: str
 
         """

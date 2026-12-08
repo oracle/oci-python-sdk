@@ -23,7 +23,8 @@ class PasswordInText(Password):
 
         :param password_type:
             The value to assign to the password_type property of this PasswordInText.
-            Allowed values for this property are: "IN_TEXT", "VAULT_SECRET_ID"
+            Allowed values for this property are: "IN_TEXT", "VAULT_SECRET_ID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type password_type: str
 
         :param password:

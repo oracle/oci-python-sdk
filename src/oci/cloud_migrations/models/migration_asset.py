@@ -551,8 +551,7 @@ class MigrationAsset(object):
         :type: list[str]
         """
         allowed_values = ["OUT_OF_DATE", "SOURCE_REMOVED"]
-        if notifications:
-            notifications[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in notifications]
+        notifications = (notifications if notifications is None or notifications is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in notifications])
         self._notifications = notifications
 
     @property

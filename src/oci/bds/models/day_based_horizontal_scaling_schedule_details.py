@@ -23,6 +23,8 @@ class DayBasedHorizontalScalingScheduleDetails(HorizontalScalingScheduleDetails)
 
         :param schedule_type:
             The value to assign to the schedule_type property of this DayBasedHorizontalScalingScheduleDetails.
+            Allowed values for this property are: "DAY_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type schedule_type: str
 
         :param time_and_horizontal_scaling_config:

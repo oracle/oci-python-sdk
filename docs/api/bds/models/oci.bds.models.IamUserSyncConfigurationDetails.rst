@@ -1,4 +1,4 @@
-IamUserSyncConfigurationDetails
+﻿IamUserSyncConfigurationDetails
 ===============================
 
 .. currentmodule:: oci.bds.models

@@ -1,4 +1,4 @@
-AutoScalingConfigurationSummary
+﻿AutoScalingConfigurationSummary
 ===============================
 
 .. currentmodule:: oci.bds.models

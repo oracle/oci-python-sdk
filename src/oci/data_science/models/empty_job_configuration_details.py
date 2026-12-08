@@ -23,7 +23,8 @@ class EmptyJobConfigurationDetails(JobConfigurationDetails):
 
         :param job_type:
             The value to assign to the job_type property of this EmptyJobConfigurationDetails.
-            Allowed values for this property are: "DEFAULT", "EMPTY"
+            Allowed values for this property are: "DEFAULT", "EMPTY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type job_type: str
 
         """

@@ -1,4 +1,4 @@
-CreateMaskingColumnDetails
+﻿CreateMaskingColumnDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

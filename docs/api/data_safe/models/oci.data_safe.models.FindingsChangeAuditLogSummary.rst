@@ -1,4 +1,4 @@
-FindingsChangeAuditLogSummary
+﻿FindingsChangeAuditLogSummary
 =============================
 
 .. currentmodule:: oci.data_safe.models

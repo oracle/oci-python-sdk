@@ -1,4 +1,4 @@
-FormatEntry
+﻿FormatEntry
 ===========
 
 .. currentmodule:: oci.data_safe.models

@@ -43,12 +43,14 @@ class NotificationsSummary(BaseService):
 
         :param platform_type:
             The value to assign to the platform_type property of this NotificationsSummary.
-            Allowed values for this property are: "IAAS", "SAAS", "PAAS"
+            Allowed values for this property are: "IAAS", "SAAS", "PAAS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type platform_type: str
 
         :param comms_manager_name:
             The value to assign to the comms_manager_name property of this NotificationsSummary.
-            Allowed values for this property are: "CN", "FUSION", "AS", "ERF"
+            Allowed values for this property are: "CN", "FUSION", "AS", "ERF", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type comms_manager_name: str
 
         :param excluded_realms:
@@ -69,7 +71,8 @@ class NotificationsSummary(BaseService):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this NotificationsSummary.
-            Allowed values for this property are: "ACTIVE", "DELETED"
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         """

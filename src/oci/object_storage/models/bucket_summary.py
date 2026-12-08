@@ -58,6 +58,8 @@ class BucketSummary(object):
 
         :param bucket_scope:
             The value to assign to the bucket_scope property of this BucketSummary.
+            Allowed values for this property are: "NAMESPACE", "REGION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type bucket_scope: str
 
         """
@@ -321,6 +323,9 @@ class BucketSummary(object):
         NAMESPACE: Only supports path-style bucket access, bucket name only needs to be unique within the tenancy and region.
         REGION: Supports both path-style and virtual-hosted URL style access, bucket name needs to be unique across all tenancies in the region.
 
+        Allowed values for this property are: "NAMESPACE", "REGION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The bucket_scope of this BucketSummary.
         :rtype: str
@@ -341,6 +346,9 @@ class BucketSummary(object):
         :param bucket_scope: The bucket_scope of this BucketSummary.
         :type: str
         """
+        allowed_values = ["NAMESPACE", "REGION"]
+        if not value_allowed_none_or_none_sentinel(bucket_scope, allowed_values):
+            bucket_scope = 'UNKNOWN_ENUM_VALUE'
         self._bucket_scope = bucket_scope
 
     def __repr__(self):

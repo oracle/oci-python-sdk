@@ -31,7 +31,8 @@ class TaskSummaryFromSQLTask(TaskSummary):
 
         :param model_type:
             The value to assign to the model_type property of this TaskSummaryFromSQLTask.
-            Allowed values for this property are: "INTEGRATION_TASK", "DATA_LOADER_TASK", "PIPELINE_TASK", "SQL_TASK", "OCI_DATAFLOW_TASK", "REST_TASK"
+            Allowed values for this property are: "INTEGRATION_TASK", "DATA_LOADER_TASK", "PIPELINE_TASK", "SQL_TASK", "OCI_DATAFLOW_TASK", "REST_TASK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param key:
@@ -104,7 +105,8 @@ class TaskSummaryFromSQLTask(TaskSummary):
 
         :param sql_script_type:
             The value to assign to the sql_script_type property of this TaskSummaryFromSQLTask.
-            Allowed values for this property are: "STORED_PROCEDURE", "SQL_CODE"
+            Allowed values for this property are: "STORED_PROCEDURE", "SQL_CODE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type sql_script_type: str
 
         :param operation:
@@ -204,7 +206,8 @@ class TaskSummaryFromSQLTask(TaskSummary):
         Gets the sql_script_type of this TaskSummaryFromSQLTask.
         Indicates whether the task is invoking a custom SQL script or stored procedure.
 
-        Allowed values for this property are: "STORED_PROCEDURE", "SQL_CODE"
+        Allowed values for this property are: "STORED_PROCEDURE", "SQL_CODE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The sql_script_type of this TaskSummaryFromSQLTask.
@@ -224,9 +227,7 @@ class TaskSummaryFromSQLTask(TaskSummary):
         """
         allowed_values = ["STORED_PROCEDURE", "SQL_CODE"]
         if not value_allowed_none_or_none_sentinel(sql_script_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `sql_script_type`, must be None or one of {allowed_values}"
-            )
+            sql_script_type = 'UNKNOWN_ENUM_VALUE'
         self._sql_script_type = sql_script_type
 
     @property

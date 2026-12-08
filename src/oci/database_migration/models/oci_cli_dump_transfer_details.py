@@ -27,7 +27,8 @@ class OciCliDumpTransferDetails(HostDumpTransferDetails):
 
         :param kind:
             The value to assign to the kind property of this OciCliDumpTransferDetails.
-            Allowed values for this property are: "CURL", "OCI_CLI"
+            Allowed values for this property are: "CURL", "OCI_CLI", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param oci_home:

@@ -1,4 +1,4 @@
-ReportCollection
+﻿ReportCollection
 ================
 
 .. currentmodule:: oci.data_safe.models

@@ -27,7 +27,8 @@ class FunctionCallingRequiredAction(RequiredAction):
 
         :param required_action_type:
             The value to assign to the required_action_type property of this FunctionCallingRequiredAction.
-            Allowed values for this property are: "HUMAN_APPROVAL_REQUIRED_ACTION", "FUNCTION_CALLING_REQUIRED_ACTION"
+            Allowed values for this property are: "HUMAN_APPROVAL_REQUIRED_ACTION", "FUNCTION_CALLING_REQUIRED_ACTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type required_action_type: str
 
         :param function_call:

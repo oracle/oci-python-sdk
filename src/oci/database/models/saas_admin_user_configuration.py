@@ -54,7 +54,8 @@ class SaasAdminUserConfiguration(object):
 
         :param access_type:
             The value to assign to the access_type property of this SaasAdminUserConfiguration.
-            Allowed values for this property are: "READ_ONLY", "READ_WRITE", "ADMIN"
+            Allowed values for this property are: "READ_ONLY", "READ_WRITE", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type access_type: str
 
         :param time_saas_admin_user_enabled:
@@ -220,7 +221,8 @@ class SaasAdminUserConfiguration(object):
         Gets the access_type of this SaasAdminUserConfiguration.
         The access type for the SaaS administrative user. If no access type is specified, the READ_ONLY access type is used.
 
-        Allowed values for this property are: "READ_ONLY", "READ_WRITE", "ADMIN"
+        Allowed values for this property are: "READ_ONLY", "READ_WRITE", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The access_type of this SaasAdminUserConfiguration.
@@ -240,9 +242,7 @@ class SaasAdminUserConfiguration(object):
         """
         allowed_values = ["READ_ONLY", "READ_WRITE", "ADMIN"]
         if not value_allowed_none_or_none_sentinel(access_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `access_type`, must be None or one of {allowed_values}"
-            )
+            access_type = 'UNKNOWN_ENUM_VALUE'
         self._access_type = access_type
 
     @property

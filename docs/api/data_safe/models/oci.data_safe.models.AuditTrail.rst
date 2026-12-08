@@ -1,4 +1,4 @@
-AuditTrail
+﻿AuditTrail
 ==========
 
 .. currentmodule:: oci.data_safe.models

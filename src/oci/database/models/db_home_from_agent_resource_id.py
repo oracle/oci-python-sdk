@@ -70,7 +70,8 @@ class DbHomeFromAgentResourceId(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DbHomeFromAgentResourceId.
-            Allowed values for this property are: "PROVISIONING", "AVAILABLE", "UPDATING", "TERMINATING", "TERMINATED", "FAILED"
+            Allowed values for this property are: "PROVISIONING", "AVAILABLE", "UPDATING", "TERMINATING", "TERMINATED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param db_system_id:
@@ -127,7 +128,8 @@ class DbHomeFromAgentResourceId(object):
 
         :param home_type:
             The value to assign to the home_type property of this DbHomeFromAgentResourceId.
-            Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED"
+            Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type home_type: str
 
         """
@@ -307,7 +309,8 @@ class DbHomeFromAgentResourceId(object):
         **[Required]** Gets the lifecycle_state of this DbHomeFromAgentResourceId.
         The current state of the Database Home.
 
-        Allowed values for this property are: "PROVISIONING", "AVAILABLE", "UPDATING", "TERMINATING", "TERMINATED", "FAILED"
+        Allowed values for this property are: "PROVISIONING", "AVAILABLE", "UPDATING", "TERMINATING", "TERMINATED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this DbHomeFromAgentResourceId.
@@ -327,9 +330,7 @@ class DbHomeFromAgentResourceId(object):
         """
         allowed_values = ["PROVISIONING", "AVAILABLE", "UPDATING", "TERMINATING", "TERMINATED", "FAILED"]
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
-            raise ValueError(
-                f"Invalid value for `lifecycle_state`, must be None or one of {allowed_values}"
-            )
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -684,7 +685,8 @@ class DbHomeFromAgentResourceId(object):
         Gets the home_type of this DbHomeFromAgentResourceId.
         Represents database home will be managed by oracle or customer
 
-        Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED"
+        Allowed values for this property are: "ORACLE_MANAGED", "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The home_type of this DbHomeFromAgentResourceId.
@@ -704,9 +706,7 @@ class DbHomeFromAgentResourceId(object):
         """
         allowed_values = ["ORACLE_MANAGED", "CUSTOMER_MANAGED"]
         if not value_allowed_none_or_none_sentinel(home_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `home_type`, must be None or one of {allowed_values}"
-            )
+            home_type = 'UNKNOWN_ENUM_VALUE'
         self._home_type = home_type
 
     def __repr__(self):

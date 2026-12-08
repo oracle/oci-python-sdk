@@ -24,7 +24,8 @@ class ConsumerGroupsCapabilityDetails(CapabilityDetails):
 
         :param type:
             The value to assign to the type property of this ConsumerGroupsCapabilityDetails.
-            Allowed values for this property are: "CONSUMER_GROUPS", "LARGE_MESSAGES"
+            Allowed values for this property are: "CONSUMER_GROUPS", "LARGE_MESSAGES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param is_primary_consumer_group_enabled:

@@ -54,8 +54,7 @@ class AdminOpnPartnerSummary(object):
 
         :param membership_status:
             The value to assign to the membership_status property of this AdminOpnPartnerSummary.
-            Allowed values for this property are: "ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS"
         :type membership_status: str
 
         :param membership_type:
@@ -306,8 +305,7 @@ class AdminOpnPartnerSummary(object):
         **[Required]** Gets the membership_status of this AdminOpnPartnerSummary.
         The OPN membership status.
 
-        Allowed values for this property are: "ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS"
 
 
         :return: The membership_status of this AdminOpnPartnerSummary.
@@ -327,7 +325,9 @@ class AdminOpnPartnerSummary(object):
         """
         allowed_values = ["ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS"]
         if not value_allowed_none_or_none_sentinel(membership_status, allowed_values):
-            membership_status = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `membership_status`, must be None or one of {allowed_values}"
+            )
         self._membership_status = membership_status
 
     @property

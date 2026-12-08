@@ -1,4 +1,4 @@
-ProtectionPolicyCollection
+﻿ProtectionPolicyCollection
 ==========================
 
 .. currentmodule:: oci.recovery.models

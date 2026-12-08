@@ -1,4 +1,4 @@
-SubsettingAnalyticsCollection
+﻿SubsettingAnalyticsCollection
 =============================
 
 .. currentmodule:: oci.data_safe.models

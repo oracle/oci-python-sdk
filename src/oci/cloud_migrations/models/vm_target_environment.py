@@ -27,7 +27,8 @@ class VmTargetEnvironment(TargetEnvironment):
 
         :param target_environment_type:
             The value to assign to the target_environment_type property of this VmTargetEnvironment.
-            Allowed values for this property are: "VM_TARGET_ENV", "OLVM_TARGET_ENV"
+            Allowed values for this property are: "VM_TARGET_ENV", "OLVM_TARGET_ENV", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_environment_type: str
 
         :param availability_domain:
@@ -56,6 +57,8 @@ class VmTargetEnvironment(TargetEnvironment):
 
         :param preferred_shape_type:
             The value to assign to the preferred_shape_type property of this VmTargetEnvironment.
+            Allowed values for this property are: "VM", "VM_INTEL", "VM_INTEL_Standard", "VM_INTEL_DensIO", "VM_INTEL_GPU", "VM_INTEL_Optimized", "VM_AMD", "VM_AMD_Standard", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type preferred_shape_type: str
 
         """
@@ -242,6 +245,9 @@ class VmTargetEnvironment(TargetEnvironment):
         Gets the preferred_shape_type of this VmTargetEnvironment.
         Preferred VM shape type provided by the customer.
 
+        Allowed values for this property are: "VM", "VM_INTEL", "VM_INTEL_Standard", "VM_INTEL_DensIO", "VM_INTEL_GPU", "VM_INTEL_Optimized", "VM_AMD", "VM_AMD_Standard", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The preferred_shape_type of this VmTargetEnvironment.
         :rtype: str
@@ -258,6 +264,9 @@ class VmTargetEnvironment(TargetEnvironment):
         :param preferred_shape_type: The preferred_shape_type of this VmTargetEnvironment.
         :type: str
         """
+        allowed_values = ["VM", "VM_INTEL", "VM_INTEL_Standard", "VM_INTEL_DensIO", "VM_INTEL_GPU", "VM_INTEL_Optimized", "VM_AMD", "VM_AMD_Standard"]
+        if not value_allowed_none_or_none_sentinel(preferred_shape_type, allowed_values):
+            preferred_shape_type = 'UNKNOWN_ENUM_VALUE'
         self._preferred_shape_type = preferred_shape_type
 
     def __repr__(self):

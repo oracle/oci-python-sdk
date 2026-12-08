@@ -126,7 +126,7 @@ class DatabaseRecoveryClient(object):
 
     def cancel_long_term_backup(self, long_term_backup_id, **kwargs):
         """
-        Cancels a long-term backup that is being created or scheduled to be created. You must specify the unique identifier or OCID of the long-term backup that you want to cancel. You can cancel a long-term backup only if the current state of the backup resource is WAITING_FOR_BACKUP_FROM_DB, or SCHEDULED_FOR_ARCHIVAL, or ARCHIVAL_IN_PROGRESS.
+        Cancels a long-term backup that is being created or scheduled to be created. You must specify the unique identifier or OCID of the long-term backup that you want to cancel. You can cancel a long-term backup only if the current state of the backup resource is `WAITING_FOR_BACKUP_FROM_DB`, or `SCHEDULED_FOR_ARCHIVAL`, or `ARCHIVAL_IN_PROGRESS`.
 
 
         :param str long_term_backup_id: (required)
@@ -985,6 +985,12 @@ class DatabaseRecoveryClient(object):
         """
         Creates a new Protected Database.
 
+        When a Protected Database is created using a protection policy that has cross-region replication enabled,
+        Recovery Service allocates the Protected Database in the source region and automatically creates a replica
+        in the target region. Replication begins automatically.
+
+        If replica creation in the target region fails, the create operation fails.
+
 
         :param oci.recovery.models.CreateProtectedDatabaseDetails create_protected_database_details: (required)
             Describes the parameters required to create a protected database.
@@ -1323,7 +1329,7 @@ class DatabaseRecoveryClient(object):
 
     def delete_long_term_backup(self, long_term_backup_id, **kwargs):
         """
-        Deletes a long-term backup. You can delete a long-term backup only if the current state of the backup is ACTIVE, FAILED, or CANCELED.
+        Deletes a long-term backup. You can delete a long-term backup only if the current state of the backup is `ACTIVE`, `FAILED`, or `CANCELED`.
 
 
         :param str long_term_backup_id: (required)
@@ -2647,6 +2653,14 @@ class DatabaseRecoveryClient(object):
         :param str recovery_service_subnet_id: (optional)
             The recovery service subnet OCID.
 
+        :param str health: (optional)
+            A filter to return only the resources that match the specified health.
+
+            Allowed values are: "PROTECTED", "WARNING", "ALERT", "UNKNOWN"
+
+        :param bool is_redo_logs_enabled: (optional)
+            Optional filter to return only resources whose isRedoLogsEnabled matches the specified value.
+
         :param str backup_cloud_location: (optional)
             Filter for cloud location of protected database.
 
@@ -2717,6 +2731,8 @@ class DatabaseRecoveryClient(object):
             "id",
             "protection_policy_id",
             "recovery_service_subnet_id",
+            "health",
+            "is_redo_logs_enabled",
             "backup_cloud_location",
             "limit",
             "page",
@@ -2734,6 +2750,13 @@ class DatabaseRecoveryClient(object):
             if kwargs['lifecycle_state'] not in lifecycle_state_allowed_values:
                 raise ValueError(
                     f"Invalid value for `lifecycle_state`, must be one of { lifecycle_state_allowed_values }"
+                )
+
+        if 'health' in kwargs:
+            health_allowed_values = ["PROTECTED", "WARNING", "ALERT", "UNKNOWN"]
+            if kwargs['health'] not in health_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `health`, must be one of { health_allowed_values }"
                 )
 
         if 'backup_cloud_location' in kwargs:
@@ -2764,6 +2787,8 @@ class DatabaseRecoveryClient(object):
             "id": kwargs.get("id", missing),
             "protectionPolicyId": kwargs.get("protection_policy_id", missing),
             "recoveryServiceSubnetId": kwargs.get("recovery_service_subnet_id", missing),
+            "health": kwargs.get("health", missing),
+            "isRedoLogsEnabled": kwargs.get("is_redo_logs_enabled", missing),
             "backupCloudLocation": kwargs.get("backup_cloud_location", missing),
             "limit": kwargs.get("limit", missing),
             "page": kwargs.get("page", missing),
@@ -3779,9 +3804,174 @@ class DatabaseRecoveryClient(object):
                 api_reference_link=api_reference_link,
                 required_arguments=required_arguments)
 
+    def summarize_protected_database_analytics(self, **kwargs):
+        """
+        Returns aggregated metrics, grouped by requested dimensions, for protected databases in a specified compartment.
+
+        For example:
+        `{
+          \"items\": [
+            {
+              \"dimensions\": { \"protectionPolicyId\": \"ocid1.policy.silver..\" },
+              \"metricName\": \"count\",
+              \"value\": 21,
+              \"metadata\": { \"displayName\": \"Silver\", \"retentionDays\": 35, \"isPredefinedPolicy\": true }
+            },
+            ...
+          ]
+        }`
+
+
+        :param str compartment_id: (optional)
+            The compartment OCID.
+
+        :param list[str] group_by: (optional)
+            The dimension used to return the aggregated metrics for the protected database.
+
+            You can group the metrics by the protected database health status (`health`), the real-time data protection status (`isRedoLogsEnabled`), the associated protection policy (`protectionPolicyId`), and the life cycle state (`lifecycleState`).
+
+            If you skip the `groupBy` parameter value, then the API returns a single aggregated value per metric, without grouping.
+            For example, for the `COUNT` metric, it returns the count of protected databases in the specified compartment.
+
+            Allowed values are: "HEALTH", "IS_REDO_LOGS_ENABLED", "PROTECTION_POLICY_ID", "LIFECYCLE_STATE"
+
+        :param list[str] metric_name: (optional)
+            The protected database metric. You can specify either one or both of these metric names.
+
+            Allowed values are:
+             - `COUNT`
+             - `BACKUP_SPACE_USED_IN_GBS`
+
+            Allowed values are: "COUNT", "BACKUP_SPACE_USED_IN_GBS"
+
+        :param bool should_include_deleted: (optional)
+            Indicates whether to include protected databases in the `Deleted` lifecycle state in the analytics aggregation.
+
+            If set to `true`, deleted protected databases are included. If set to `false`, deleted protected databases are excluded.
+
+        :param str page: (optional)
+            The page token representing the page at which to start retrieving results. This is usually retrieved from a previous list call.
+
+        :param str opc_request_id: (optional)
+            Unique identifier for the request.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.recovery.models.ProtectedDatabaseAnalyticsCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/recovery/summarize_protected_database_analytics.py.html>`__ to see an example of how to use summarize_protected_database_analytics API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = []
+        resource_path = "/protectedDatabaseAnalytics"
+        method = "GET"
+        operation_name = "summarize_protected_database_analytics"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/recovery-service/20210216/ProtectedDatabaseAnalyticsCollection/SummarizeProtectedDatabaseAnalytics"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "compartment_id",
+            "group_by",
+            "metric_name",
+            "should_include_deleted",
+            "page",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"summarize_protected_database_analytics got unknown kwargs: {extra_kwargs!r}")
+
+        if 'group_by' in kwargs:
+            group_by_allowed_values = ["HEALTH", "IS_REDO_LOGS_ENABLED", "PROTECTION_POLICY_ID", "LIFECYCLE_STATE"]
+            for group_by_item in kwargs['group_by']:
+                if group_by_item not in group_by_allowed_values:
+                    raise ValueError(
+                        f"Invalid value for `group_by`, must be one of { group_by_allowed_values }"
+                    )
+
+        if 'metric_name' in kwargs:
+            metric_name_allowed_values = ["COUNT", "BACKUP_SPACE_USED_IN_GBS"]
+            for metric_name_item in kwargs['metric_name']:
+                if metric_name_item not in metric_name_allowed_values:
+                    raise ValueError(
+                        f"Invalid value for `metric_name`, must be one of { metric_name_allowed_values }"
+                    )
+
+        query_params = {
+            "compartmentId": kwargs.get("compartment_id", missing),
+            "groupBy": self.base_client.generate_collection_format_param(kwargs.get("group_by", missing), 'multi'),
+            "metricName": self.base_client.generate_collection_format_param(kwargs.get("metric_name", missing), 'multi'),
+            "shouldIncludeDeleted": kwargs.get("should_include_deleted", missing),
+            "page": kwargs.get("page", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="ProtectedDatabaseAnalyticsCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="ProtectedDatabaseAnalyticsCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
     def update_long_term_backup(self, long_term_backup_id, update_long_term_backup_details, **kwargs):
         """
-        Updates the specified long term backup.
+        Performs an update of a specified long-term backup.
 
 
         :param str long_term_backup_id: (required)
@@ -3898,7 +4088,9 @@ class DatabaseRecoveryClient(object):
 
     def update_protected_database(self, protected_database_id, update_protected_database_details, **kwargs):
         """
-        Updates the Protected Database
+        Updates the Protected Database.
+        Updating an existing Protected Database from a policy without replication to a policy with replication is supported.
+        In that case, a replica is automatically created in the target region and replication begins automatically.
 
 
         :param str protected_database_id: (required)

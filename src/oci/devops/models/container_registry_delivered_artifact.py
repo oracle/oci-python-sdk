@@ -31,7 +31,8 @@ class ContainerRegistryDeliveredArtifact(DeliveredArtifact):
 
         :param artifact_type:
             The value to assign to the artifact_type property of this ContainerRegistryDeliveredArtifact.
-            Allowed values for this property are: "GENERIC_ARTIFACT", "OCIR"
+            Allowed values for this property are: "GENERIC_ARTIFACT", "OCIR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type artifact_type: str
 
         :param delivered_artifact_hash:

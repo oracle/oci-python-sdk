@@ -1,4 +1,4 @@
-Action
+﻿Action
 ======
 
 .. currentmodule:: oci.load_balancer.models

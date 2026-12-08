@@ -88,8 +88,7 @@ class ShapeNumaNodesPerSocketPlatformOptions(object):
         :type: list[str]
         """
         allowed_values = ["NPS0", "NPS1", "NPS2", "NPS4", "NPS6"]
-        if service_allowed_values:
-            service_allowed_values[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in service_allowed_values]
+        service_allowed_values = (service_allowed_values if service_allowed_values is None or service_allowed_values is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in service_allowed_values])
         self._service_allowed_values = service_allowed_values
 
     @property

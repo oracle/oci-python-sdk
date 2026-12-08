@@ -1,4 +1,4 @@
-SecurityPolicyEntryStateCollection
+﻿SecurityPolicyEntryStateCollection
 ==================================
 
 .. currentmodule:: oci.data_safe.models

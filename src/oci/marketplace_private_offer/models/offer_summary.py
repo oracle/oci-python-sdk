@@ -62,6 +62,8 @@ class OfferSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OfferSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -70,6 +72,8 @@ class OfferSummary(object):
 
         :param offer_status:
             The value to assign to the offer_status property of this OfferSummary.
+            Allowed values for this property are: "DRAFT", "PENDING_MARKETPLACE", "PENDING_BUYER", "EXPIRED", "ACCEPTED", "ACTIVE", "ENDED", "FAILED_SEND", "FAILED_ACCEPT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type offer_status: str
 
         :param buyer_information:
@@ -86,6 +90,8 @@ class OfferSummary(object):
 
         :param offer_type:
             The value to assign to the offer_type property of this OfferSummary.
+            Allowed values for this property are: "DIRECT", "MULTI_PARTY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type offer_type: str
 
         :param freeform_tags:
@@ -412,6 +418,9 @@ class OfferSummary(object):
         **[Required]** Gets the lifecycle_state of this OfferSummary.
         The current state of the Offer.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OfferSummary.
         :rtype: str
@@ -428,6 +437,9 @@ class OfferSummary(object):
         :param lifecycle_state: The lifecycle_state of this OfferSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -460,6 +472,9 @@ class OfferSummary(object):
         Gets the offer_status of this OfferSummary.
         The human readable representation of where the offer is at in it's contract lifecycle.
 
+        Allowed values for this property are: "DRAFT", "PENDING_MARKETPLACE", "PENDING_BUYER", "EXPIRED", "ACCEPTED", "ACTIVE", "ENDED", "FAILED_SEND", "FAILED_ACCEPT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The offer_status of this OfferSummary.
         :rtype: str
@@ -476,6 +491,9 @@ class OfferSummary(object):
         :param offer_status: The offer_status of this OfferSummary.
         :type: str
         """
+        allowed_values = ["DRAFT", "PENDING_MARKETPLACE", "PENDING_BUYER", "EXPIRED", "ACCEPTED", "ACTIVE", "ENDED", "FAILED_SEND", "FAILED_ACCEPT"]
+        if not value_allowed_none_or_none_sentinel(offer_status, allowed_values):
+            offer_status = 'UNKNOWN_ENUM_VALUE'
         self._offer_status = offer_status
 
     @property
@@ -544,6 +562,9 @@ class OfferSummary(object):
         Gets the offer_type of this OfferSummary.
         The type of the offer.
 
+        Allowed values for this property are: "DIRECT", "MULTI_PARTY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The offer_type of this OfferSummary.
         :rtype: str
@@ -560,6 +581,9 @@ class OfferSummary(object):
         :param offer_type: The offer_type of this OfferSummary.
         :type: str
         """
+        allowed_values = ["DIRECT", "MULTI_PARTY"]
+        if not value_allowed_none_or_none_sentinel(offer_type, allowed_values):
+            offer_type = 'UNKNOWN_ENUM_VALUE'
         self._offer_type = offer_type
 
     @property

@@ -1,4 +1,4 @@
-LoadBalancerProtocol
+﻿LoadBalancerProtocol
 ====================
 
 .. currentmodule:: oci.load_balancer.models

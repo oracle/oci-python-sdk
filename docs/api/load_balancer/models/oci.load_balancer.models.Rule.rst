@@ -1,4 +1,4 @@
-Rule
+﻿Rule
 ====
 
 .. currentmodule:: oci.load_balancer.models

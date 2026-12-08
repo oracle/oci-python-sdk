@@ -1,4 +1,4 @@
-CreateSensitiveTypeDetails
+﻿CreateSensitiveTypeDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

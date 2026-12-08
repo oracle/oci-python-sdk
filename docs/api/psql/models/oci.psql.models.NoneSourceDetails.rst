@@ -1,4 +1,4 @@
-NoneSourceDetails
+﻿NoneSourceDetails
 =================
 
 .. currentmodule:: oci.psql.models

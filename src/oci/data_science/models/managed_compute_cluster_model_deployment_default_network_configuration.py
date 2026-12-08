@@ -23,7 +23,8 @@ class ManagedComputeClusterModelDeploymentDefaultNetworkConfiguration(ManagedCom
 
         :param network_type:
             The value to assign to the network_type property of this ManagedComputeClusterModelDeploymentDefaultNetworkConfiguration.
-            Allowed values for this property are: "CUSTOM_NETWORK", "DEFAULT_NETWORK"
+            Allowed values for this property are: "CUSTOM_NETWORK", "DEFAULT_NETWORK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type network_type: str
 
         """

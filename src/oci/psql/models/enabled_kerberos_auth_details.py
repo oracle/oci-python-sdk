@@ -23,7 +23,8 @@ class EnabledKerberosAuthDetails(KerberosAuthDetails):
 
         :param kind:
             The value to assign to the kind property of this EnabledKerberosAuthDetails.
-            Allowed values for this property are: "ENABLED", "DISABLED"
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param credentials:

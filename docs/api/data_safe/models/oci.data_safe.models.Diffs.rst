@@ -1,4 +1,4 @@
-Diffs
+﻿Diffs
 =====
 
 .. currentmodule:: oci.data_safe.models

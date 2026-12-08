@@ -64,6 +64,8 @@ class WlsDomainSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this WlsDomainSummary.
+            Allowed values for this property are: "ACTIVE", "CREATING", "DELETED", "DELETING", "FAILED", "NEEDS_ATTENTION", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -299,6 +301,9 @@ class WlsDomainSummary(object):
         **[Required]** Gets the lifecycle_state of this WlsDomainSummary.
         The current state of the WebLogic domain.
 
+        Allowed values for this property are: "ACTIVE", "CREATING", "DELETED", "DELETING", "FAILED", "NEEDS_ATTENTION", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this WlsDomainSummary.
         :rtype: str
@@ -315,6 +320,9 @@ class WlsDomainSummary(object):
         :param lifecycle_state: The lifecycle_state of this WlsDomainSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "CREATING", "DELETED", "DELETING", "FAILED", "NEEDS_ATTENTION", "UPDATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

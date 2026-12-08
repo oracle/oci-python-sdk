@@ -1,4 +1,4 @@
-ShapeDetails
+﻿ShapeDetails
 ============
 
 .. currentmodule:: oci.load_balancer.models

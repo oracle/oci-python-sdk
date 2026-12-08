@@ -1,4 +1,4 @@
-WorkRequestError
+﻿WorkRequestError
 ================
 
 .. currentmodule:: oci.load_balancer.models

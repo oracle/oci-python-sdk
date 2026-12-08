@@ -28,7 +28,8 @@ class LogListTypeEndpoint(LogAnalyticsEndpoint):
 
         :param endpoint_type:
             The value to assign to the endpoint_type property of this LogListTypeEndpoint.
-            Allowed values for this property are: "LOG_LIST", "LOG"
+            Allowed values for this property are: "LOG_LIST", "LOG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type endpoint_type: str
 
         :param list_endpoint:

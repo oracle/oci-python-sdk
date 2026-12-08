@@ -23,7 +23,8 @@ class CertificateAuthorityIssuanceRule(CertificateAuthorityRule):
 
         :param rule_type:
             The value to assign to the rule_type property of this CertificateAuthorityIssuanceRule.
-            Allowed values for this property are: "CERTIFICATE_AUTHORITY_ISSUANCE_EXPIRY_RULE", "CERTIFICATE_AUTHORITY_ISSUANCE_RULE"
+            Allowed values for this property are: "CERTIFICATE_AUTHORITY_ISSUANCE_EXPIRY_RULE", "CERTIFICATE_AUTHORITY_ISSUANCE_RULE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rule_type: str
 
         :param path_length_constraint:

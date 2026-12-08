@@ -1,4 +1,4 @@
-WorkRequest
+﻿WorkRequest
 ===========
 
 .. currentmodule:: oci.load_balancer.models

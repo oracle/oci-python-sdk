@@ -1,4 +1,4 @@
-TemplateAnalyticsSummary
+﻿TemplateAnalyticsSummary
 ========================
 
 .. currentmodule:: oci.data_safe.models

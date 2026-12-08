@@ -38,6 +38,8 @@ class ReplicationScheduleSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ReplicationScheduleSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -213,6 +215,9 @@ class ReplicationScheduleSummary(object):
         **[Required]** Gets the lifecycle_state of this ReplicationScheduleSummary.
         Current state of the replication schedule.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ReplicationScheduleSummary.
         :rtype: str
@@ -229,6 +234,9 @@ class ReplicationScheduleSummary(object):
         :param lifecycle_state: The lifecycle_state of this ReplicationScheduleSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

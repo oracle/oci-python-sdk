@@ -1,4 +1,4 @@
-LongTermBackupSummary
+﻿LongTermBackupSummary
 =====================
 
 .. currentmodule:: oci.recovery.models

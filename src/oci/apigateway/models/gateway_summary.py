@@ -34,6 +34,8 @@ class GatewaySummary(object):
 
         :param endpoint_type:
             The value to assign to the endpoint_type property of this GatewaySummary.
+            Allowed values for this property are: "PUBLIC", "PRIVATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type endpoint_type: str
 
         :param subnet_id:
@@ -54,6 +56,8 @@ class GatewaySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this GatewaySummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -86,6 +90,8 @@ class GatewaySummary(object):
 
         :param ip_mode:
             The value to assign to the ip_mode property of this GatewaySummary.
+            Allowed values for this property are: "IPV4", "IPV6", "DUAL_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ip_mode: str
 
         """
@@ -242,6 +248,9 @@ class GatewaySummary(object):
 
         Example: `PUBLIC` or `PRIVATE`
 
+        Allowed values for this property are: "PUBLIC", "PRIVATE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The endpoint_type of this GatewaySummary.
         :rtype: str
@@ -261,6 +270,9 @@ class GatewaySummary(object):
         :param endpoint_type: The endpoint_type of this GatewaySummary.
         :type: str
         """
+        allowed_values = ["PUBLIC", "PRIVATE"]
+        if not value_allowed_none_or_none_sentinel(endpoint_type, allowed_values):
+            endpoint_type = 'UNKNOWN_ENUM_VALUE'
         self._endpoint_type = endpoint_type
 
     @property
@@ -371,6 +383,9 @@ class GatewaySummary(object):
         Gets the lifecycle_state of this GatewaySummary.
         The current state of the gateway.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this GatewaySummary.
         :rtype: str
@@ -387,6 +402,9 @@ class GatewaySummary(object):
         :param lifecycle_state: The lifecycle_state of this GatewaySummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -601,6 +619,9 @@ class GatewaySummary(object):
         address assigned to it.
         Example: `IPV4` or `IPV6` or `DUAL_STACK`
 
+        Allowed values for this property are: "IPV4", "IPV6", "DUAL_STACK", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The ip_mode of this GatewaySummary.
         :rtype: str
@@ -621,6 +642,9 @@ class GatewaySummary(object):
         :param ip_mode: The ip_mode of this GatewaySummary.
         :type: str
         """
+        allowed_values = ["IPV4", "IPV6", "DUAL_STACK"]
+        if not value_allowed_none_or_none_sentinel(ip_mode, allowed_values):
+            ip_mode = 'UNKNOWN_ENUM_VALUE'
         self._ip_mode = ip_mode
 
     def __repr__(self):

@@ -1,4 +1,4 @@
-UpdateReportDefinitionDetails
+﻿UpdateReportDefinitionDetails
 =============================
 
 .. currentmodule:: oci.data_safe.models

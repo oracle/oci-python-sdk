@@ -23,7 +23,8 @@ class NginxBlueGreenStrategy(OkeBlueGreenStrategy):
 
         :param strategy_type:
             The value to assign to the strategy_type property of this NginxBlueGreenStrategy.
-            Allowed values for this property are: "NGINX_BLUE_GREEN_STRATEGY"
+            Allowed values for this property are: "NGINX_BLUE_GREEN_STRATEGY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy_type: str
 
         :param namespace_a:

@@ -1,4 +1,4 @@
-DayBasedHorizontalScalingScheduleDetails
+﻿DayBasedHorizontalScalingScheduleDetails
 ========================================
 
 .. currentmodule:: oci.bds.models

@@ -23,7 +23,8 @@ class ObjectStoragePrefixOutputLocation(OutputLocation):
 
         :param output_location_type:
             The value to assign to the output_location_type property of this ObjectStoragePrefixOutputLocation.
-            Allowed values for this property are: "OBJECT_STORAGE_PREFIX"
+            Allowed values for this property are: "OBJECT_STORAGE_PREFIX", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type output_location_type: str
 
         :param namespace_name:

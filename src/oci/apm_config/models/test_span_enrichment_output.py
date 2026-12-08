@@ -23,7 +23,8 @@ class TestSpanEnrichmentOutput(TestOutput):
 
         :param test_type:
             The value to assign to the test_type property of this TestSpanEnrichmentOutput.
-            Allowed values for this property are: "SPAN_ENRICHMENT"
+            Allowed values for this property are: "SPAN_ENRICHMENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type test_type: str
 
         :param span:

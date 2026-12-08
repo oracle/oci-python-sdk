@@ -23,7 +23,8 @@ class Icmp6ApplicationSummary(ApplicationSummary):
 
         :param type:
             The value to assign to the type property of this Icmp6ApplicationSummary.
-            Allowed values for this property are: "ICMP", "ICMP_V6"
+            Allowed values for this property are: "ICMP", "ICMP_V6", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

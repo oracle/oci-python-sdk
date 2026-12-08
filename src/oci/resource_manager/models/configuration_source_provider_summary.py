@@ -49,10 +49,14 @@ class ConfigurationSourceProviderSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ConfigurationSourceProviderSummary.
+            Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param config_source_provider_type:
             The value to assign to the config_source_provider_type property of this ConfigurationSourceProviderSummary.
+            Allowed values for this property are: "BITBUCKET_CLOUD_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITHUB_ACCESS_TOKEN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_source_provider_type: str
 
         :param private_server_config_details:
@@ -281,6 +285,9 @@ class ConfigurationSourceProviderSummary(object):
 
         __ https://docs.oracle.com/iaas/Content/ResourceManager/Concepts/resourcemanager.htm#concepts__CSPStates
 
+        Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ConfigurationSourceProviderSummary.
         :rtype: str
@@ -301,6 +308,9 @@ class ConfigurationSourceProviderSummary(object):
         :param lifecycle_state: The lifecycle_state of this ConfigurationSourceProviderSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -312,6 +322,9 @@ class ConfigurationSourceProviderSummary(object):
         The `BITBUCKET_SERVER_ACCESS_TOKEN` type corresponds to Bitbucket Server.
         The `GITLAB_ACCESS_TOKEN` type corresponds to GitLab.
         The `GITHUB_ACCESS_TOKEN` type corresponds to GitHub.
+
+        Allowed values for this property are: "BITBUCKET_CLOUD_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITHUB_ACCESS_TOKEN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The config_source_provider_type of this ConfigurationSourceProviderSummary.
@@ -333,6 +346,9 @@ class ConfigurationSourceProviderSummary(object):
         :param config_source_provider_type: The config_source_provider_type of this ConfigurationSourceProviderSummary.
         :type: str
         """
+        allowed_values = ["BITBUCKET_CLOUD_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITHUB_ACCESS_TOKEN"]
+        if not value_allowed_none_or_none_sentinel(config_source_provider_type, allowed_values):
+            config_source_provider_type = 'UNKNOWN_ENUM_VALUE'
         self._config_source_provider_type = config_source_provider_type
 
     @property

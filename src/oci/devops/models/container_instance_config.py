@@ -23,7 +23,8 @@ class ContainerInstanceConfig(ContainerConfig):
 
         :param container_config_type:
             The value to assign to the container_config_type property of this ContainerInstanceConfig.
-            Allowed values for this property are: "CONTAINER_INSTANCE_CONFIG"
+            Allowed values for this property are: "CONTAINER_INSTANCE_CONFIG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type container_config_type: str
 
         :param compartment_id:

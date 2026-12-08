@@ -38,22 +38,32 @@ class MicrositeSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MicrositeSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this MicrositeSummary.
+            Allowed values for this property are: "PENDING", "NONE", "CREATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_CREATION", "ACTIVATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_ACTIVATION", "ACTIVATING_HOSTNAME_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_HOSTNAME_ACTIVATION", "READY_FOR_MAIN_ACTIVATION", "ACTIVATING_HOSTNAME", "FAILURE_HOSTNAME_ACTIVATION", "SENDING_BRAND_EVENT", "FAILURE_BRAND_EVENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param dns_management:
             The value to assign to the dns_management property of this MicrositeSummary.
+            Allowed values for this property are: "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dns_management: str
 
         :param dns_status:
             The value to assign to the dns_status property of this MicrositeSummary.
+            Allowed values for this property are: "ACTIVE", "NOT_CONFIRMED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dns_status: str
 
         :param certificate_management:
             The value to assign to the certificate_management property of this MicrositeSummary.
+            Allowed values for this property are: "ORACLE_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type certificate_management: str
 
         :param time_created:
@@ -219,6 +229,9 @@ class MicrositeSummary(object):
         **[Required]** Gets the lifecycle_state of this MicrositeSummary.
         microsite lifecyclestate
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this MicrositeSummary.
         :rtype: str
@@ -235,6 +248,9 @@ class MicrositeSummary(object):
         :param lifecycle_state: The lifecycle_state of this MicrositeSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -242,6 +258,9 @@ class MicrositeSummary(object):
         """
         Gets the lifecycle_details of this MicrositeSummary.
         Intermediate state for microsite
+
+        Allowed values for this property are: "PENDING", "NONE", "CREATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_CREATION", "ACTIVATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_ACTIVATION", "ACTIVATING_HOSTNAME_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_HOSTNAME_ACTIVATION", "READY_FOR_MAIN_ACTIVATION", "ACTIVATING_HOSTNAME", "FAILURE_HOSTNAME_ACTIVATION", "SENDING_BRAND_EVENT", "FAILURE_BRAND_EVENT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_details of this MicrositeSummary.
@@ -259,6 +278,9 @@ class MicrositeSummary(object):
         :param lifecycle_details: The lifecycle_details of this MicrositeSummary.
         :type: str
         """
+        allowed_values = ["PENDING", "NONE", "CREATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_CREATION", "ACTIVATING_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_ACTIVATION", "ACTIVATING_HOSTNAME_TEMP_PROPERTY", "FAILURE_TEMP_PROPERTY_HOSTNAME_ACTIVATION", "READY_FOR_MAIN_ACTIVATION", "ACTIVATING_HOSTNAME", "FAILURE_HOSTNAME_ACTIVATION", "SENDING_BRAND_EVENT", "FAILURE_BRAND_EVENT"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property
@@ -266,6 +288,9 @@ class MicrositeSummary(object):
         """
         **[Required]** Gets the dns_management of this MicrositeSummary.
         dns management type for microsite
+
+        Allowed values for this property are: "CUSTOMER_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The dns_management of this MicrositeSummary.
@@ -283,6 +308,9 @@ class MicrositeSummary(object):
         :param dns_management: The dns_management of this MicrositeSummary.
         :type: str
         """
+        allowed_values = ["CUSTOMER_MANAGED"]
+        if not value_allowed_none_or_none_sentinel(dns_management, allowed_values):
+            dns_management = 'UNKNOWN_ENUM_VALUE'
         self._dns_management = dns_management
 
     @property
@@ -290,6 +318,9 @@ class MicrositeSummary(object):
         """
         **[Required]** Gets the dns_status of this MicrositeSummary.
         dns status for microsite
+
+        Allowed values for this property are: "ACTIVE", "NOT_CONFIRMED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The dns_status of this MicrositeSummary.
@@ -307,6 +338,9 @@ class MicrositeSummary(object):
         :param dns_status: The dns_status of this MicrositeSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "NOT_CONFIRMED"]
+        if not value_allowed_none_or_none_sentinel(dns_status, allowed_values):
+            dns_status = 'UNKNOWN_ENUM_VALUE'
         self._dns_status = dns_status
 
     @property
@@ -314,6 +348,9 @@ class MicrositeSummary(object):
         """
         Gets the certificate_management of this MicrositeSummary.
         certificate type for microsite
+
+        Allowed values for this property are: "ORACLE_MANAGED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The certificate_management of this MicrositeSummary.
@@ -331,6 +368,9 @@ class MicrositeSummary(object):
         :param certificate_management: The certificate_management of this MicrositeSummary.
         :type: str
         """
+        allowed_values = ["ORACLE_MANAGED"]
+        if not value_allowed_none_or_none_sentinel(certificate_management, allowed_values):
+            certificate_management = 'UNKNOWN_ENUM_VALUE'
         self._certificate_management = certificate_management
 
     @property

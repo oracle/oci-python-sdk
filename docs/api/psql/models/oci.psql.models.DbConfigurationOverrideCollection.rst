@@ -1,4 +1,4 @@
-DbConfigurationOverrideCollection
+﻿DbConfigurationOverrideCollection
 =================================
 
 .. currentmodule:: oci.psql.models

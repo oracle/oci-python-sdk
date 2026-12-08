@@ -1,4 +1,4 @@
-SecurityAssessmentStatistics
+﻿SecurityAssessmentStatistics
 ============================
 
 .. currentmodule:: oci.data_safe.models

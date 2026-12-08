@@ -42,6 +42,8 @@ class GenerativeAiPrivateEndpointSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this GenerativeAiPrivateEndpointSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -70,6 +72,8 @@ class GenerativeAiPrivateEndpointSummary(object):
 
         :param resource_type:
             The value to assign to the resource_type property of this GenerativeAiPrivateEndpointSummary.
+            Allowed values for this property are: "APPLICATION", "ENDPOINT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type resource_type: str
 
         :param defined_tags:
@@ -271,6 +275,9 @@ class GenerativeAiPrivateEndpointSummary(object):
         **[Required]** Gets the lifecycle_state of this GenerativeAiPrivateEndpointSummary.
         The current state of the Generative AI Private Endpoint.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this GenerativeAiPrivateEndpointSummary.
         :rtype: str
@@ -287,6 +294,9 @@ class GenerativeAiPrivateEndpointSummary(object):
         :param lifecycle_state: The lifecycle_state of this GenerativeAiPrivateEndpointSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -447,6 +457,9 @@ class GenerativeAiPrivateEndpointSummary(object):
         Gets the resource_type of this GenerativeAiPrivateEndpointSummary.
         The resource type that Generative AI private endpoint can be used for.
 
+        Allowed values for this property are: "APPLICATION", "ENDPOINT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The resource_type of this GenerativeAiPrivateEndpointSummary.
         :rtype: str
@@ -463,6 +476,9 @@ class GenerativeAiPrivateEndpointSummary(object):
         :param resource_type: The resource_type of this GenerativeAiPrivateEndpointSummary.
         :type: str
         """
+        allowed_values = ["APPLICATION", "ENDPOINT"]
+        if not value_allowed_none_or_none_sentinel(resource_type, allowed_values):
+            resource_type = 'UNKNOWN_ENUM_VALUE'
         self._resource_type = resource_type
 
     @property

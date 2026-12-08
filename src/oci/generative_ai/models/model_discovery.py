@@ -38,7 +38,9 @@ class ModelDiscovery(object):
 
         :param capabilities:
             The value to assign to the capabilities property of this ModelDiscovery.
-        :type capabilities: list[oci.generative_ai.models.ModelCapability]
+            Allowed values for items in this list are: "TEXT_GENERATION", "TEXT_SUMMARIZATION", "TEXT_EMBEDDINGS", "FINE_TUNE", "CHAT", "TEXT_RERANK", "TEXT_TO_IMAGE", "IMAGE_TEXT_TO_IMAGE", "IMAGE_TEXT_TO_TEXT", "IMAGE_TEXT_TO_VIDEO", "IMAGE_TO_IMAGE", "REALTIME", "AUDIO_TO_AUDIO", "AUDIO_TO_TEXT", "TEXT_TO_AUDIO", "TEXT_TO_VIDEO", "AUDIO_TEXT_TO_TEXT", "AUDIO_TRANSLATION", "VIDEO_TEXT_TO_TEXT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type capabilities: list[str]
 
         :param api_capability:
             The value to assign to the api_capability property of this ModelDiscovery.
@@ -66,7 +68,7 @@ class ModelDiscovery(object):
         self.swagger_types = {
             'model_id': 'str',
             'vendor': 'str',
-            'capabilities': 'list[ModelCapability]',
+            'capabilities': 'list[str]',
             'api_capability': 'list[str]',
             'modality_support': 'list[ModelModalitySupport]',
             'model_access': 'str',
@@ -146,9 +148,12 @@ class ModelDiscovery(object):
         **[Required]** Gets the capabilities of this ModelDiscovery.
         Describes what this model can be used for.
 
+        Allowed values for items in this list are: "TEXT_GENERATION", "TEXT_SUMMARIZATION", "TEXT_EMBEDDINGS", "FINE_TUNE", "CHAT", "TEXT_RERANK", "TEXT_TO_IMAGE", "IMAGE_TEXT_TO_IMAGE", "IMAGE_TEXT_TO_TEXT", "IMAGE_TEXT_TO_VIDEO", "IMAGE_TO_IMAGE", "REALTIME", "AUDIO_TO_AUDIO", "AUDIO_TO_TEXT", "TEXT_TO_AUDIO", "TEXT_TO_VIDEO", "AUDIO_TEXT_TO_TEXT", "AUDIO_TRANSLATION", "VIDEO_TEXT_TO_TEXT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The capabilities of this ModelDiscovery.
-        :rtype: list[oci.generative_ai.models.ModelCapability]
+        :rtype: list[str]
         """
         return self._capabilities
 
@@ -160,8 +165,10 @@ class ModelDiscovery(object):
 
 
         :param capabilities: The capabilities of this ModelDiscovery.
-        :type: list[oci.generative_ai.models.ModelCapability]
+        :type: list[str]
         """
+        allowed_values = ["TEXT_GENERATION", "TEXT_SUMMARIZATION", "TEXT_EMBEDDINGS", "FINE_TUNE", "CHAT", "TEXT_RERANK", "TEXT_TO_IMAGE", "IMAGE_TEXT_TO_IMAGE", "IMAGE_TEXT_TO_TEXT", "IMAGE_TEXT_TO_VIDEO", "IMAGE_TO_IMAGE", "REALTIME", "AUDIO_TO_AUDIO", "AUDIO_TO_TEXT", "TEXT_TO_AUDIO", "TEXT_TO_VIDEO", "AUDIO_TEXT_TO_TEXT", "AUDIO_TRANSLATION", "VIDEO_TEXT_TO_TEXT"]
+        capabilities = (capabilities if capabilities is None or capabilities is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in capabilities])
         self._capabilities = capabilities
 
     @property

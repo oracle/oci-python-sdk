@@ -27,7 +27,8 @@ class OciObjectStorageDataSourceConfig(DataSourceConfig):
 
         :param data_source_config_type:
             The value to assign to the data_source_config_type property of this OciObjectStorageDataSourceConfig.
-            Allowed values for this property are: "OCI_OBJECT_STORAGE"
+            Allowed values for this property are: "OCI_OBJECT_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type data_source_config_type: str
 
         :param object_storage_prefixes:

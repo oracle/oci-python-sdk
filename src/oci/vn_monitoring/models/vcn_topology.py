@@ -27,7 +27,8 @@ class VcnTopology(Topology):
 
         :param type:
             The value to assign to the type property of this VcnTopology.
-            Allowed values for this property are: "NETWORKING", "VCN", "SUBNET", "PATH"
+            Allowed values for this property are: "NETWORKING", "VCN", "SUBNET", "PATH", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param entities:

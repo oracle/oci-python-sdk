@@ -1,4 +1,4 @@
-PatchFindingsDetails
+﻿PatchFindingsDetails
 ====================
 
 .. currentmodule:: oci.data_safe.models

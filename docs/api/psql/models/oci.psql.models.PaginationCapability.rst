@@ -1,4 +1,4 @@
-PaginationCapability
+﻿PaginationCapability
 ====================
 
 .. currentmodule:: oci.psql.models

@@ -396,8 +396,7 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpec(object):
         :type: list[str]
         """
         allowed_values = ["READ", "WRITE"]
-        if operations:
-            operations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in operations]
+        operations = (operations if operations is None or operations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in operations])
         self._operations = operations
 
     @property
@@ -426,8 +425,7 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpec(object):
         :type: list[str]
         """
         allowed_values = ["BASIC", "BEARER"]
-        if security_schemes:
-            security_schemes[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in security_schemes]
+        security_schemes = (security_schemes if security_schemes is None or security_schemes is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in security_schemes])
         self._security_schemes = security_schemes
 
     @property

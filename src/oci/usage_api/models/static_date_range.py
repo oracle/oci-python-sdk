@@ -23,7 +23,8 @@ class StaticDateRange(DateRange):
 
         :param date_range_type:
             The value to assign to the date_range_type property of this StaticDateRange.
-            Allowed values for this property are: "STATIC", "DYNAMIC"
+            Allowed values for this property are: "STATIC", "DYNAMIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type date_range_type: str
 
         :param time_usage_started:

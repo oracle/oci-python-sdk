@@ -38,6 +38,8 @@ class JobSummary(object):
 
         :param operation:
             The value to assign to the operation property of this JobSummary.
+            Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation: str
 
         :param job_operation_details:
@@ -62,6 +64,8 @@ class JobSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this JobSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -238,6 +242,9 @@ class JobSummary(object):
         Gets the operation of this JobSummary.
         The type of job executing
 
+        Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The operation of this JobSummary.
         :rtype: str
@@ -254,6 +261,9 @@ class JobSummary(object):
         :param operation: The operation of this JobSummary.
         :type: str
         """
+        allowed_values = ["PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK"]
+        if not value_allowed_none_or_none_sentinel(operation, allowed_values):
+            operation = 'UNKNOWN_ENUM_VALUE'
         self._operation = operation
 
     @property
@@ -392,6 +402,9 @@ class JobSummary(object):
 
         __ https://docs.oracle.com/iaas/Content/ResourceManager/Concepts/resourcemanager.htm#concepts__JobStates
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this JobSummary.
         :rtype: str
@@ -412,6 +425,9 @@ class JobSummary(object):
         :param lifecycle_state: The lifecycle_state of this JobSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

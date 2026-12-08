@@ -1,4 +1,4 @@
-CreateSubsettingRuleDetails
+﻿CreateSubsettingRuleDetails
 ===========================
 
 .. currentmodule:: oci.data_safe.models

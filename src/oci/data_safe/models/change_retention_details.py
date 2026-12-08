@@ -104,7 +104,8 @@ class ChangeRetentionDetails(object):
         """
         Gets the is_override_global_retention_setting of this ChangeRetentionDetails.
         Indicates whether audit retention settings like online and offline months set at the
-        target level override both the global settings and the target group level audit retention settings.
+        target level override both the global settings and the target group level audit retention settings or
+        audit retention settings set at target database group level override the global settings.
 
 
         :return: The is_override_global_retention_setting of this ChangeRetentionDetails.
@@ -117,7 +118,8 @@ class ChangeRetentionDetails(object):
         """
         Sets the is_override_global_retention_setting of this ChangeRetentionDetails.
         Indicates whether audit retention settings like online and offline months set at the
-        target level override both the global settings and the target group level audit retention settings.
+        target level override both the global settings and the target group level audit retention settings or
+        audit retention settings set at target database group level override the global settings.
 
 
         :param is_override_global_retention_setting: The is_override_global_retention_setting of this ChangeRetentionDetails.

@@ -51,7 +51,8 @@ class Saml2IdentityProvider(IdentityProvider):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this Saml2IdentityProvider.
-            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED"
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param inactive_status:

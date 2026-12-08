@@ -43,6 +43,8 @@ class WaitStageSummary(BuildPipelineStageSummary):
 
         :param build_pipeline_stage_type:
             The value to assign to the build_pipeline_stage_type property of this WaitStageSummary.
+            Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_pipeline_stage_type: str
 
         :param time_created:
@@ -55,6 +57,8 @@ class WaitStageSummary(BuildPipelineStageSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this WaitStageSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

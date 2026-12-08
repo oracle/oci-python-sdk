@@ -23,7 +23,8 @@ class CohereToolMessageV2(CohereMessageV2):
 
         :param role:
             The value to assign to the role property of this CohereToolMessageV2.
-            Allowed values for this property are: "ASSISTANT", "USER", "SYSTEM", "TOOL"
+            Allowed values for this property are: "ASSISTANT", "USER", "SYSTEM", "TOOL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type role: str
 
         :param content:

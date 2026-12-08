@@ -1,4 +1,4 @@
-GenerateSecurityAssessmentReportDetails
+﻿GenerateSecurityAssessmentReportDetails
 =======================================
 
 .. currentmodule:: oci.data_safe.models

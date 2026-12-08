@@ -1,4 +1,4 @@
-UpdateSensitiveTypePatternDetails
+﻿UpdateSensitiveTypePatternDetails
 =================================
 
 .. currentmodule:: oci.data_safe.models

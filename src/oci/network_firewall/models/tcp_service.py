@@ -23,7 +23,8 @@ class TcpService(Service):
 
         :param type:
             The value to assign to the type property of this TcpService.
-            Allowed values for this property are: "TCP_SERVICE", "UDP_SERVICE"
+            Allowed values for this property are: "TCP_SERVICE", "UDP_SERVICE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

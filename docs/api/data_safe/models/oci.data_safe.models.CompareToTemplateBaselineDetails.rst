@@ -1,4 +1,4 @@
-CompareToTemplateBaselineDetails
+﻿CompareToTemplateBaselineDetails
 ================================
 
 .. currentmodule:: oci.data_safe.models

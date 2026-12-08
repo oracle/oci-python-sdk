@@ -23,7 +23,8 @@ class ManagedComputeClusterWorkloadThresholdBasedPolicyDetails(ManagedComputeClu
 
         :param auto_scaling_policy_type:
             The value to assign to the auto_scaling_policy_type property of this ManagedComputeClusterWorkloadThresholdBasedPolicyDetails.
-            Allowed values for this property are: "THRESHOLD"
+            Allowed values for this property are: "THRESHOLD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type auto_scaling_policy_type: str
 
         :param rules:

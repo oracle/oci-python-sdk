@@ -1,4 +1,4 @@
-PointInTimeDbSystemSourceDetails
+﻿PointInTimeDbSystemSourceDetails
 ================================
 
 .. currentmodule:: oci.psql.models

@@ -23,7 +23,8 @@ class ManagedComputeClusterWorkloadFixedSizeScalingPolicy(ManagedComputeClusterW
 
         :param policy_type:
             The value to assign to the policy_type property of this ManagedComputeClusterWorkloadFixedSizeScalingPolicy.
-            Allowed values for this property are: "FIXED_SIZE", "AUTOSCALING"
+            Allowed values for this property are: "FIXED_SIZE", "AUTOSCALING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type policy_type: str
 
         :param instance_count:

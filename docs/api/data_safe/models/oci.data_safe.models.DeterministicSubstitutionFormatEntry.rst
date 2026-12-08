@@ -1,4 +1,4 @@
-DeterministicSubstitutionFormatEntry
+﻿DeterministicSubstitutionFormatEntry
 ====================================
 
 .. currentmodule:: oci.data_safe.models

@@ -319,8 +319,7 @@ class Shape(object):
         :type: list[str]
         """
         allowed_values = ["BASELINE_1_8", "BASELINE_1_2", "BASELINE_1_1"]
-        if baseline_ocpu_utilizations:
-            baseline_ocpu_utilizations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in baseline_ocpu_utilizations]
+        baseline_ocpu_utilizations = (baseline_ocpu_utilizations if baseline_ocpu_utilizations is None or baseline_ocpu_utilizations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in baseline_ocpu_utilizations])
         self._baseline_ocpu_utilizations = baseline_ocpu_utilizations
 
     @property
@@ -1015,8 +1014,7 @@ class Shape(object):
         :type: list[str]
         """
         allowed_values = ["DYNAMIC", "STATIC"]
-        if supported_resource_management:
-            supported_resource_management[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in supported_resource_management]
+        supported_resource_management = (supported_resource_management if supported_resource_management is None or supported_resource_management is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_resource_management])
         self._supported_resource_management = supported_resource_management
 
     @property

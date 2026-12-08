@@ -1,4 +1,4 @@
-CryptoSqlnetParameter
+﻿CryptoSqlnetParameter
 =====================
 
 .. currentmodule:: oci.data_safe.models

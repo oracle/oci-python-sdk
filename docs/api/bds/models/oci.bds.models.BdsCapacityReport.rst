@@ -1,4 +1,4 @@
-BdsCapacityReport
+﻿BdsCapacityReport
 =================
 
 .. currentmodule:: oci.bds.models

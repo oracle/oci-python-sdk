@@ -1,4 +1,4 @@
-UpdateAutoScalingConfigurationDetails
+﻿UpdateAutoScalingConfigurationDetails
 =====================================
 
 .. currentmodule:: oci.bds.models

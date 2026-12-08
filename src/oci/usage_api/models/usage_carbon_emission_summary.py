@@ -90,6 +90,8 @@ class UsageCarbonEmissionSummary(object):
 
         :param emission_type:
             The value to assign to the emission_type property of this UsageCarbonEmissionSummary.
+            Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type emission_type: str
 
         :param subscription_id:
@@ -580,6 +582,9 @@ class UsageCarbonEmissionSummary(object):
         Gets the emission_type of this UsageCarbonEmissionSummary.
         The emission type, such as MARKET_BASED or LOCATION_BASED.
 
+        Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The emission_type of this UsageCarbonEmissionSummary.
         :rtype: str
@@ -596,6 +601,9 @@ class UsageCarbonEmissionSummary(object):
         :param emission_type: The emission_type of this UsageCarbonEmissionSummary.
         :type: str
         """
+        allowed_values = ["MARKET_BASED", "LOCATION_BASED"]
+        if not value_allowed_none_or_none_sentinel(emission_type, allowed_values):
+            emission_type = 'UNKNOWN_ENUM_VALUE'
         self._emission_type = emission_type
 
     @property

@@ -23,7 +23,8 @@ class OcirContainerJobEnvironmentConfigurationDetails(JobEnvironmentConfiguratio
 
         :param job_environment_type:
             The value to assign to the job_environment_type property of this OcirContainerJobEnvironmentConfigurationDetails.
-            Allowed values for this property are: "OCIR_CONTAINER"
+            Allowed values for this property are: "OCIR_CONTAINER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type job_environment_type: str
 
         :param image:

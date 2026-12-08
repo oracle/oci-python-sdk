@@ -54,14 +54,20 @@ class UsageCarbonEmissionsReportQuery(object):
 
         :param emission_calculation_method:
             The value to assign to the emission_calculation_method property of this UsageCarbonEmissionsReportQuery.
+            Allowed values for this property are: "SPEND_BASED", "POWER_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type emission_calculation_method: str
 
         :param emission_type:
             The value to assign to the emission_type property of this UsageCarbonEmissionsReportQuery.
+            Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type emission_type: str
 
         :param granularity:
             The value to assign to the granularity property of this UsageCarbonEmissionsReportQuery.
+            Allowed values for this property are: "DAILY", "MONTHLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type granularity: str
 
         :param is_aggregate_by_time:
@@ -210,6 +216,9 @@ class UsageCarbonEmissionsReportQuery(object):
         Gets the emission_calculation_method of this UsageCarbonEmissionsReportQuery.
         Specifies the method used for emission calculation, such as POWER_BASED or SPEND_BASED
 
+        Allowed values for this property are: "SPEND_BASED", "POWER_BASED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The emission_calculation_method of this UsageCarbonEmissionsReportQuery.
         :rtype: str
@@ -226,6 +235,9 @@ class UsageCarbonEmissionsReportQuery(object):
         :param emission_calculation_method: The emission_calculation_method of this UsageCarbonEmissionsReportQuery.
         :type: str
         """
+        allowed_values = ["SPEND_BASED", "POWER_BASED"]
+        if not value_allowed_none_or_none_sentinel(emission_calculation_method, allowed_values):
+            emission_calculation_method = 'UNKNOWN_ENUM_VALUE'
         self._emission_calculation_method = emission_calculation_method
 
     @property
@@ -233,6 +245,9 @@ class UsageCarbonEmissionsReportQuery(object):
         """
         Gets the emission_type of this UsageCarbonEmissionsReportQuery.
         Specifies the type of emission, such as MARKET_BASED or LOCATION_BASED.
+
+        Allowed values for this property are: "MARKET_BASED", "LOCATION_BASED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The emission_type of this UsageCarbonEmissionsReportQuery.
@@ -250,6 +265,9 @@ class UsageCarbonEmissionsReportQuery(object):
         :param emission_type: The emission_type of this UsageCarbonEmissionsReportQuery.
         :type: str
         """
+        allowed_values = ["MARKET_BASED", "LOCATION_BASED"]
+        if not value_allowed_none_or_none_sentinel(emission_type, allowed_values):
+            emission_type = 'UNKNOWN_ENUM_VALUE'
         self._emission_type = emission_type
 
     @property
@@ -257,6 +275,9 @@ class UsageCarbonEmissionsReportQuery(object):
         """
         Gets the granularity of this UsageCarbonEmissionsReportQuery.
         The carbon emission granularity. DAILY - Daily data aggregation. MONTHLY - Monthly data aggregation.
+
+        Allowed values for this property are: "DAILY", "MONTHLY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The granularity of this UsageCarbonEmissionsReportQuery.
@@ -274,6 +295,9 @@ class UsageCarbonEmissionsReportQuery(object):
         :param granularity: The granularity of this UsageCarbonEmissionsReportQuery.
         :type: str
         """
+        allowed_values = ["DAILY", "MONTHLY"]
+        if not value_allowed_none_or_none_sentinel(granularity, allowed_values):
+            granularity = 'UNKNOWN_ENUM_VALUE'
         self._granularity = granularity
 
     @property

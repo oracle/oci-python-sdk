@@ -1,4 +1,4 @@
-CohereCitationSourceV2
+﻿CohereCitationSourceV2
 ======================
 
 .. currentmodule:: oci.generative_ai_inference.models

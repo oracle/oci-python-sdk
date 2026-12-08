@@ -23,7 +23,8 @@ class ApiBasedExecutionDetails(ExecutionDetails):
 
         :param execution_type:
             The value to assign to the execution_type property of this ApiBasedExecutionDetails.
-            Allowed values for this property are: "SCRIPT", "API", "TERRAFORM"
+            Allowed values for this property are: "SCRIPT", "API", "TERRAFORM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type execution_type: str
 
         :param endpoint:

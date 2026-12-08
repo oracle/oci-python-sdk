@@ -27,7 +27,8 @@ class LatestStreamingCursor(StreamingCursorDetails):
 
         :param kind:
             The value to assign to the kind property of this LatestStreamingCursor.
-            Allowed values for this property are: "LATEST", "TRIM_HORIZON"
+            Allowed values for this property are: "LATEST", "TRIM_HORIZON", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         """

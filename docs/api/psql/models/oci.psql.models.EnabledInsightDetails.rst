@@ -1,4 +1,4 @@
-EnabledInsightDetails
+﻿EnabledInsightDetails
 =====================
 
 .. currentmodule:: oci.psql.models

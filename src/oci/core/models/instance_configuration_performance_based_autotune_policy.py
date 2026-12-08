@@ -26,7 +26,8 @@ class InstanceConfigurationPerformanceBasedAutotunePolicy(InstanceConfigurationA
 
         :param autotune_type:
             The value to assign to the autotune_type property of this InstanceConfigurationPerformanceBasedAutotunePolicy.
-            Allowed values for this property are: "DETACHED_VOLUME", "PERFORMANCE_BASED"
+            Allowed values for this property are: "DETACHED_VOLUME", "PERFORMANCE_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type autotune_type: str
 
         :param max_vpus_per_gb:

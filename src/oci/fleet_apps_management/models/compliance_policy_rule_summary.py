@@ -84,6 +84,8 @@ class CompliancePolicyRuleSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this CompliancePolicyRuleSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -304,8 +306,7 @@ class CompliancePolicyRuleSummary(object):
         :type: list[str]
         """
         allowed_values = ["CRITICAL", "HIGH", "MEDIUM", "LOW"]
-        if severity:
-            severity[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in severity]
+        severity = (severity if severity is None or severity is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in severity])
         self._severity = severity
 
     @property
@@ -448,6 +449,9 @@ class CompliancePolicyRuleSummary(object):
         **[Required]** Gets the lifecycle_state of this CompliancePolicyRuleSummary.
         The current state of the CompliancePolicyRule.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this CompliancePolicyRuleSummary.
         :rtype: str
@@ -464,6 +468,9 @@ class CompliancePolicyRuleSummary(object):
         :param lifecycle_state: The lifecycle_state of this CompliancePolicyRuleSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

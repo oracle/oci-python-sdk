@@ -23,7 +23,8 @@ class StringTaskArgument(TaskArgument):
 
         :param kind:
             The value to assign to the kind property of this StringTaskArgument.
-            Allowed values for this property are: "STRING", "FILE"
+            Allowed values for this property are: "STRING", "FILE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param name:

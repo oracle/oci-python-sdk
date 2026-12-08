@@ -1,4 +1,4 @@
-SessionPersistenceConfigurationDetails
+﻿SessionPersistenceConfigurationDetails
 ======================================
 
 .. currentmodule:: oci.load_balancer.models

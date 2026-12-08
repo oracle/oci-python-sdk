@@ -23,7 +23,8 @@ class WarehouseViewDataObjectDetails(WarehouseDataObjectDetails):
 
         :param data_object_type:
             The value to assign to the data_object_type property of this WarehouseViewDataObjectDetails.
-            Allowed values for this property are: "VIEW", "TABLE"
+            Allowed values for this property are: "VIEW", "TABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type data_object_type: str
 
         :param columns_metadata:

@@ -23,7 +23,8 @@ class DatabaseToolConnection(DatabaseConnection):
 
         :param connection_type:
             The value to assign to the connection_type property of this DatabaseToolConnection.
-            Allowed values for this property are: "DATABASE_TOOL_CONNECTION"
+            Allowed values for this property are: "DATABASE_TOOL_CONNECTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param connection_id:

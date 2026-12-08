@@ -1,4 +1,4 @@
-CreateAlertPolicyDetails
+﻿CreateAlertPolicyDetails
 ========================
 
 .. currentmodule:: oci.data_safe.models

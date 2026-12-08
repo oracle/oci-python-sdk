@@ -12940,6 +12940,9 @@ class DataSafeClient(object):
             The resource will be updated or deleted only if the etag you
             provide matches the resource's current etag value.
 
+        :param str compartment_id: (optional)
+            The OCID of the compartment containing the security assessment.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -12975,7 +12978,8 @@ class DataSafeClient(object):
             "enable_strict_url_encoding",
             "retry_strategy",
             "opc_request_id",
-            "if_match"
+            "if_match",
+            "compartment_id"
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -12991,6 +12995,11 @@ class DataSafeClient(object):
         for (k, v) in six.iteritems(path_params):
             if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
                 raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        query_params = {
+            "compartmentId": kwargs.get("compartment_id", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
 
         header_params = {
             "accept": "application/json",
@@ -13016,6 +13025,7 @@ class DataSafeClient(object):
                 resource_path=resource_path,
                 method=method,
                 path_params=path_params,
+                query_params=query_params,
                 header_params=header_params,
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
@@ -13027,6 +13037,7 @@ class DataSafeClient(object):
                 resource_path=resource_path,
                 method=method,
                 path_params=path_params,
+                query_params=query_params,
                 header_params=header_params,
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
@@ -15419,6 +15430,9 @@ class DataSafeClient(object):
         :param str opc_request_id: (optional)
             Unique identifier for the request.
 
+        :param str compartment_id: (optional)
+            The OCID of the compartment containing the user assessment.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -15454,7 +15468,8 @@ class DataSafeClient(object):
             "enable_strict_url_encoding",
             "retry_strategy",
             "if_match",
-            "opc_request_id"
+            "opc_request_id",
+            "compartment_id"
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -15470,6 +15485,11 @@ class DataSafeClient(object):
         for (k, v) in six.iteritems(path_params):
             if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
                 raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        query_params = {
+            "compartmentId": kwargs.get("compartment_id", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
 
         header_params = {
             "accept": "application/json",
@@ -15495,6 +15515,7 @@ class DataSafeClient(object):
                 resource_path=resource_path,
                 method=method,
                 path_params=path_params,
+                query_params=query_params,
                 header_params=header_params,
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
@@ -15506,6 +15527,7 @@ class DataSafeClient(object):
                 resource_path=resource_path,
                 method=method,
                 path_params=path_params,
+                query_params=query_params,
                 header_params=header_params,
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
@@ -29091,6 +29113,11 @@ class DataSafeClient(object):
         :param str target_database_group_id: (optional)
             A filter to return the target database group that matches the specified OCID.
 
+        :param str target_type: (optional)
+            An optional filter to return audit trails for the specified target type.
+
+            Allowed values are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP"
+
         :param int limit: (optional)
             For list pagination. The maximum number of items to return per page in a paginated \"List\" call. For details about how pagination works, see `List Pagination`__.
 
@@ -29166,6 +29193,7 @@ class DataSafeClient(object):
             "display_name",
             "target_id",
             "target_database_group_id",
+            "target_type",
             "limit",
             "page",
             "lifecycle_state",
@@ -29184,6 +29212,13 @@ class DataSafeClient(object):
             if kwargs['access_level'] not in access_level_allowed_values:
                 raise ValueError(
                     f"Invalid value for `access_level`, must be one of { access_level_allowed_values }"
+                )
+
+        if 'target_type' in kwargs:
+            target_type_allowed_values = ["TARGET_DATABASE", "TARGET_DATABASE_GROUP"]
+            if kwargs['target_type'] not in target_type_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `target_type`, must be one of { target_type_allowed_values }"
                 )
 
         if 'lifecycle_state' in kwargs:
@@ -29222,6 +29257,7 @@ class DataSafeClient(object):
             "displayName": kwargs.get("display_name", missing),
             "targetId": kwargs.get("target_id", missing),
             "targetDatabaseGroupId": kwargs.get("target_database_group_id", missing),
+            "targetType": kwargs.get("target_type", missing),
             "limit": kwargs.get("limit", missing),
             "page": kwargs.get("page", missing),
             "lifecycleState": kwargs.get("lifecycle_state", missing),
@@ -49253,6 +49289,150 @@ class DataSafeClient(object):
                 query_params=query_params,
                 header_params=header_params,
                 response_type="TemplateAssociationAnalyticsCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def list_trail_deviations(self, audit_trail_id, **kwargs):
+        """
+        Gets differences between the target database group audit trail intent and target-level audit trail state or configuration.
+
+
+        :param str audit_trail_id: (required)
+            The OCID of the audit trail.
+
+        :param int limit: (optional)
+            For list pagination. The maximum number of items to return per page in a paginated \"List\" call. For details about how pagination works, see `List Pagination`__.
+
+            __ https://docs.oracle.com/en-us/iaas/Content/API/Concepts/usingapi.htm#nine
+
+        :param str page: (optional)
+            For list pagination. The page token representing the page at which to start retrieving results. It is usually retrieved from a previous \"List\" call. For details about how pagination works, see `List Pagination`__.
+
+            __ https://docs.oracle.com/en-us/iaas/Content/API/Concepts/usingapi.htm#nine
+
+        :param str deviation_type: (optional)
+            An optional filter to return trail deviations matching the specified deviation type.
+
+            Allowed values are: "RETENTION_WINDOW_EXCEEDED", "START_DATE_DEVIATION", "STATUS_DEVIATION", "AUTO_PURGE_DEVIATION", "UPDATE_LAST_ARCHIVAL_TIME_DEVIATION"
+
+        :param str target_database_id: (optional)
+            An optional filter to return trail deviations for the specified target database.
+
+        :param str opc_request_id: (optional)
+            Unique identifier for the request.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.data_safe.models.TrailDeviationCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/datasafe/list_trail_deviations.py.html>`__ to see an example of how to use list_trail_deviations API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['auditTrailId']
+        resource_path = "/auditTrails/{auditTrailId}/trailDeviations"
+        method = "GET"
+        operation_name = "list_trail_deviations"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/data-safe/20181201/AuditTrail/ListTrailDeviations"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "limit",
+            "page",
+            "deviation_type",
+            "target_database_id",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_trail_deviations got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "auditTrailId": audit_trail_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        if 'deviation_type' in kwargs:
+            deviation_type_allowed_values = ["RETENTION_WINDOW_EXCEEDED", "START_DATE_DEVIATION", "STATUS_DEVIATION", "AUTO_PURGE_DEVIATION", "UPDATE_LAST_ARCHIVAL_TIME_DEVIATION"]
+            if kwargs['deviation_type'] not in deviation_type_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `deviation_type`, must be one of { deviation_type_allowed_values }"
+                )
+
+        query_params = {
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "deviationType": kwargs.get("deviation_type", missing),
+            "targetDatabaseId": kwargs.get("target_database_id", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="TrailDeviationCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="TrailDeviationCollection",
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
                 operation_name=operation_name,

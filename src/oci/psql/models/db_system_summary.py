@@ -42,6 +42,8 @@ class DbSystemSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DbSystemSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -50,6 +52,8 @@ class DbSystemSummary(object):
 
         :param system_type:
             The value to assign to the system_type property of this DbSystemSummary.
+            Allowed values for this property are: "OCI_OPTIMIZED_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type system_type: str
 
         :param instance_count:
@@ -295,6 +299,9 @@ class DbSystemSummary(object):
         **[Required]** Gets the lifecycle_state of this DbSystemSummary.
         The current state of the database system.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DbSystemSummary.
         :rtype: str
@@ -311,6 +318,9 @@ class DbSystemSummary(object):
         :param lifecycle_state: The lifecycle_state of this DbSystemSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -343,6 +353,9 @@ class DbSystemSummary(object):
         **[Required]** Gets the system_type of this DbSystemSummary.
         Type of the database system.
 
+        Allowed values for this property are: "OCI_OPTIMIZED_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The system_type of this DbSystemSummary.
         :rtype: str
@@ -359,6 +372,9 @@ class DbSystemSummary(object):
         :param system_type: The system_type of this DbSystemSummary.
         :type: str
         """
+        allowed_values = ["OCI_OPTIMIZED_STORAGE"]
+        if not value_allowed_none_or_none_sentinel(system_type, allowed_values):
+            system_type = 'UNKNOWN_ENUM_VALUE'
         self._system_type = system_type
 
     @property

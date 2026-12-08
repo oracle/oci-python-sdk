@@ -1,4 +1,4 @@
-ManageBdsCertificateLevelTypeDetails
+﻿ManageBdsCertificateLevelTypeDetails
 ====================================
 
 .. currentmodule:: oci.bds.models

@@ -104,6 +104,8 @@ class ManagedMySqlDatabaseSummary(object):
 
         :param heat_wave_management_type:
             The value to assign to the heat_wave_management_type property of this ManagedMySqlDatabaseSummary.
+            Allowed values for this property are: "BASIC", "FULL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type heat_wave_management_type: str
 
         """
@@ -384,6 +386,9 @@ class ManagedMySqlDatabaseSummary(object):
         Gets the heat_wave_management_type of this ManagedMySqlDatabaseSummary.
         The selected management type for a HeatWave MySQL DB system.
 
+        Allowed values for this property are: "BASIC", "FULL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The heat_wave_management_type of this ManagedMySqlDatabaseSummary.
         :rtype: str
@@ -400,6 +405,9 @@ class ManagedMySqlDatabaseSummary(object):
         :param heat_wave_management_type: The heat_wave_management_type of this ManagedMySqlDatabaseSummary.
         :type: str
         """
+        allowed_values = ["BASIC", "FULL"]
+        if not value_allowed_none_or_none_sentinel(heat_wave_management_type, allowed_values):
+            heat_wave_management_type = 'UNKNOWN_ENUM_VALUE'
         self._heat_wave_management_type = heat_wave_management_type
 
     def __repr__(self):

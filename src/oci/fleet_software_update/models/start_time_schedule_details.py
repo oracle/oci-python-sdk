@@ -26,7 +26,8 @@ class StartTimeScheduleDetails(ScheduleDetails):
 
         :param type:
             The value to assign to the type property of this StartTimeScheduleDetails.
-            Allowed values for this property are: "START_TIME"
+            Allowed values for this property are: "START_TIME", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param time_to_start:

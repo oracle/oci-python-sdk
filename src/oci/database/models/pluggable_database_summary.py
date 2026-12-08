@@ -185,6 +185,10 @@ class PluggableDatabaseSummary(object):
             The value to assign to the patch_version property of this PluggableDatabaseSummary.
         :type patch_version: str
 
+        :param workload_identity_config:
+            The value to assign to the workload_identity_config property of this PluggableDatabaseSummary.
+        :type workload_identity_config: oci.database.models.WorkloadIdentityConfigDetails
+
         :param data_safe_state:
             The value to assign to the data_safe_state property of this PluggableDatabaseSummary.
             Allowed values for this property are: "ENABLED", "DISABLED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
@@ -212,6 +216,7 @@ class PluggableDatabaseSummary(object):
             'refreshable_clone_config': 'PluggableDatabaseRefreshableCloneConfig',
             'pdb_node_level_details': 'list[PluggableDatabaseNodeLevelDetails]',
             'patch_version': 'str',
+            'workload_identity_config': 'WorkloadIdentityConfigDetails',
             'data_safe_state': 'str'
         }
         self.attribute_map = {
@@ -234,6 +239,7 @@ class PluggableDatabaseSummary(object):
             'refreshable_clone_config': 'refreshableCloneConfig',
             'pdb_node_level_details': 'pdbNodeLevelDetails',
             'patch_version': 'patchVersion',
+            'workload_identity_config': 'workloadIdentityConfig',
             'data_safe_state': 'dataSafeState'
         }
         self._id = None
@@ -255,6 +261,7 @@ class PluggableDatabaseSummary(object):
         self._refreshable_clone_config = None
         self._pdb_node_level_details = None
         self._patch_version = None
+        self._workload_identity_config = None
         self._data_safe_state = None
 
     @property
@@ -752,6 +759,26 @@ class PluggableDatabaseSummary(object):
         :type: str
         """
         self._patch_version = patch_version
+
+    @property
+    def workload_identity_config(self):
+        """
+        Gets the workload_identity_config of this PluggableDatabaseSummary.
+
+        :return: The workload_identity_config of this PluggableDatabaseSummary.
+        :rtype: oci.database.models.WorkloadIdentityConfigDetails
+        """
+        return self._workload_identity_config
+
+    @workload_identity_config.setter
+    def workload_identity_config(self, workload_identity_config):
+        """
+        Sets the workload_identity_config of this PluggableDatabaseSummary.
+
+        :param workload_identity_config: The workload_identity_config of this PluggableDatabaseSummary.
+        :type: oci.database.models.WorkloadIdentityConfigDetails
+        """
+        self._workload_identity_config = workload_identity_config
 
     @property
     def data_safe_state(self):

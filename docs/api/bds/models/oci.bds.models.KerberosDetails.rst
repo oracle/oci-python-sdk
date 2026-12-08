@@ -1,4 +1,4 @@
-KerberosDetails
+﻿KerberosDetails
 ===============
 
 .. currentmodule:: oci.bds.models

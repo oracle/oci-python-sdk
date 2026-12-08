@@ -72,6 +72,8 @@ class OutboundConnectorSummary(object):
 
         :param connector_type:
             The value to assign to the connector_type property of this OutboundConnectorSummary.
+            Allowed values for this property are: "LDAPBIND", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connector_type: str
 
         :param freeform_tags:
@@ -346,6 +348,9 @@ class OutboundConnectorSummary(object):
         **[Required]** Gets the connector_type of this OutboundConnectorSummary.
         The account type of this outbound connector.
 
+        Allowed values for this property are: "LDAPBIND", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The connector_type of this OutboundConnectorSummary.
         :rtype: str
@@ -362,6 +367,9 @@ class OutboundConnectorSummary(object):
         :param connector_type: The connector_type of this OutboundConnectorSummary.
         :type: str
         """
+        allowed_values = ["LDAPBIND"]
+        if not value_allowed_none_or_none_sentinel(connector_type, allowed_values):
+            connector_type = 'UNKNOWN_ENUM_VALUE'
         self._connector_type = connector_type
 
     @property

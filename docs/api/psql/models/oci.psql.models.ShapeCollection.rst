@@ -1,4 +1,4 @@
-ShapeCollection
+﻿ShapeCollection
 ===============
 
 .. currentmodule:: oci.psql.models

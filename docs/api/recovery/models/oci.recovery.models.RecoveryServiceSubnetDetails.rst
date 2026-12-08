@@ -1,4 +1,4 @@
-RecoveryServiceSubnetDetails
+﻿RecoveryServiceSubnetDetails
 ============================
 
 .. currentmodule:: oci.recovery.models

@@ -52,6 +52,8 @@ class OccAvailabilityCatalogSummary(object):
 
         :param catalog_state:
             The value to assign to the catalog_state property of this OccAvailabilityCatalogSummary.
+            Allowed values for this property are: "NOT_UPLOADED", "UPLOAD_FAILED", "STAGED", "PUBLISHED", "OUTDATED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type catalog_state: str
 
         :param metadata_details:
@@ -68,6 +70,8 @@ class OccAvailabilityCatalogSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccAvailabilityCatalogSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -293,6 +297,9 @@ class OccAvailabilityCatalogSummary(object):
         **[Required]** Gets the catalog_state of this OccAvailabilityCatalogSummary.
         Represents whether this version of the availability catalog has been made available to the customer. The state is No by default.
 
+        Allowed values for this property are: "NOT_UPLOADED", "UPLOAD_FAILED", "STAGED", "PUBLISHED", "OUTDATED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The catalog_state of this OccAvailabilityCatalogSummary.
         :rtype: str
@@ -309,6 +316,9 @@ class OccAvailabilityCatalogSummary(object):
         :param catalog_state: The catalog_state of this OccAvailabilityCatalogSummary.
         :type: str
         """
+        allowed_values = ["NOT_UPLOADED", "UPLOAD_FAILED", "STAGED", "PUBLISHED", "OUTDATED", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(catalog_state, allowed_values):
+            catalog_state = 'UNKNOWN_ENUM_VALUE'
         self._catalog_state = catalog_state
 
     @property
@@ -385,6 +395,9 @@ class OccAvailabilityCatalogSummary(object):
         **[Required]** Gets the lifecycle_state of this OccAvailabilityCatalogSummary.
         The current lifecycle state of the customer group.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OccAvailabilityCatalogSummary.
         :rtype: str
@@ -401,6 +414,9 @@ class OccAvailabilityCatalogSummary(object):
         :param lifecycle_state: The lifecycle_state of this OccAvailabilityCatalogSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

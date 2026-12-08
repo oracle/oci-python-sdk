@@ -58,6 +58,8 @@ class ComputeHostGroupSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeHostGroupSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param is_targeted_placement_required:
@@ -373,6 +375,9 @@ class ComputeHostGroupSummary(object):
         **[Required]** Gets the lifecycle_state of this ComputeHostGroupSummary.
         The current state of the compute host group
 
+        Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ComputeHostGroupSummary.
         :rtype: str
@@ -389,6 +394,9 @@ class ComputeHostGroupSummary(object):
         :param lifecycle_state: The lifecycle_state of this ComputeHostGroupSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

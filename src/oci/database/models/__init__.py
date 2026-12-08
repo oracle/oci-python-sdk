@@ -448,6 +448,7 @@ from .ocp_us import OCPUs
 from .oci_key_details import OciKeyDetails
 from .oci_provider_set_key_version_details import OciProviderSetKeyVersionDetails
 from .oci_vault_key_management_system_details import OciVaultKeyManagementSystemDetails
+from .oci_workload_identity_provider_config import OciWorkloadIdentityProviderConfig
 from .okv_key_details import OkvKeyDetails
 from .oneoff_patch import OneoffPatch
 from .oneoff_patch_summary import OneoffPatchSummary
@@ -596,6 +597,7 @@ from .update_vm_cluster_network_details import UpdateVmClusterNetworkDetails
 from .upgrade_database_details import UpgradeDatabaseDetails
 from .upgrade_db_system_details import UpgradeDbSystemDetails
 from .vanity_url_details import VanityUrlDetails
+from .vector_user_config import VectorUserConfig
 from .version_scheme_details import VersionSchemeDetails
 from .version_scheme_from_version_series_details import VersionSchemeFromVersionSeriesDetails
 from .vm_cluster import VmCluster
@@ -612,6 +614,8 @@ from .vm_network_details import VmNetworkDetails
 from .volume_details import VolumeDetails
 from .window_preference_detail import WindowPreferenceDetail
 from .window_type_description import WindowTypeDescription
+from .workload_identity_config_details import WorkloadIdentityConfigDetails
+from .workload_identity_provider_config_base import WorkloadIdentityProviderConfigBase
 from .workload_type import WorkloadType
 
 # Maps type names to classes for database services.
@@ -1058,6 +1062,7 @@ database_type_mapping = {
     "OciKeyDetails": OciKeyDetails,
     "OciProviderSetKeyVersionDetails": OciProviderSetKeyVersionDetails,
     "OciVaultKeyManagementSystemDetails": OciVaultKeyManagementSystemDetails,
+    "OciWorkloadIdentityProviderConfig": OciWorkloadIdentityProviderConfig,
     "OkvKeyDetails": OkvKeyDetails,
     "OneoffPatch": OneoffPatch,
     "OneoffPatchSummary": OneoffPatchSummary,
@@ -1206,6 +1211,7 @@ database_type_mapping = {
     "UpgradeDatabaseDetails": UpgradeDatabaseDetails,
     "UpgradeDbSystemDetails": UpgradeDbSystemDetails,
     "VanityUrlDetails": VanityUrlDetails,
+    "VectorUserConfig": VectorUserConfig,
     "VersionSchemeDetails": VersionSchemeDetails,
     "VersionSchemeFromVersionSeriesDetails": VersionSchemeFromVersionSeriesDetails,
     "VmCluster": VmCluster,
@@ -1222,5 +1228,7 @@ database_type_mapping = {
     "VolumeDetails": VolumeDetails,
     "WindowPreferenceDetail": WindowPreferenceDetail,
     "WindowTypeDescription": WindowTypeDescription,
+    "WorkloadIdentityConfigDetails": WorkloadIdentityConfigDetails,
+    "WorkloadIdentityProviderConfigBase": WorkloadIdentityProviderConfigBase,
     "WorkloadType": WorkloadType
 }

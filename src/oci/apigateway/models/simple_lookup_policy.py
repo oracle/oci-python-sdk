@@ -23,7 +23,8 @@ class SimpleLookupPolicy(ResponseCacheLookupPolicy):
 
         :param type:
             The value to assign to the type property of this SimpleLookupPolicy.
-            Allowed values for this property are: "SIMPLE_LOOKUP_POLICY"
+            Allowed values for this property are: "SIMPLE_LOOKUP_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param is_enabled:

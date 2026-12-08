@@ -30,10 +30,18 @@ class AutoScalingConfigurationSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AutoScalingConfigurationSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
+
+        :param shape:
+            The value to assign to the shape property of this AutoScalingConfigurationSummary.
+        :type shape: str
 
         :param node_type:
             The value to assign to the node_type property of this AutoScalingConfigurationSummary.
+            Allowed values for this property are: "MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type node_type: str
 
         :param time_created:
@@ -57,6 +65,7 @@ class AutoScalingConfigurationSummary(object):
             'id': 'str',
             'display_name': 'str',
             'lifecycle_state': 'str',
+            'shape': 'str',
             'node_type': 'str',
             'time_created': 'datetime',
             'time_updated': 'datetime',
@@ -67,6 +76,7 @@ class AutoScalingConfigurationSummary(object):
             'id': 'id',
             'display_name': 'displayName',
             'lifecycle_state': 'lifecycleState',
+            'shape': 'shape',
             'node_type': 'nodeType',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
@@ -76,6 +86,7 @@ class AutoScalingConfigurationSummary(object):
         self._id = None
         self._display_name = None
         self._lifecycle_state = None
+        self._shape = None
         self._node_type = None
         self._time_created = None
         self._time_updated = None
@@ -136,6 +147,9 @@ class AutoScalingConfigurationSummary(object):
         **[Required]** Gets the lifecycle_state of this AutoScalingConfigurationSummary.
         The state of the autoscale configuration.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AutoScalingConfigurationSummary.
         :rtype: str
@@ -152,13 +166,43 @@ class AutoScalingConfigurationSummary(object):
         :param lifecycle_state: The lifecycle_state of this AutoScalingConfigurationSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "INACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
+
+    @property
+    def shape(self):
+        """
+        Gets the shape of this AutoScalingConfigurationSummary.
+        Shape to be used for autoscale
+
+
+        :return: The shape of this AutoScalingConfigurationSummary.
+        :rtype: str
+        """
+        return self._shape
+
+    @shape.setter
+    def shape(self, shape):
+        """
+        Sets the shape of this AutoScalingConfigurationSummary.
+        Shape to be used for autoscale
+
+
+        :param shape: The shape of this AutoScalingConfigurationSummary.
+        :type: str
+        """
+        self._shape = shape
 
     @property
     def node_type(self):
         """
         **[Required]** Gets the node_type of this AutoScalingConfigurationSummary.
         A node type that is managed by an autoscale configuration. The only supported types are WORKER and COMPUTE_ONLY_WORKER.
+
+        Allowed values for this property are: "MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The node_type of this AutoScalingConfigurationSummary.
@@ -176,6 +220,9 @@ class AutoScalingConfigurationSummary(object):
         :param node_type: The node_type of this AutoScalingConfigurationSummary.
         :type: str
         """
+        allowed_values = ["MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL"]
+        if not value_allowed_none_or_none_sentinel(node_type, allowed_values):
+            node_type = 'UNKNOWN_ENUM_VALUE'
         self._node_type = node_type
 
     @property

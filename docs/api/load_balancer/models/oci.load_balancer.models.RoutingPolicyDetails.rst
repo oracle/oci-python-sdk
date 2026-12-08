@@ -1,4 +1,4 @@
-RoutingPolicyDetails
+﻿RoutingPolicyDetails
 ====================
 
 .. currentmodule:: oci.load_balancer.models

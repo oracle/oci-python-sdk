@@ -76,6 +76,8 @@ class DiscoveryJobSummary(object):
 
         :param discovery_type:
             The value to assign to the discovery_type property of this DiscoveryJobSummary.
+            Allowed values for this property are: "ALL", "NEW", "MODIFIED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type discovery_type: str
 
         :param compartment_id:
@@ -317,6 +319,9 @@ class DiscoveryJobSummary(object):
         **[Required]** Gets the discovery_type of this DiscoveryJobSummary.
         The type of discovery.
 
+        Allowed values for this property are: "ALL", "NEW", "MODIFIED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The discovery_type of this DiscoveryJobSummary.
         :rtype: str
@@ -333,6 +338,9 @@ class DiscoveryJobSummary(object):
         :param discovery_type: The discovery_type of this DiscoveryJobSummary.
         :type: str
         """
+        allowed_values = ["ALL", "NEW", "MODIFIED", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(discovery_type, allowed_values):
+            discovery_type = 'UNKNOWN_ENUM_VALUE'
         self._discovery_type = discovery_type
 
     @property

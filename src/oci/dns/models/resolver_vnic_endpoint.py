@@ -30,7 +30,8 @@ class ResolverVnicEndpoint(ResolverEndpoint):
 
         :param endpoint_type:
             The value to assign to the endpoint_type property of this ResolverVnicEndpoint.
-            Allowed values for this property are: "VNIC"
+            Allowed values for this property are: "VNIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type endpoint_type: str
 
         :param forwarding_address:
@@ -71,7 +72,8 @@ class ResolverVnicEndpoint(ResolverEndpoint):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ResolverVnicEndpoint.
-            Allowed values for this property are: "ACTIVE", "CREATING", "DELETED", "DELETING", "FAILED", "UPDATING"
+            Allowed values for this property are: "ACTIVE", "CREATING", "DELETED", "DELETING", "FAILED", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param _self:

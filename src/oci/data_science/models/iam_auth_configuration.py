@@ -23,7 +23,8 @@ class IamAuthConfiguration(AuthConfiguration):
 
         :param type:
             The value to assign to the type property of this IamAuthConfiguration.
-            Allowed values for this property are: "IAM"
+            Allowed values for this property are: "IAM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """

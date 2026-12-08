@@ -46,6 +46,8 @@ class SandboxSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this SandboxSummary.
+            Allowed values for this property are: "RUNNING", "CREATING", "UPDATING", "DELETED", "FAILED", "SUSPENDING", "SUSPENDED", "RESUMING", "STOPPING", "STOPPED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param warmpool_name:
@@ -58,6 +60,8 @@ class SandboxSummary(object):
 
         :param published_port_auth_mode:
             The value to assign to the published_port_auth_mode property of this SandboxSummary.
+            Allowed values for this property are: "OCI_IAM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type published_port_auth_mode: str
 
         :param published_ports:
@@ -234,6 +238,9 @@ class SandboxSummary(object):
           - STOPPING
           - STOPPED
 
+        Allowed values for this property are: "RUNNING", "CREATING", "UPDATING", "DELETED", "FAILED", "SUSPENDING", "SUSPENDED", "RESUMING", "STOPPING", "STOPPED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this SandboxSummary.
         :rtype: str
@@ -261,6 +268,9 @@ class SandboxSummary(object):
         :param lifecycle_state: The lifecycle_state of this SandboxSummary.
         :type: str
         """
+        allowed_values = ["RUNNING", "CREATING", "UPDATING", "DELETED", "FAILED", "SUSPENDING", "SUSPENDED", "RESUMING", "STOPPING", "STOPPED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -317,6 +327,9 @@ class SandboxSummary(object):
         Gets the published_port_auth_mode of this SandboxSummary.
         Persisted published-port authorization mode. Absent for legacy sandboxes.
 
+        Allowed values for this property are: "OCI_IAM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The published_port_auth_mode of this SandboxSummary.
         :rtype: str
@@ -333,6 +346,9 @@ class SandboxSummary(object):
         :param published_port_auth_mode: The published_port_auth_mode of this SandboxSummary.
         :type: str
         """
+        allowed_values = ["OCI_IAM"]
+        if not value_allowed_none_or_none_sentinel(published_port_auth_mode, allowed_values):
+            published_port_auth_mode = 'UNKNOWN_ENUM_VALUE'
         self._published_port_auth_mode = published_port_auth_mode
 
     @property

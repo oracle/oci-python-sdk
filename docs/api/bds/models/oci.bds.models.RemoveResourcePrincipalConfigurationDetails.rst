@@ -1,4 +1,4 @@
-RemoveResourcePrincipalConfigurationDetails
+﻿RemoveResourcePrincipalConfigurationDetails
 ===========================================
 
 .. currentmodule:: oci.bds.models

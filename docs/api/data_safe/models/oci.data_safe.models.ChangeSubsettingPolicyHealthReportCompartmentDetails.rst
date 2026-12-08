@@ -1,4 +1,4 @@
-ChangeSubsettingPolicyHealthReportCompartmentDetails
+﻿ChangeSubsettingPolicyHealthReportCompartmentDetails
 ====================================================
 
 .. currentmodule:: oci.data_safe.models

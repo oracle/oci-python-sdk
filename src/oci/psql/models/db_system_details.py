@@ -22,6 +22,8 @@ class DbSystemDetails(object):
 
         :param system_type:
             The value to assign to the system_type property of this DbSystemDetails.
+            Allowed values for this property are: "OCI_OPTIMIZED_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type system_type: str
 
         :param db_version:
@@ -53,6 +55,9 @@ class DbSystemDetails(object):
         **[Required]** Gets the system_type of this DbSystemDetails.
         Type of the database system.
 
+        Allowed values for this property are: "OCI_OPTIMIZED_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The system_type of this DbSystemDetails.
         :rtype: str
@@ -69,6 +74,9 @@ class DbSystemDetails(object):
         :param system_type: The system_type of this DbSystemDetails.
         :type: str
         """
+        allowed_values = ["OCI_OPTIMIZED_STORAGE"]
+        if not value_allowed_none_or_none_sentinel(system_type, allowed_values):
+            system_type = 'UNKNOWN_ENUM_VALUE'
         self._system_type = system_type
 
     @property

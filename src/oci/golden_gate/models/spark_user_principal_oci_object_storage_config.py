@@ -25,7 +25,8 @@ class SparkUserPrincipalOciObjectStorageConfig(SparkOciObjectStorageConfig):
 
         :param authentication_type:
             The value to assign to the authentication_type property of this SparkUserPrincipalOciObjectStorageConfig.
-            Allowed values for this property are: "USER_PRINCIPAL", "RESOURCE_PRINCIPAL", "CUSTOMER_SECRET_KEY", "PRE_AUTHENTICATED_REQUEST"
+            Allowed values for this property are: "USER_PRINCIPAL", "RESOURCE_PRINCIPAL", "CUSTOMER_SECRET_KEY", "PRE_AUTHENTICATED_REQUEST", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_type: str
 
         :param region:

@@ -784,8 +784,7 @@ class Repository(object):
         :type: list[str]
         """
         allowed_values = ["PUSH", "PULL_REQUEST_CREATED", "PULL_REQUEST_UPDATED", "COMMIT_UPDATES"]
-        if trigger_build_events:
-            trigger_build_events[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in trigger_build_events]
+        trigger_build_events = (trigger_build_events if trigger_build_events is None or trigger_build_events is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in trigger_build_events])
         self._trigger_build_events = trigger_build_events
 
     @property

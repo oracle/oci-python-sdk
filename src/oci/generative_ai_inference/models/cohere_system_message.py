@@ -23,7 +23,8 @@ class CohereSystemMessage(CohereMessage):
 
         :param role:
             The value to assign to the role property of this CohereSystemMessage.
-            Allowed values for this property are: "CHATBOT", "USER", "SYSTEM", "TOOL"
+            Allowed values for this property are: "CHATBOT", "USER", "SYSTEM", "TOOL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type role: str
 
         :param message:

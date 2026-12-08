@@ -584,8 +584,7 @@ class UserSummary(object):
         :type: list[str]
         """
         allowed_values = ["ADMIN_PRIVILEGED", "APPLICATION", "PRIVILEGED", "SCHEMA", "NON_PRIVILEGED"]
-        if user_types:
-            user_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in user_types]
+        user_types = (user_types if user_types is None or user_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in user_types])
         self._user_types = user_types
 
     @property
@@ -614,8 +613,7 @@ class UserSummary(object):
         :type: list[str]
         """
         allowed_values = ["PDB_DBA", "DBA", "DV_ADMIN", "AUDIT_ADMIN"]
-        if admin_roles:
-            admin_roles[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in admin_roles]
+        admin_roles = (admin_roles if admin_roles is None or admin_roles is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in admin_roles])
         self._admin_roles = admin_roles
 
     @property

@@ -26,12 +26,14 @@ class AddFleetInstallationSitesDetails(object):
 
         :param post_installation_actions:
             The value to assign to the post_installation_actions property of this AddFleetInstallationSitesDetails.
-        :type post_installation_actions: list[oci.jms.models.PostInstallationActions]
+            Allowed values for items in this list are: "CHANGE_MINIMUM_KEY_LENGTH_FOR_EC", "CHANGE_MINIMUM_KEY_LENGTH_FOR_DSA", "CHANGE_MINIMUM_KEY_LENGTH_FOR_DIFFIE_HELLMAN", "CHANGE_MINIMUM_KEY_LENGTH_FOR_RSA_SIGNED_JARS", "DISABLE_TLS", "USE_OS_CACERTS", "USE_SYSTEM_PROXIES", "SETUP_HTTP_PROXY", "SETUP_HTTPS_PROXY", "SETUP_FTP_PROXY", "SETUP_SOCKS_PROXY", "ADD_FILE_HANDLER", "LOGGING_LEVEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type post_installation_actions: list[str]
 
         """
         self.swagger_types = {
             'installation_sites': 'list[NewInstallationSite]',
-            'post_installation_actions': 'list[PostInstallationActions]'
+            'post_installation_actions': 'list[str]'
         }
         self.attribute_map = {
             'installation_sites': 'installationSites',
@@ -70,9 +72,12 @@ class AddFleetInstallationSitesDetails(object):
         Gets the post_installation_actions of this AddFleetInstallationSitesDetails.
         Optional list of post java installation actions
 
+        Allowed values for items in this list are: "CHANGE_MINIMUM_KEY_LENGTH_FOR_EC", "CHANGE_MINIMUM_KEY_LENGTH_FOR_DSA", "CHANGE_MINIMUM_KEY_LENGTH_FOR_DIFFIE_HELLMAN", "CHANGE_MINIMUM_KEY_LENGTH_FOR_RSA_SIGNED_JARS", "DISABLE_TLS", "USE_OS_CACERTS", "USE_SYSTEM_PROXIES", "SETUP_HTTP_PROXY", "SETUP_HTTPS_PROXY", "SETUP_FTP_PROXY", "SETUP_SOCKS_PROXY", "ADD_FILE_HANDLER", "LOGGING_LEVEL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The post_installation_actions of this AddFleetInstallationSitesDetails.
-        :rtype: list[oci.jms.models.PostInstallationActions]
+        :rtype: list[str]
         """
         return self._post_installation_actions
 
@@ -84,8 +89,10 @@ class AddFleetInstallationSitesDetails(object):
 
 
         :param post_installation_actions: The post_installation_actions of this AddFleetInstallationSitesDetails.
-        :type: list[oci.jms.models.PostInstallationActions]
+        :type: list[str]
         """
+        allowed_values = ["CHANGE_MINIMUM_KEY_LENGTH_FOR_EC", "CHANGE_MINIMUM_KEY_LENGTH_FOR_DSA", "CHANGE_MINIMUM_KEY_LENGTH_FOR_DIFFIE_HELLMAN", "CHANGE_MINIMUM_KEY_LENGTH_FOR_RSA_SIGNED_JARS", "DISABLE_TLS", "USE_OS_CACERTS", "USE_SYSTEM_PROXIES", "SETUP_HTTP_PROXY", "SETUP_HTTPS_PROXY", "SETUP_FTP_PROXY", "SETUP_SOCKS_PROXY", "ADD_FILE_HANDLER", "LOGGING_LEVEL"]
+        post_installation_actions = (post_installation_actions if post_installation_actions is None or post_installation_actions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in post_installation_actions])
         self._post_installation_actions = post_installation_actions
 
     def __repr__(self):

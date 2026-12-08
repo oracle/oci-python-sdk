@@ -18,6 +18,12 @@ Psql
     :nosignatures:
     :template: autosummary/model_class.rst
 
+    oci.psql.models.AutoscalingExecutionSchedule
+    oci.psql.models.AutoscalingMetric
+    oci.psql.models.AutoscalingPolicy
+    oci.psql.models.AutoscalingPolicyDetails
+    oci.psql.models.AutoscalingTarget
+    oci.psql.models.AutoscalingThresholdRule
     oci.psql.models.Backup
     oci.psql.models.BackupCollection
     oci.psql.models.BackupCopyDetails
@@ -103,10 +109,13 @@ Psql
     oci.psql.models.PointInTimeDbSystemSourceDetails
     oci.psql.models.PrimaryDbInstanceDetails
     oci.psql.models.PrimaryDbSystemSourceDetails
+    oci.psql.models.ReadReplicasAutoscalingTarget
+    oci.psql.models.ReadReplicasAutoscalingTargetCapacity
     oci.psql.models.ReplicationConfig
     oci.psql.models.ResetMasterUserPasswordDetails
     oci.psql.models.RestartDbInstanceInDbSystemDetails
     oci.psql.models.RestoreDbSystemDetails
+    oci.psql.models.ScheduledAutoscalingPolicy
     oci.psql.models.ShapeCollection
     oci.psql.models.ShapeMemoryOptions
     oci.psql.models.ShapeOcpuOptions
@@ -119,6 +128,7 @@ Psql
     oci.psql.models.StartDbSystemDetails
     oci.psql.models.StorageDetails
     oci.psql.models.SwitchOverDetails
+    oci.psql.models.ThresholdAutoscalingPolicy
     oci.psql.models.UpdateBackupDetails
     oci.psql.models.UpdateConfigurationDetails
     oci.psql.models.UpdateDbConfigParams

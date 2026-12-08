@@ -1,4 +1,4 @@
-SubsettingErrorCollection
+﻿SubsettingErrorCollection
 =========================
 
 .. currentmodule:: oci.data_safe.models

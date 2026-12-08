@@ -59,7 +59,8 @@ class NvmeVolumeAttachment(VolumeAttachment):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this NvmeVolumeAttachment.
-            Allowed values for this property are: "ATTACHING", "ATTACHED", "DETACHING", "DETACHED"
+            Allowed values for this property are: "ATTACHING", "ATTACHED", "DETACHING", "DETACHED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -84,7 +85,8 @@ class NvmeVolumeAttachment(VolumeAttachment):
 
         :param iscsi_login_state:
             The value to assign to the iscsi_login_state property of this NvmeVolumeAttachment.
-            Allowed values for this property are: "UNKNOWN", "LOGGING_IN", "LOGIN_SUCCEEDED", "LOGIN_FAILED", "LOGGING_OUT", "LOGOUT_SUCCEEDED", "LOGOUT_FAILED"
+            Allowed values for this property are: "UNKNOWN", "LOGGING_IN", "LOGIN_SUCCEEDED", "LOGIN_FAILED", "LOGGING_OUT", "LOGOUT_SUCCEEDED", "LOGOUT_FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type iscsi_login_state: str
 
         :param is_volume_created_during_launch:

@@ -1,4 +1,4 @@
-DeterministicEncryptionDateFormatEntry
+﻿DeterministicEncryptionDateFormatEntry
 ======================================
 
 .. currentmodule:: oci.data_safe.models

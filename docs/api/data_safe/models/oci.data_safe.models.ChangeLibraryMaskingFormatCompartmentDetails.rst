@@ -1,4 +1,4 @@
-ChangeLibraryMaskingFormatCompartmentDetails
+﻿ChangeLibraryMaskingFormatCompartmentDetails
 ============================================
 
 .. currentmodule:: oci.data_safe.models

@@ -26,7 +26,8 @@ class ImageIdFsuTargetDetails(FsuGoalVersionDetails):
 
         :param type:
             The value to assign to the type property of this ImageIdFsuTargetDetails.
-            Allowed values for this property are: "VERSION", "IMAGE_ID", "EXADB_STACK"
+            Allowed values for this property are: "VERSION", "IMAGE_ID", "EXADB_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param is_older_version_acknowledged:
@@ -35,7 +36,8 @@ class ImageIdFsuTargetDetails(FsuGoalVersionDetails):
 
         :param home_policy:
             The value to assign to the home_policy property of this ImageIdFsuTargetDetails.
-            Allowed values for this property are: "CREATE_NEW", "USE_EXISTING"
+            Allowed values for this property are: "CREATE_NEW", "USE_EXISTING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type home_policy: str
 
         :param new_home_prefix:

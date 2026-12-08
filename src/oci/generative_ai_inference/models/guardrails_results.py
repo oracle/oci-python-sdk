@@ -32,20 +32,27 @@ class GuardrailsResults(object):
             The value to assign to the prompt_injection property of this GuardrailsResults.
         :type prompt_injection: oci.generative_ai_inference.models.PromptInjectionProtectionResult
 
+        :param topic_moderation:
+            The value to assign to the topic_moderation property of this GuardrailsResults.
+        :type topic_moderation: oci.generative_ai_inference.models.TopicModerationResult
+
         """
         self.swagger_types = {
             'content_moderation': 'ContentModerationResult',
             'personally_identifiable_information': 'list[PersonallyIdentifiableInformationResult]',
-            'prompt_injection': 'PromptInjectionProtectionResult'
+            'prompt_injection': 'PromptInjectionProtectionResult',
+            'topic_moderation': 'TopicModerationResult'
         }
         self.attribute_map = {
             'content_moderation': 'contentModeration',
             'personally_identifiable_information': 'personallyIdentifiableInformation',
-            'prompt_injection': 'promptInjection'
+            'prompt_injection': 'promptInjection',
+            'topic_moderation': 'topicModeration'
         }
         self._content_moderation = None
         self._personally_identifiable_information = None
         self._prompt_injection = None
+        self._topic_moderation = None
 
     @property
     def content_moderation(self):
@@ -110,6 +117,26 @@ class GuardrailsResults(object):
         :type: oci.generative_ai_inference.models.PromptInjectionProtectionResult
         """
         self._prompt_injection = prompt_injection
+
+    @property
+    def topic_moderation(self):
+        """
+        Gets the topic_moderation of this GuardrailsResults.
+
+        :return: The topic_moderation of this GuardrailsResults.
+        :rtype: oci.generative_ai_inference.models.TopicModerationResult
+        """
+        return self._topic_moderation
+
+    @topic_moderation.setter
+    def topic_moderation(self, topic_moderation):
+        """
+        Sets the topic_moderation of this GuardrailsResults.
+
+        :param topic_moderation: The topic_moderation of this GuardrailsResults.
+        :type: oci.generative_ai_inference.models.TopicModerationResult
+        """
+        self._topic_moderation = topic_moderation
 
     def __repr__(self):
         return formatted_flat_dict(self)

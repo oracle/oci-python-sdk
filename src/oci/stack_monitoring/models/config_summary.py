@@ -50,10 +50,14 @@ class ConfigSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ConfigSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param config_type:
             The value to assign to the config_type property of this ConfigSummary.
+            Allowed values for this property are: "AUTO_PROMOTE", "COMPUTE_AUTO_ACTIVATE_PLUGIN", "LICENSE_AUTO_ASSIGN", "LICENSE_ENTERPRISE_EXTENSIBILITY", "ONBOARD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_type: str
 
         :param freeform_tags:
@@ -255,6 +259,9 @@ class ConfigSummary(object):
         **[Required]** Gets the lifecycle_state of this ConfigSummary.
         The current state of the configuration.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ConfigSummary.
         :rtype: str
@@ -271,6 +278,9 @@ class ConfigSummary(object):
         :param lifecycle_state: The lifecycle_state of this ConfigSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -278,6 +288,9 @@ class ConfigSummary(object):
         """
         **[Required]** Gets the config_type of this ConfigSummary.
         The type of configuration.
+
+        Allowed values for this property are: "AUTO_PROMOTE", "COMPUTE_AUTO_ACTIVATE_PLUGIN", "LICENSE_AUTO_ASSIGN", "LICENSE_ENTERPRISE_EXTENSIBILITY", "ONBOARD", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The config_type of this ConfigSummary.
@@ -295,6 +308,9 @@ class ConfigSummary(object):
         :param config_type: The config_type of this ConfigSummary.
         :type: str
         """
+        allowed_values = ["AUTO_PROMOTE", "COMPUTE_AUTO_ACTIVATE_PLUGIN", "LICENSE_AUTO_ASSIGN", "LICENSE_ENTERPRISE_EXTENSIBILITY", "ONBOARD"]
+        if not value_allowed_none_or_none_sentinel(config_type, allowed_values):
+            config_type = 'UNKNOWN_ENUM_VALUE'
         self._config_type = config_type
 
     @property

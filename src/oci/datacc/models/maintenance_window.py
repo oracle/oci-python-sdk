@@ -366,8 +366,7 @@ class MaintenanceWindow(object):
         :type: list[str]
         """
         allowed_values = ["JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
-        if months:
-            months[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in months]
+        months = (months if months is None or months is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in months])
         self._months = months
 
     @property
@@ -432,8 +431,7 @@ class MaintenanceWindow(object):
         :type: list[str]
         """
         allowed_values = ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"]
-        if days_of_week:
-            days_of_week[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in days_of_week]
+        days_of_week = (days_of_week if days_of_week is None or days_of_week is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in days_of_week])
         self._days_of_week = days_of_week
 
     @property

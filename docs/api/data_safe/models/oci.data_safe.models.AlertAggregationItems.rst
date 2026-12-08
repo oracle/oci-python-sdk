@@ -1,4 +1,4 @@
-AlertAggregationItems
+﻿AlertAggregationItems
 =====================
 
 .. currentmodule:: oci.data_safe.models

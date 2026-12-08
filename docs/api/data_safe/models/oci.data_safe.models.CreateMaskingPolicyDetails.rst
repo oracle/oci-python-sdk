@@ -1,4 +1,4 @@
-CreateMaskingPolicyDetails
+﻿CreateMaskingPolicyDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

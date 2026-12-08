@@ -1,4 +1,4 @@
-CohereAssistantMessageV2
+﻿CohereAssistantMessageV2
 ========================
 
 .. currentmodule:: oci.generative_ai_inference.models

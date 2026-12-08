@@ -35,7 +35,8 @@ class DatabaseToolsConnectionMySqlSummary(DatabaseToolsConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DatabaseToolsConnectionMySqlSummary.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "INACTIVE"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -68,12 +69,14 @@ class DatabaseToolsConnectionMySqlSummary(DatabaseToolsConnectionSummary):
 
         :param type:
             The value to assign to the type property of this DatabaseToolsConnectionMySqlSummary.
-            Allowed values for this property are: "ORACLE_DATABASE", "MYSQL", "POSTGRESQL", "GENERIC_JDBC"
+            Allowed values for this property are: "ORACLE_DATABASE", "MYSQL", "POSTGRESQL", "GENERIC_JDBC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param runtime_support:
             The value to assign to the runtime_support property of this DatabaseToolsConnectionMySqlSummary.
-            Allowed values for this property are: "SUPPORTED", "UNSUPPORTED"
+            Allowed values for this property are: "SUPPORTED", "UNSUPPORTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type runtime_support: str
 
         :param runtime_endpoint:
@@ -82,7 +85,8 @@ class DatabaseToolsConnectionMySqlSummary(DatabaseToolsConnectionSummary):
 
         :param runtime_identity:
             The value to assign to the runtime_identity property of this DatabaseToolsConnectionMySqlSummary.
-            Allowed values for this property are: "AUTHENTICATED_PRINCIPAL", "RESOURCE_PRINCIPAL"
+            Allowed values for this property are: "AUTHENTICATED_PRINCIPAL", "RESOURCE_PRINCIPAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type runtime_identity: str
 
         :param related_resource:

@@ -39,7 +39,8 @@ class PreExistingCredentials(MonitoredResourceCredential):
 
         :param credential_type:
             The value to assign to the credential_type property of this PreExistingCredentials.
-            Allowed values for this property are: "EXISTING", "PLAINTEXT", "ENCRYPTED"
+            Allowed values for this property are: "EXISTING", "PLAINTEXT", "ENCRYPTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type credential_type: str
 
         """

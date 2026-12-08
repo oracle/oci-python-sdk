@@ -28,7 +28,8 @@ class CustomAuthenticationPolicy(AuthenticationPolicy):
 
         :param type:
             The value to assign to the type property of this CustomAuthenticationPolicy.
-            Allowed values for this property are: "CUSTOM_AUTHENTICATION", "JWT_AUTHENTICATION", "TOKEN_AUTHENTICATION"
+            Allowed values for this property are: "CUSTOM_AUTHENTICATION", "JWT_AUTHENTICATION", "TOKEN_AUTHENTICATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param function_id:

@@ -104,6 +104,8 @@ class Finding(object):
 
         :param oracle_defined_severity:
             The value to assign to the oracle_defined_severity property of this Finding.
+            Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type oracle_defined_severity: str
 
         :param is_risk_modified:
@@ -421,6 +423,9 @@ class Finding(object):
         Gets the oracle_defined_severity of this Finding.
         The severity of the finding as determined by security assessment. This cannot be modified by user.
 
+        Allowed values for this property are: "HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The oracle_defined_severity of this Finding.
         :rtype: str
@@ -437,6 +442,9 @@ class Finding(object):
         :param oracle_defined_severity: The oracle_defined_severity of this Finding.
         :type: str
         """
+        allowed_values = ["HIGH", "MEDIUM", "LOW", "EVALUATE", "ADVISORY", "PASS", "DEFERRED"]
+        if not value_allowed_none_or_none_sentinel(oracle_defined_severity, allowed_values):
+            oracle_defined_severity = 'UNKNOWN_ENUM_VALUE'
         self._oracle_defined_severity = oracle_defined_severity
 
     @property

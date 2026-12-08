@@ -23,7 +23,7 @@ class DomainBasedPatchingConfigs(PatchingConfigs):
 
         :param patching_config_strategy:
             The value to assign to the patching_config_strategy property of this DomainBasedPatchingConfigs.
-            Allowed values for this property are: "DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED"
+            Allowed values for this property are: "DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED", "NODE_BASED"
         :type patching_config_strategy: str
 
         :param wait_time_between_domain_in_seconds:

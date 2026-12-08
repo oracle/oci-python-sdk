@@ -23,7 +23,8 @@ class ZeroEtlPipelineSummary(PipelineSummary):
 
         :param recipe_type:
             The value to assign to the recipe_type property of this ZeroEtlPipelineSummary.
-            Allowed values for this property are: "ZERO_ETL"
+            Allowed values for this property are: "ZERO_ETL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type recipe_type: str
 
         :param id:
@@ -56,7 +57,8 @@ class ZeroEtlPipelineSummary(PipelineSummary):
 
         :param license_model:
             The value to assign to the license_model property of this ZeroEtlPipelineSummary.
-            Allowed values for this property are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE"
+            Allowed values for this property are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type license_model: str
 
         :param cpu_core_count:
@@ -81,11 +83,14 @@ class ZeroEtlPipelineSummary(PipelineSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ZeroEtlPipelineSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_sub_state:
             The value to assign to the lifecycle_sub_state property of this ZeroEtlPipelineSummary.
-            Allowed values for this property are: "STARTING", "STOPPING", "STOPPED", "MOVING", "RUNNING", "PAUSING", "PAUSED", "START_FAILED", "STOP_FAILED", "PAUSE_FAILED"
+            Allowed values for this property are: "STARTING", "STOPPING", "STOPPED", "MOVING", "RUNNING", "PAUSING", "PAUSED", "START_FAILED", "STOP_FAILED", "PAUSE_FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_sub_state: str
 
         :param lifecycle_details:

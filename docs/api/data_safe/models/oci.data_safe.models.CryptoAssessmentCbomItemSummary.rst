@@ -1,4 +1,4 @@
-CryptoAssessmentCbomItemSummary
+﻿CryptoAssessmentCbomItemSummary
 ===============================
 
 .. currentmodule:: oci.data_safe.models

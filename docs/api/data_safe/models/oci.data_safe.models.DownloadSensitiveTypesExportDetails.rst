@@ -1,4 +1,4 @@
-DownloadSensitiveTypesExportDetails
+﻿DownloadSensitiveTypesExportDetails
 ===================================
 
 .. currentmodule:: oci.data_safe.models

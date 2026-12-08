@@ -1,4 +1,4 @@
-CreateLongTermBackupDetails
+﻿CreateLongTermBackupDetails
 ===========================
 
 .. currentmodule:: oci.recovery.models

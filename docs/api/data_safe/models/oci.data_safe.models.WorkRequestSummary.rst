@@ -1,4 +1,4 @@
-WorkRequestSummary
+﻿WorkRequestSummary
 ==================
 
 .. currentmodule:: oci.data_safe.models

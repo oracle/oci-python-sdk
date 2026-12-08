@@ -1,4 +1,4 @@
-CohereImageUrlV2
+﻿CohereImageUrlV2
 ================
 
 .. currentmodule:: oci.generative_ai_inference.models

@@ -23,7 +23,8 @@ class CertificateBundleWithPrivateKey(CertificateBundle):
 
         :param certificate_bundle_type:
             The value to assign to the certificate_bundle_type property of this CertificateBundleWithPrivateKey.
-            Allowed values for this property are: "CERTIFICATE_CONTENT_PUBLIC_ONLY", "CERTIFICATE_CONTENT_WITH_PRIVATE_KEY"
+            Allowed values for this property are: "CERTIFICATE_CONTENT_PUBLIC_ONLY", "CERTIFICATE_CONTENT_WITH_PRIVATE_KEY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type certificate_bundle_type: str
 
         :param certificate_id:
@@ -64,7 +65,8 @@ class CertificateBundleWithPrivateKey(CertificateBundle):
 
         :param stages:
             The value to assign to the stages property of this CertificateBundleWithPrivateKey.
-            Allowed values for items in this list are: "CURRENT", "PENDING", "PENDING_ACTIVATION", "LATEST", "PREVIOUS", "DEPRECATED", "FAILED"
+            Allowed values for items in this list are: "CURRENT", "PENDING", "PENDING_ACTIVATION", "LATEST", "PREVIOUS", "DEPRECATED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type stages: list[str]
 
         :param revocation_status:

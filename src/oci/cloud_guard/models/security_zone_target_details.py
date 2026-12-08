@@ -23,7 +23,8 @@ class SecurityZoneTargetDetails(TargetDetails):
 
         :param target_resource_type:
             The value to assign to the target_resource_type property of this SecurityZoneTargetDetails.
-            Allowed values for this property are: "COMPARTMENT", "ERPCLOUD", "HCMCLOUD", "SECURITY_ZONE"
+            Allowed values for this property are: "COMPARTMENT", "ERPCLOUD", "HCMCLOUD", "SECURITY_ZONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_resource_type: str
 
         :param security_zone_id:

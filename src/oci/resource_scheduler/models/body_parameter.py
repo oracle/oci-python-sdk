@@ -23,7 +23,8 @@ class BodyParameter(Parameter):
 
         :param parameter_type:
             The value to assign to the parameter_type property of this BodyParameter.
-            Allowed values for this property are: "HEADER", "BODY", "PATH", "QUERY"
+            Allowed values for this property are: "HEADER", "BODY", "PATH", "QUERY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type parameter_type: str
 
         :param value:

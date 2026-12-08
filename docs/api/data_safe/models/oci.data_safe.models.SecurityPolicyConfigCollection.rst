@@ -1,4 +1,4 @@
-SecurityPolicyConfigCollection
+﻿SecurityPolicyConfigCollection
 ==============================
 
 .. currentmodule:: oci.data_safe.models

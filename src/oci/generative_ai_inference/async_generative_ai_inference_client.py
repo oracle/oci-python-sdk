@@ -23,15 +23,19 @@ class AsyncGenerativeAiInferenceClient(object):
     """
     Asynchronous client for GenerativeAiInferenceClient.
 
-    OCI Generative AI is a fully managed service that provides a set of state-of-the-art, customizable large language models (LLMs) that cover a wide range of use cases for text generation, summarization, and text embeddings.
+    OCI Generative AI is Oracle Cloud Infrastructure's Enterprise AI platform for building, deploying, and governing AI applications at scale. It provides access to foundational models, imported models, and fine-tuned custom models, along with agent-development capabilities and governance controls for production AI workloads.
 
-    Use the Generative AI service inference API to access your custom model endpoints, or to try the out-of-the-box models to [chat](#/EN/generative-ai-inference/latest/ChatResult/Chat), [generate text](#/EN/generative-ai-inference/latest/GenerateTextResult/GenerateText), [summarize](#/EN/generative-ai-inference/latest/SummarizeTextResult/SummarizeText), and [create text embeddings](#/EN/generative-ai-inference/latest/EmbedTextResult/EmbedText).
+     Use the OCI Generative AI service inference API to invoke on-demand foundational models and endpoints hosted on dedicated AI clusters. Dedicated endpoints can serve foundational, imported, or fine-tuned custom models. You can use the API to chat with models, embed and rerank text, and apply guardrails to evaluate and help control model inputs and outputs.
 
-    To use a Generative AI custom model for inference, you must first create an endpoint for that model. Use the [Generative AI service management API](#/EN/generative-ai/latest/) to [create a custom model](#/EN/generative-ai/latest/Model/) by fine-tuning an out-of-the-box model, or a previous version of a custom model, using your own data. Fine-tune the custom model on a [fine-tuning dedicated AI cluster](#/EN/generative-ai/latest/DedicatedAiCluster/). Then, create a [hosting dedicated AI cluster](#/EN/generative-ai/latest/DedicatedAiCluster/) with an [endpoint](#/en/generative-ai/latest/Endpoint/) to host your custom model. For resource management in the Generative AI service, use the [Generative AI service management API](#/EN/generative-ai/latest/).
+    Use the [Generative AI service management API](#/EN/generative-ai/latest/) to create and manage Generative AI resources, including imported models, custom models, dedicated AI clusters, endpoints, guardrails, hosted applications, semantic stores, and vector stores.
+
+    For Enterprise AI NL2SQL, see the [NL2SQL API](/iaas/api/#/en/generative-ai-nl2sql/latest/).
 
     To learn more about the service, see the [Generative AI documentation](/iaas/Content/generative-ai/home.htm).
 
     **Important:** The IP addresses behind each DNS endpoint might change over time. Always use the DNS hostname listed under the following **API Endpoints** section and avoid using hard-coded fixed IP addresses.
+
+    **IPv6 Endpoints:** The Generative AI Service API provides both IPv4 and dual-stack (IPv4 and IPv6) endpoints. By default, OCI-published SDKs and the CLI use IPv4-only endpoints. Use the dual-stack API endpoint to connect over IPv6 while remaining compatible with IPv4-only endpoints. Dual-stack endpoints use the dual-stack API endpoint format: <code>https://{service}.{region}.ds.oci.{secondLevelDomain}</code>.
     """
 
     __slots__ = ('async_base_client',)
@@ -102,6 +106,10 @@ class AsyncGenerativeAiInferenceClient(object):
     async def apply_guardrails(self, apply_guardrails_details, **kwargs):
         """
         Applies guardrails to the input content, including content moderation, PII detection, and prompt injection protection.
+        Topic moderation evaluates the request against customer-defined topics supplied in `guardrailConfigs.topicConfig`. The topic configuration is request-scoped and is not stored as a reusable customer resource.
+        When topic moderation is configured, the response contains one classification result for every supplied topic, in the same order as the request.
+        When topic moderation is configured, `input` must be omitted, `multimodalInput` must contain exactly one text item, and `guardrailVersionConfig.guardrailVersion` must specify a topic-supported guardrail version. The text item's `languageCode` is optional; when provided, it must be `en` or an English regional variant. Images in a mixed request are ignored by topic moderation. Supplying `input`, an image-only request, multiple text items, an invalid or non-English language code, or an unsupported guardrail version results in a 400 response.
+        Topic validation failures use one of these error codes: `INVALID_TOPIC`, `DUPLICATE_TOPIC`, `TOPIC_LIMIT_EXCEEDED`, `INVALID_TOPIC_EXAMPLE`, `UNSUPPORTED_LANGUAGE`, or `UNSUPPORTED_TOPIC_INPUT`.
         Case 1: Use `input` when the customer wants simple single-text moderation. Existing
         customers can continue to use this field without changing their current integration.
         Case 2: Use `multimodalInput` when the customer wants moderation over text, image, or a
@@ -204,6 +212,9 @@ class AsyncGenerativeAiInferenceClient(object):
         :param str opc_request_id: (optional)
             The client request ID for tracing.
 
+        :param str opc_guardrail_metadata: (optional)
+            Optional JSON metadata used to select a Guardrails system version, for example `{\"guardrailVersion\":\"1.1.2\"}`.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -228,6 +239,7 @@ class AsyncGenerativeAiInferenceClient(object):
             "retry_strategy",
             "opc_retry_token",
             "opc_request_id",
+            "opc_guardrail_metadata",
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -238,7 +250,8 @@ class AsyncGenerativeAiInferenceClient(object):
             "accept": "application/json, text/event-stream",
             "content-type": "application/json",
             "opc-retry-token": kwargs.get("opc_retry_token", missing),
-            "opc-request-id": kwargs.get("opc_request_id", missing)
+            "opc-request-id": kwargs.get("opc_request_id", missing),
+            "opc-guardrail-metadata": kwargs.get("opc_guardrail_metadata", missing)
         }
         header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
 

@@ -23,7 +23,8 @@ class StatefulIngressSecurityListConfiguration(AllowedSecurityConfiguration):
 
         :param type:
             The value to assign to the type property of this StatefulIngressSecurityListConfiguration.
-            Allowed values for this property are: "NSG", "STATEFUL_NSG", "INGRESS_SECURITY_LIST", "STATEFUL_INGRESS_SECURITY_LIST", "EGRESS_SECURITY_LIST", "STATEFUL_EGRESS_SECURITY_LIST", "ZPR", "STATEFUL_ZPR"
+            Allowed values for this property are: "NSG", "STATEFUL_NSG", "INGRESS_SECURITY_LIST", "STATEFUL_INGRESS_SECURITY_LIST", "EGRESS_SECURITY_LIST", "STATEFUL_EGRESS_SECURITY_LIST", "ZPR", "STATEFUL_ZPR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param security_list_id:

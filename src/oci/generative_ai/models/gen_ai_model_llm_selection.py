@@ -23,7 +23,8 @@ class GenAiModelLlmSelection(LlmSelection):
 
         :param llm_selection_type:
             The value to assign to the llm_selection_type property of this GenAiModelLlmSelection.
-            Allowed values for this property are: "GEN_AI_MODEL"
+            Allowed values for this property are: "GEN_AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type llm_selection_type: str
 
         :param model_id:

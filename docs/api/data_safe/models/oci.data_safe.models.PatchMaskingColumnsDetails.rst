@@ -1,4 +1,4 @@
-PatchMaskingColumnsDetails
+﻿PatchMaskingColumnsDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

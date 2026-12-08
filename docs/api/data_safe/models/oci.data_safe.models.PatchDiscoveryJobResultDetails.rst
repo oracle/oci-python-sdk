@@ -1,4 +1,4 @@
-PatchDiscoveryJobResultDetails
+﻿PatchDiscoveryJobResultDetails
 ==============================
 
 .. currentmodule:: oci.data_safe.models

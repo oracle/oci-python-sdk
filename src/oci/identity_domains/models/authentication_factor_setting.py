@@ -584,8 +584,7 @@ class AuthenticationFactorSetting(object):
         :type: list[str]
         """
         allowed_values = ["replace", "update", "delete"]
-        if idcs_prevented_operations:
-            idcs_prevented_operations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in idcs_prevented_operations]
+        idcs_prevented_operations = (idcs_prevented_operations if idcs_prevented_operations is None or idcs_prevented_operations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in idcs_prevented_operations])
         self._idcs_prevented_operations = idcs_prevented_operations
 
     @property
@@ -1482,8 +1481,7 @@ class AuthenticationFactorSetting(object):
         :type: list[str]
         """
         allowed_values = ["EMAIL", "SMS", "TOTP", "PUSH", "OFFLINETOTP", "VOICE", "PHONE_CALL", "THIRDPARTY", "FIDO_AUTHENTICATOR", "YUBICO_OTP"]
-        if user_enrollment_disabled_factors:
-            user_enrollment_disabled_factors[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in user_enrollment_disabled_factors]
+        user_enrollment_disabled_factors = (user_enrollment_disabled_factors if user_enrollment_disabled_factors is None or user_enrollment_disabled_factors is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in user_enrollment_disabled_factors])
         self._user_enrollment_disabled_factors = user_enrollment_disabled_factors
 
     @property

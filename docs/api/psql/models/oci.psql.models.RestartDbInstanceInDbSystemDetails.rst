@@ -1,4 +1,4 @@
-RestartDbInstanceInDbSystemDetails
+﻿RestartDbInstanceInDbSystemDetails
 ==================================
 
 .. currentmodule:: oci.psql.models

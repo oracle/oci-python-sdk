@@ -50,10 +50,14 @@ class ComputeBareMetalHostSummary(object):
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this ComputeBareMetalHostSummary.
+            Allowed values for this property are: "AVAILABLE", "DEGRADED", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeBareMetalHostSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -301,6 +305,9 @@ class ComputeBareMetalHostSummary(object):
         Gets the lifecycle_details of this ComputeBareMetalHostSummary.
         The lifecycle state details of the compute bare metal host.
 
+        Allowed values for this property are: "AVAILABLE", "DEGRADED", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_details of this ComputeBareMetalHostSummary.
         :rtype: str
@@ -317,6 +324,9 @@ class ComputeBareMetalHostSummary(object):
         :param lifecycle_details: The lifecycle_details of this ComputeBareMetalHostSummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "DEGRADED", "UNAVAILABLE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property
@@ -324,6 +334,9 @@ class ComputeBareMetalHostSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this ComputeBareMetalHostSummary.
         The current state of the compute bare metal host.
+
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this ComputeBareMetalHostSummary.
@@ -341,6 +354,9 @@ class ComputeBareMetalHostSummary(object):
         :param lifecycle_state: The lifecycle_state of this ComputeBareMetalHostSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

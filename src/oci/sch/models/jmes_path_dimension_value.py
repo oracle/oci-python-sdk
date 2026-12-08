@@ -23,7 +23,8 @@ class JmesPathDimensionValue(DimensionValueDetails):
 
         :param kind:
             The value to assign to the kind property of this JmesPathDimensionValue.
-            Allowed values for this property are: "jmesPath", "static"
+            Allowed values for this property are: "jmesPath", "static", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param path:

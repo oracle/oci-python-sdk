@@ -1,4 +1,4 @@
-SchemaSourceFromSdmForSummary
+﻿SchemaSourceFromSdmForSummary
 =============================
 
 .. currentmodule:: oci.data_safe.models

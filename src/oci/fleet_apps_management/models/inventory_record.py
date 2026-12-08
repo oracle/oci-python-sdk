@@ -86,8 +86,7 @@ class InventoryRecord(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this InventoryRecord.
-            Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "ACTIVE"
         :type lifecycle_state: str
 
         """
@@ -510,8 +509,7 @@ class InventoryRecord(object):
         Gets the lifecycle_state of this InventoryRecord.
         The current state of the Inventory target.
 
-        Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "ACTIVE"
 
 
         :return: The lifecycle_state of this InventoryRecord.
@@ -531,7 +529,9 @@ class InventoryRecord(object):
         """
         allowed_values = ["ACTIVE"]
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
-            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `lifecycle_state`, must be None or one of {allowed_values}"
+            )
         self._lifecycle_state = lifecycle_state
 
     def __repr__(self):

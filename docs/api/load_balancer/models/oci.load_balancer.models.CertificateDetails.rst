@@ -1,4 +1,4 @@
-CertificateDetails
+﻿CertificateDetails
 ==================
 
 .. currentmodule:: oci.load_balancer.models

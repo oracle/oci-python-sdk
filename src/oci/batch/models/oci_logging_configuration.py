@@ -23,7 +23,8 @@ class OciLoggingConfiguration(LoggingConfiguration):
 
         :param type:
             The value to assign to the type property of this OciLoggingConfiguration.
-            Allowed values for this property are: "OCI_LOGGING"
+            Allowed values for this property are: "OCI_LOGGING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param log_group_id:

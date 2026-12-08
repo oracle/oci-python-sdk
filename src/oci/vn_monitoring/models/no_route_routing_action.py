@@ -23,12 +23,14 @@ class NoRouteRoutingAction(RoutingAction):
 
         :param action:
             The value to assign to the action property of this NoRouteRoutingAction.
-            Allowed values for this property are: "FORWARDED", "NO_ROUTE", "INDETERMINATE"
+            Allowed values for this property are: "FORWARDED", "NO_ROUTE", "INDETERMINATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action: str
 
         :param action_type:
             The value to assign to the action_type property of this NoRouteRoutingAction.
-            Allowed values for this property are: "EXPLICIT", "IMPLICIT", "NOT_SUPPORTED"
+            Allowed values for this property are: "EXPLICIT", "IMPLICIT", "NOT_SUPPORTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action_type: str
 
         :param no_route_routing_action_details:

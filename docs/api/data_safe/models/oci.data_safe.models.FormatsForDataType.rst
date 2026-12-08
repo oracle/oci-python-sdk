@@ -1,4 +1,4 @@
-FormatsForDataType
+﻿FormatsForDataType
 ==================
 
 .. currentmodule:: oci.data_safe.models

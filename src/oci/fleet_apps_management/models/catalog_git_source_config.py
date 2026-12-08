@@ -23,6 +23,8 @@ class CatalogGitSourceConfig(CatalogSourcePayload):
 
         :param config_source_type:
             The value to assign to the config_source_type property of this CatalogGitSourceConfig.
+            Allowed values for this property are: "PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_source_type: str
 
         :param working_directory:

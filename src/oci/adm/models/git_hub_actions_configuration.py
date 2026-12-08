@@ -23,7 +23,8 @@ class GitHubActionsConfiguration(VerifyConfiguration):
 
         :param build_service_type:
             The value to assign to the build_service_type property of this GitHubActionsConfiguration.
-            Allowed values for this property are: "OCI_DEVOPS_BUILD", "GITLAB_PIPELINE", "GITHUB_ACTIONS", "JENKINS_PIPELINE", "NONE"
+            Allowed values for this property are: "OCI_DEVOPS_BUILD", "GITLAB_PIPELINE", "GITHUB_ACTIONS", "JENKINS_PIPELINE", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_service_type: str
 
         :param repository_url:

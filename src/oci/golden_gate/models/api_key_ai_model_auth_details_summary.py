@@ -23,7 +23,8 @@ class ApiKeyAiModelAuthDetailsSummary(AiModelAuthDetailsSummary):
 
         :param auth_type:
             The value to assign to the auth_type property of this ApiKeyAiModelAuthDetailsSummary.
-            Allowed values for this property are: "OCI_GEN_AI", "API_KEY"
+            Allowed values for this property are: "OCI_GEN_AI", "API_KEY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type auth_type: str
 
         :param base_url:

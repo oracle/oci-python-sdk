@@ -23,7 +23,8 @@ class ExecuteSqlResponseScript(ExecuteSqlResponse):
 
         :param type:
             The value to assign to the type property of this ExecuteSqlResponseScript.
-            Allowed values for this property are: "STANDARD", "BATCH", "SCRIPT"
+            Allowed values for this property are: "STANDARD", "BATCH", "SCRIPT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param env:

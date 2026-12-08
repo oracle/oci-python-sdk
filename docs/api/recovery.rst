@@ -32,7 +32,11 @@ Recovery
     oci.recovery.models.LongTermBackupSummary
     oci.recovery.models.Metrics
     oci.recovery.models.MetricsSummary
+    oci.recovery.models.NetworkSecurityGroup
     oci.recovery.models.ProtectedDatabase
+    oci.recovery.models.ProtectedDatabaseAggregation
+    oci.recovery.models.ProtectedDatabaseAnalyticsCollection
+    oci.recovery.models.ProtectedDatabaseAnalyticsMetadata
     oci.recovery.models.ProtectedDatabaseCollection
     oci.recovery.models.ProtectedDatabaseSummary
     oci.recovery.models.ProtectionPolicy
@@ -45,10 +49,12 @@ Recovery
     oci.recovery.models.RecoveryServiceSubnetSummary
     oci.recovery.models.RetentionPeriodValue
     oci.recovery.models.ScheduleProtectedDatabaseDeletionDetails
+    oci.recovery.models.Subnet
     oci.recovery.models.UpdateLongTermBackupDetails
     oci.recovery.models.UpdateProtectedDatabaseDetails
     oci.recovery.models.UpdateProtectionPolicyDetails
     oci.recovery.models.UpdateRecoveryServiceSubnetDetails
+    oci.recovery.models.Vcn
     oci.recovery.models.WorkRequest
     oci.recovery.models.WorkRequestError
     oci.recovery.models.WorkRequestErrorCollection

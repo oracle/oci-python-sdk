@@ -66,10 +66,14 @@ class OracleDbGcpIdentityConnectorSummary(object):
 
         :param gcp_identity_connectivity_status:
             The value to assign to the gcp_identity_connectivity_status property of this OracleDbGcpIdentityConnectorSummary.
+            Allowed values for this property are: "CONNECTED", "DISCONNECTED", "PARTIALLY_CONNECTED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type gcp_identity_connectivity_status: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OracleDbGcpIdentityConnectorSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_state_details:
@@ -441,6 +445,9 @@ class OracleDbGcpIdentityConnectorSummary(object):
         Gets the gcp_identity_connectivity_status of this OracleDbGcpIdentityConnectorSummary.
         The current lifecycle state of the GCP Identity Connector resource.
 
+        Allowed values for this property are: "CONNECTED", "DISCONNECTED", "PARTIALLY_CONNECTED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The gcp_identity_connectivity_status of this OracleDbGcpIdentityConnectorSummary.
         :rtype: str
@@ -457,6 +464,9 @@ class OracleDbGcpIdentityConnectorSummary(object):
         :param gcp_identity_connectivity_status: The gcp_identity_connectivity_status of this OracleDbGcpIdentityConnectorSummary.
         :type: str
         """
+        allowed_values = ["CONNECTED", "DISCONNECTED", "PARTIALLY_CONNECTED", "UNKNOWN"]
+        if not value_allowed_none_or_none_sentinel(gcp_identity_connectivity_status, allowed_values):
+            gcp_identity_connectivity_status = 'UNKNOWN_ENUM_VALUE'
         self._gcp_identity_connectivity_status = gcp_identity_connectivity_status
 
     @property
@@ -464,6 +474,9 @@ class OracleDbGcpIdentityConnectorSummary(object):
         """
         Gets the lifecycle_state of this OracleDbGcpIdentityConnectorSummary.
         The current lifecycle state of the GCP Identity Connector resource.
+
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this OracleDbGcpIdentityConnectorSummary.
@@ -481,6 +494,9 @@ class OracleDbGcpIdentityConnectorSummary(object):
         :param lifecycle_state: The lifecycle_state of this OracleDbGcpIdentityConnectorSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

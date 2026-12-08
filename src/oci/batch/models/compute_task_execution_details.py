@@ -23,7 +23,8 @@ class ComputeTaskExecutionDetails(BatchTaskExecutionDetails):
 
         :param type:
             The value to assign to the type property of this ComputeTaskExecutionDetails.
-            Allowed values for this property are: "COMPUTE_TASK_EXECUTION_DETAILS"
+            Allowed values for this property are: "COMPUTE_TASK_EXECUTION_DETAILS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param execution_id:
@@ -52,6 +53,8 @@ class ComputeTaskExecutionDetails(BatchTaskExecutionDetails):
 
         :param completion_lifecycle_state:
             The value to assign to the completion_lifecycle_state property of this ComputeTaskExecutionDetails.
+            Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type completion_lifecycle_state: str
 
         :param errors:
@@ -262,6 +265,9 @@ class ComputeTaskExecutionDetails(BatchTaskExecutionDetails):
         Gets the completion_lifecycle_state of this ComputeTaskExecutionDetails.
         The terminal lifecycle state of the task for this execution. Valid values are: SUCCEEDED, NEEDS_ATTENTION, CANCELED, or FAILED.
 
+        Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The completion_lifecycle_state of this ComputeTaskExecutionDetails.
         :rtype: str
@@ -278,6 +284,9 @@ class ComputeTaskExecutionDetails(BatchTaskExecutionDetails):
         :param completion_lifecycle_state: The completion_lifecycle_state of this ComputeTaskExecutionDetails.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(completion_lifecycle_state, allowed_values):
+            completion_lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._completion_lifecycle_state = completion_lifecycle_state
 
     @property

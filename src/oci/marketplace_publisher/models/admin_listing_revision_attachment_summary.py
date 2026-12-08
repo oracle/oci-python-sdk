@@ -38,14 +38,20 @@ class AdminListingRevisionAttachmentSummary(object):
 
         :param attachment_type:
             The value to assign to the attachment_type property of this AdminListingRevisionAttachmentSummary.
+            Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type attachment_type: str
 
         :param source_type:
             The value to assign to the source_type property of this AdminListingRevisionAttachmentSummary.
+            Allowed values for this property are: "EXTERNAL", "INTERNAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param document_category:
             The value to assign to the document_category property of this AdminListingRevisionAttachmentSummary.
+            Allowed values for this property are: "CASE_STUDIES", "CUSTOMIZATION_GUIDES", "DATA_SHEETS", "PRESS_RELEASE", "PRODUCT_DOCUMENTATION", "USER_GUIDES", "WEBINARS", "WHITEPAPERS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type document_category: str
 
         :param is_oracle_users_only:
@@ -62,6 +68,8 @@ class AdminListingRevisionAttachmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminListingRevisionAttachmentSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -240,6 +248,9 @@ class AdminListingRevisionAttachmentSummary(object):
         **[Required]** Gets the attachment_type of this AdminListingRevisionAttachmentSummary.
         The specified attachment type.
 
+        Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The attachment_type of this AdminListingRevisionAttachmentSummary.
         :rtype: str
@@ -256,6 +267,9 @@ class AdminListingRevisionAttachmentSummary(object):
         :param attachment_type: The attachment_type of this AdminListingRevisionAttachmentSummary.
         :type: str
         """
+        allowed_values = ["RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES"]
+        if not value_allowed_none_or_none_sentinel(attachment_type, allowed_values):
+            attachment_type = 'UNKNOWN_ENUM_VALUE'
         self._attachment_type = attachment_type
 
     @property
@@ -263,6 +277,9 @@ class AdminListingRevisionAttachmentSummary(object):
         """
         Gets the source_type of this AdminListingRevisionAttachmentSummary.
         The specified attachment type is Internal or External.
+
+        Allowed values for this property are: "EXTERNAL", "INTERNAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The source_type of this AdminListingRevisionAttachmentSummary.
@@ -280,6 +297,9 @@ class AdminListingRevisionAttachmentSummary(object):
         :param source_type: The source_type of this AdminListingRevisionAttachmentSummary.
         :type: str
         """
+        allowed_values = ["EXTERNAL", "INTERNAL"]
+        if not value_allowed_none_or_none_sentinel(source_type, allowed_values):
+            source_type = 'UNKNOWN_ENUM_VALUE'
         self._source_type = source_type
 
     @property
@@ -287,6 +307,9 @@ class AdminListingRevisionAttachmentSummary(object):
         """
         Gets the document_category of this AdminListingRevisionAttachmentSummary.
         The specified document type.
+
+        Allowed values for this property are: "CASE_STUDIES", "CUSTOMIZATION_GUIDES", "DATA_SHEETS", "PRESS_RELEASE", "PRODUCT_DOCUMENTATION", "USER_GUIDES", "WEBINARS", "WHITEPAPERS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The document_category of this AdminListingRevisionAttachmentSummary.
@@ -304,6 +327,9 @@ class AdminListingRevisionAttachmentSummary(object):
         :param document_category: The document_category of this AdminListingRevisionAttachmentSummary.
         :type: str
         """
+        allowed_values = ["CASE_STUDIES", "CUSTOMIZATION_GUIDES", "DATA_SHEETS", "PRESS_RELEASE", "PRODUCT_DOCUMENTATION", "USER_GUIDES", "WEBINARS", "WHITEPAPERS"]
+        if not value_allowed_none_or_none_sentinel(document_category, allowed_values):
+            document_category = 'UNKNOWN_ENUM_VALUE'
         self._document_category = document_category
 
     @property
@@ -384,6 +410,9 @@ class AdminListingRevisionAttachmentSummary(object):
         Gets the lifecycle_state of this AdminListingRevisionAttachmentSummary.
         The current state of the document.
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AdminListingRevisionAttachmentSummary.
         :rtype: str
@@ -400,6 +429,9 @@ class AdminListingRevisionAttachmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this AdminListingRevisionAttachmentSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

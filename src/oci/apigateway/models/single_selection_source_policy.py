@@ -23,7 +23,8 @@ class SingleSelectionSourcePolicy(SelectionSourcePolicy):
 
         :param type:
             The value to assign to the type property of this SingleSelectionSourcePolicy.
-            Allowed values for this property are: "SINGLE"
+            Allowed values for this property are: "SINGLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param selector:

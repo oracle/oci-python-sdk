@@ -35,12 +35,14 @@ class BdsSoftwareUpdate(SoftwareUpdate):
 
         :param software_update_type:
             The value to assign to the software_update_type property of this BdsSoftwareUpdate.
-            Allowed values for this property are: "BDS"
+            Allowed values for this property are: "BDS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_update_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BdsSoftwareUpdate.
-            Allowed values for this property are: "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELED"
+            Allowed values for this property are: "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_due:

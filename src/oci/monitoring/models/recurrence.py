@@ -23,7 +23,8 @@ class Recurrence(SuppressionCondition):
 
         :param condition_type:
             The value to assign to the condition_type property of this Recurrence.
-            Allowed values for this property are: "RECURRENCE"
+            Allowed values for this property are: "RECURRENCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type condition_type: str
 
         :param suppression_recurrence:

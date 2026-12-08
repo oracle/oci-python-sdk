@@ -1,4 +1,4 @@
-MaskingObjectCollection
+﻿MaskingObjectCollection
 =======================
 
 .. currentmodule:: oci.data_safe.models

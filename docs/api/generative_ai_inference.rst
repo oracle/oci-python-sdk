@@ -152,6 +152,11 @@ Generative Ai Inference
     oci.generative_ai_inference.models.ToolChoiceRequired
     oci.generative_ai_inference.models.ToolDefinition
     oci.generative_ai_inference.models.ToolMessage
+    oci.generative_ai_inference.models.TopicConfiguration
+    oci.generative_ai_inference.models.TopicDefinition
+    oci.generative_ai_inference.models.TopicModerationExample
+    oci.generative_ai_inference.models.TopicModerationResult
+    oci.generative_ai_inference.models.TopicModerationTopicResult
     oci.generative_ai_inference.models.UrlCitation
     oci.generative_ai_inference.models.Usage
     oci.generative_ai_inference.models.UserMessage

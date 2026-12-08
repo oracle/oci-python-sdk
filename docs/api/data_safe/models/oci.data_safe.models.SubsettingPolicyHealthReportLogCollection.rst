@@ -1,4 +1,4 @@
-SubsettingPolicyHealthReportLogCollection
+﻿SubsettingPolicyHealthReportLogCollection
 =========================================
 
 .. currentmodule:: oci.data_safe.models
