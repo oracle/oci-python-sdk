@@ -1,4 +1,4 @@
-DifferenceColumn
+﻿DifferenceColumn
 ================
 
 .. currentmodule:: oci.data_safe.models

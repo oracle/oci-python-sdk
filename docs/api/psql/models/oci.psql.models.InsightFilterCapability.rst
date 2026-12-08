@@ -1,4 +1,4 @@
-InsightFilterCapability
+﻿InsightFilterCapability
 =======================
 
 .. currentmodule:: oci.psql.models

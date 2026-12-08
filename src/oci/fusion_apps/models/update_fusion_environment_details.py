@@ -24,10 +24,6 @@ class UpdateFusionEnvironmentDetails(object):
             The value to assign to the display_name property of this UpdateFusionEnvironmentDetails.
         :type display_name: str
 
-        :param kms_key_id:
-            The value to assign to the kms_key_id property of this UpdateFusionEnvironmentDetails.
-        :type kms_key_id: str
-
         :param maintenance_policy:
             The value to assign to the maintenance_policy property of this UpdateFusionEnvironmentDetails.
         :type maintenance_policy: oci.fusion_apps.models.MaintenancePolicy
@@ -59,7 +55,6 @@ class UpdateFusionEnvironmentDetails(object):
         """
         self.swagger_types = {
             'display_name': 'str',
-            'kms_key_id': 'str',
             'maintenance_policy': 'MaintenancePolicy',
             'additional_language_packs': 'list[str]',
             'is_i_pv6_dual_stack_enabled': 'bool',
@@ -70,7 +65,6 @@ class UpdateFusionEnvironmentDetails(object):
         }
         self.attribute_map = {
             'display_name': 'displayName',
-            'kms_key_id': 'kmsKeyId',
             'maintenance_policy': 'maintenancePolicy',
             'additional_language_packs': 'additionalLanguagePacks',
             'is_i_pv6_dual_stack_enabled': 'isIPv6DualStackEnabled',
@@ -80,7 +74,6 @@ class UpdateFusionEnvironmentDetails(object):
             'defined_tags': 'definedTags'
         }
         self._display_name = None
-        self._kms_key_id = None
         self._maintenance_policy = None
         self._additional_language_packs = None
         self._is_i_pv6_dual_stack_enabled = None
@@ -112,30 +105,6 @@ class UpdateFusionEnvironmentDetails(object):
         :type: str
         """
         self._display_name = display_name
-
-    @property
-    def kms_key_id(self):
-        """
-        Gets the kms_key_id of this UpdateFusionEnvironmentDetails.
-        byok kms keyId
-
-
-        :return: The kms_key_id of this UpdateFusionEnvironmentDetails.
-        :rtype: str
-        """
-        return self._kms_key_id
-
-    @kms_key_id.setter
-    def kms_key_id(self, kms_key_id):
-        """
-        Sets the kms_key_id of this UpdateFusionEnvironmentDetails.
-        byok kms keyId
-
-
-        :param kms_key_id: The kms_key_id of this UpdateFusionEnvironmentDetails.
-        :type: str
-        """
-        self._kms_key_id = kms_key_id
 
     @property
     def maintenance_policy(self):

@@ -24,7 +24,8 @@ class AssignTargetUuidHandling(AnonymousTransactionsHandling):
 
         :param policy:
             The value to assign to the policy property of this AssignTargetUuidHandling.
-            Allowed values for this property are: "ERROR_ON_ANONYMOUS", "ASSIGN_TARGET_UUID", "ASSIGN_MANUAL_UUID"
+            Allowed values for this property are: "ERROR_ON_ANONYMOUS", "ASSIGN_TARGET_UUID", "ASSIGN_MANUAL_UUID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type policy: str
 
         :param last_configured_log_filename:

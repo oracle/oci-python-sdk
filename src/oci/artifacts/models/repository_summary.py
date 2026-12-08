@@ -38,6 +38,8 @@ class RepositorySummary(object):
 
         :param repository_type:
             The value to assign to the repository_type property of this RepositorySummary.
+            Allowed values for this property are: "GENERIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type repository_type: str
 
         :param description:
@@ -50,6 +52,8 @@ class RepositorySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this RepositorySummary.
+            Allowed values for this property are: "AVAILABLE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -199,6 +203,9 @@ class RepositorySummary(object):
         **[Required]** Gets the repository_type of this RepositorySummary.
         The repository's supported artifact type.
 
+        Allowed values for this property are: "GENERIC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The repository_type of this RepositorySummary.
         :rtype: str
@@ -215,6 +222,9 @@ class RepositorySummary(object):
         :param repository_type: The repository_type of this RepositorySummary.
         :type: str
         """
+        allowed_values = ["GENERIC"]
+        if not value_allowed_none_or_none_sentinel(repository_type, allowed_values):
+            repository_type = 'UNKNOWN_ENUM_VALUE'
         self._repository_type = repository_type
 
     @property
@@ -271,6 +281,9 @@ class RepositorySummary(object):
         **[Required]** Gets the lifecycle_state of this RepositorySummary.
         The current state of the artifact repository.
 
+        Allowed values for this property are: "AVAILABLE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this RepositorySummary.
         :rtype: str
@@ -287,6 +300,9 @@ class RepositorySummary(object):
         :param lifecycle_state: The lifecycle_state of this RepositorySummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "DELETING", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

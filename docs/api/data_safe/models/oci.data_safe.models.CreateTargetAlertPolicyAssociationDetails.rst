@@ -1,4 +1,4 @@
-CreateTargetAlertPolicyAssociationDetails
+﻿CreateTargetAlertPolicyAssociationDetails
 =========================================
 
 .. currentmodule:: oci.data_safe.models

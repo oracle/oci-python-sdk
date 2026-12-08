@@ -1,4 +1,4 @@
-ChangeAuditArchiveRetrievalCompartmentDetails
+﻿ChangeAuditArchiveRetrievalCompartmentDetails
 =============================================
 
 .. currentmodule:: oci.data_safe.models

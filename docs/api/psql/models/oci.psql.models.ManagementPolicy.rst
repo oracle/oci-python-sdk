@@ -1,4 +1,4 @@
-ManagementPolicy
+﻿ManagementPolicy
 ================
 
 .. currentmodule:: oci.psql.models

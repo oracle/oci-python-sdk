@@ -34,7 +34,8 @@ class StructuredType(object):
 
         :param dt_type:
             The value to assign to the dt_type property of this StructuredType.
-            Allowed values for this property are: "PRIMITIVE", "STRUCTURED"
+            Allowed values for this property are: "PRIMITIVE", "STRUCTURED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dt_type: str
 
         :param type_system_name:
@@ -89,7 +90,8 @@ class StructuredType(object):
         Gets the dt_type of this StructuredType.
         The data type.
 
-        Allowed values for this property are: "PRIMITIVE", "STRUCTURED"
+        Allowed values for this property are: "PRIMITIVE", "STRUCTURED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The dt_type of this StructuredType.
@@ -109,9 +111,7 @@ class StructuredType(object):
         """
         allowed_values = ["PRIMITIVE", "STRUCTURED"]
         if not value_allowed_none_or_none_sentinel(dt_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `dt_type`, must be None or one of {allowed_values}"
-            )
+            dt_type = 'UNKNOWN_ENUM_VALUE'
         self._dt_type = dt_type
 
     @property

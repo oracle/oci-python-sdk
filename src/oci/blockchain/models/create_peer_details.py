@@ -22,6 +22,8 @@ class CreatePeerDetails(object):
 
         :param role:
             The value to assign to the role property of this CreatePeerDetails.
+            Allowed values for this property are: "MEMBER", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type role: str
 
         :param alias:
@@ -34,6 +36,8 @@ class CreatePeerDetails(object):
 
         :param ad:
             The value to assign to the ad property of this CreatePeerDetails.
+            Allowed values for this property are: "AD1", "AD2", "AD3", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ad: str
 
         """
@@ -60,6 +64,9 @@ class CreatePeerDetails(object):
         **[Required]** Gets the role of this CreatePeerDetails.
         Peer role
 
+        Allowed values for this property are: "MEMBER", "ADMIN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The role of this CreatePeerDetails.
         :rtype: str
@@ -76,6 +83,9 @@ class CreatePeerDetails(object):
         :param role: The role of this CreatePeerDetails.
         :type: str
         """
+        allowed_values = ["MEMBER", "ADMIN"]
+        if not value_allowed_none_or_none_sentinel(role, allowed_values):
+            role = 'UNKNOWN_ENUM_VALUE'
         self._role = role
 
     @property
@@ -128,6 +138,9 @@ class CreatePeerDetails(object):
         **[Required]** Gets the ad of this CreatePeerDetails.
         Availability Domain to place new peer
 
+        Allowed values for this property are: "AD1", "AD2", "AD3", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The ad of this CreatePeerDetails.
         :rtype: str
@@ -144,6 +157,9 @@ class CreatePeerDetails(object):
         :param ad: The ad of this CreatePeerDetails.
         :type: str
         """
+        allowed_values = ["AD1", "AD2", "AD3"]
+        if not value_allowed_none_or_none_sentinel(ad, allowed_values):
+            ad = 'UNKNOWN_ENUM_VALUE'
         self._ad = ad
 
     def __repr__(self):

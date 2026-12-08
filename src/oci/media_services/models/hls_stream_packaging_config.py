@@ -39,7 +39,8 @@ class HlsStreamPackagingConfig(StreamPackagingConfig):
 
         :param stream_packaging_format:
             The value to assign to the stream_packaging_format property of this HlsStreamPackagingConfig.
-            Allowed values for this property are: "HLS", "DASH"
+            Allowed values for this property are: "HLS", "DASH", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type stream_packaging_format: str
 
         :param segment_time_in_seconds:
@@ -60,7 +61,8 @@ class HlsStreamPackagingConfig(StreamPackagingConfig):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this HlsStreamPackagingConfig.
-            Allowed values for this property are: "ACTIVE", "NEEDS_ATTENTION", "DELETED"
+            Allowed values for this property are: "ACTIVE", "NEEDS_ATTENTION", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:

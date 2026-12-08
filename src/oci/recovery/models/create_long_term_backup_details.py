@@ -199,8 +199,10 @@ class CreateLongTermBackupDetails(object):
     def freeform_tags(self):
         """
         Gets the freeform_tags of this CreateLongTermBackupDetails.
-        Simple key-value pair that is applied without any predefined name, type or scope. Exists for cross-compatibility only.
-        Example: `{\"bar-key\": \"value\"}`
+        Free-form tags for this resource. Each tag is a simple key-value pair with no predefined name, type, or namespace. For more information, see `Resource Tags`__.
+        Example: `{\"Department\": \"Finance\"}`
+
+        __ https://docs.oracle.com/en-us/iaas/Content/General/Concepts/resourcetags.htm
 
 
         :return: The freeform_tags of this CreateLongTermBackupDetails.
@@ -212,8 +214,10 @@ class CreateLongTermBackupDetails(object):
     def freeform_tags(self, freeform_tags):
         """
         Sets the freeform_tags of this CreateLongTermBackupDetails.
-        Simple key-value pair that is applied without any predefined name, type or scope. Exists for cross-compatibility only.
-        Example: `{\"bar-key\": \"value\"}`
+        Free-form tags for this resource. Each tag is a simple key-value pair with no predefined name, type, or namespace. For more information, see `Resource Tags`__.
+        Example: `{\"Department\": \"Finance\"}`
+
+        __ https://docs.oracle.com/en-us/iaas/Content/General/Concepts/resourcetags.htm
 
 
         :param freeform_tags: The freeform_tags of this CreateLongTermBackupDetails.

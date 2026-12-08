@@ -31,7 +31,8 @@ class GenericToolOutput(ToolOutput):
 
         :param tool_output_type:
             The value to assign to the tool_output_type property of this GenericToolOutput.
-            Allowed values for this property are: "GENERIC_TOOL_OUTPUT", "SQL_TOOL_OUTPUT", "RAG_TOOL_OUTPUT"
+            Allowed values for this property are: "GENERIC_TOOL_OUTPUT", "SQL_TOOL_OUTPUT", "RAG_TOOL_OUTPUT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type tool_output_type: str
 
         :param output:

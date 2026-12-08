@@ -1,4 +1,4 @@
-BdsCapacityReservationConfigurationSummary
+﻿BdsCapacityReservationConfigurationSummary
 ==========================================
 
 .. currentmodule:: oci.bds.models

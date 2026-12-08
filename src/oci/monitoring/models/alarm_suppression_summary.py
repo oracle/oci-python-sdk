@@ -34,6 +34,8 @@ class AlarmSuppressionSummary(object):
 
         :param level:
             The value to assign to the level property of this AlarmSuppressionSummary.
+            Allowed values for this property are: "ALARM", "DIMENSION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type level: str
 
         :param suppression_conditions:
@@ -62,6 +64,8 @@ class AlarmSuppressionSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AlarmSuppressionSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -215,6 +219,9 @@ class AlarmSuppressionSummary(object):
         `ALARM` indicates a suppression of the entire alarm, regardless of dimension.
         `DIMENSION` indicates a suppression configured for specified dimensions.
 
+        Allowed values for this property are: "ALARM", "DIMENSION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The level of this AlarmSuppressionSummary.
         :rtype: str
@@ -233,6 +240,9 @@ class AlarmSuppressionSummary(object):
         :param level: The level of this AlarmSuppressionSummary.
         :type: str
         """
+        allowed_values = ["ALARM", "DIMENSION"]
+        if not value_allowed_none_or_none_sentinel(level, allowed_values):
+            level = 'UNKNOWN_ENUM_VALUE'
         self._level = level
 
     @property
@@ -423,6 +433,9 @@ class AlarmSuppressionSummary(object):
 
         Example: `DELETED`
 
+        Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AlarmSuppressionSummary.
         :rtype: str
@@ -441,6 +454,9 @@ class AlarmSuppressionSummary(object):
         :param lifecycle_state: The lifecycle_state of this AlarmSuppressionSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

@@ -23,7 +23,8 @@ class QueryDataObjectJsonResultSetRowsCollection(QueryDataObjectResultSetRowsCol
 
         :param format:
             The value to assign to the format property of this QueryDataObjectJsonResultSetRowsCollection.
-            Allowed values for this property are: "JSON"
+            Allowed values for this property are: "JSON", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type format: str
 
         :param items:

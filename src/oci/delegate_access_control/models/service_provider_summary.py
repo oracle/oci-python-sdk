@@ -58,6 +58,8 @@ class ServiceProviderSummary(object):
 
         :param service_provider_type:
             The value to assign to the service_provider_type property of this ServiceProviderSummary.
+            Allowed values for this property are: "ORACLE_PROVIDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_provider_type: str
 
         :param service_types:
@@ -74,6 +76,8 @@ class ServiceProviderSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ServiceProviderSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_state_details:
@@ -223,6 +227,9 @@ class ServiceProviderSummary(object):
         Gets the service_provider_type of this ServiceProviderSummary.
         Service Provider type.
 
+        Allowed values for this property are: "ORACLE_PROVIDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The service_provider_type of this ServiceProviderSummary.
         :rtype: str
@@ -239,6 +246,9 @@ class ServiceProviderSummary(object):
         :param service_provider_type: The service_provider_type of this ServiceProviderSummary.
         :type: str
         """
+        allowed_values = ["ORACLE_PROVIDED"]
+        if not value_allowed_none_or_none_sentinel(service_provider_type, allowed_values):
+            service_provider_type = 'UNKNOWN_ENUM_VALUE'
         self._service_provider_type = service_provider_type
 
     @property
@@ -267,8 +277,7 @@ class ServiceProviderSummary(object):
         :type: list[str]
         """
         allowed_values = ["TROUBLESHOOTING", "ASSISTED_PATCHING", "MANAGED_SOFTWARE_UPDATES"]
-        if service_types:
-            service_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in service_types]
+        service_types = (service_types if service_types is None or service_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in service_types])
         self._service_types = service_types
 
     @property
@@ -297,8 +306,7 @@ class ServiceProviderSummary(object):
         :type: list[str]
         """
         allowed_values = ["VMCLUSTER", "CLOUDVMCLUSTER", "EXADBVMCLUSTER"]
-        if supported_resource_types:
-            supported_resource_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in supported_resource_types]
+        supported_resource_types = (supported_resource_types if supported_resource_types is None or supported_resource_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_resource_types])
         self._supported_resource_types = supported_resource_types
 
     @property
@@ -306,6 +314,9 @@ class ServiceProviderSummary(object):
         """
         Gets the lifecycle_state of this ServiceProviderSummary.
         The current lifecycle state of the Service Provider.
+
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this ServiceProviderSummary.
@@ -323,6 +334,9 @@ class ServiceProviderSummary(object):
         :param lifecycle_state: The lifecycle_state of this ServiceProviderSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

@@ -25,7 +25,8 @@ class QueueFailureDestinationDetails(FailureDestinationDetails):
 
         :param kind:
             The value to assign to the kind property of this QueueFailureDestinationDetails.
-            Allowed values for this property are: "NOTIFICATION", "QUEUE", "STREAM", "NONE"
+            Allowed values for this property are: "NOTIFICATION", "QUEUE", "STREAM", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param queue_id:

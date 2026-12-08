@@ -23,12 +23,14 @@ class LaunchInstanceWindowsLicensingConfig(LaunchInstanceLicensingConfig):
 
         :param type:
             The value to assign to the type property of this LaunchInstanceWindowsLicensingConfig.
-            Allowed values for this property are: "WINDOWS"
+            Allowed values for this property are: "WINDOWS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param license_type:
             The value to assign to the license_type property of this LaunchInstanceWindowsLicensingConfig.
-            Allowed values for this property are: "OCI_PROVIDED", "BRING_YOUR_OWN_LICENSE", "PARTNER_PROVIDED"
+            Allowed values for this property are: "OCI_PROVIDED", "BRING_YOUR_OWN_LICENSE", "PARTNER_PROVIDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type license_type: str
 
         """

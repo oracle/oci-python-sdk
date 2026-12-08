@@ -28,7 +28,8 @@ class UnifiedAgentParserFilter(UnifiedAgentLoggingFilter):
 
         :param filter_type:
             The value to assign to the filter_type property of this UnifiedAgentParserFilter.
-            Allowed values for this property are: "PARSER_FILTER", "GREP_FILTER", "RECORD_TRANSFORMER_FILTER", "CUSTOM_FILTER"
+            Allowed values for this property are: "PARSER_FILTER", "GREP_FILTER", "RECORD_TRANSFORMER_FILTER", "CUSTOM_FILTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type filter_type: str
 
         :param parser:

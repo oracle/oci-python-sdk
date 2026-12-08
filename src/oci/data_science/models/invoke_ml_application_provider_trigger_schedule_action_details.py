@@ -23,7 +23,8 @@ class InvokeMlApplicationProviderTriggerScheduleActionDetails(ScheduleHttpAction
 
         :param http_action_type:
             The value to assign to the http_action_type property of this InvokeMlApplicationProviderTriggerScheduleActionDetails.
-            Allowed values for this property are: "CREATE_JOB_RUN", "CREATE_PIPELINE_RUN", "INVOKE_ML_APPLICATION_PROVIDER_TRIGGER"
+            Allowed values for this property are: "CREATE_JOB_RUN", "CREATE_PIPELINE_RUN", "INVOKE_ML_APPLICATION_PROVIDER_TRIGGER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type http_action_type: str
 
         :param ml_application_instance_view_id:

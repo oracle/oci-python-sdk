@@ -22,6 +22,8 @@ class TenancyAttachmentDataPopulation(object):
 
         :param status:
             The value to assign to the status property of this TenancyAttachmentDataPopulation.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", "PARTIALLY_SUCCEEDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_started:
@@ -74,6 +76,9 @@ class TenancyAttachmentDataPopulation(object):
         **[Required]** Gets the status of this TenancyAttachmentDataPopulation.
         The overall status of the data population from the monitored region of the tenancy.
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", "PARTIALLY_SUCCEEDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this TenancyAttachmentDataPopulation.
         :rtype: str
@@ -90,6 +95,9 @@ class TenancyAttachmentDataPopulation(object):
         :param status: The status of this TenancyAttachmentDataPopulation.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", "PARTIALLY_SUCCEEDED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

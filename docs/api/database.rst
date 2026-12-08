@@ -460,6 +460,7 @@ Database
     oci.database.models.OciKeyDetails
     oci.database.models.OciProviderSetKeyVersionDetails
     oci.database.models.OciVaultKeyManagementSystemDetails
+    oci.database.models.OciWorkloadIdentityProviderConfig
     oci.database.models.OkvKeyDetails
     oci.database.models.OneoffPatch
     oci.database.models.OneoffPatchSummary
@@ -608,6 +609,7 @@ Database
     oci.database.models.UpgradeDatabaseDetails
     oci.database.models.UpgradeDbSystemDetails
     oci.database.models.VanityUrlDetails
+    oci.database.models.VectorUserConfig
     oci.database.models.VersionSchemeDetails
     oci.database.models.VersionSchemeFromVersionSeriesDetails
     oci.database.models.VmCluster
@@ -624,4 +626,6 @@ Database
     oci.database.models.VolumeDetails
     oci.database.models.WindowPreferenceDetail
     oci.database.models.WindowTypeDescription
+    oci.database.models.WorkloadIdentityConfigDetails
+    oci.database.models.WorkloadIdentityProviderConfigBase
     oci.database.models.WorkloadType

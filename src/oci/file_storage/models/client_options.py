@@ -370,8 +370,7 @@ class ClientOptions(object):
         :type: list[str]
         """
         allowed_values = ["SYS", "KRB5", "KRB5I", "KRB5P"]
-        if allowed_auth:
-            allowed_auth[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in allowed_auth]
+        allowed_auth = (allowed_auth if allowed_auth is None or allowed_auth is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in allowed_auth])
         self._allowed_auth = allowed_auth
 
     def __repr__(self):

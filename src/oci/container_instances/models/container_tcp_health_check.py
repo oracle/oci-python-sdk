@@ -27,7 +27,8 @@ class ContainerTcpHealthCheck(ContainerHealthCheck):
 
         :param health_check_type:
             The value to assign to the health_check_type property of this ContainerTcpHealthCheck.
-            Allowed values for this property are: "HTTP", "TCP"
+            Allowed values for this property are: "HTTP", "TCP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type health_check_type: str
 
         :param initial_delay_in_seconds:
@@ -52,7 +53,8 @@ class ContainerTcpHealthCheck(ContainerHealthCheck):
 
         :param status:
             The value to assign to the status property of this ContainerTcpHealthCheck.
-            Allowed values for this property are: "HEALTHY", "UNHEALTHY", "UNKNOWN"
+            Allowed values for this property are: "HEALTHY", "UNHEALTHY", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param status_details:
@@ -61,7 +63,8 @@ class ContainerTcpHealthCheck(ContainerHealthCheck):
 
         :param failure_action:
             The value to assign to the failure_action property of this ContainerTcpHealthCheck.
-            Allowed values for this property are: "KILL", "NONE"
+            Allowed values for this property are: "KILL", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type failure_action: str
 
         :param port:

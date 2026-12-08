@@ -15,6 +15,10 @@ class SecurityPolicyDeploymentSummary(object):
     The resource represents the state of the deployment of a security policy on a target.
     """
 
+    #: A constant which can be used with the override_policy_conditions property of a SecurityPolicyDeploymentSummary.
+    #: This constant has a value of "UNIFIED_AUDIT_POLICY"
+    OVERRIDE_POLICY_CONDITIONS_UNIFIED_AUDIT_POLICY = "UNIFIED_AUDIT_POLICY"
+
     #: A constant which can be used with the lifecycle_state property of a SecurityPolicyDeploymentSummary.
     #: This constant has a value of "CREATING"
     LIFECYCLE_STATE_CREATING = "CREATING"
@@ -74,6 +78,8 @@ class SecurityPolicyDeploymentSummary(object):
 
         :param target_type:
             The value to assign to the target_type property of this SecurityPolicyDeploymentSummary.
+            Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_type: str
 
         :param time_deployed:
@@ -83,6 +89,12 @@ class SecurityPolicyDeploymentSummary(object):
         :param security_policy_id:
             The value to assign to the security_policy_id property of this SecurityPolicyDeploymentSummary.
         :type security_policy_id: str
+
+        :param override_policy_conditions:
+            The value to assign to the override_policy_conditions property of this SecurityPolicyDeploymentSummary.
+            Allowed values for items in this list are: "UNIFIED_AUDIT_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type override_policy_conditions: list[str]
 
         :param time_created:
             The value to assign to the time_created property of this SecurityPolicyDeploymentSummary.
@@ -124,6 +136,7 @@ class SecurityPolicyDeploymentSummary(object):
             'target_type': 'str',
             'time_deployed': 'datetime',
             'security_policy_id': 'str',
+            'override_policy_conditions': 'list[str]',
             'time_created': 'datetime',
             'time_updated': 'datetime',
             'lifecycle_state': 'str',
@@ -141,6 +154,7 @@ class SecurityPolicyDeploymentSummary(object):
             'target_type': 'targetType',
             'time_deployed': 'timeDeployed',
             'security_policy_id': 'securityPolicyId',
+            'override_policy_conditions': 'overridePolicyConditions',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
             'lifecycle_state': 'lifecycleState',
@@ -157,6 +171,7 @@ class SecurityPolicyDeploymentSummary(object):
         self._target_type = None
         self._time_deployed = None
         self._security_policy_id = None
+        self._override_policy_conditions = None
         self._time_created = None
         self._time_updated = None
         self._lifecycle_state = None
@@ -291,6 +306,9 @@ class SecurityPolicyDeploymentSummary(object):
         Gets the target_type of this SecurityPolicyDeploymentSummary.
         Indicates whether the security policy deployment is for a target database or a target database group.
 
+        Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The target_type of this SecurityPolicyDeploymentSummary.
         :rtype: str
@@ -307,6 +325,9 @@ class SecurityPolicyDeploymentSummary(object):
         :param target_type: The target_type of this SecurityPolicyDeploymentSummary.
         :type: str
         """
+        allowed_values = ["TARGET_DATABASE", "TARGET_DATABASE_GROUP"]
+        if not value_allowed_none_or_none_sentinel(target_type, allowed_values):
+            target_type = 'UNKNOWN_ENUM_VALUE'
         self._target_type = target_type
 
     @property
@@ -356,6 +377,35 @@ class SecurityPolicyDeploymentSummary(object):
         :type: str
         """
         self._security_policy_id = security_policy_id
+
+    @property
+    def override_policy_conditions(self):
+        """
+        Gets the override_policy_conditions of this SecurityPolicyDeploymentSummary.
+        Specifies the policy conditions that can be overridden on the target during deployment.
+
+        Allowed values for items in this list are: "UNIFIED_AUDIT_POLICY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The override_policy_conditions of this SecurityPolicyDeploymentSummary.
+        :rtype: list[str]
+        """
+        return self._override_policy_conditions
+
+    @override_policy_conditions.setter
+    def override_policy_conditions(self, override_policy_conditions):
+        """
+        Sets the override_policy_conditions of this SecurityPolicyDeploymentSummary.
+        Specifies the policy conditions that can be overridden on the target during deployment.
+
+
+        :param override_policy_conditions: The override_policy_conditions of this SecurityPolicyDeploymentSummary.
+        :type: list[str]
+        """
+        allowed_values = ["UNIFIED_AUDIT_POLICY"]
+        override_policy_conditions = (override_policy_conditions if override_policy_conditions is None or override_policy_conditions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in override_policy_conditions])
+        self._override_policy_conditions = override_policy_conditions
 
     @property
     def time_created(self):

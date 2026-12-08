@@ -27,12 +27,14 @@ class VxlanInspectionRuleSummary(TunnelInspectionRuleSummary):
 
         :param protocol:
             The value to assign to the protocol property of this VxlanInspectionRuleSummary.
-            Allowed values for this property are: "VXLAN"
+            Allowed values for this property are: "VXLAN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type protocol: str
 
         :param action:
             The value to assign to the action property of this VxlanInspectionRuleSummary.
-            Allowed values for this property are: "INSPECT", "INSPECT_AND_CAPTURE_LOG"
+            Allowed values for this property are: "INSPECT", "INSPECT_AND_CAPTURE_LOG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action: str
 
         :param priority_order:

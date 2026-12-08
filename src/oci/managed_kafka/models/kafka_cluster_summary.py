@@ -42,6 +42,8 @@ class KafkaClusterSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this KafkaClusterSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -58,6 +60,8 @@ class KafkaClusterSummary(object):
 
         :param cluster_type:
             The value to assign to the cluster_type property of this KafkaClusterSummary.
+            Allowed values for this property are: "DEVELOPMENT", "PRODUCTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_type: str
 
         :param broker_shape:
@@ -74,6 +78,8 @@ class KafkaClusterSummary(object):
 
         :param coordination_type:
             The value to assign to the coordination_type property of this KafkaClusterSummary.
+            Allowed values for this property are: "ZOOKEEPER", "KRAFT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type coordination_type: str
 
         :param freeform_tags:
@@ -295,6 +301,9 @@ class KafkaClusterSummary(object):
         **[Required]** Gets the lifecycle_state of this KafkaClusterSummary.
         The current state of the KafkaCluster.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this KafkaClusterSummary.
         :rtype: str
@@ -311,6 +320,9 @@ class KafkaClusterSummary(object):
         :param lifecycle_state: The lifecycle_state of this KafkaClusterSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -395,6 +407,9 @@ class KafkaClusterSummary(object):
         DEVELOPMENT - setting that allows to sacrifice HA and spin up cluster on single node
         PRODUCTION - Minimum allowed broker count is 3
 
+        Allowed values for this property are: "DEVELOPMENT", "PRODUCTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cluster_type of this KafkaClusterSummary.
         :rtype: str
@@ -413,6 +428,9 @@ class KafkaClusterSummary(object):
         :param cluster_type: The cluster_type of this KafkaClusterSummary.
         :type: str
         """
+        allowed_values = ["DEVELOPMENT", "PRODUCTION"]
+        if not value_allowed_none_or_none_sentinel(cluster_type, allowed_values):
+            cluster_type = 'UNKNOWN_ENUM_VALUE'
         self._cluster_type = cluster_type
 
     @property
@@ -493,6 +511,9 @@ class KafkaClusterSummary(object):
         Gets the coordination_type of this KafkaClusterSummary.
         Kafka coordination type. Set of available types depends on Kafka version
 
+        Allowed values for this property are: "ZOOKEEPER", "KRAFT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The coordination_type of this KafkaClusterSummary.
         :rtype: str
@@ -509,6 +530,9 @@ class KafkaClusterSummary(object):
         :param coordination_type: The coordination_type of this KafkaClusterSummary.
         :type: str
         """
+        allowed_values = ["ZOOKEEPER", "KRAFT"]
+        if not value_allowed_none_or_none_sentinel(coordination_type, allowed_values):
+            coordination_type = 'UNKNOWN_ENUM_VALUE'
         self._coordination_type = coordination_type
 
     @property

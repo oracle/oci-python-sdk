@@ -1,4 +1,4 @@
-BdsCertificateConfiguration
+﻿BdsCertificateConfiguration
 ===========================
 
 .. currentmodule:: oci.bds.models

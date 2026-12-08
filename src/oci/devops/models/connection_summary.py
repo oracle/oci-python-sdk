@@ -51,6 +51,8 @@ class ConnectionSummary(object):
 
         :param connection_type:
             The value to assign to the connection_type property of this ConnectionSummary.
+            Allowed values for this property are: "GITHUB_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITLAB_SERVER_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "BITBUCKET_CLOUD_APP_PASSWORD", "VBS_ACCESS_TOKEN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param time_created:
@@ -71,6 +73,8 @@ class ConnectionSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ConnectionSummary.
+            Allowed values for this property are: "ACTIVE", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -287,6 +291,9 @@ class ConnectionSummary(object):
         **[Required]** Gets the connection_type of this ConnectionSummary.
         The type of connection.
 
+        Allowed values for this property are: "GITHUB_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITLAB_SERVER_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "BITBUCKET_CLOUD_APP_PASSWORD", "VBS_ACCESS_TOKEN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The connection_type of this ConnectionSummary.
         :rtype: str
@@ -303,6 +310,9 @@ class ConnectionSummary(object):
         :param connection_type: The connection_type of this ConnectionSummary.
         :type: str
         """
+        allowed_values = ["GITHUB_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITLAB_SERVER_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "BITBUCKET_CLOUD_APP_PASSWORD", "VBS_ACCESS_TOKEN"]
+        if not value_allowed_none_or_none_sentinel(connection_type, allowed_values):
+            connection_type = 'UNKNOWN_ENUM_VALUE'
         self._connection_type = connection_type
 
     @property
@@ -411,6 +421,9 @@ class ConnectionSummary(object):
         Gets the lifecycle_state of this ConnectionSummary.
         The current state of the connection.
 
+        Allowed values for this property are: "ACTIVE", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ConnectionSummary.
         :rtype: str
@@ -427,6 +440,9 @@ class ConnectionSummary(object):
         :param lifecycle_state: The lifecycle_state of this ConnectionSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

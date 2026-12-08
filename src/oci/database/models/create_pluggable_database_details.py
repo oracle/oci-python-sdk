@@ -62,6 +62,10 @@ class CreatePluggableDatabaseDetails(object):
             The value to assign to the defined_tags property of this CreatePluggableDatabaseDetails.
         :type defined_tags: dict(str, dict(str, object))
 
+        :param workload_identity_config:
+            The value to assign to the workload_identity_config property of this CreatePluggableDatabaseDetails.
+        :type workload_identity_config: oci.database.models.WorkloadIdentityConfigDetails
+
         """
         self.swagger_types = {
             'pdb_name': 'str',
@@ -73,7 +77,8 @@ class CreatePluggableDatabaseDetails(object):
             'should_create_pdb_backup': 'bool',
             'pdb_creation_type_details': 'CreatePluggableDatabaseCreationTypeDetails',
             'freeform_tags': 'dict(str, str)',
-            'defined_tags': 'dict(str, dict(str, object))'
+            'defined_tags': 'dict(str, dict(str, object))',
+            'workload_identity_config': 'WorkloadIdentityConfigDetails'
         }
         self.attribute_map = {
             'pdb_name': 'pdbName',
@@ -85,7 +90,8 @@ class CreatePluggableDatabaseDetails(object):
             'should_create_pdb_backup': 'shouldCreatePdbBackup',
             'pdb_creation_type_details': 'pdbCreationTypeDetails',
             'freeform_tags': 'freeformTags',
-            'defined_tags': 'definedTags'
+            'defined_tags': 'definedTags',
+            'workload_identity_config': 'workloadIdentityConfig'
         }
         self._redacted_field_paths = [
             ['container_database_admin_password'],
@@ -100,6 +106,7 @@ class CreatePluggableDatabaseDetails(object):
         self._pdb_creation_type_details = None
         self._freeform_tags = None
         self._defined_tags = None
+        self._workload_identity_config = None
 
     @property
     def pdb_name(self):
@@ -358,6 +365,26 @@ class CreatePluggableDatabaseDetails(object):
         :type: dict(str, dict(str, object))
         """
         self._defined_tags = defined_tags
+
+    @property
+    def workload_identity_config(self):
+        """
+        Gets the workload_identity_config of this CreatePluggableDatabaseDetails.
+
+        :return: The workload_identity_config of this CreatePluggableDatabaseDetails.
+        :rtype: oci.database.models.WorkloadIdentityConfigDetails
+        """
+        return self._workload_identity_config
+
+    @workload_identity_config.setter
+    def workload_identity_config(self, workload_identity_config):
+        """
+        Sets the workload_identity_config of this CreatePluggableDatabaseDetails.
+
+        :param workload_identity_config: The workload_identity_config of this CreatePluggableDatabaseDetails.
+        :type: oci.database.models.WorkloadIdentityConfigDetails
+        """
+        self._workload_identity_config = workload_identity_config
 
     def __repr__(self):
         as_dict = to_dict(self)

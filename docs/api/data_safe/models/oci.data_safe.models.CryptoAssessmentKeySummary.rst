@@ -1,4 +1,4 @@
-CryptoAssessmentKeySummary
+﻿CryptoAssessmentKeySummary
 ==========================
 
 .. currentmodule:: oci.data_safe.models

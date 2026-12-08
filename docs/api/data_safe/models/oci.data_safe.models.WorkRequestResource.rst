@@ -1,4 +1,4 @@
-WorkRequestResource
+﻿WorkRequestResource
 ===================
 
 .. currentmodule:: oci.data_safe.models

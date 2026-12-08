@@ -1,4 +1,4 @@
-GenerateReportDetails
+﻿GenerateReportDetails
 =====================
 
 .. currentmodule:: oci.data_safe.models

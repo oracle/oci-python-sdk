@@ -49,6 +49,8 @@ class BuildPipelineStageSummary(object):
 
         :param build_pipeline_stage_type:
             The value to assign to the build_pipeline_stage_type property of this BuildPipelineStageSummary.
+            Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_pipeline_stage_type: str
 
         :param time_created:
@@ -61,6 +63,8 @@ class BuildPipelineStageSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BuildPipelineStageSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -286,6 +290,9 @@ class BuildPipelineStageSummary(object):
         **[Required]** Gets the build_pipeline_stage_type of this BuildPipelineStageSummary.
         Defines the stage type, which is one of the following: BUILD, DELIVER_ARTIFACT, WAIT, and TRIGGER_DEPLOYMENT_PIPELINE.
 
+        Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The build_pipeline_stage_type of this BuildPipelineStageSummary.
         :rtype: str
@@ -302,6 +309,9 @@ class BuildPipelineStageSummary(object):
         :param build_pipeline_stage_type: The build_pipeline_stage_type of this BuildPipelineStageSummary.
         :type: str
         """
+        allowed_values = ["WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE"]
+        if not value_allowed_none_or_none_sentinel(build_pipeline_stage_type, allowed_values):
+            build_pipeline_stage_type = 'UNKNOWN_ENUM_VALUE'
         self._build_pipeline_stage_type = build_pipeline_stage_type
 
     @property
@@ -366,6 +376,9 @@ class BuildPipelineStageSummary(object):
         Gets the lifecycle_state of this BuildPipelineStageSummary.
         The current state of the stage.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BuildPipelineStageSummary.
         :rtype: str
@@ -382,6 +395,9 @@ class BuildPipelineStageSummary(object):
         :param lifecycle_state: The lifecycle_state of this BuildPipelineStageSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

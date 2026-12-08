@@ -23,7 +23,8 @@ class EdgeStreamCdnConfig(StreamCdnConfigSection):
 
         :param type:
             The value to assign to the type property of this EdgeStreamCdnConfig.
-            Allowed values for this property are: "EDGE", "AKAMAI_MANUAL"
+            Allowed values for this property are: "EDGE", "AKAMAI_MANUAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """

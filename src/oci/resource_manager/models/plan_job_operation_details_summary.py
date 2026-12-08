@@ -23,6 +23,8 @@ class PlanJobOperationDetailsSummary(JobOperationDetailsSummary):
 
         :param operation:
             The value to assign to the operation property of this PlanJobOperationDetailsSummary.
+            Allowed values for this property are: "PLAN", "APPLY", "DESTROY", "IMPORT_TF_STATE", "PLAN_ROLLBACK", "APPLY_ROLLBACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation: str
 
         """

@@ -1,4 +1,4 @@
-PrimaryDbInstanceDetails
+﻿PrimaryDbInstanceDetails
 ========================
 
 .. currentmodule:: oci.psql.models

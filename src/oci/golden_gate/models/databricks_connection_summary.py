@@ -23,7 +23,8 @@ class DatabricksConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this DatabricksConnectionSummary.
-            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL"
+            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param id:
@@ -56,6 +57,8 @@ class DatabricksConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DatabricksConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -92,7 +95,8 @@ class DatabricksConnectionSummary(ConnectionSummary):
 
         :param routing_method:
             The value to assign to the routing_method property of this DatabricksConnectionSummary.
-            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT"
+            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type routing_method: str
 
         :param locks:
@@ -117,10 +121,14 @@ class DatabricksConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this DatabricksConnectionSummary.
+            Allowed values for this property are: "DATABRICKS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param authentication_type:
             The value to assign to the authentication_type property of this DatabricksConnectionSummary.
+            Allowed values for this property are: "PERSONAL_ACCESS_TOKEN", "OAUTH_M2M", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_type: str
 
         :param connection_url:
@@ -246,6 +254,9 @@ class DatabricksConnectionSummary(ConnectionSummary):
         **[Required]** Gets the technology_type of this DatabricksConnectionSummary.
         The Databricks technology type.
 
+        Allowed values for this property are: "DATABRICKS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this DatabricksConnectionSummary.
         :rtype: str
@@ -262,6 +273,9 @@ class DatabricksConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this DatabricksConnectionSummary.
         :type: str
         """
+        allowed_values = ["DATABRICKS"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property
@@ -269,6 +283,9 @@ class DatabricksConnectionSummary(ConnectionSummary):
         """
         **[Required]** Gets the authentication_type of this DatabricksConnectionSummary.
         Used authentication mechanism to access Databricks.
+
+        Allowed values for this property are: "PERSONAL_ACCESS_TOKEN", "OAUTH_M2M", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The authentication_type of this DatabricksConnectionSummary.
@@ -286,6 +303,9 @@ class DatabricksConnectionSummary(ConnectionSummary):
         :param authentication_type: The authentication_type of this DatabricksConnectionSummary.
         :type: str
         """
+        allowed_values = ["PERSONAL_ACCESS_TOKEN", "OAUTH_M2M"]
+        if not value_allowed_none_or_none_sentinel(authentication_type, allowed_values):
+            authentication_type = 'UNKNOWN_ENUM_VALUE'
         self._authentication_type = authentication_type
 
     @property

@@ -1,4 +1,4 @@
-AuditEventSummary
+﻿AuditEventSummary
 =================
 
 .. currentmodule:: oci.data_safe.models

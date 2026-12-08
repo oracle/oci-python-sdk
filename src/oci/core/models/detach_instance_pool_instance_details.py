@@ -15,6 +15,14 @@ class DetachInstancePoolInstanceDetails(object):
     An instance that is to be detached from an instance pool.
     """
 
+    #: A constant which can be used with the detach_mode property of a DetachInstancePoolInstanceDetails.
+    #: This constant has a value of "STANDARD"
+    DETACH_MODE_STANDARD = "STANDARD"
+
+    #: A constant which can be used with the detach_mode property of a DetachInstancePoolInstanceDetails.
+    #: This constant has a value of "RECOVERY"
+    DETACH_MODE_RECOVERY = "RECOVERY"
+
     def __init__(self, **kwargs):
         """
         Initializes a new DetachInstancePoolInstanceDetails object with values from keyword arguments.
@@ -32,20 +40,28 @@ class DetachInstancePoolInstanceDetails(object):
             The value to assign to the is_auto_terminate property of this DetachInstancePoolInstanceDetails.
         :type is_auto_terminate: bool
 
+        :param detach_mode:
+            The value to assign to the detach_mode property of this DetachInstancePoolInstanceDetails.
+            Allowed values for this property are: "STANDARD", "RECOVERY"
+        :type detach_mode: str
+
         """
         self.swagger_types = {
             'instance_id': 'str',
             'is_decrement_size': 'bool',
-            'is_auto_terminate': 'bool'
+            'is_auto_terminate': 'bool',
+            'detach_mode': 'str'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
             'is_decrement_size': 'isDecrementSize',
-            'is_auto_terminate': 'isAutoTerminate'
+            'is_auto_terminate': 'isAutoTerminate',
+            'detach_mode': 'detachMode'
         }
         self._instance_id = None
         self._is_decrement_size = None
         self._is_auto_terminate = None
+        self._detach_mode = None
 
     @property
     def instance_id(self):
@@ -128,6 +144,41 @@ class DetachInstancePoolInstanceDetails(object):
         :type: bool
         """
         self._is_auto_terminate = is_auto_terminate
+
+    @property
+    def detach_mode(self):
+        """
+        Gets the detach_mode of this DetachInstancePoolInstanceDetails.
+        The detach mode. `STANDARD` preserves the existing detach behavior. `RECOVERY` permits
+        recovery detach for an enabled tenancy and an eligible non-running pool instance.
+        Default is `STANDARD`.
+
+        Allowed values for this property are: "STANDARD", "RECOVERY"
+
+
+        :return: The detach_mode of this DetachInstancePoolInstanceDetails.
+        :rtype: str
+        """
+        return self._detach_mode
+
+    @detach_mode.setter
+    def detach_mode(self, detach_mode):
+        """
+        Sets the detach_mode of this DetachInstancePoolInstanceDetails.
+        The detach mode. `STANDARD` preserves the existing detach behavior. `RECOVERY` permits
+        recovery detach for an enabled tenancy and an eligible non-running pool instance.
+        Default is `STANDARD`.
+
+
+        :param detach_mode: The detach_mode of this DetachInstancePoolInstanceDetails.
+        :type: str
+        """
+        allowed_values = ["STANDARD", "RECOVERY"]
+        if not value_allowed_none_or_none_sentinel(detach_mode, allowed_values):
+            raise ValueError(
+                f"Invalid value for `detach_mode`, must be None or one of {allowed_values}"
+            )
+        self._detach_mode = detach_mode
 
     def __repr__(self):
         return formatted_flat_dict(self)

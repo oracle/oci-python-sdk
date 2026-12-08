@@ -1,4 +1,4 @@
-NodeReplaceConfiguration
+﻿NodeReplaceConfiguration
 ========================
 
 .. currentmodule:: oci.bds.models

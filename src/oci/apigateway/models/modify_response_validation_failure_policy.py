@@ -23,7 +23,8 @@ class ModifyResponseValidationFailurePolicy(ValidationFailurePolicy):
 
         :param type:
             The value to assign to the type property of this ModifyResponseValidationFailurePolicy.
-            Allowed values for this property are: "MODIFY_RESPONSE", "OAUTH2"
+            Allowed values for this property are: "MODIFY_RESPONSE", "OAUTH2", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param response_code:

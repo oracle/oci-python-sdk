@@ -1,4 +1,4 @@
-MaskingPolicyHealthReport
+﻿MaskingPolicyHealthReport
 =========================
 
 .. currentmodule:: oci.data_safe.models

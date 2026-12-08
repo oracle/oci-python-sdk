@@ -35,7 +35,8 @@ class UpgradeFsuCycle(FsuCycle):
 
         :param type:
             The value to assign to the type property of this UpgradeFsuCycle.
-            Allowed values for this property are: "PATCH", "UPGRADE"
+            Allowed values for this property are: "PATCH", "UPGRADE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param fsu_collection_id:
@@ -44,7 +45,8 @@ class UpgradeFsuCycle(FsuCycle):
 
         :param collection_type:
             The value to assign to the collection_type property of this UpgradeFsuCycle.
-            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK"
+            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type collection_type: str
 
         :param executing_fsu_action_id:
@@ -61,12 +63,14 @@ class UpgradeFsuCycle(FsuCycle):
 
         :param rollback_cycle_state:
             The value to assign to the rollback_cycle_state property of this UpgradeFsuCycle.
-            Allowed values for this property are: "ABLE_TO_EXECUTE", "IN_PROGRESS", "FAILED", "NEEDS_ATTENTION", "SUCCEEDED"
+            Allowed values for this property are: "ABLE_TO_EXECUTE", "IN_PROGRESS", "FAILED", "NEEDS_ATTENTION", "SUCCEEDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rollback_cycle_state: str
 
         :param last_completed_action:
             The value to assign to the last_completed_action property of this UpgradeFsuCycle.
-            Allowed values for this property are: "STAGE", "PRECHECK_STAGE", "PRECHECK_APPLY", "APPLY", "ROLLBACK_AND_REMOVE_TARGET", "CLEANUP", "ROLLBACK_MAINTENANCE_CYCLE"
+            Allowed values for this property are: "STAGE", "PRECHECK_STAGE", "PRECHECK_APPLY", "APPLY", "ROLLBACK_AND_REMOVE_TARGET", "CLEANUP", "ROLLBACK_MAINTENANCE_CYCLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type last_completed_action: str
 
         :param goal_version_details:
@@ -103,7 +107,8 @@ class UpgradeFsuCycle(FsuCycle):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this UpgradeFsuCycle.
-            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "IN_PROGRESS", "FAILED", "NEEDS_ATTENTION", "SUCCEEDED", "DELETING", "DELETED"
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "IN_PROGRESS", "FAILED", "NEEDS_ATTENTION", "SUCCEEDED", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

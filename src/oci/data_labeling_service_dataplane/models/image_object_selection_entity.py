@@ -23,7 +23,8 @@ class ImageObjectSelectionEntity(Entity):
 
         :param entity_type:
             The value to assign to the entity_type property of this ImageObjectSelectionEntity.
-            Allowed values for this property are: "GENERIC", "IMAGEOBJECTSELECTION", "TEXTSELECTION", "KEYVALUESELECTION"
+            Allowed values for this property are: "GENERIC", "IMAGEOBJECTSELECTION", "TEXTSELECTION", "KEYVALUESELECTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_type: str
 
         :param labels:

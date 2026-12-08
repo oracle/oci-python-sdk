@@ -1,4 +1,4 @@
-ChangeProtectedDatabaseCompartmentDetails
+﻿ChangeProtectedDatabaseCompartmentDetails
 =========================================
 
 .. currentmodule:: oci.recovery.models

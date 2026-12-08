@@ -1,4 +1,4 @@
-ConnectionConfiguration
+﻿ConnectionConfiguration
 =======================
 
 .. currentmodule:: oci.load_balancer.models

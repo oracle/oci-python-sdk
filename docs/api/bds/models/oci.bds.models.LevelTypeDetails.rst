@@ -1,4 +1,4 @@
-LevelTypeDetails
+﻿LevelTypeDetails
 ================
 
 .. currentmodule:: oci.bds.models

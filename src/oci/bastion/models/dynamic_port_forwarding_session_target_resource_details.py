@@ -23,7 +23,8 @@ class DynamicPortForwardingSessionTargetResourceDetails(TargetResourceDetails):
 
         :param session_type:
             The value to assign to the session_type property of this DynamicPortForwardingSessionTargetResourceDetails.
-            Allowed values for this property are: "MANAGED_SSH", "PORT_FORWARDING", "DYNAMIC_PORT_FORWARDING"
+            Allowed values for this property are: "MANAGED_SSH", "PORT_FORWARDING", "DYNAMIC_PORT_FORWARDING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type session_type: str
 
         """

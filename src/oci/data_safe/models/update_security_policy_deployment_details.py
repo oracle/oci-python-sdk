@@ -15,6 +15,10 @@ class UpdateSecurityPolicyDeploymentDetails(object):
     Details to update the security policy deployment.
     """
 
+    #: A constant which can be used with the override_policy_conditions property of a UpdateSecurityPolicyDeploymentDetails.
+    #: This constant has a value of "UNIFIED_AUDIT_POLICY"
+    OVERRIDE_POLICY_CONDITIONS_UNIFIED_AUDIT_POLICY = "UNIFIED_AUDIT_POLICY"
+
     def __init__(self, **kwargs):
         """
         Initializes a new UpdateSecurityPolicyDeploymentDetails object with values from keyword arguments.
@@ -28,6 +32,11 @@ class UpdateSecurityPolicyDeploymentDetails(object):
             The value to assign to the description property of this UpdateSecurityPolicyDeploymentDetails.
         :type description: str
 
+        :param override_policy_conditions:
+            The value to assign to the override_policy_conditions property of this UpdateSecurityPolicyDeploymentDetails.
+            Allowed values for items in this list are: "UNIFIED_AUDIT_POLICY"
+        :type override_policy_conditions: list[str]
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this UpdateSecurityPolicyDeploymentDetails.
         :type freeform_tags: dict(str, str)
@@ -40,17 +49,20 @@ class UpdateSecurityPolicyDeploymentDetails(object):
         self.swagger_types = {
             'display_name': 'str',
             'description': 'str',
+            'override_policy_conditions': 'list[str]',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
         self.attribute_map = {
             'display_name': 'displayName',
             'description': 'description',
+            'override_policy_conditions': 'overridePolicyConditions',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
         self._display_name = None
         self._description = None
+        self._override_policy_conditions = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -101,6 +113,40 @@ class UpdateSecurityPolicyDeploymentDetails(object):
         :type: str
         """
         self._description = description
+
+    @property
+    def override_policy_conditions(self):
+        """
+        Gets the override_policy_conditions of this UpdateSecurityPolicyDeploymentDetails.
+        Specifies the policy conditions that can be overridden on the target during deployment.
+
+        Allowed values for items in this list are: "UNIFIED_AUDIT_POLICY"
+
+
+        :return: The override_policy_conditions of this UpdateSecurityPolicyDeploymentDetails.
+        :rtype: list[str]
+        """
+        return self._override_policy_conditions
+
+    @override_policy_conditions.setter
+    def override_policy_conditions(self, override_policy_conditions):
+        """
+        Sets the override_policy_conditions of this UpdateSecurityPolicyDeploymentDetails.
+        Specifies the policy conditions that can be overridden on the target during deployment.
+
+
+        :param override_policy_conditions: The override_policy_conditions of this UpdateSecurityPolicyDeploymentDetails.
+        :type: list[str]
+        """
+        allowed_values = ["UNIFIED_AUDIT_POLICY"]
+
+        if override_policy_conditions and override_policy_conditions is not NONE_SENTINEL:
+            for value in override_policy_conditions:
+                if not value_allowed_none_or_none_sentinel(value, allowed_values):
+                    raise ValueError(
+                        f"Invalid value for `override_policy_conditions`, must be None or one of {allowed_values}"
+                    )
+        self._override_policy_conditions = override_policy_conditions
 
     @property
     def freeform_tags(self):

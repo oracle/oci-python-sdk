@@ -62,6 +62,8 @@ class CryptoAssessmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this CryptoAssessmentSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -70,14 +72,20 @@ class CryptoAssessmentSummary(object):
 
         :param type:
             The value to assign to the type property of this CryptoAssessmentSummary.
+            Allowed values for this property are: "LATEST", "SAVED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param triggered_by:
             The value to assign to the triggered_by property of this CryptoAssessmentSummary.
+            Allowed values for this property are: "USER", "SYSTEM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type triggered_by: str
 
         :param target_type:
             The value to assign to the target_type property of this CryptoAssessmentSummary.
+            Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_type: str
 
         :param target_id:
@@ -375,6 +383,9 @@ class CryptoAssessmentSummary(object):
         **[Required]** Gets the lifecycle_state of this CryptoAssessmentSummary.
         The current lifecycle state of the crypto assessment.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this CryptoAssessmentSummary.
         :rtype: str
@@ -391,6 +402,9 @@ class CryptoAssessmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this CryptoAssessmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -423,6 +437,9 @@ class CryptoAssessmentSummary(object):
         Gets the type of this CryptoAssessmentSummary.
         The type of this crypto assessment.
 
+        Allowed values for this property are: "LATEST", "SAVED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this CryptoAssessmentSummary.
         :rtype: str
@@ -439,6 +456,9 @@ class CryptoAssessmentSummary(object):
         :param type: The type of this CryptoAssessmentSummary.
         :type: str
         """
+        allowed_values = ["LATEST", "SAVED"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property
@@ -446,6 +466,9 @@ class CryptoAssessmentSummary(object):
         """
         Gets the triggered_by of this CryptoAssessmentSummary.
         The actor that created the assessment.
+
+        Allowed values for this property are: "USER", "SYSTEM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The triggered_by of this CryptoAssessmentSummary.
@@ -463,6 +486,9 @@ class CryptoAssessmentSummary(object):
         :param triggered_by: The triggered_by of this CryptoAssessmentSummary.
         :type: str
         """
+        allowed_values = ["USER", "SYSTEM"]
+        if not value_allowed_none_or_none_sentinel(triggered_by, allowed_values):
+            triggered_by = 'UNKNOWN_ENUM_VALUE'
         self._triggered_by = triggered_by
 
     @property
@@ -470,6 +496,9 @@ class CryptoAssessmentSummary(object):
         """
         **[Required]** Gets the target_type of this CryptoAssessmentSummary.
         Indicates whether this summary row is for a target database or a target database group.
+
+        Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The target_type of this CryptoAssessmentSummary.
@@ -487,6 +516,9 @@ class CryptoAssessmentSummary(object):
         :param target_type: The target_type of this CryptoAssessmentSummary.
         :type: str
         """
+        allowed_values = ["TARGET_DATABASE", "TARGET_DATABASE_GROUP"]
+        if not value_allowed_none_or_none_sentinel(target_type, allowed_values):
+            target_type = 'UNKNOWN_ENUM_VALUE'
         self._target_type = target_type
 
     @property

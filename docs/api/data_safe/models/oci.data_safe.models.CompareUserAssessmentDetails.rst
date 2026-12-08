@@ -1,4 +1,4 @@
-CompareUserAssessmentDetails
+﻿CompareUserAssessmentDetails
 ============================
 
 .. currentmodule:: oci.data_safe.models

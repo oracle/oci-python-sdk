@@ -38,6 +38,8 @@ class ModelSummary(object):
 
         :param model_type:
             The value to assign to the model_type property of this ModelSummary.
+            Allowed values for this property are: "KEY_VALUE_EXTRACTION", "DOCUMENT_CLASSIFICATION", "PRE_TRAINED_TEXT_EXTRACTION", "PRE_TRAINED_TABLE_EXTRACTION", "PRE_TRAINED_KEY_VALUE_EXTRACTION", "PRE_TRAINED_DOCUMENT_CLASSIFICATION", "PRE_TRAINED_DOCUMENT_ELEMENTS_EXTRACTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param inference_units:
@@ -62,6 +64,8 @@ class ModelSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ModelSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -296,6 +300,9 @@ class ModelSummary(object):
         **[Required]** Gets the model_type of this ModelSummary.
         The type of the Document model.
 
+        Allowed values for this property are: "KEY_VALUE_EXTRACTION", "DOCUMENT_CLASSIFICATION", "PRE_TRAINED_TEXT_EXTRACTION", "PRE_TRAINED_TABLE_EXTRACTION", "PRE_TRAINED_KEY_VALUE_EXTRACTION", "PRE_TRAINED_DOCUMENT_CLASSIFICATION", "PRE_TRAINED_DOCUMENT_ELEMENTS_EXTRACTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The model_type of this ModelSummary.
         :rtype: str
@@ -312,6 +319,9 @@ class ModelSummary(object):
         :param model_type: The model_type of this ModelSummary.
         :type: str
         """
+        allowed_values = ["KEY_VALUE_EXTRACTION", "DOCUMENT_CLASSIFICATION", "PRE_TRAINED_TEXT_EXTRACTION", "PRE_TRAINED_TABLE_EXTRACTION", "PRE_TRAINED_KEY_VALUE_EXTRACTION", "PRE_TRAINED_DOCUMENT_CLASSIFICATION", "PRE_TRAINED_DOCUMENT_ELEMENTS_EXTRACTION"]
+        if not value_allowed_none_or_none_sentinel(model_type, allowed_values):
+            model_type = 'UNKNOWN_ENUM_VALUE'
         self._model_type = model_type
 
     @property
@@ -444,6 +454,9 @@ class ModelSummary(object):
         **[Required]** Gets the lifecycle_state of this ModelSummary.
         The current state of the model.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ModelSummary.
         :rtype: str
@@ -460,6 +473,9 @@ class ModelSummary(object):
         :param lifecycle_state: The lifecycle_state of this ModelSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

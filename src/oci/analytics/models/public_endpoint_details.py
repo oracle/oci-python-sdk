@@ -138,8 +138,7 @@ class PublicEndpointDetails(NetworkEndpointDetails):
         :type: list[str]
         """
         allowed_values = ["ALL"]
-        if whitelisted_services:
-            whitelisted_services[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in whitelisted_services]
+        whitelisted_services = (whitelisted_services if whitelisted_services is None or whitelisted_services is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in whitelisted_services])
         self._whitelisted_services = whitelisted_services
 
     def __repr__(self):

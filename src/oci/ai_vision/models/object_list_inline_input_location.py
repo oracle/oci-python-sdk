@@ -23,7 +23,8 @@ class ObjectListInlineInputLocation(InputLocation):
 
         :param source_type:
             The value to assign to the source_type property of this ObjectListInlineInputLocation.
-            Allowed values for this property are: "OBJECT_LIST_INLINE_INPUT_LOCATION"
+            Allowed values for this property are: "OBJECT_LIST_INLINE_INPUT_LOCATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param object_locations:

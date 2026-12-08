@@ -1,4 +1,4 @@
-MatchingCriteria
+﻿MatchingCriteria
 ================
 
 .. currentmodule:: oci.data_safe.models

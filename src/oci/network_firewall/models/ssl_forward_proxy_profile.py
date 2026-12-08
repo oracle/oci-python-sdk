@@ -23,7 +23,8 @@ class SslForwardProxyProfile(DecryptionProfile):
 
         :param type:
             The value to assign to the type property of this SslForwardProxyProfile.
-            Allowed values for this property are: "SSL_INBOUND_INSPECTION", "SSL_FORWARD_PROXY"
+            Allowed values for this property are: "SSL_INBOUND_INSPECTION", "SSL_FORWARD_PROXY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

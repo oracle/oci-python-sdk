@@ -23,7 +23,8 @@ class OciObjectStorageSparkArtifactLocationSummary(SparkArtifactLocationSummary)
 
         :param location_type:
             The value to assign to the location_type property of this OciObjectStorageSparkArtifactLocationSummary.
-            Allowed values for this property are: "OCI_OBJECT_STORAGE"
+            Allowed values for this property are: "OCI_OBJECT_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type location_type: str
 
         :param should_overwrite_existing:

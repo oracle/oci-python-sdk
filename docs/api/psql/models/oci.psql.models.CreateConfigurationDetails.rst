@@ -1,4 +1,4 @@
-CreateConfigurationDetails
+﻿CreateConfigurationDetails
 ==========================
 
 .. currentmodule:: oci.psql.models

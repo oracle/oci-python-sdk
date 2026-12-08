@@ -24,7 +24,8 @@ class CheckAction(Action):
 
         :param type:
             The value to assign to the type property of this CheckAction.
-            Allowed values for this property are: "CHECK", "ALLOW", "RETURN_HTTP_RESPONSE"
+            Allowed values for this property are: "CHECK", "ALLOW", "RETURN_HTTP_RESPONSE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

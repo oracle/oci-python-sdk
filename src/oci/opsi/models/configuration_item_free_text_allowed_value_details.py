@@ -23,7 +23,8 @@ class ConfigurationItemFreeTextAllowedValueDetails(ConfigurationItemAllowedValue
 
         :param allowed_value_type:
             The value to assign to the allowed_value_type property of this ConfigurationItemFreeTextAllowedValueDetails.
-            Allowed values for this property are: "LIMIT", "PICK", "FREE_TEXT"
+            Allowed values for this property are: "LIMIT", "PICK", "FREE_TEXT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type allowed_value_type: str
 
         """

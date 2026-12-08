@@ -23,7 +23,8 @@ class SandboxDenyAllNetworkPolicy(SandboxNetworkPolicy):
 
         :param mode:
             The value to assign to the mode property of this SandboxDenyAllNetworkPolicy.
-            Allowed values for this property are: "DENY_ALL", "ALLOW_ALL", "ALLOW"
+            Allowed values for this property are: "DENY_ALL", "ALLOW_ALL", "ALLOW", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type mode: str
 
         """

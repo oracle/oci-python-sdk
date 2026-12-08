@@ -1,4 +1,4 @@
-UpstConfigurationDetails
+﻿UpstConfigurationDetails
 ========================
 
 .. currentmodule:: oci.bds.models

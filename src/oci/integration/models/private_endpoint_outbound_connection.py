@@ -23,7 +23,8 @@ class PrivateEndpointOutboundConnection(OutboundConnection):
 
         :param outbound_connection_type:
             The value to assign to the outbound_connection_type property of this PrivateEndpointOutboundConnection.
-            Allowed values for this property are: "PRIVATE_ENDPOINT", "NONE"
+            Allowed values for this property are: "PRIVATE_ENDPOINT", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type outbound_connection_type: str
 
         :param subnet_id:

@@ -1,4 +1,4 @@
-SubsettingSchemaRelationCollection
+﻿SubsettingSchemaRelationCollection
 ==================================
 
 .. currentmodule:: oci.data_safe.models

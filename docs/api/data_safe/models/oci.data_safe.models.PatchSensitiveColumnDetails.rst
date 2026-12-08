@@ -1,4 +1,4 @@
-PatchSensitiveColumnDetails
+﻿PatchSensitiveColumnDetails
 ===========================
 
 .. currentmodule:: oci.data_safe.models

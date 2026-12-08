@@ -1,4 +1,4 @@
-UpdatePathRouteSetDetails
+﻿UpdatePathRouteSetDetails
 =========================
 
 .. currentmodule:: oci.load_balancer.models

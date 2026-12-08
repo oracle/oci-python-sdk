@@ -1,4 +1,4 @@
-RoleGrantPathCollection
+﻿RoleGrantPathCollection
 =======================
 
 .. currentmodule:: oci.data_safe.models

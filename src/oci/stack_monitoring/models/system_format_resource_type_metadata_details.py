@@ -23,7 +23,8 @@ class SystemFormatResourceTypeMetadataDetails(ResourceTypeMetadataDetails):
 
         :param format:
             The value to assign to the format property of this SystemFormatResourceTypeMetadataDetails.
-            Allowed values for this property are: "SYSTEM_FORMAT"
+            Allowed values for this property are: "SYSTEM_FORMAT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type format: str
 
         :param required_properties:

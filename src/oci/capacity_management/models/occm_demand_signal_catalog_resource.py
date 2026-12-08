@@ -70,8 +70,7 @@ class OccmDemandSignalCatalogResource(object):
 
         :param namespace:
             The value to assign to the namespace property of this OccmDemandSignalCatalogResource.
-            Allowed values for this property are: "COMPUTE", "NETWORK", "GPU", "STORAGE", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "COMPUTE", "NETWORK", "GPU", "STORAGE"
         :type namespace: str
 
         :param name:
@@ -100,8 +99,7 @@ class OccmDemandSignalCatalogResource(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccmDemandSignalCatalogResource.
-            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED"
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -229,8 +227,7 @@ class OccmDemandSignalCatalogResource(object):
         **[Required]** Gets the namespace of this OccmDemandSignalCatalogResource.
         The name of the OCI service in consideration for demand signal submission. For example: COMPUTE, NETWORK, GPU etc.
 
-        Allowed values for this property are: "COMPUTE", "NETWORK", "GPU", "STORAGE", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "COMPUTE", "NETWORK", "GPU", "STORAGE"
 
 
         :return: The namespace of this OccmDemandSignalCatalogResource.
@@ -250,7 +247,9 @@ class OccmDemandSignalCatalogResource(object):
         """
         allowed_values = ["COMPUTE", "NETWORK", "GPU", "STORAGE"]
         if not value_allowed_none_or_none_sentinel(namespace, allowed_values):
-            namespace = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `namespace`, must be None or one of {allowed_values}"
+            )
         self._namespace = namespace
 
     @property
@@ -395,8 +394,7 @@ class OccmDemandSignalCatalogResource(object):
         **[Required]** Gets the lifecycle_state of this OccmDemandSignalCatalogResource.
         The current lifecycle state of the resource.
 
-        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED"
 
 
         :return: The lifecycle_state of this OccmDemandSignalCatalogResource.
@@ -416,7 +414,9 @@ class OccmDemandSignalCatalogResource(object):
         """
         allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED"]
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
-            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `lifecycle_state`, must be None or one of {allowed_values}"
+            )
         self._lifecycle_state = lifecycle_state
 
     @property

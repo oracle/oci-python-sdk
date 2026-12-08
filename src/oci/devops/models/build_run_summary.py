@@ -62,6 +62,8 @@ class BuildRunSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BuildRunSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -380,6 +382,9 @@ class BuildRunSummary(object):
         Gets the lifecycle_state of this BuildRunSummary.
         The current state of the build run.
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BuildRunSummary.
         :rtype: str
@@ -396,6 +401,9 @@ class BuildRunSummary(object):
         :param lifecycle_state: The lifecycle_state of this BuildRunSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "DELETING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

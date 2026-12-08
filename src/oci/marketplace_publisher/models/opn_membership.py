@@ -30,6 +30,8 @@ class OpnMembership(object):
 
         :param opn_status:
             The value to assign to the opn_status property of this OpnMembership.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type opn_status: str
 
         :param opn_number:
@@ -115,6 +117,9 @@ class OpnMembership(object):
         Gets the opn_status of this OpnMembership.
         OPN status
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The opn_status of this OpnMembership.
         :rtype: str
@@ -131,6 +136,9 @@ class OpnMembership(object):
         :param opn_status: The opn_status of this OpnMembership.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE", "RENEWAL_IN_PROGRESS"]
+        if not value_allowed_none_or_none_sentinel(opn_status, allowed_values):
+            opn_status = 'UNKNOWN_ENUM_VALUE'
         self._opn_status = opn_status
 
     @property

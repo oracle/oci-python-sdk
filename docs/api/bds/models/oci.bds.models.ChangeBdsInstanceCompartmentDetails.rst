@@ -1,4 +1,4 @@
-ChangeBdsInstanceCompartmentDetails
+﻿ChangeBdsInstanceCompartmentDetails
 ===================================
 
 .. currentmodule:: oci.bds.models

@@ -51,14 +51,20 @@ class AdminListingRevisionAttachment(object):
 
         :param attachment_type:
             The value to assign to the attachment_type property of this AdminListingRevisionAttachment.
+            Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type attachment_type: str
 
         :param source_type:
             The value to assign to the source_type property of this AdminListingRevisionAttachment.
+            Allowed values for this property are: "EXTERNAL", "INTERNAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminListingRevisionAttachment.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -280,6 +286,9 @@ class AdminListingRevisionAttachment(object):
         **[Required]** Gets the attachment_type of this AdminListingRevisionAttachment.
         Possible values for the publisher listing revision attachments. The attachment type informs the type of attachment for the listing revision.
 
+        Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The attachment_type of this AdminListingRevisionAttachment.
         :rtype: str
@@ -296,6 +305,9 @@ class AdminListingRevisionAttachment(object):
         :param attachment_type: The attachment_type of this AdminListingRevisionAttachment.
         :type: str
         """
+        allowed_values = ["RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES"]
+        if not value_allowed_none_or_none_sentinel(attachment_type, allowed_values):
+            attachment_type = 'UNKNOWN_ENUM_VALUE'
         self._attachment_type = attachment_type
 
     @property
@@ -303,6 +315,9 @@ class AdminListingRevisionAttachment(object):
         """
         Gets the source_type of this AdminListingRevisionAttachment.
         Possible values for the publisher listing revision attachments. The source type informs whether the type of attachment for the listing revision is external or internal.
+
+        Allowed values for this property are: "EXTERNAL", "INTERNAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The source_type of this AdminListingRevisionAttachment.
@@ -320,6 +335,9 @@ class AdminListingRevisionAttachment(object):
         :param source_type: The source_type of this AdminListingRevisionAttachment.
         :type: str
         """
+        allowed_values = ["EXTERNAL", "INTERNAL"]
+        if not value_allowed_none_or_none_sentinel(source_type, allowed_values):
+            source_type = 'UNKNOWN_ENUM_VALUE'
         self._source_type = source_type
 
     @property
@@ -327,6 +345,9 @@ class AdminListingRevisionAttachment(object):
         """
         **[Required]** Gets the lifecycle_state of this AdminListingRevisionAttachment.
         The current state of the attachment.
+
+        Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this AdminListingRevisionAttachment.
@@ -344,6 +365,9 @@ class AdminListingRevisionAttachment(object):
         :param lifecycle_state: The lifecycle_state of this AdminListingRevisionAttachment.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

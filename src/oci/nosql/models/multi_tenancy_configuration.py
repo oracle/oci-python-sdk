@@ -23,7 +23,8 @@ class MultiTenancyConfiguration(Configuration):
 
         :param environment:
             The value to assign to the environment property of this MultiTenancyConfiguration.
-            Allowed values for this property are: "MULTI_TENANCY", "HOSTED"
+            Allowed values for this property are: "MULTI_TENANCY", "HOSTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type environment: str
 
         """

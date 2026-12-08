@@ -46,6 +46,8 @@ class PackageGroupSummary(object):
 
         :param group_type:
             The value to assign to the group_type property of this PackageGroupSummary.
+            Allowed values for this property are: "GROUP", "ENVIRONMENT", "CATEGORY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type group_type: str
 
         :param display_order:
@@ -232,6 +234,9 @@ class PackageGroupSummary(object):
         Gets the group_type of this PackageGroupSummary.
         Indicates if this is a group, category or environment.
 
+        Allowed values for this property are: "GROUP", "ENVIRONMENT", "CATEGORY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The group_type of this PackageGroupSummary.
         :rtype: str
@@ -248,6 +253,9 @@ class PackageGroupSummary(object):
         :param group_type: The group_type of this PackageGroupSummary.
         :type: str
         """
+        allowed_values = ["GROUP", "ENVIRONMENT", "CATEGORY"]
+        if not value_allowed_none_or_none_sentinel(group_type, allowed_values):
+            group_type = 'UNKNOWN_ENUM_VALUE'
         self._group_type = group_type
 
     @property

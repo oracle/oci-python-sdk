@@ -1,4 +1,4 @@
-AlertPolicyRuleCollection
+﻿AlertPolicyRuleCollection
 =========================
 
 .. currentmodule:: oci.data_safe.models

@@ -1,4 +1,4 @@
-FormatSummary
+﻿FormatSummary
 =============
 
 .. currentmodule:: oci.data_safe.models

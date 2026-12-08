@@ -1,4 +1,4 @@
-MaskedColumnCollection
+﻿MaskedColumnCollection
 ======================
 
 .. currentmodule:: oci.data_safe.models

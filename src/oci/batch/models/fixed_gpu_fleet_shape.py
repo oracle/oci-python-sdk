@@ -23,7 +23,8 @@ class FixedGpuFleetShape(GpuFleetShape):
 
         :param type:
             The value to assign to the type property of this FixedGpuFleetShape.
-            Allowed values for this property are: "FIXED_GPU_FLEET_SHAPE"
+            Allowed values for this property are: "FIXED_GPU_FLEET_SHAPE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param shape_name:

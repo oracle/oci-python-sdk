@@ -1,4 +1,4 @@
-OciOptimizedStorageDetails
+﻿OciOptimizedStorageDetails
 ==========================
 
 .. currentmodule:: oci.psql.models

@@ -42,6 +42,8 @@ class PerformanceTuningAnalysisSummary(object):
 
         :param result:
             The value to assign to the result property of this PerformanceTuningAnalysisSummary.
+            Allowed values for this property are: "ACTION_RECOMMENDED", "NO_WARNINGS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type result: str
 
         :param result_object_storage_path:
@@ -248,6 +250,9 @@ class PerformanceTuningAnalysisSummary(object):
         **[Required]** Gets the result of this PerformanceTuningAnalysisSummary.
         Possible Performance Tuning Result statuses.
 
+        Allowed values for this property are: "ACTION_RECOMMENDED", "NO_WARNINGS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The result of this PerformanceTuningAnalysisSummary.
         :rtype: str
@@ -264,6 +269,9 @@ class PerformanceTuningAnalysisSummary(object):
         :param result: The result of this PerformanceTuningAnalysisSummary.
         :type: str
         """
+        allowed_values = ["ACTION_RECOMMENDED", "NO_WARNINGS"]
+        if not value_allowed_none_or_none_sentinel(result, allowed_values):
+            result = 'UNKNOWN_ENUM_VALUE'
         self._result = result
 
     @property

@@ -1,4 +1,4 @@
-IpBasedMaxConnectionsRule
+﻿IpBasedMaxConnectionsRule
 =========================
 
 .. currentmodule:: oci.load_balancer.models

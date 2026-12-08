@@ -27,7 +27,8 @@ class FleetBasedActionGroupDetails(ActionGroupDetails):
 
         :param kind:
             The value to assign to the kind property of this FleetBasedActionGroupDetails.
-            Allowed values for this property are: "FLEET_USING_RUNBOOK"
+            Allowed values for this property are: "FLEET_USING_RUNBOOK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param product:
@@ -44,7 +45,8 @@ class FleetBasedActionGroupDetails(ActionGroupDetails):
 
         :param status:
             The value to assign to the status property of this FleetBasedActionGroupDetails.
-            Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED", "SKIPPED", "IGNORED", "NOT_APPLICABLE", "ABORTED", "TIMED_OUT", "PAUSED"
+            Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELED", "SKIPPED", "IGNORED", "NOT_APPLICABLE", "ABORTED", "TIMED_OUT", "PAUSED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_started:

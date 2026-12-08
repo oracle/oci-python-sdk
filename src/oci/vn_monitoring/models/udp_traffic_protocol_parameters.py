@@ -23,7 +23,8 @@ class UdpTrafficProtocolParameters(TrafficProtocolParameters):
 
         :param type:
             The value to assign to the type property of this UdpTrafficProtocolParameters.
-            Allowed values for this property are: "TCP", "UDP", "ICMP"
+            Allowed values for this property are: "TCP", "UDP", "ICMP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param source_port:

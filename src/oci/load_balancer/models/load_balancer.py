@@ -108,6 +108,10 @@ class LoadBalancer(object):
             The value to assign to the is_delete_protection_enabled property of this LoadBalancer.
         :type is_delete_protection_enabled: bool
 
+        :param icmp_config:
+            The value to assign to the icmp_config property of this LoadBalancer.
+        :type icmp_config: oci.load_balancer.models.IcmpConfig
+
         :param is_request_id_enabled:
             The value to assign to the is_request_id_enabled property of this LoadBalancer.
         :type is_request_id_enabled: bool
@@ -191,6 +195,7 @@ class LoadBalancer(object):
             'shape_details': 'ShapeDetails',
             'is_private': 'bool',
             'is_delete_protection_enabled': 'bool',
+            'icmp_config': 'IcmpConfig',
             'is_request_id_enabled': 'bool',
             'request_id_header': 'str',
             'subnet_ids': 'list[str]',
@@ -221,6 +226,7 @@ class LoadBalancer(object):
             'shape_details': 'shapeDetails',
             'is_private': 'isPrivate',
             'is_delete_protection_enabled': 'isDeleteProtectionEnabled',
+            'icmp_config': 'icmpConfig',
             'is_request_id_enabled': 'isRequestIdEnabled',
             'request_id_header': 'requestIdHeader',
             'subnet_ids': 'subnetIds',
@@ -250,6 +256,7 @@ class LoadBalancer(object):
         self._shape_details = None
         self._is_private = None
         self._is_delete_protection_enabled = None
+        self._icmp_config = None
         self._is_request_id_enabled = None
         self._request_id_header = None
         self._subnet_ids = None
@@ -597,6 +604,30 @@ class LoadBalancer(object):
         :type: bool
         """
         self._is_delete_protection_enabled = is_delete_protection_enabled
+
+    @property
+    def icmp_config(self):
+        """
+        Gets the icmp_config of this LoadBalancer.
+        The ICMP ping response configuration for the load balancer.
+
+
+        :return: The icmp_config of this LoadBalancer.
+        :rtype: oci.load_balancer.models.IcmpConfig
+        """
+        return self._icmp_config
+
+    @icmp_config.setter
+    def icmp_config(self, icmp_config):
+        """
+        Sets the icmp_config of this LoadBalancer.
+        The ICMP ping response configuration for the load balancer.
+
+
+        :param icmp_config: The icmp_config of this LoadBalancer.
+        :type: oci.load_balancer.models.IcmpConfig
+        """
+        self._icmp_config = icmp_config
 
     @property
     def is_request_id_enabled(self):

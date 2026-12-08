@@ -1,4 +1,4 @@
-UpdateProtectedDatabaseDetails
+﻿UpdateProtectedDatabaseDetails
 ==============================
 
 .. currentmodule:: oci.recovery.models

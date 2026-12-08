@@ -23,7 +23,8 @@ class DiscoveryUriSourceUriDetails(SourceUriDetails):
 
         :param type:
             The value to assign to the type property of this DiscoveryUriSourceUriDetails.
-            Allowed values for this property are: "DISCOVERY_URI", "VALIDATION_BLOCK"
+            Allowed values for this property are: "DISCOVERY_URI", "VALIDATION_BLOCK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param uri:

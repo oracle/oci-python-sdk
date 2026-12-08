@@ -23,7 +23,8 @@ class CustomSchedule(Schedule):
 
         :param type:
             The value to assign to the type property of this CustomSchedule.
-            Allowed values for this property are: "CUSTOM", "MAINTENANCE_WINDOW"
+            Allowed values for this property are: "CUSTOM", "MAINTENANCE_WINDOW", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param execution_startdate:

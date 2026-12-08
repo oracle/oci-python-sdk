@@ -1,4 +1,4 @@
-UpdateColumnSourceSdmDetails
+﻿UpdateColumnSourceSdmDetails
 ============================
 
 .. currentmodule:: oci.data_safe.models

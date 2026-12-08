@@ -34,14 +34,16 @@ class NodePoolCyclingDetails(object):
 
         :param cycle_modes:
             The value to assign to the cycle_modes property of this NodePoolCyclingDetails.
-        :type cycle_modes: list[oci.container_engine.models.CycleMode]
+            Allowed values for items in this list are: "BOOT_VOLUME_REPLACE", "INSTANCE_REPLACE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type cycle_modes: list[str]
 
         """
         self.swagger_types = {
             'maximum_unavailable': 'str',
             'maximum_surge': 'str',
             'is_node_cycling_enabled': 'bool',
-            'cycle_modes': 'list[CycleMode]'
+            'cycle_modes': 'list[str]'
         }
         self.attribute_map = {
             'maximum_unavailable': 'maximumUnavailable',
@@ -140,9 +142,12 @@ class NodePoolCyclingDetails(object):
         Gets the cycle_modes of this NodePoolCyclingDetails.
         An ordered list of cycle modes that should be performed on the OKE nodes.
 
+        Allowed values for items in this list are: "BOOT_VOLUME_REPLACE", "INSTANCE_REPLACE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cycle_modes of this NodePoolCyclingDetails.
-        :rtype: list[oci.container_engine.models.CycleMode]
+        :rtype: list[str]
         """
         return self._cycle_modes
 
@@ -154,8 +159,10 @@ class NodePoolCyclingDetails(object):
 
 
         :param cycle_modes: The cycle_modes of this NodePoolCyclingDetails.
-        :type: list[oci.container_engine.models.CycleMode]
+        :type: list[str]
         """
+        allowed_values = ["BOOT_VOLUME_REPLACE", "INSTANCE_REPLACE"]
+        cycle_modes = (cycle_modes if cycle_modes is None or cycle_modes is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in cycle_modes])
         self._cycle_modes = cycle_modes
 
     def __repr__(self):

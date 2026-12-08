@@ -46,10 +46,14 @@ class InternalOccmDemandSignalDeliverySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this InternalOccmDemandSignalDeliverySummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this InternalOccmDemandSignalDeliverySummary.
+            Allowed values for this property are: "SUBMITTED", "IN_REVIEW", "ACCEPTED", "DECLINED", "DELIVERED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param justification:
@@ -274,6 +278,9 @@ class InternalOccmDemandSignalDeliverySummary(object):
         **[Required]** Gets the lifecycle_state of this InternalOccmDemandSignalDeliverySummary.
         The current lifecycle state of the resource.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this InternalOccmDemandSignalDeliverySummary.
         :rtype: str
@@ -290,6 +297,9 @@ class InternalOccmDemandSignalDeliverySummary(object):
         :param lifecycle_state: The lifecycle_state of this InternalOccmDemandSignalDeliverySummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -305,6 +315,9 @@ class InternalOccmDemandSignalDeliverySummary(object):
         DELIVERED -> OCI has delivered the accepted quantity to the customers.
 
         NOTE: The resource becomes visible to customers in ACCEPTED, DECLINED or DELIVERED state.
+
+        Allowed values for this property are: "SUBMITTED", "IN_REVIEW", "ACCEPTED", "DECLINED", "DELIVERED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_details of this InternalOccmDemandSignalDeliverySummary.
@@ -330,6 +343,9 @@ class InternalOccmDemandSignalDeliverySummary(object):
         :param lifecycle_details: The lifecycle_details of this InternalOccmDemandSignalDeliverySummary.
         :type: str
         """
+        allowed_values = ["SUBMITTED", "IN_REVIEW", "ACCEPTED", "DECLINED", "DELIVERED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property

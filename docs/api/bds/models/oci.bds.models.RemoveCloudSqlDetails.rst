@@ -1,4 +1,4 @@
-RemoveCloudSqlDetails
+﻿RemoveCloudSqlDetails
 =====================
 
 .. currentmodule:: oci.bds.models

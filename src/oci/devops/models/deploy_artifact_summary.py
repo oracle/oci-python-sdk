@@ -42,6 +42,8 @@ class DeployArtifactSummary(object):
 
         :param deploy_artifact_type:
             The value to assign to the deploy_artifact_type property of this DeployArtifactSummary.
+            Allowed values for this property are: "DEPLOYMENT_SPEC", "JOB_SPEC", "KUBERNETES_MANIFEST", "GENERIC_FILE", "DOCKER_IMAGE", "HELM_CHART", "HELM_COMMAND_SPEC", "COMMAND_SPEC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type deploy_artifact_type: str
 
         :param deploy_artifact_source:
@@ -50,6 +52,8 @@ class DeployArtifactSummary(object):
 
         :param argument_substitution_mode:
             The value to assign to the argument_substitution_mode property of this DeployArtifactSummary.
+            Allowed values for this property are: "NONE", "SUBSTITUTE_PLACEHOLDERS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type argument_substitution_mode: str
 
         :param time_created:
@@ -62,6 +66,8 @@ class DeployArtifactSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DeployArtifactSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -257,6 +263,9 @@ class DeployArtifactSummary(object):
         **[Required]** Gets the deploy_artifact_type of this DeployArtifactSummary.
         Type of the deployment artifact.
 
+        Allowed values for this property are: "DEPLOYMENT_SPEC", "JOB_SPEC", "KUBERNETES_MANIFEST", "GENERIC_FILE", "DOCKER_IMAGE", "HELM_CHART", "HELM_COMMAND_SPEC", "COMMAND_SPEC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The deploy_artifact_type of this DeployArtifactSummary.
         :rtype: str
@@ -273,6 +282,9 @@ class DeployArtifactSummary(object):
         :param deploy_artifact_type: The deploy_artifact_type of this DeployArtifactSummary.
         :type: str
         """
+        allowed_values = ["DEPLOYMENT_SPEC", "JOB_SPEC", "KUBERNETES_MANIFEST", "GENERIC_FILE", "DOCKER_IMAGE", "HELM_CHART", "HELM_COMMAND_SPEC", "COMMAND_SPEC"]
+        if not value_allowed_none_or_none_sentinel(deploy_artifact_type, allowed_values):
+            deploy_artifact_type = 'UNKNOWN_ENUM_VALUE'
         self._deploy_artifact_type = deploy_artifact_type
 
     @property
@@ -301,6 +313,9 @@ class DeployArtifactSummary(object):
         **[Required]** Gets the argument_substitution_mode of this DeployArtifactSummary.
         Mode for artifact parameter substitution.
 
+        Allowed values for this property are: "NONE", "SUBSTITUTE_PLACEHOLDERS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The argument_substitution_mode of this DeployArtifactSummary.
         :rtype: str
@@ -317,6 +332,9 @@ class DeployArtifactSummary(object):
         :param argument_substitution_mode: The argument_substitution_mode of this DeployArtifactSummary.
         :type: str
         """
+        allowed_values = ["NONE", "SUBSTITUTE_PLACEHOLDERS"]
+        if not value_allowed_none_or_none_sentinel(argument_substitution_mode, allowed_values):
+            argument_substitution_mode = 'UNKNOWN_ENUM_VALUE'
         self._argument_substitution_mode = argument_substitution_mode
 
     @property
@@ -381,6 +399,9 @@ class DeployArtifactSummary(object):
         Gets the lifecycle_state of this DeployArtifactSummary.
         Current state of the deployment artifact.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DeployArtifactSummary.
         :rtype: str
@@ -397,6 +418,9 @@ class DeployArtifactSummary(object):
         :param lifecycle_state: The lifecycle_state of this DeployArtifactSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

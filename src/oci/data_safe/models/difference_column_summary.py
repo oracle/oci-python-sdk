@@ -26,6 +26,8 @@ class DifferenceColumnSummary(object):
 
         :param difference_type:
             The value to assign to the difference_type property of this DifferenceColumnSummary.
+            Allowed values for this property are: "NEW", "MODIFIED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type difference_type: str
 
         :param sensitive_columnkey:
@@ -54,10 +56,14 @@ class DifferenceColumnSummary(object):
 
         :param planned_action:
             The value to assign to the planned_action property of this DifferenceColumnSummary.
+            Allowed values for this property are: "SYNC", "NO_SYNC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type planned_action: str
 
         :param sync_status:
             The value to assign to the sync_status property of this DifferenceColumnSummary.
+            Allowed values for this property are: "SYNCED", "NOT_SYNCED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type sync_status: str
 
         :param time_last_synced:
@@ -136,6 +142,9 @@ class DifferenceColumnSummary(object):
         DELETED: A column that is present in the masking policy but has been deleted from the sensitive data model.
         MODIFIED: A column that is present in the masking policy as well as the sensitive data model but some of its attributes have been modified.
 
+        Allowed values for this property are: "NEW", "MODIFIED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The difference_type of this DifferenceColumnSummary.
         :rtype: str
@@ -155,6 +164,9 @@ class DifferenceColumnSummary(object):
         :param difference_type: The difference_type of this DifferenceColumnSummary.
         :type: str
         """
+        allowed_values = ["NEW", "MODIFIED", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(difference_type, allowed_values):
+            difference_type = 'UNKNOWN_ENUM_VALUE'
         self._difference_type = difference_type
 
     @property
@@ -310,6 +322,9 @@ class DifferenceColumnSummary(object):
         NO_SYNC: To not sync the difference column so that it doesn't change the masking policy.
         After specifying the planned action, you can use the ApplySdmMaskingPolicyDifference operation to automatically process the difference columns.
 
+        Allowed values for this property are: "SYNC", "NO_SYNC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The planned_action of this DifferenceColumnSummary.
         :rtype: str
@@ -329,6 +344,9 @@ class DifferenceColumnSummary(object):
         :param planned_action: The planned_action of this DifferenceColumnSummary.
         :type: str
         """
+        allowed_values = ["SYNC", "NO_SYNC"]
+        if not value_allowed_none_or_none_sentinel(planned_action, allowed_values):
+            planned_action = 'UNKNOWN_ENUM_VALUE'
         self._planned_action = planned_action
 
     @property
@@ -337,6 +355,9 @@ class DifferenceColumnSummary(object):
         **[Required]** Gets the sync_status of this DifferenceColumnSummary.
         Indicates if the difference column has been processed.Use GetDifferenceColumn operation to track whether the difference column has
         already been processed and applied to the masking policy.
+
+        Allowed values for this property are: "SYNCED", "NOT_SYNCED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The sync_status of this DifferenceColumnSummary.
@@ -355,6 +376,9 @@ class DifferenceColumnSummary(object):
         :param sync_status: The sync_status of this DifferenceColumnSummary.
         :type: str
         """
+        allowed_values = ["SYNCED", "NOT_SYNCED"]
+        if not value_allowed_none_or_none_sentinel(sync_status, allowed_values):
+            sync_status = 'UNKNOWN_ENUM_VALUE'
         self._sync_status = sync_status
 
     @property

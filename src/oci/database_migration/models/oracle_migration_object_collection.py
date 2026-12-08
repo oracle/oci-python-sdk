@@ -23,7 +23,8 @@ class OracleMigrationObjectCollection(MigrationObjectCollection):
 
         :param database_combination:
             The value to assign to the database_combination property of this OracleMigrationObjectCollection.
-            Allowed values for this property are: "MYSQL", "ORACLE"
+            Allowed values for this property are: "MYSQL", "ORACLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_combination: str
 
         :param items:

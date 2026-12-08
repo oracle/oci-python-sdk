@@ -1,4 +1,4 @@
-ResetMasterUserPasswordDetails
+﻿ResetMasterUserPasswordDetails
 ==============================
 
 .. currentmodule:: oci.psql.models

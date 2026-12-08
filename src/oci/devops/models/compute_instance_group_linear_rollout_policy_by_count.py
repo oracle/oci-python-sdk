@@ -23,7 +23,8 @@ class ComputeInstanceGroupLinearRolloutPolicyByCount(ComputeInstanceGroupRollout
 
         :param policy_type:
             The value to assign to the policy_type property of this ComputeInstanceGroupLinearRolloutPolicyByCount.
-            Allowed values for this property are: "COMPUTE_INSTANCE_GROUP_LINEAR_ROLLOUT_POLICY_BY_COUNT", "COMPUTE_INSTANCE_GROUP_LINEAR_ROLLOUT_POLICY_BY_PERCENTAGE"
+            Allowed values for this property are: "COMPUTE_INSTANCE_GROUP_LINEAR_ROLLOUT_POLICY_BY_COUNT", "COMPUTE_INSTANCE_GROUP_LINEAR_ROLLOUT_POLICY_BY_PERCENTAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type policy_type: str
 
         :param batch_delay_in_seconds:

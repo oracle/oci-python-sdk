@@ -43,7 +43,8 @@ class ComputeInstanceGroupDeployEnvironment(DeployEnvironment):
 
         :param deploy_environment_type:
             The value to assign to the deploy_environment_type property of this ComputeInstanceGroupDeployEnvironment.
-            Allowed values for this property are: "OKE_CLUSTER", "COMPUTE_INSTANCE_GROUP", "FUNCTION"
+            Allowed values for this property are: "OKE_CLUSTER", "COMPUTE_INSTANCE_GROUP", "FUNCTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type deploy_environment_type: str
 
         :param time_created:
@@ -56,7 +57,8 @@ class ComputeInstanceGroupDeployEnvironment(DeployEnvironment):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeInstanceGroupDeployEnvironment.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

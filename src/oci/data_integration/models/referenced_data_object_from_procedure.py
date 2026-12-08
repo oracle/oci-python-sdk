@@ -23,7 +23,8 @@ class ReferencedDataObjectFromProcedure(ReferencedDataObject):
 
         :param model_type:
             The value to assign to the model_type property of this ReferencedDataObjectFromProcedure.
-            Allowed values for this property are: "PROCEDURE", "API"
+            Allowed values for this property are: "PROCEDURE", "API", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param model_version:

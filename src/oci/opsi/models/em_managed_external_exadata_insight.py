@@ -23,7 +23,8 @@ class EmManagedExternalExadataInsight(ExadataInsight):
 
         :param entity_source:
             The value to assign to the entity_source property of this EmManagedExternalExadataInsight.
-            Allowed values for this property are: "EM_MANAGED_EXTERNAL_EXADATA", "PE_COMANAGED_EXADATA", "MACS_MANAGED_CLOUD_EXADATA"
+            Allowed values for this property are: "EM_MANAGED_EXTERNAL_EXADATA", "PE_COMANAGED_EXADATA", "MACS_MANAGED_CLOUD_EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_source: str
 
         :param id:
@@ -44,12 +45,14 @@ class EmManagedExternalExadataInsight(ExadataInsight):
 
         :param exadata_type:
             The value to assign to the exadata_type property of this EmManagedExternalExadataInsight.
-            Allowed values for this property are: "DBMACHINE", "EXACS", "EXACC"
+            Allowed values for this property are: "DBMACHINE", "EXACS", "EXACC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type exadata_type: str
 
         :param exadata_rack_type:
             The value to assign to the exadata_rack_type property of this EmManagedExternalExadataInsight.
-            Allowed values for this property are: "FULL", "HALF", "QUARTER", "EIGHTH", "FLEX", "BASE", "ELASTIC", "ELASTIC_BASE", "ELASTIC_LARGE", "ELASTIC_EXTRA_LARGE"
+            Allowed values for this property are: "FULL", "HALF", "QUARTER", "EIGHTH", "FLEX", "BASE", "ELASTIC", "ELASTIC_BASE", "ELASTIC_LARGE", "ELASTIC_EXTRA_LARGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type exadata_rack_type: str
 
         :param is_virtualized_exadata:
@@ -58,7 +61,8 @@ class EmManagedExternalExadataInsight(ExadataInsight):
 
         :param status:
             The value to assign to the status property of this EmManagedExternalExadataInsight.
-            Allowed values for this property are: "DISABLED", "ENABLED", "TERMINATED"
+            Allowed values for this property are: "DISABLED", "ENABLED", "TERMINATED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param chargeback_plan_details:
@@ -87,7 +91,8 @@ class EmManagedExternalExadataInsight(ExadataInsight):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this EmManagedExternalExadataInsight.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

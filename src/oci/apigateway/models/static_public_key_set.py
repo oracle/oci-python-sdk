@@ -23,7 +23,8 @@ class StaticPublicKeySet(PublicKeySet):
 
         :param type:
             The value to assign to the type property of this StaticPublicKeySet.
-            Allowed values for this property are: "STATIC_KEYS", "REMOTE_JWKS"
+            Allowed values for this property are: "STATIC_KEYS", "REMOTE_JWKS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param keys:

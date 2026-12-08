@@ -47,7 +47,8 @@ class AwsEc2Asset(Asset):
 
         :param asset_type:
             The value to assign to the asset_type property of this AwsEc2Asset.
-            Allowed values for this property are: "VMWARE_VM", "VM", "INVENTORY_ASSET", "AWS_EC2", "AWS_EBS"
+            Allowed values for this property are: "VMWARE_VM", "VM", "INVENTORY_ASSET", "AWS_EC2", "AWS_EBS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type asset_type: str
 
         :param time_created:
@@ -64,7 +65,8 @@ class AwsEc2Asset(Asset):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AwsEc2Asset.
-            Allowed values for this property are: "ACTIVE", "DELETED"
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -81,7 +83,8 @@ class AwsEc2Asset(Asset):
 
         :param environment_type:
             The value to assign to the environment_type property of this AwsEc2Asset.
-            Allowed values for this property are: "SOURCE", "DESTINATION"
+            Allowed values for this property are: "SOURCE", "DESTINATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type environment_type: str
 
         :param compute:

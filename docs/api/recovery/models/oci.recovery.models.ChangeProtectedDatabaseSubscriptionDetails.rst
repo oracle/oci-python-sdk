@@ -1,4 +1,4 @@
-ChangeProtectedDatabaseSubscriptionDetails
+﻿ChangeProtectedDatabaseSubscriptionDetails
 ==========================================
 
 .. currentmodule:: oci.recovery.models

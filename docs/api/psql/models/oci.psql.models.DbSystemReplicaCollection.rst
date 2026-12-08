@@ -1,4 +1,4 @@
-DbSystemReplicaCollection
+﻿DbSystemReplicaCollection
 =========================
 
 .. currentmodule:: oci.psql.models

@@ -26,6 +26,8 @@ class Association(object):
 
         :param type:
             The value to assign to the type property of this Association.
+            Allowed values for this property are: "TENANCY", "ALL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """
@@ -58,6 +60,9 @@ class Association(object):
 
         Example: `TENANCY`
 
+        Allowed values for this property are: "TENANCY", "ALL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this Association.
         :rtype: str
@@ -76,6 +81,9 @@ class Association(object):
         :param type: The type of this Association.
         :type: str
         """
+        allowed_values = ["TENANCY", "ALL"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     def __repr__(self):

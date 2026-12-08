@@ -335,6 +335,7 @@ Core Services
     oci.core.models.DhcpOption
     oci.core.models.DhcpOptions
     oci.core.models.DhcpSearchDomainOption
+    oci.core.models.DiagnosticRebootActionDetails
     oci.core.models.DpdConfig
     oci.core.models.Drg
     oci.core.models.DrgAttachment

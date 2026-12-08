@@ -23,7 +23,8 @@ class KeyStoreTypeFromOracleKeyVaultDetails(KeyStoreTypeDetails):
 
         :param type:
             The value to assign to the type property of this KeyStoreTypeFromOracleKeyVaultDetails.
-            Allowed values for this property are: "ORACLE_KEY_VAULT", "THALES"
+            Allowed values for this property are: "ORACLE_KEY_VAULT", "THALES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param connection_ips:

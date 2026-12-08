@@ -60,10 +60,14 @@ class AdminArtifactSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminArtifactSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param status:
             The value to assign to the status property of this AdminArtifactSummary.
+            Allowed values for this property are: "IN_PROGRESS", "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -260,6 +264,9 @@ class AdminArtifactSummary(object):
         **[Required]** Gets the lifecycle_state of this AdminArtifactSummary.
         The current state for the Artifact.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AdminArtifactSummary.
         :rtype: str
@@ -276,6 +283,9 @@ class AdminArtifactSummary(object):
         :param lifecycle_state: The lifecycle_state of this AdminArtifactSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -283,6 +293,9 @@ class AdminArtifactSummary(object):
         """
         **[Required]** Gets the status of this AdminArtifactSummary.
         The current status for the Artifact.
+
+        Allowed values for this property are: "IN_PROGRESS", "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The status of this AdminArtifactSummary.
@@ -300,6 +313,9 @@ class AdminArtifactSummary(object):
         :param status: The status of this AdminArtifactSummary.
         :type: str
         """
+        allowed_values = ["IN_PROGRESS", "AVAILABLE", "UNAVAILABLE"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

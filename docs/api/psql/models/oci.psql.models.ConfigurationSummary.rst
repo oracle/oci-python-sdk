@@ -1,4 +1,4 @@
-ConfigurationSummary
+﻿ConfigurationSummary
 ====================
 
 .. currentmodule:: oci.psql.models

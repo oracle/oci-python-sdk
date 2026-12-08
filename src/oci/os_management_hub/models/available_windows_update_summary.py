@@ -52,6 +52,8 @@ class AvailableWindowsUpdateSummary(object):
 
         :param installable:
             The value to assign to the installable property of this AvailableWindowsUpdateSummary.
+            Allowed values for this property are: "INSTALLABLE", "NOT_INSTALLABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type installable: str
 
         :param is_reboot_required_for_installation:
@@ -165,6 +167,9 @@ class AvailableWindowsUpdateSummary(object):
         Gets the installable of this AvailableWindowsUpdateSummary.
         Indicates whether the update can be installed using the service.
 
+        Allowed values for this property are: "INSTALLABLE", "NOT_INSTALLABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The installable of this AvailableWindowsUpdateSummary.
         :rtype: str
@@ -181,6 +186,9 @@ class AvailableWindowsUpdateSummary(object):
         :param installable: The installable of this AvailableWindowsUpdateSummary.
         :type: str
         """
+        allowed_values = ["INSTALLABLE", "NOT_INSTALLABLE"]
+        if not value_allowed_none_or_none_sentinel(installable, allowed_values):
+            installable = 'UNKNOWN_ENUM_VALUE'
         self._installable = installable
 
     @property

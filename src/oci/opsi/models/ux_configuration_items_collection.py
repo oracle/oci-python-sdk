@@ -23,7 +23,8 @@ class UxConfigurationItemsCollection(ConfigurationItemsCollection):
 
         :param opsi_config_type:
             The value to assign to the opsi_config_type property of this UxConfigurationItemsCollection.
-            Allowed values for this property are: "UX_CONFIGURATION"
+            Allowed values for this property are: "UX_CONFIGURATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type opsi_config_type: str
 
         :param config_items:

@@ -305,8 +305,7 @@ class ContainerSummary(object):
         :type: list[str]
         """
         allowed_values = ["MODEL_DEPLOYMENT", "JOB_RUN"]
-        if target_workloads:
-            target_workloads[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in target_workloads]
+        target_workloads = (target_workloads if target_workloads is None or target_workloads is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in target_workloads])
         self._target_workloads = target_workloads
 
     @property
@@ -335,8 +334,7 @@ class ContainerSummary(object):
         :type: list[str]
         """
         allowed_values = ["INFERENCE", "FINE_TUNE", "EVALUATION", "BATCH_INFERENCE", "OTHER"]
-        if usages:
-            usages[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in usages]
+        usages = (usages if usages is None or usages is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in usages])
         self._usages = usages
 
     @property

@@ -39,7 +39,8 @@ class ReviewerActivitySummary(PullRequestActivitySummary):
 
         :param activity_type:
             The value to assign to the activity_type property of this ReviewerActivitySummary.
-            Allowed values for this property are: "LIFECYCLE", "APPROVAL", "COMMIT", "REVIEWER", "COMMENT"
+            Allowed values for this property are: "LIFECYCLE", "APPROVAL", "COMMIT", "REVIEWER", "COMMENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type activity_type: str
 
         :param reviewers_added:

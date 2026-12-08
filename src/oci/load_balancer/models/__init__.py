@@ -40,6 +40,7 @@ from .health_checker_details import HealthCheckerDetails
 from .hostname import Hostname
 from .hostname_details import HostnameDetails
 from .http_header_rule import HttpHeaderRule
+from .icmp_config import IcmpConfig
 from .ip_address import IpAddress
 from .ip_based_max_connections_rule import IpBasedMaxConnectionsRule
 from .ip_max_connections import IpMaxConnections
@@ -83,6 +84,7 @@ from .update_backend_details import UpdateBackendDetails
 from .update_backend_set_details import UpdateBackendSetDetails
 from .update_health_checker_details import UpdateHealthCheckerDetails
 from .update_hostname_details import UpdateHostnameDetails
+from .update_icmp_config_details import UpdateIcmpConfigDetails
 from .update_listener_details import UpdateListenerDetails
 from .update_load_balancer_details import UpdateLoadBalancerDetails
 from .update_load_balancer_shape_details import UpdateLoadBalancerShapeDetails
@@ -130,6 +132,7 @@ load_balancer_type_mapping = {
     "Hostname": Hostname,
     "HostnameDetails": HostnameDetails,
     "HttpHeaderRule": HttpHeaderRule,
+    "IcmpConfig": IcmpConfig,
     "IpAddress": IpAddress,
     "IpBasedMaxConnectionsRule": IpBasedMaxConnectionsRule,
     "IpMaxConnections": IpMaxConnections,
@@ -173,6 +176,7 @@ load_balancer_type_mapping = {
     "UpdateBackendSetDetails": UpdateBackendSetDetails,
     "UpdateHealthCheckerDetails": UpdateHealthCheckerDetails,
     "UpdateHostnameDetails": UpdateHostnameDetails,
+    "UpdateIcmpConfigDetails": UpdateIcmpConfigDetails,
     "UpdateListenerDetails": UpdateListenerDetails,
     "UpdateLoadBalancerDetails": UpdateLoadBalancerDetails,
     "UpdateLoadBalancerShapeDetails": UpdateLoadBalancerShapeDetails,

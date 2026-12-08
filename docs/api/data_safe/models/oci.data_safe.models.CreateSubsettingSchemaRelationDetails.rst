@@ -1,4 +1,4 @@
-CreateSubsettingSchemaRelationDetails
+﻿CreateSubsettingSchemaRelationDetails
 =====================================
 
 .. currentmodule:: oci.data_safe.models

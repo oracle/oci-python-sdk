@@ -1,4 +1,4 @@
-PatchSummary
+﻿PatchSummary
 ============
 
 .. currentmodule:: oci.bds.models

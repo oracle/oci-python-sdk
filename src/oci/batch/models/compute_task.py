@@ -43,12 +43,14 @@ class ComputeTask(BatchTask):
 
         :param type:
             The value to assign to the type property of this ComputeTask.
-            Allowed values for this property are: "COMPUTE", "GROUP"
+            Allowed values for this property are: "COMPUTE", "GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeTask.
-            Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED"
+            Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:

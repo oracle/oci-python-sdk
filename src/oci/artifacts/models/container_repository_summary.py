@@ -34,6 +34,8 @@ class ContainerRepositorySummary(object):
 
         :param repository_type:
             The value to assign to the repository_type property of this ContainerRepositorySummary.
+            Allowed values for this property are: "STANDARD", "PULL_THROUGH", "MULTI_REGION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type repository_type: str
 
         :param is_top_level:
@@ -58,6 +60,8 @@ class ContainerRepositorySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ContainerRepositorySummary.
+            Allowed values for this property are: "AVAILABLE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -224,6 +228,9 @@ class ContainerRepositorySummary(object):
         Gets the repository_type of this ContainerRepositorySummary.
         The type of container repository. This determines the repository behavior and required settings.
 
+        Allowed values for this property are: "STANDARD", "PULL_THROUGH", "MULTI_REGION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The repository_type of this ContainerRepositorySummary.
         :rtype: str
@@ -240,6 +247,9 @@ class ContainerRepositorySummary(object):
         :param repository_type: The repository_type of this ContainerRepositorySummary.
         :type: str
         """
+        allowed_values = ["STANDARD", "PULL_THROUGH", "MULTI_REGION"]
+        if not value_allowed_none_or_none_sentinel(repository_type, allowed_values):
+            repository_type = 'UNKNOWN_ENUM_VALUE'
         self._repository_type = repository_type
 
     @property
@@ -368,6 +378,9 @@ class ContainerRepositorySummary(object):
         **[Required]** Gets the lifecycle_state of this ContainerRepositorySummary.
         The current state of the container repository.
 
+        Allowed values for this property are: "AVAILABLE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ContainerRepositorySummary.
         :rtype: str
@@ -384,6 +397,9 @@ class ContainerRepositorySummary(object):
         :param lifecycle_state: The lifecycle_state of this ContainerRepositorySummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "DELETING", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

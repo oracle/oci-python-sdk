@@ -1,4 +1,4 @@
-AutoScalePolicyDetails
+﻿AutoScalePolicyDetails
 ======================
 
 .. currentmodule:: oci.bds.models

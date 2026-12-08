@@ -23,7 +23,8 @@ class VideoStreamObjectDetectionFeature(VideoStreamFeature):
 
         :param feature_type:
             The value to assign to the feature_type property of this VideoStreamObjectDetectionFeature.
-            Allowed values for this property are: "OBJECT_TRACKING", "FACE_DETECTION", "OBJECT_DETECTION"
+            Allowed values for this property are: "OBJECT_TRACKING", "FACE_DETECTION", "OBJECT_DETECTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type feature_type: str
 
         :param min_confidence:

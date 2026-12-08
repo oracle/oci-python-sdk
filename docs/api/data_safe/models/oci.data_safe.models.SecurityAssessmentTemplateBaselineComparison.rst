@@ -1,4 +1,4 @@
-SecurityAssessmentTemplateBaselineComparison
+﻿SecurityAssessmentTemplateBaselineComparison
 ============================================
 
 .. currentmodule:: oci.data_safe.models

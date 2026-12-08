@@ -25,12 +25,14 @@ class ExadbStackDiscoveryDetails(DiscoveryDetails):
 
         :param type:
             The value to assign to the type property of this ExadbStackDiscoveryDetails.
-            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK"
+            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param service_type:
             The value to assign to the service_type property of this ExadbStackDiscoveryDetails.
-            Allowed values for this property are: "EXACS", "EXACC", "EXADBXS"
+            Allowed values for this property are: "EXACS", "EXACC", "EXADBXS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_type: str
 
         :param components:

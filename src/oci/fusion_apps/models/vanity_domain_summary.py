@@ -38,10 +38,14 @@ class VanityDomainSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this VanityDomainSummary.
+            Allowed values for this property are: "INACTIVE", "ACTIVE", "UPDATING", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this VanityDomainSummary.
+            Allowed values for this property are: "NONE", "DOMAIN_VALIDATION_IN_PROGRESS", "DOMAIN_VALIDATION_COMPLETED", "DOMAIN_VALIDATION_FAILED", "CERT_CONFIG_IN_PROGRESS", "CERT_CONFIG_COMPLETED", "CERT_CONFIG_FAILED", "ENABLE_SCHEDULED", "ENABLING", "ENABLED", "ENABLE_FAILED", "ENABLE_CANCELLED", "DELETE_FAILED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param time_created:
@@ -219,6 +223,9 @@ class VanityDomainSummary(object):
         **[Required]** Gets the lifecycle_state of this VanityDomainSummary.
         The current lifecycleState of the VanityDomain
 
+        Allowed values for this property are: "INACTIVE", "ACTIVE", "UPDATING", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this VanityDomainSummary.
         :rtype: str
@@ -235,6 +242,9 @@ class VanityDomainSummary(object):
         :param lifecycle_state: The lifecycle_state of this VanityDomainSummary.
         :type: str
         """
+        allowed_values = ["INACTIVE", "ACTIVE", "UPDATING", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -242,6 +252,9 @@ class VanityDomainSummary(object):
         """
         **[Required]** Gets the lifecycle_details of this VanityDomainSummary.
         The current lifecycleDetails of the VanityDomain
+
+        Allowed values for this property are: "NONE", "DOMAIN_VALIDATION_IN_PROGRESS", "DOMAIN_VALIDATION_COMPLETED", "DOMAIN_VALIDATION_FAILED", "CERT_CONFIG_IN_PROGRESS", "CERT_CONFIG_COMPLETED", "CERT_CONFIG_FAILED", "ENABLE_SCHEDULED", "ENABLING", "ENABLED", "ENABLE_FAILED", "ENABLE_CANCELLED", "DELETE_FAILED", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_details of this VanityDomainSummary.
@@ -259,6 +272,9 @@ class VanityDomainSummary(object):
         :param lifecycle_details: The lifecycle_details of this VanityDomainSummary.
         :type: str
         """
+        allowed_values = ["NONE", "DOMAIN_VALIDATION_IN_PROGRESS", "DOMAIN_VALIDATION_COMPLETED", "DOMAIN_VALIDATION_FAILED", "CERT_CONFIG_IN_PROGRESS", "CERT_CONFIG_COMPLETED", "CERT_CONFIG_FAILED", "ENABLE_SCHEDULED", "ENABLING", "ENABLED", "ENABLE_FAILED", "ENABLE_CANCELLED", "DELETE_FAILED", "UNKNOWN"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property

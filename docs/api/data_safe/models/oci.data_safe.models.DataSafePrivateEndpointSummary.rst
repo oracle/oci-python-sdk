@@ -1,4 +1,4 @@
-DataSafePrivateEndpointSummary
+﻿DataSafePrivateEndpointSummary
 ==============================
 
 .. currentmodule:: oci.data_safe.models

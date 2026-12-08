@@ -51,6 +51,8 @@ class BatchTaskSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BatchTaskSummary.
+            Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -59,6 +61,8 @@ class BatchTaskSummary(object):
 
         :param type:
             The value to assign to the type property of this BatchTaskSummary.
+            Allowed values for this property are: "COMPUTE", "GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """
@@ -264,6 +268,9 @@ class BatchTaskSummary(object):
         Gets the lifecycle_state of this BatchTaskSummary.
         The current state of the batch task.
 
+        Allowed values for this property are: "ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BatchTaskSummary.
         :rtype: str
@@ -280,6 +287,9 @@ class BatchTaskSummary(object):
         :param lifecycle_state: The lifecycle_state of this BatchTaskSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "WAITING", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -312,6 +322,9 @@ class BatchTaskSummary(object):
         **[Required]** Gets the type of this BatchTaskSummary.
         Type of the batch task. Also serves as a discriminator for sub-entities.
 
+        Allowed values for this property are: "COMPUTE", "GROUP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this BatchTaskSummary.
         :rtype: str
@@ -328,6 +341,9 @@ class BatchTaskSummary(object):
         :param type: The type of this BatchTaskSummary.
         :type: str
         """
+        allowed_values = ["COMPUTE", "GROUP"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     def __repr__(self):

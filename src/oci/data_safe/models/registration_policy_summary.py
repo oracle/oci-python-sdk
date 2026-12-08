@@ -39,6 +39,8 @@ class RegistrationPolicySummary(object):
 
         :param enablement_level:
             The value to assign to the enablement_level property of this RegistrationPolicySummary.
+            Allowed values for this property are: "DATABASE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type enablement_level: str
 
         :param resource_id:
@@ -47,6 +49,8 @@ class RegistrationPolicySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this RegistrationPolicySummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "NEEDS_ATTENTION", "FAILED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_state_details:
@@ -227,6 +231,9 @@ class RegistrationPolicySummary(object):
         **[Required]** Gets the enablement_level of this RegistrationPolicySummary.
         The type of resource that is opted-in for the registration policy.
 
+        Allowed values for this property are: "DATABASE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The enablement_level of this RegistrationPolicySummary.
         :rtype: str
@@ -243,6 +250,9 @@ class RegistrationPolicySummary(object):
         :param enablement_level: The enablement_level of this RegistrationPolicySummary.
         :type: str
         """
+        allowed_values = ["DATABASE"]
+        if not value_allowed_none_or_none_sentinel(enablement_level, allowed_values):
+            enablement_level = 'UNKNOWN_ENUM_VALUE'
         self._enablement_level = enablement_level
 
     @property
@@ -275,6 +285,9 @@ class RegistrationPolicySummary(object):
         **[Required]** Gets the lifecycle_state of this RegistrationPolicySummary.
         The current lifecycle state of the registration policy.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "NEEDS_ATTENTION", "FAILED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this RegistrationPolicySummary.
         :rtype: str
@@ -291,6 +304,9 @@ class RegistrationPolicySummary(object):
         :param lifecycle_state: The lifecycle_state of this RegistrationPolicySummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "NEEDS_ATTENTION", "FAILED", "DELETING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

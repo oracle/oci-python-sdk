@@ -23,7 +23,8 @@ class DedicatedCapacitySource(CapacitySource):
 
         :param capacity_type:
             The value to assign to the capacity_type property of this DedicatedCapacitySource.
-            Allowed values for this property are: "DEDICATED"
+            Allowed values for this property are: "DEDICATED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type capacity_type: str
 
         :param compartment_id:

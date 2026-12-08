@@ -23,6 +23,7 @@ class InstancePowerActionDetails(object):
         * :class:`~oci.core.models.ResetActionDetails`
         * :class:`~oci.core.models.RebootMigrateActionDetails`
         * :class:`~oci.core.models.SoftResetActionDetails`
+        * :class:`~oci.core.models.DiagnosticRebootActionDetails`
 
         The following keyword arguments are supported (corresponding to the getters/setters of this class):
 
@@ -55,6 +56,9 @@ class InstancePowerActionDetails(object):
 
         if type == 'softreset':
             return 'SoftResetActionDetails'
+
+        if type == 'diagnosticReboot':
+            return 'DiagnosticRebootActionDetails'
         else:
             return 'InstancePowerActionDetails'
 

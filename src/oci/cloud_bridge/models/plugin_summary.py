@@ -42,6 +42,8 @@ class PluginSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this PluginSummary.
+            Allowed values for this property are: "UPDATING", "ACTIVE", "INACTIVE", "NEEDS_ATTENTION", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -222,6 +224,9 @@ class PluginSummary(object):
         **[Required]** Gets the lifecycle_state of this PluginSummary.
         The current state of the plugin.
 
+        Allowed values for this property are: "UPDATING", "ACTIVE", "INACTIVE", "NEEDS_ATTENTION", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this PluginSummary.
         :rtype: str
@@ -238,6 +243,9 @@ class PluginSummary(object):
         :param lifecycle_state: The lifecycle_state of this PluginSummary.
         :type: str
         """
+        allowed_values = ["UPDATING", "ACTIVE", "INACTIVE", "NEEDS_ATTENTION", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

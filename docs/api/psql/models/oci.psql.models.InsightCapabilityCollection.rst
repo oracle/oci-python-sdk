@@ -1,4 +1,4 @@
-InsightCapabilityCollection
+﻿InsightCapabilityCollection
 ===========================
 
 .. currentmodule:: oci.psql.models

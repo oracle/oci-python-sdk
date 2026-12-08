@@ -27,6 +27,8 @@ class RepositoryBranchSummary(RepositoryRefSummary):
 
         :param ref_type:
             The value to assign to the ref_type property of this RepositoryBranchSummary.
+            Allowed values for this property are: "BRANCH", "TAG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ref_type: str
 
         :param full_ref_name:

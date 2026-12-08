@@ -23,7 +23,8 @@ class TestAndValidationDatasetStrategy(TestStrategy):
 
         :param strategy_type:
             The value to assign to the strategy_type property of this TestAndValidationDatasetStrategy.
-            Allowed values for this property are: "TEST_AND_VALIDATION_DATASET"
+            Allowed values for this property are: "TEST_AND_VALIDATION_DATASET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy_type: str
 
         :param testing_dataset:

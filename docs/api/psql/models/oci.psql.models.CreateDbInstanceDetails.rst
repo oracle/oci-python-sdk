@@ -1,4 +1,4 @@
-CreateDbInstanceDetails
+﻿CreateDbInstanceDetails
 =======================
 
 .. currentmodule:: oci.psql.models

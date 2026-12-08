@@ -23,7 +23,8 @@ class RecurrentMaintenanceWindowSchedule(MaintenanceWindowSchedule):
 
         :param schedule_type:
             The value to assign to the schedule_type property of this RecurrentMaintenanceWindowSchedule.
-            Allowed values for this property are: "ONE_TIME", "RECURRENT"
+            Allowed values for this property are: "ONE_TIME", "RECURRENT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type schedule_type: str
 
         :param time_maintenance_window_start:

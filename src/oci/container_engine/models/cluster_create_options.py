@@ -149,8 +149,7 @@ class ClusterCreateOptions(object):
         :type: list[str]
         """
         allowed_values = ["IPv4", "IPv6"]
-        if ip_families:
-            ip_families[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in ip_families]
+        ip_families = (ip_families if ip_families is None or ip_families is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in ip_families])
         self._ip_families = ip_families
 
     @property

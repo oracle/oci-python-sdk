@@ -1,4 +1,4 @@
-DiscoveryJobSummary
+﻿DiscoveryJobSummary
 ===================
 
 .. currentmodule:: oci.data_safe.models

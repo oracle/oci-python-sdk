@@ -1,4 +1,4 @@
-ReplaceNodeDetails
+﻿ReplaceNodeDetails
 ==================
 
 .. currentmodule:: oci.bds.models

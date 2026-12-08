@@ -58,7 +58,9 @@ class PostInstallationActionSettings(object):
 
         :param disabled_tls_versions:
             The value to assign to the disabled_tls_versions property of this PostInstallationActionSettings.
-        :type disabled_tls_versions: list[oci.jms.models.TlsVersions]
+            Allowed values for items in this list are: "TLS_1_0", "TLS_1_1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type disabled_tls_versions: list[str]
 
         :param should_replace_certificates_operating_system:
             The value to assign to the should_replace_certificates_operating_system property of this PostInstallationActionSettings.
@@ -84,7 +86,7 @@ class PostInstallationActionSettings(object):
 
         """
         self.swagger_types = {
-            'disabled_tls_versions': 'list[TlsVersions]',
+            'disabled_tls_versions': 'list[str]',
             'should_replace_certificates_operating_system': 'bool',
             'minimum_key_size_settings': 'MinimumKeySizeSettings',
             'add_logging_handler': 'bool',
@@ -113,9 +115,12 @@ class PostInstallationActionSettings(object):
         The following post JRE installation actions are supported by the field:
         - Disable TLS 1.0 , TLS 1.1
 
+        Allowed values for items in this list are: "TLS_1_0", "TLS_1_1", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The disabled_tls_versions of this PostInstallationActionSettings.
-        :rtype: list[oci.jms.models.TlsVersions]
+        :rtype: list[str]
         """
         return self._disabled_tls_versions
 
@@ -128,8 +133,10 @@ class PostInstallationActionSettings(object):
 
 
         :param disabled_tls_versions: The disabled_tls_versions of this PostInstallationActionSettings.
-        :type: list[oci.jms.models.TlsVersions]
+        :type: list[str]
         """
+        allowed_values = ["TLS_1_0", "TLS_1_1"]
+        disabled_tls_versions = (disabled_tls_versions if disabled_tls_versions is None or disabled_tls_versions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in disabled_tls_versions])
         self._disabled_tls_versions = disabled_tls_versions
 
     @property

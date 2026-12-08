@@ -112,6 +112,8 @@ class SecretSummary(object):
 
         :param rotation_status:
             The value to assign to the rotation_status property of this SecretSummary.
+            Allowed values for this property are: "IN_PROGRESS", "SCHEDULED", "NOT_ENABLED", "CANCELLING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rotation_status: str
 
         :param last_rotation_time:
@@ -557,6 +559,9 @@ class SecretSummary(object):
         Gets the rotation_status of this SecretSummary.
         Additional information about the status of the secret rotation
 
+        Allowed values for this property are: "IN_PROGRESS", "SCHEDULED", "NOT_ENABLED", "CANCELLING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The rotation_status of this SecretSummary.
         :rtype: str
@@ -573,6 +578,9 @@ class SecretSummary(object):
         :param rotation_status: The rotation_status of this SecretSummary.
         :type: str
         """
+        allowed_values = ["IN_PROGRESS", "SCHEDULED", "NOT_ENABLED", "CANCELLING"]
+        if not value_allowed_none_or_none_sentinel(rotation_status, allowed_values):
+            rotation_status = 'UNKNOWN_ENUM_VALUE'
         self._rotation_status = rotation_status
 
     @property

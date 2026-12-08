@@ -1,4 +1,4 @@
-EnableCertificateDetails
+﻿EnableCertificateDetails
 ========================
 
 .. currentmodule:: oci.bds.models

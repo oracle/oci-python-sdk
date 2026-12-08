@@ -23,7 +23,8 @@ class OlvmAssetSourceSummary(AssetSourceSummary):
 
         :param type:
             The value to assign to the type property of this OlvmAssetSourceSummary.
-            Allowed values for this property are: "VMWARE", "AWS", "OLVM"
+            Allowed values for this property are: "VMWARE", "AWS", "OLVM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param id:
@@ -44,7 +45,8 @@ class OlvmAssetSourceSummary(AssetSourceSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OlvmAssetSourceSummary.
-            Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "UPDATING", "NEEDS_ATTENTION"
+            Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "UPDATING", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -81,7 +83,8 @@ class OlvmAssetSourceSummary(AssetSourceSummary):
 
         :param environment_type:
             The value to assign to the environment_type property of this OlvmAssetSourceSummary.
-            Allowed values for this property are: "SOURCE", "DESTINATION"
+            Allowed values for this property are: "SOURCE", "DESTINATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type environment_type: str
 
         :param olvm_endpoint:

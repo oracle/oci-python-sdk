@@ -38,6 +38,8 @@ class RefreshActivitySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this RefreshActivitySummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "NEEDS_ATTENTION", "FAILED", "SUCCEEDED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_scheduled_start:
@@ -54,6 +56,8 @@ class RefreshActivitySummary(object):
 
         :param service_availability:
             The value to assign to the service_availability property of this RefreshActivitySummary.
+            Allowed values for this property are: "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_availability: str
 
         :param time_accepted:
@@ -70,6 +74,8 @@ class RefreshActivitySummary(object):
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this RefreshActivitySummary.
+            Allowed values for this property are: "NONE", "ROLLBACKACCEPTED", "ROLLBACKINPROGRESS", "ROLLBACKSUCCEEDED", "ROLLBACKFAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
         :param refresh_issue_details_list:
@@ -226,6 +232,9 @@ class RefreshActivitySummary(object):
         **[Required]** Gets the lifecycle_state of this RefreshActivitySummary.
         The current state of the refresh activity. Valid values are Scheduled, In progress , Failed, Completed.
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "NEEDS_ATTENTION", "FAILED", "SUCCEEDED", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this RefreshActivitySummary.
         :rtype: str
@@ -242,6 +251,9 @@ class RefreshActivitySummary(object):
         :param lifecycle_state: The lifecycle_state of this RefreshActivitySummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "NEEDS_ATTENTION", "FAILED", "SUCCEEDED", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -322,6 +334,9 @@ class RefreshActivitySummary(object):
         **[Required]** Gets the service_availability of this RefreshActivitySummary.
         Service availability / impact during refresh activity execution, up down
 
+        Allowed values for this property are: "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The service_availability of this RefreshActivitySummary.
         :rtype: str
@@ -338,6 +353,9 @@ class RefreshActivitySummary(object):
         :param service_availability: The service_availability of this RefreshActivitySummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "UNAVAILABLE"]
+        if not value_allowed_none_or_none_sentinel(service_availability, allowed_values):
+            service_availability = 'UNKNOWN_ENUM_VALUE'
         self._service_availability = service_availability
 
     @property
@@ -418,6 +436,9 @@ class RefreshActivitySummary(object):
         Gets the lifecycle_details of this RefreshActivitySummary.
         A message describing the current state in more detail. For example, can be used to provide actionable information for a resource in Failed state.
 
+        Allowed values for this property are: "NONE", "ROLLBACKACCEPTED", "ROLLBACKINPROGRESS", "ROLLBACKSUCCEEDED", "ROLLBACKFAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_details of this RefreshActivitySummary.
         :rtype: str
@@ -434,6 +455,9 @@ class RefreshActivitySummary(object):
         :param lifecycle_details: The lifecycle_details of this RefreshActivitySummary.
         :type: str
         """
+        allowed_values = ["NONE", "ROLLBACKACCEPTED", "ROLLBACKINPROGRESS", "ROLLBACKSUCCEEDED", "ROLLBACKFAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
+            lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details
 
     @property

@@ -1,4 +1,4 @@
-ChangeSensitiveTypeGroupCompartmentDetails
+﻿ChangeSensitiveTypeGroupCompartmentDetails
 ==========================================
 
 .. currentmodule:: oci.data_safe.models

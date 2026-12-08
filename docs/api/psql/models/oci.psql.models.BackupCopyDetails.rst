@@ -1,4 +1,4 @@
-BackupCopyDetails
+﻿BackupCopyDetails
 =================
 
 .. currentmodule:: oci.psql.models

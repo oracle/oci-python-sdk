@@ -1,4 +1,4 @@
-DownloadMaskingReportDetails
+﻿DownloadMaskingReportDetails
 ============================
 
 .. currentmodule:: oci.data_safe.models

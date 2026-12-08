@@ -317,6 +317,7 @@ from .dhcp_dns_option import DhcpDnsOption
 from .dhcp_option import DhcpOption
 from .dhcp_options import DhcpOptions
 from .dhcp_search_domain_option import DhcpSearchDomainOption
+from .diagnostic_reboot_action_details import DiagnosticRebootActionDetails
 from .dpd_config import DpdConfig
 from .drg import Drg
 from .drg_attachment import DrgAttachment
@@ -1060,6 +1061,7 @@ core_type_mapping = {
     "DhcpOption": DhcpOption,
     "DhcpOptions": DhcpOptions,
     "DhcpSearchDomainOption": DhcpSearchDomainOption,
+    "DiagnosticRebootActionDetails": DiagnosticRebootActionDetails,
     "DpdConfig": DpdConfig,
     "Drg": Drg,
     "DrgAttachment": DrgAttachment,

@@ -1,4 +1,4 @@
-TemplateAssociationAnalyticsSummary
+﻿TemplateAssociationAnalyticsSummary
 ===================================
 
 .. currentmodule:: oci.data_safe.models

@@ -23,7 +23,8 @@ class TargetCustomMetricExpressionRule(ManagedComputeClusterWorkloadMetricExpres
 
         :param metric_expression_rule_type:
             The value to assign to the metric_expression_rule_type property of this TargetCustomMetricExpressionRule.
-            Allowed values for this property are: "TARGET_PREDEFINED_EXPRESSION", "TARGET_CUSTOM_EXPRESSION"
+            Allowed values for this property are: "TARGET_PREDEFINED_EXPRESSION", "TARGET_CUSTOM_EXPRESSION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type metric_expression_rule_type: str
 
         :param scale_configuration:

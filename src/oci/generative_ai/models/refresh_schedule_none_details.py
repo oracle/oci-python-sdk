@@ -23,7 +23,8 @@ class RefreshScheduleNoneDetails(RefreshScheduleDetails):
 
         :param type:
             The value to assign to the type property of this RefreshScheduleNoneDetails.
-            Allowed values for this property are: "INTERVAL", "ON_CREATE", "NONE"
+            Allowed values for this property are: "INTERVAL", "ON_CREATE", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """

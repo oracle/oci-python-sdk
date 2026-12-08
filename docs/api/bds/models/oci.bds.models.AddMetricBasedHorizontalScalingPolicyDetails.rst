@@ -1,4 +1,4 @@
-AddMetricBasedHorizontalScalingPolicyDetails
+﻿AddMetricBasedHorizontalScalingPolicyDetails
 ============================================
 
 .. currentmodule:: oci.bds.models

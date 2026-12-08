@@ -22,6 +22,8 @@ class CreateOsnDetails(object):
 
         :param ad:
             The value to assign to the ad property of this CreateOsnDetails.
+            Allowed values for this property are: "AD1", "AD2", "AD3", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ad: str
 
         :param ocpu_allocation_param:
@@ -46,6 +48,9 @@ class CreateOsnDetails(object):
         **[Required]** Gets the ad of this CreateOsnDetails.
         Availability Domain to place new OSN
 
+        Allowed values for this property are: "AD1", "AD2", "AD3", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The ad of this CreateOsnDetails.
         :rtype: str
@@ -62,6 +67,9 @@ class CreateOsnDetails(object):
         :param ad: The ad of this CreateOsnDetails.
         :type: str
         """
+        allowed_values = ["AD1", "AD2", "AD3"]
+        if not value_allowed_none_or_none_sentinel(ad, allowed_values):
+            ad = 'UNKNOWN_ENUM_VALUE'
         self._ad = ad
 
     @property

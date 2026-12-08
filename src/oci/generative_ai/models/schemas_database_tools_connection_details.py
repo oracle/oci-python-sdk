@@ -23,7 +23,8 @@ class SchemasDatabaseToolsConnectionDetails(SchemasDetails):
 
         :param connection_type:
             The value to assign to the connection_type property of this SchemasDatabaseToolsConnectionDetails.
-            Allowed values for this property are: "DATABASE_TOOLS_CONNECTION"
+            Allowed values for this property are: "DATABASE_TOOLS_CONNECTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param schemas:

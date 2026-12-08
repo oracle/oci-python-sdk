@@ -23,7 +23,8 @@ class PipelineContainerStepDetails(PipelineStepDetails):
 
         :param step_type:
             The value to assign to the step_type property of this PipelineContainerStepDetails.
-            Allowed values for this property are: "ML_JOB", "CUSTOM_SCRIPT", "CONTAINER", "DATAFLOW"
+            Allowed values for this property are: "ML_JOB", "CUSTOM_SCRIPT", "CONTAINER", "DATAFLOW", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type step_type: str
 
         :param step_name:

@@ -52,7 +52,9 @@ class AiProviderSummary(object):
 
         :param auth_type:
             The value to assign to the auth_type property of this AiProviderSummary.
-        :type auth_type: list[oci.golden_gate.models.AiModelAuthType]
+            Allowed values for items in this list are: "OCI_GEN_AI", "API_KEY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type auth_type: list[str]
 
         :param default_base_url:
             The value to assign to the default_base_url property of this AiProviderSummary.
@@ -67,7 +69,7 @@ class AiProviderSummary(object):
             'provider_type': 'str',
             'display_name': 'str',
             'description': 'str',
-            'auth_type': 'list[AiModelAuthType]',
+            'auth_type': 'list[str]',
             'default_base_url': 'str',
             'models': 'list[AiModelSummary]'
         }
@@ -170,9 +172,12 @@ class AiProviderSummary(object):
         **[Required]** Gets the auth_type of this AiProviderSummary.
         Authentication types supported by the AI provider.
 
+        Allowed values for items in this list are: "OCI_GEN_AI", "API_KEY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The auth_type of this AiProviderSummary.
-        :rtype: list[oci.golden_gate.models.AiModelAuthType]
+        :rtype: list[str]
         """
         return self._auth_type
 
@@ -184,8 +189,10 @@ class AiProviderSummary(object):
 
 
         :param auth_type: The auth_type of this AiProviderSummary.
-        :type: list[oci.golden_gate.models.AiModelAuthType]
+        :type: list[str]
         """
+        allowed_values = ["OCI_GEN_AI", "API_KEY"]
+        auth_type = (auth_type if auth_type is None or auth_type is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in auth_type])
         self._auth_type = auth_type
 
     @property

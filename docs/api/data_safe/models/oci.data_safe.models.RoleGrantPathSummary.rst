@@ -1,4 +1,4 @@
-RoleGrantPathSummary
+﻿RoleGrantPathSummary
 ====================
 
 .. currentmodule:: oci.data_safe.models

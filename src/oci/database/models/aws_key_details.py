@@ -23,7 +23,8 @@ class AwsKeyDetails(AutonomousDatabaseEncryptionKeyDetails):
 
         :param provider:
             The value to assign to the provider property of this AwsKeyDetails.
-            Allowed values for this property are: "AWS", "AZURE", "OCI", "ORACLE_MANAGED", "OKV"
+            Allowed values for this property are: "AWS", "AZURE", "OCI", "ORACLE_MANAGED", "OKV", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type provider: str
 
         :param service_endpoint_uri:

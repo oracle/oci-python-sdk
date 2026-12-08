@@ -1,4 +1,4 @@
-ChangeSqlCollectionCompartmentDetails
+﻿ChangeSqlCollectionCompartmentDetails
 =====================================
 
 .. currentmodule:: oci.data_safe.models

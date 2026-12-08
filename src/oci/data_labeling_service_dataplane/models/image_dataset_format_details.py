@@ -23,7 +23,8 @@ class ImageDatasetFormatDetails(DatasetFormatDetails):
 
         :param format_type:
             The value to assign to the format_type property of this ImageDatasetFormatDetails.
-            Allowed values for this property are: "DOCUMENT", "IMAGE", "TEXT"
+            Allowed values for this property are: "DOCUMENT", "IMAGE", "TEXT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type format_type: str
 
         """

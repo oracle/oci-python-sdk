@@ -1,4 +1,4 @@
-ChangeRecoveryServiceSubnetCompartmentDetails
+﻿ChangeRecoveryServiceSubnetCompartmentDetails
 =============================================
 
 .. currentmodule:: oci.recovery.models

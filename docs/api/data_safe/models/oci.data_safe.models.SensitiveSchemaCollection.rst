@@ -1,4 +1,4 @@
-SensitiveSchemaCollection
+﻿SensitiveSchemaCollection
 =========================
 
 .. currentmodule:: oci.data_safe.models

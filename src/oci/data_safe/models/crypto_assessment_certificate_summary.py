@@ -62,6 +62,8 @@ class CryptoAssessmentCertificateSummary(object):
 
         :param assessment_type:
             The value to assign to the assessment_type property of this CryptoAssessmentCertificateSummary.
+            Allowed values for this property are: "LATEST", "SAVED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type assessment_type: str
 
         :param compartment_id:
@@ -242,6 +244,9 @@ class CryptoAssessmentCertificateSummary(object):
         **[Required]** Gets the assessment_type of this CryptoAssessmentCertificateSummary.
         Type of the crypto assessment that discovered the certificate.
 
+        Allowed values for this property are: "LATEST", "SAVED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The assessment_type of this CryptoAssessmentCertificateSummary.
         :rtype: str
@@ -258,6 +263,9 @@ class CryptoAssessmentCertificateSummary(object):
         :param assessment_type: The assessment_type of this CryptoAssessmentCertificateSummary.
         :type: str
         """
+        allowed_values = ["LATEST", "SAVED"]
+        if not value_allowed_none_or_none_sentinel(assessment_type, allowed_values):
+            assessment_type = 'UNKNOWN_ENUM_VALUE'
         self._assessment_type = assessment_type
 
     @property

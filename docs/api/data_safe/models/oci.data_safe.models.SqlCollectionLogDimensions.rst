@@ -1,4 +1,4 @@
-SqlCollectionLogDimensions
+﻿SqlCollectionLogDimensions
 ==========================
 
 .. currentmodule:: oci.data_safe.models

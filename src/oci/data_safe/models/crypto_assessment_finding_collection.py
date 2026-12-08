@@ -26,6 +26,8 @@ class CryptoAssessmentFindingCollection(object):
 
         :param assessment_type:
             The value to assign to the assessment_type property of this CryptoAssessmentFindingCollection.
+            Allowed values for this property are: "LATEST", "SAVED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type assessment_type: str
 
         :param database_version:
@@ -91,6 +93,9 @@ class CryptoAssessmentFindingCollection(object):
         Gets the assessment_type of this CryptoAssessmentFindingCollection.
         Assessment type recorded in the findings table.
 
+        Allowed values for this property are: "LATEST", "SAVED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The assessment_type of this CryptoAssessmentFindingCollection.
         :rtype: str
@@ -107,6 +112,9 @@ class CryptoAssessmentFindingCollection(object):
         :param assessment_type: The assessment_type of this CryptoAssessmentFindingCollection.
         :type: str
         """
+        allowed_values = ["LATEST", "SAVED"]
+        if not value_allowed_none_or_none_sentinel(assessment_type, allowed_values):
+            assessment_type = 'UNKNOWN_ENUM_VALUE'
         self._assessment_type = assessment_type
 
     @property

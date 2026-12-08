@@ -23,7 +23,8 @@ class ObjectListDataset(LocationDetails):
 
         :param location_type:
             The value to assign to the location_type property of this ObjectListDataset.
-            Allowed values for this property are: "OBJECT_LIST"
+            Allowed values for this property are: "OBJECT_LIST", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type location_type: str
 
         :param namespace_name:

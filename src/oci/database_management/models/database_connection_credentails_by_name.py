@@ -23,7 +23,8 @@ class DatabaseConnectionCredentailsByName(DatabaseConnectionCredentials):
 
         :param credential_type:
             The value to assign to the credential_type property of this DatabaseConnectionCredentailsByName.
-            Allowed values for this property are: "NAME_REFERENCE", "DETAILS", "SSL_DETAILS", "NAMED_CREDENTIALS"
+            Allowed values for this property are: "NAME_REFERENCE", "DETAILS", "SSL_DETAILS", "NAMED_CREDENTIALS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type credential_type: str
 
         :param credential_name:

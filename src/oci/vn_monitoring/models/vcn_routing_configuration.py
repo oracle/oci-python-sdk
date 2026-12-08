@@ -23,7 +23,8 @@ class VcnRoutingConfiguration(ForwardedRoutingConfiguration):
 
         :param type:
             The value to assign to the type property of this VcnRoutingConfiguration.
-            Allowed values for this property are: "VCN", "DRG"
+            Allowed values for this property are: "VCN", "DRG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param vcn_route_table_id:

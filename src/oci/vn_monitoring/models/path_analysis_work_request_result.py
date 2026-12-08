@@ -23,7 +23,8 @@ class PathAnalysisWorkRequestResult(WorkRequestResult):
 
         :param result_type:
             The value to assign to the result_type property of this PathAnalysisWorkRequestResult.
-            Allowed values for this property are: "PATH_ANALYSIS"
+            Allowed values for this property are: "PATH_ANALYSIS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type result_type: str
 
         :param paths:

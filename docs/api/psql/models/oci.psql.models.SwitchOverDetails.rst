@@ -1,4 +1,4 @@
-SwitchOverDetails
+﻿SwitchOverDetails
 =================
 
 .. currentmodule:: oci.psql.models

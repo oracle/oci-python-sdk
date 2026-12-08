@@ -23,7 +23,8 @@ class JmxQueryProperties(MetricExtensionQueryProperties):
 
         :param collection_method:
             The value to assign to the collection_method property of this JmxQueryProperties.
-            Allowed values for this property are: "OS_COMMAND", "SQL", "JMX", "HTTP"
+            Allowed values for this property are: "OS_COMMAND", "SQL", "JMX", "HTTP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type collection_method: str
 
         :param managed_bean_query:

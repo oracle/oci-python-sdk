@@ -22,46 +22,62 @@ class NewsContentTypes(object):
 
         :param capacity_planning_resources:
             The value to assign to the capacity_planning_resources property of this NewsContentTypes.
-        :type capacity_planning_resources: list[oci.opsi.models.NewsContentTypesResource]
+            Allowed values for items in this list are: "HOST", "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type capacity_planning_resources: list[str]
 
         :param sql_insights_fleet_analysis_resources:
             The value to assign to the sql_insights_fleet_analysis_resources property of this NewsContentTypes.
-        :type sql_insights_fleet_analysis_resources: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+            Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type sql_insights_fleet_analysis_resources: list[str]
 
         :param sql_insights_plan_changes_resources:
             The value to assign to the sql_insights_plan_changes_resources property of this NewsContentTypes.
-        :type sql_insights_plan_changes_resources: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+            Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type sql_insights_plan_changes_resources: list[str]
 
         :param sql_insights_top_databases_resources:
             The value to assign to the sql_insights_top_databases_resources property of this NewsContentTypes.
-        :type sql_insights_top_databases_resources: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+            Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type sql_insights_top_databases_resources: list[str]
 
         :param sql_insights_top_sql_by_insights_resources:
             The value to assign to the sql_insights_top_sql_by_insights_resources property of this NewsContentTypes.
-        :type sql_insights_top_sql_by_insights_resources: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+            Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type sql_insights_top_sql_by_insights_resources: list[str]
 
         :param sql_insights_top_sql_resources:
             The value to assign to the sql_insights_top_sql_resources property of this NewsContentTypes.
-        :type sql_insights_top_sql_resources: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+            Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type sql_insights_top_sql_resources: list[str]
 
         :param sql_insights_performance_degradation_resources:
             The value to assign to the sql_insights_performance_degradation_resources property of this NewsContentTypes.
-        :type sql_insights_performance_degradation_resources: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+            Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type sql_insights_performance_degradation_resources: list[str]
 
         :param actionable_insights_resources:
             The value to assign to the actionable_insights_resources property of this NewsContentTypes.
-        :type actionable_insights_resources: list[oci.opsi.models.ActionableInsightsContentTypesResource]
+            Allowed values for items in this list are: "NEW_HIGHS", "BIG_CHANGES", "CURRENT_INVENTORY", "INVENTORY_CHANGES", "FLEET_STATISTICS", "FLEET_ANALYSIS_SUMMARY_DB_COUNT", "FLEET_ANALYSIS_SUMMARY_SQL_ANALYZED_COUNT", "FLEET_ANALYSIS_SUMMARY_NEW_SQL_COUNT", "FLEET_ANALYSIS_SUMMARY_BUSIEST_DB", "FLEET_ANALYSIS_DEGRADING_SQL_COUNT", "FLEET_ANALYSIS_DEGRADING_SQL_BY_DB", "FLEET_ANALYSIS_DEGRADING_SQL_BY_SQL_ID", "FLEET_ANALYSIS_PLAN_CHANGES_COUNT", "FLEET_ANALYSIS_PLAN_CHANGES_DB_MOST_CHANGES", "FLEET_ANALYSIS_PLAN_CHANGES_BY_SQL_ID_IMPROVED", "FLEET_ANALYSIS_PLAN_CHANGES_BY_SQL_ID_DEGRADED", "FLEET_ANALYSIS_INVALIDATION_STORMS_COUNT", "FLEET_ANALYSIS_INVALIDATION_STORMS_HIGHEST", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_COUNT", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_BY_DB", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_BY_SQL", "PERFORMANCE_DEGRADATION_SUMMARY_DB_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_SQL_ANALYZED_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_SQL_PERFORMANCE_TRENDS_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_DEGRADED_SQL_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_IMPROVED_SQL_COUNT", "PERFORMANCE_DEGRADATION_DB_DEGRADED_COUNT", "PERFORMANCE_DEGRADATION_SQL_DEGRADED_TABLE", "PLAN_CHANGES_SUMMARY_DB_COUNT", "PLAN_CHANGES_SUMMARY_SQL_ANALYZED_COUNT", "PLAN_CHANGES_SUMMARY_PLAN_CHANGES_COUNT", "PLAN_CHANGES_SUMMARY_IMPROVEMENTS_COUNT", "PLAN_CHANGES_SUMMARY_DEGRADATION_COUNT", "PLAN_CHANGES_TOP_PLAN_CHANGES_TABLE", "TOP_DB_SUMMARY_DB_COUNT", "TOP_DB_SUMMARY_SQL_ANALYZED_COUNT", "TOP_DB_SUMMARY_BUSIEST_DB", "TOP_TABLE", "COLLECTION_DELAY_COUNT", "COLLECTION_DELAY_PREVIOUS_WEEK_COUNT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type actionable_insights_resources: list[str]
 
         """
         self.swagger_types = {
-            'capacity_planning_resources': 'list[NewsContentTypesResource]',
-            'sql_insights_fleet_analysis_resources': 'list[NewsSqlInsightsContentTypesResource]',
-            'sql_insights_plan_changes_resources': 'list[NewsSqlInsightsContentTypesResource]',
-            'sql_insights_top_databases_resources': 'list[NewsSqlInsightsContentTypesResource]',
-            'sql_insights_top_sql_by_insights_resources': 'list[NewsSqlInsightsContentTypesResource]',
-            'sql_insights_top_sql_resources': 'list[NewsSqlInsightsContentTypesResource]',
-            'sql_insights_performance_degradation_resources': 'list[NewsSqlInsightsContentTypesResource]',
-            'actionable_insights_resources': 'list[ActionableInsightsContentTypesResource]'
+            'capacity_planning_resources': 'list[str]',
+            'sql_insights_fleet_analysis_resources': 'list[str]',
+            'sql_insights_plan_changes_resources': 'list[str]',
+            'sql_insights_top_databases_resources': 'list[str]',
+            'sql_insights_top_sql_by_insights_resources': 'list[str]',
+            'sql_insights_top_sql_resources': 'list[str]',
+            'sql_insights_performance_degradation_resources': 'list[str]',
+            'actionable_insights_resources': 'list[str]'
         }
         self.attribute_map = {
             'capacity_planning_resources': 'capacityPlanningResources',
@@ -88,9 +104,12 @@ class NewsContentTypes(object):
         Gets the capacity_planning_resources of this NewsContentTypes.
         Supported resources for capacity planning content type.
 
+        Allowed values for items in this list are: "HOST", "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The capacity_planning_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsContentTypesResource]
+        :rtype: list[str]
         """
         return self._capacity_planning_resources
 
@@ -102,8 +121,10 @@ class NewsContentTypes(object):
 
 
         :param capacity_planning_resources: The capacity_planning_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["HOST", "DATABASE", "EXADATA"]
+        capacity_planning_resources = (capacity_planning_resources if capacity_planning_resources is None or capacity_planning_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in capacity_planning_resources])
         self._capacity_planning_resources = capacity_planning_resources
 
     @property
@@ -112,9 +133,12 @@ class NewsContentTypes(object):
         Gets the sql_insights_fleet_analysis_resources of this NewsContentTypes.
         Supported resources for SQL insights - fleet analysis content type.
 
+        Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The sql_insights_fleet_analysis_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._sql_insights_fleet_analysis_resources
 
@@ -126,8 +150,10 @@ class NewsContentTypes(object):
 
 
         :param sql_insights_fleet_analysis_resources: The sql_insights_fleet_analysis_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["DATABASE", "EXADATA"]
+        sql_insights_fleet_analysis_resources = (sql_insights_fleet_analysis_resources if sql_insights_fleet_analysis_resources is None or sql_insights_fleet_analysis_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_insights_fleet_analysis_resources])
         self._sql_insights_fleet_analysis_resources = sql_insights_fleet_analysis_resources
 
     @property
@@ -136,9 +162,12 @@ class NewsContentTypes(object):
         Gets the sql_insights_plan_changes_resources of this NewsContentTypes.
         Supported resources for SQL insights - plan changes content type.
 
+        Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The sql_insights_plan_changes_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._sql_insights_plan_changes_resources
 
@@ -150,8 +179,10 @@ class NewsContentTypes(object):
 
 
         :param sql_insights_plan_changes_resources: The sql_insights_plan_changes_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["DATABASE", "EXADATA"]
+        sql_insights_plan_changes_resources = (sql_insights_plan_changes_resources if sql_insights_plan_changes_resources is None or sql_insights_plan_changes_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_insights_plan_changes_resources])
         self._sql_insights_plan_changes_resources = sql_insights_plan_changes_resources
 
     @property
@@ -160,9 +191,12 @@ class NewsContentTypes(object):
         Gets the sql_insights_top_databases_resources of this NewsContentTypes.
         Supported resources for SQL insights - top databases content type.
 
+        Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The sql_insights_top_databases_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._sql_insights_top_databases_resources
 
@@ -174,8 +208,10 @@ class NewsContentTypes(object):
 
 
         :param sql_insights_top_databases_resources: The sql_insights_top_databases_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["DATABASE", "EXADATA"]
+        sql_insights_top_databases_resources = (sql_insights_top_databases_resources if sql_insights_top_databases_resources is None or sql_insights_top_databases_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_insights_top_databases_resources])
         self._sql_insights_top_databases_resources = sql_insights_top_databases_resources
 
     @property
@@ -184,9 +220,12 @@ class NewsContentTypes(object):
         Gets the sql_insights_top_sql_by_insights_resources of this NewsContentTypes.
         Supported resources for SQL insights - top SQL by insights content type.
 
+        Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The sql_insights_top_sql_by_insights_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._sql_insights_top_sql_by_insights_resources
 
@@ -198,8 +237,10 @@ class NewsContentTypes(object):
 
 
         :param sql_insights_top_sql_by_insights_resources: The sql_insights_top_sql_by_insights_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["DATABASE", "EXADATA"]
+        sql_insights_top_sql_by_insights_resources = (sql_insights_top_sql_by_insights_resources if sql_insights_top_sql_by_insights_resources is None or sql_insights_top_sql_by_insights_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_insights_top_sql_by_insights_resources])
         self._sql_insights_top_sql_by_insights_resources = sql_insights_top_sql_by_insights_resources
 
     @property
@@ -208,9 +249,12 @@ class NewsContentTypes(object):
         Gets the sql_insights_top_sql_resources of this NewsContentTypes.
         Supported resources for SQL insights - top SQL content type.
 
+        Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The sql_insights_top_sql_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._sql_insights_top_sql_resources
 
@@ -222,8 +266,10 @@ class NewsContentTypes(object):
 
 
         :param sql_insights_top_sql_resources: The sql_insights_top_sql_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["DATABASE", "EXADATA"]
+        sql_insights_top_sql_resources = (sql_insights_top_sql_resources if sql_insights_top_sql_resources is None or sql_insights_top_sql_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_insights_top_sql_resources])
         self._sql_insights_top_sql_resources = sql_insights_top_sql_resources
 
     @property
@@ -232,9 +278,12 @@ class NewsContentTypes(object):
         Gets the sql_insights_performance_degradation_resources of this NewsContentTypes.
         Supported resources for SQL insights - performance degradation content type.
 
+        Allowed values for items in this list are: "DATABASE", "EXADATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The sql_insights_performance_degradation_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._sql_insights_performance_degradation_resources
 
@@ -246,8 +295,10 @@ class NewsContentTypes(object):
 
 
         :param sql_insights_performance_degradation_resources: The sql_insights_performance_degradation_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.NewsSqlInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["DATABASE", "EXADATA"]
+        sql_insights_performance_degradation_resources = (sql_insights_performance_degradation_resources if sql_insights_performance_degradation_resources is None or sql_insights_performance_degradation_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in sql_insights_performance_degradation_resources])
         self._sql_insights_performance_degradation_resources = sql_insights_performance_degradation_resources
 
     @property
@@ -256,9 +307,12 @@ class NewsContentTypes(object):
         Gets the actionable_insights_resources of this NewsContentTypes.
         Supported resources for actionable insights content type.
 
+        Allowed values for items in this list are: "NEW_HIGHS", "BIG_CHANGES", "CURRENT_INVENTORY", "INVENTORY_CHANGES", "FLEET_STATISTICS", "FLEET_ANALYSIS_SUMMARY_DB_COUNT", "FLEET_ANALYSIS_SUMMARY_SQL_ANALYZED_COUNT", "FLEET_ANALYSIS_SUMMARY_NEW_SQL_COUNT", "FLEET_ANALYSIS_SUMMARY_BUSIEST_DB", "FLEET_ANALYSIS_DEGRADING_SQL_COUNT", "FLEET_ANALYSIS_DEGRADING_SQL_BY_DB", "FLEET_ANALYSIS_DEGRADING_SQL_BY_SQL_ID", "FLEET_ANALYSIS_PLAN_CHANGES_COUNT", "FLEET_ANALYSIS_PLAN_CHANGES_DB_MOST_CHANGES", "FLEET_ANALYSIS_PLAN_CHANGES_BY_SQL_ID_IMPROVED", "FLEET_ANALYSIS_PLAN_CHANGES_BY_SQL_ID_DEGRADED", "FLEET_ANALYSIS_INVALIDATION_STORMS_COUNT", "FLEET_ANALYSIS_INVALIDATION_STORMS_HIGHEST", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_COUNT", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_BY_DB", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_BY_SQL", "PERFORMANCE_DEGRADATION_SUMMARY_DB_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_SQL_ANALYZED_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_SQL_PERFORMANCE_TRENDS_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_DEGRADED_SQL_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_IMPROVED_SQL_COUNT", "PERFORMANCE_DEGRADATION_DB_DEGRADED_COUNT", "PERFORMANCE_DEGRADATION_SQL_DEGRADED_TABLE", "PLAN_CHANGES_SUMMARY_DB_COUNT", "PLAN_CHANGES_SUMMARY_SQL_ANALYZED_COUNT", "PLAN_CHANGES_SUMMARY_PLAN_CHANGES_COUNT", "PLAN_CHANGES_SUMMARY_IMPROVEMENTS_COUNT", "PLAN_CHANGES_SUMMARY_DEGRADATION_COUNT", "PLAN_CHANGES_TOP_PLAN_CHANGES_TABLE", "TOP_DB_SUMMARY_DB_COUNT", "TOP_DB_SUMMARY_SQL_ANALYZED_COUNT", "TOP_DB_SUMMARY_BUSIEST_DB", "TOP_TABLE", "COLLECTION_DELAY_COUNT", "COLLECTION_DELAY_PREVIOUS_WEEK_COUNT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The actionable_insights_resources of this NewsContentTypes.
-        :rtype: list[oci.opsi.models.ActionableInsightsContentTypesResource]
+        :rtype: list[str]
         """
         return self._actionable_insights_resources
 
@@ -270,8 +324,10 @@ class NewsContentTypes(object):
 
 
         :param actionable_insights_resources: The actionable_insights_resources of this NewsContentTypes.
-        :type: list[oci.opsi.models.ActionableInsightsContentTypesResource]
+        :type: list[str]
         """
+        allowed_values = ["NEW_HIGHS", "BIG_CHANGES", "CURRENT_INVENTORY", "INVENTORY_CHANGES", "FLEET_STATISTICS", "FLEET_ANALYSIS_SUMMARY_DB_COUNT", "FLEET_ANALYSIS_SUMMARY_SQL_ANALYZED_COUNT", "FLEET_ANALYSIS_SUMMARY_NEW_SQL_COUNT", "FLEET_ANALYSIS_SUMMARY_BUSIEST_DB", "FLEET_ANALYSIS_DEGRADING_SQL_COUNT", "FLEET_ANALYSIS_DEGRADING_SQL_BY_DB", "FLEET_ANALYSIS_DEGRADING_SQL_BY_SQL_ID", "FLEET_ANALYSIS_PLAN_CHANGES_COUNT", "FLEET_ANALYSIS_PLAN_CHANGES_DB_MOST_CHANGES", "FLEET_ANALYSIS_PLAN_CHANGES_BY_SQL_ID_IMPROVED", "FLEET_ANALYSIS_PLAN_CHANGES_BY_SQL_ID_DEGRADED", "FLEET_ANALYSIS_INVALIDATION_STORMS_COUNT", "FLEET_ANALYSIS_INVALIDATION_STORMS_HIGHEST", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_COUNT", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_BY_DB", "FLEET_ANALYSIS_CURSOR_SHARING_ISSUES_BY_SQL", "PERFORMANCE_DEGRADATION_SUMMARY_DB_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_SQL_ANALYZED_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_SQL_PERFORMANCE_TRENDS_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_DEGRADED_SQL_COUNT", "PERFORMANCE_DEGRADATION_SUMMARY_IMPROVED_SQL_COUNT", "PERFORMANCE_DEGRADATION_DB_DEGRADED_COUNT", "PERFORMANCE_DEGRADATION_SQL_DEGRADED_TABLE", "PLAN_CHANGES_SUMMARY_DB_COUNT", "PLAN_CHANGES_SUMMARY_SQL_ANALYZED_COUNT", "PLAN_CHANGES_SUMMARY_PLAN_CHANGES_COUNT", "PLAN_CHANGES_SUMMARY_IMPROVEMENTS_COUNT", "PLAN_CHANGES_SUMMARY_DEGRADATION_COUNT", "PLAN_CHANGES_TOP_PLAN_CHANGES_TABLE", "TOP_DB_SUMMARY_DB_COUNT", "TOP_DB_SUMMARY_SQL_ANALYZED_COUNT", "TOP_DB_SUMMARY_BUSIEST_DB", "TOP_TABLE", "COLLECTION_DELAY_COUNT", "COLLECTION_DELAY_PREVIOUS_WEEK_COUNT"]
+        actionable_insights_resources = (actionable_insights_resources if actionable_insights_resources is None or actionable_insights_resources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in actionable_insights_resources])
         self._actionable_insights_resources = actionable_insights_resources
 
     def __repr__(self):

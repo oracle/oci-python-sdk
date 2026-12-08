@@ -20,7 +20,7 @@ import sys
 
 
 class ShowOCIData(object):
-    version = "26.10.27"
+    version = "26.12.10"
 
     ############################################
     # ShowOCIService - Service object to query
@@ -4343,6 +4343,10 @@ class ShowOCIData(object):
                         'trace_config_is_enabled': fn['trace_config_is_enabled'],
                         'trace_config_domain_id': fn['trace_config_domain_id'],
                         'image_policy_is_enabled': fn['image_policy_is_enabled'],
+                        'image_policy_key_details': [
+                            dict(key, kms_key_name=self.__get_vault_key_name(key.get('kms_key_id', '')))
+                            for key in (fn.get('image_policy_key_details') or [])
+                        ],
                         'time_created': fn['time_created'],
                         'time_updated': fn['time_updated'],
                         'defined_tags': fn['defined_tags'],

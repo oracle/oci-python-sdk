@@ -1,4 +1,4 @@
-BdsInstanceResetPasswordDetails
+﻿BdsInstanceResetPasswordDetails
 ===============================
 
 .. currentmodule:: oci.bds.models

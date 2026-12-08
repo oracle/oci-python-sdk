@@ -1,4 +1,4 @@
-SingleAdCapacityReport
+﻿SingleAdCapacityReport
 ======================
 
 .. currentmodule:: oci.bds.models

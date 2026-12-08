@@ -1,4 +1,4 @@
-AuditTrailDimensions
+﻿AuditTrailDimensions
 ====================
 
 .. currentmodule:: oci.data_safe.models

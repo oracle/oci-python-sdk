@@ -1,4 +1,4 @@
-CreateSensitiveCategoryDetails
+﻿CreateSensitiveCategoryDetails
 ==============================
 
 .. currentmodule:: oci.data_safe.models

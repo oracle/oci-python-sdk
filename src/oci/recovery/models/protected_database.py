@@ -86,6 +86,10 @@ class ProtectedDatabase(object):
     #: This constant has a value of "ALERT"
     HEALTH_ALERT = "ALERT"
 
+    #: A constant which can be used with the health property of a ProtectedDatabase.
+    #: This constant has a value of "UNKNOWN"
+    HEALTH_UNKNOWN = "UNKNOWN"
+
     #: A constant which can be used with the backup_cloud_location property of a ProtectedDatabase.
     #: This constant has a value of "AZURE"
     BACKUP_CLOUD_LOCATION_AZURE = "AZURE"
@@ -181,7 +185,7 @@ class ProtectedDatabase(object):
 
         :param health:
             The value to assign to the health property of this ProtectedDatabase.
-            Allowed values for this property are: "PROTECTED", "WARNING", "ALERT", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "PROTECTED", "WARNING", "ALERT", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type health: str
 
@@ -756,7 +760,7 @@ class ProtectedDatabase(object):
 
         An 'ALERT' status indicates that Recovery Service cannot recover the database within the current recovery window.
 
-        Allowed values for this property are: "PROTECTED", "WARNING", "ALERT", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "PROTECTED", "WARNING", "ALERT", "UNKNOWN", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -785,7 +789,7 @@ class ProtectedDatabase(object):
         :param health: The health of this ProtectedDatabase.
         :type: str
         """
-        allowed_values = ["PROTECTED", "WARNING", "ALERT"]
+        allowed_values = ["PROTECTED", "WARNING", "ALERT", "UNKNOWN"]
         if not value_allowed_none_or_none_sentinel(health, allowed_values):
             health = 'UNKNOWN_ENUM_VALUE'
         self._health = health
@@ -944,8 +948,10 @@ class ProtectedDatabase(object):
     def freeform_tags(self):
         """
         Gets the freeform_tags of this ProtectedDatabase.
-        Simple key-value pair that is applied without any predefined name, type or scope. Exists for cross-compatibility only.
-        Example: `{\"bar-key\": \"value\"}`
+        Free-form tags for this resource. Each tag is a simple key-value pair with no predefined name, type, or namespace. For more information, see `Resource Tags`__.
+        Example: `{\"Department\": \"Finance\"}`
+
+        __ https://docs.oracle.com/en-us/iaas/Content/General/Concepts/resourcetags.htm
 
 
         :return: The freeform_tags of this ProtectedDatabase.
@@ -957,8 +963,10 @@ class ProtectedDatabase(object):
     def freeform_tags(self, freeform_tags):
         """
         Sets the freeform_tags of this ProtectedDatabase.
-        Simple key-value pair that is applied without any predefined name, type or scope. Exists for cross-compatibility only.
-        Example: `{\"bar-key\": \"value\"}`
+        Free-form tags for this resource. Each tag is a simple key-value pair with no predefined name, type, or namespace. For more information, see `Resource Tags`__.
+        Example: `{\"Department\": \"Finance\"}`
+
+        __ https://docs.oracle.com/en-us/iaas/Content/General/Concepts/resourcetags.htm
 
 
         :param freeform_tags: The freeform_tags of this ProtectedDatabase.

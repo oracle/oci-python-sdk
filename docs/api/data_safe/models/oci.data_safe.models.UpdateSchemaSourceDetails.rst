@@ -1,4 +1,4 @@
-UpdateSchemaSourceDetails
+﻿UpdateSchemaSourceDetails
 =========================
 
 .. currentmodule:: oci.data_safe.models

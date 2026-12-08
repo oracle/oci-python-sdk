@@ -23,7 +23,8 @@ class CohereDocumentContentV2(CohereContentV2):
 
         :param type:
             The value to assign to the type property of this CohereDocumentContentV2.
-            Allowed values for this property are: "TEXT", "IMAGE_URL", "DOCUMENT", "THINKING"
+            Allowed values for this property are: "TEXT", "IMAGE_URL", "DOCUMENT", "THINKING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param document:

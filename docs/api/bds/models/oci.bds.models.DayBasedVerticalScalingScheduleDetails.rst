@@ -1,4 +1,4 @@
-DayBasedVerticalScalingScheduleDetails
+﻿DayBasedVerticalScalingScheduleDetails
 ======================================
 
 .. currentmodule:: oci.bds.models

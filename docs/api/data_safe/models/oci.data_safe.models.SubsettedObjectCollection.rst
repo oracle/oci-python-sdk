@@ -1,4 +1,4 @@
-SubsettedObjectCollection
+﻿SubsettedObjectCollection
 =========================
 
 .. currentmodule:: oci.data_safe.models

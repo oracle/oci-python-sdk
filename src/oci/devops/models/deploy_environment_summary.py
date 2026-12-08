@@ -48,6 +48,8 @@ class DeployEnvironmentSummary(object):
 
         :param deploy_environment_type:
             The value to assign to the deploy_environment_type property of this DeployEnvironmentSummary.
+            Allowed values for this property are: "OKE_CLUSTER", "COMPUTE_INSTANCE_GROUP", "FUNCTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type deploy_environment_type: str
 
         :param time_created:
@@ -60,6 +62,8 @@ class DeployEnvironmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DeployEnvironmentSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -275,6 +279,9 @@ class DeployEnvironmentSummary(object):
         **[Required]** Gets the deploy_environment_type of this DeployEnvironmentSummary.
         Deployment environment type.
 
+        Allowed values for this property are: "OKE_CLUSTER", "COMPUTE_INSTANCE_GROUP", "FUNCTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The deploy_environment_type of this DeployEnvironmentSummary.
         :rtype: str
@@ -291,6 +298,9 @@ class DeployEnvironmentSummary(object):
         :param deploy_environment_type: The deploy_environment_type of this DeployEnvironmentSummary.
         :type: str
         """
+        allowed_values = ["OKE_CLUSTER", "COMPUTE_INSTANCE_GROUP", "FUNCTION"]
+        if not value_allowed_none_or_none_sentinel(deploy_environment_type, allowed_values):
+            deploy_environment_type = 'UNKNOWN_ENUM_VALUE'
         self._deploy_environment_type = deploy_environment_type
 
     @property
@@ -355,6 +365,9 @@ class DeployEnvironmentSummary(object):
         Gets the lifecycle_state of this DeployEnvironmentSummary.
         The current state of the deployment environment.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DeployEnvironmentSummary.
         :rtype: str
@@ -371,6 +384,9 @@ class DeployEnvironmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this DeployEnvironmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

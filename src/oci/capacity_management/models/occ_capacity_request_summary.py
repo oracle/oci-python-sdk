@@ -68,10 +68,14 @@ class OccCapacityRequestSummary(object):
 
         :param request_state:
             The value to assign to the request_state property of this OccCapacityRequestSummary.
+            Allowed values for this property are: "CREATED", "SUBMITTED", "REJECTED", "IN_PROGRESS", "COMPLETED", "PARTIALLY_COMPLETED", "CANCELLED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type request_state: str
 
         :param request_type:
             The value to assign to the request_type property of this OccCapacityRequestSummary.
+            Allowed values for this property are: "NEW", "TRANSFER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type request_type: str
 
         :param time_created:
@@ -84,6 +88,8 @@ class OccCapacityRequestSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccCapacityRequestSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -417,6 +423,9 @@ class OccCapacityRequestSummary(object):
         **[Required]** Gets the request_state of this OccCapacityRequestSummary.
         A list of states through which the capacity request goes by.
 
+        Allowed values for this property are: "CREATED", "SUBMITTED", "REJECTED", "IN_PROGRESS", "COMPLETED", "PARTIALLY_COMPLETED", "CANCELLED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The request_state of this OccCapacityRequestSummary.
         :rtype: str
@@ -433,6 +442,9 @@ class OccCapacityRequestSummary(object):
         :param request_state: The request_state of this OccCapacityRequestSummary.
         :type: str
         """
+        allowed_values = ["CREATED", "SUBMITTED", "REJECTED", "IN_PROGRESS", "COMPLETED", "PARTIALLY_COMPLETED", "CANCELLED", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(request_state, allowed_values):
+            request_state = 'UNKNOWN_ENUM_VALUE'
         self._request_state = request_state
 
     @property
@@ -440,6 +452,9 @@ class OccCapacityRequestSummary(object):
         """
         Gets the request_type of this OccCapacityRequestSummary.
         Type of Capacity Request(New or Transfer)
+
+        Allowed values for this property are: "NEW", "TRANSFER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The request_type of this OccCapacityRequestSummary.
@@ -457,6 +472,9 @@ class OccCapacityRequestSummary(object):
         :param request_type: The request_type of this OccCapacityRequestSummary.
         :type: str
         """
+        allowed_values = ["NEW", "TRANSFER"]
+        if not value_allowed_none_or_none_sentinel(request_type, allowed_values):
+            request_type = 'UNKNOWN_ENUM_VALUE'
         self._request_type = request_type
 
     @property
@@ -513,6 +531,9 @@ class OccCapacityRequestSummary(object):
         **[Required]** Gets the lifecycle_state of this OccCapacityRequestSummary.
         The current lifecycle state of the customer group.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OccCapacityRequestSummary.
         :rtype: str
@@ -529,6 +550,9 @@ class OccCapacityRequestSummary(object):
         :param lifecycle_state: The lifecycle_state of this OccCapacityRequestSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

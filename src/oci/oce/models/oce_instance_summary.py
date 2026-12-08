@@ -144,6 +144,8 @@ class OceInstanceSummary(object):
 
         :param upgrade_schedule:
             The value to assign to the upgrade_schedule property of this OceInstanceSummary.
+            Allowed values for this property are: "UPGRADE_IMMEDIATELY", "DELAYED_UPGRADE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type upgrade_schedule: str
 
         :param waf_primary_domain:
@@ -591,6 +593,9 @@ class OceInstanceSummary(object):
         Upgrade schedule type representing service to be upgraded immediately whenever latest version is released
         or delay upgrade of the service to previous released version
 
+        Allowed values for this property are: "UPGRADE_IMMEDIATELY", "DELAYED_UPGRADE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The upgrade_schedule of this OceInstanceSummary.
         :rtype: str
@@ -608,6 +613,9 @@ class OceInstanceSummary(object):
         :param upgrade_schedule: The upgrade_schedule of this OceInstanceSummary.
         :type: str
         """
+        allowed_values = ["UPGRADE_IMMEDIATELY", "DELAYED_UPGRADE"]
+        if not value_allowed_none_or_none_sentinel(upgrade_schedule, allowed_values):
+            upgrade_schedule = 'UNKNOWN_ENUM_VALUE'
         self._upgrade_schedule = upgrade_schedule
 
     @property

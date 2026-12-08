@@ -23,7 +23,8 @@ class LinuxSecurityContext(SecurityContext):
 
         :param security_context_type:
             The value to assign to the security_context_type property of this LinuxSecurityContext.
-            Allowed values for this property are: "LINUX"
+            Allowed values for this property are: "LINUX", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_context_type: str
 
         :param run_as_user:

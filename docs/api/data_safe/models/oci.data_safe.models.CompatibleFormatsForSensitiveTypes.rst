@@ -1,4 +1,4 @@
-CompatibleFormatsForSensitiveTypes
+﻿CompatibleFormatsForSensitiveTypes
 ==================================
 
 .. currentmodule:: oci.data_safe.models

@@ -23,7 +23,8 @@ class Base64SecretBundleContentDetails(SecretBundleContentDetails):
 
         :param content_type:
             The value to assign to the content_type property of this Base64SecretBundleContentDetails.
-            Allowed values for this property are: "BASE64"
+            Allowed values for this property are: "BASE64", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type content_type: str
 
         :param content:

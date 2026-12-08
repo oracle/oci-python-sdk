@@ -50,6 +50,8 @@ class TermVersion(object):
 
         :param term_author:
             The value to assign to the term_author property of this TermVersion.
+            Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type term_author: str
 
         :param display_name:
@@ -72,6 +74,8 @@ class TermVersion(object):
 
         :param author:
             The value to assign to the author property of this TermVersion.
+            Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type author: str
 
         :param lifecycle_state:
@@ -202,6 +206,9 @@ class TermVersion(object):
         **[Required]** Gets the term_author of this TermVersion.
         Who authored the term. Publisher terms will be defaulted to 'PARTNER'.
 
+        Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The term_author of this TermVersion.
         :rtype: str
@@ -218,6 +225,9 @@ class TermVersion(object):
         :param term_author: The term_author of this TermVersion.
         :type: str
         """
+        allowed_values = ["ORACLE", "PARTNER"]
+        if not value_allowed_none_or_none_sentinel(term_author, allowed_values):
+            term_author = 'UNKNOWN_ENUM_VALUE'
         self._term_author = term_author
 
     @property
@@ -324,6 +334,9 @@ class TermVersion(object):
         Gets the author of this TermVersion.
         Who authored the term. Publisher terms will be defaulted to 'PARTNER'.
 
+        Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The author of this TermVersion.
         :rtype: str
@@ -340,6 +353,9 @@ class TermVersion(object):
         :param author: The author of this TermVersion.
         :type: str
         """
+        allowed_values = ["ORACLE", "PARTNER"]
+        if not value_allowed_none_or_none_sentinel(author, allowed_values):
+            author = 'UNKNOWN_ENUM_VALUE'
         self._author = author
 
     @property

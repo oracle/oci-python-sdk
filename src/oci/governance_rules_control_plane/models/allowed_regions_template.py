@@ -23,7 +23,8 @@ class AllowedRegionsTemplate(Template):
 
         :param type:
             The value to assign to the type property of this AllowedRegionsTemplate.
-            Allowed values for this property are: "QUOTA", "TAG", "ALLOWED_REGIONS"
+            Allowed values for this property are: "QUOTA", "TAG", "ALLOWED_REGIONS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param display_name:

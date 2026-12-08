@@ -1,4 +1,4 @@
-CreateProtectedDatabaseDetails
+﻿CreateProtectedDatabaseDetails
 ==============================
 
 .. currentmodule:: oci.recovery.models

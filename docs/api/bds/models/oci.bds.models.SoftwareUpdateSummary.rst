@@ -1,4 +1,4 @@
-SoftwareUpdateSummary
+﻿SoftwareUpdateSummary
 =====================
 
 .. currentmodule:: oci.bds.models

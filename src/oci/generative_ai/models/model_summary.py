@@ -112,6 +112,8 @@ class ModelSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ModelSummary.
+            Allowed values for this property are: "ACTIVE", "CREATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -140,6 +142,8 @@ class ModelSummary(object):
 
         :param type:
             The value to assign to the type property of this ModelSummary.
+            Allowed values for this property are: "BASE", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param fine_tune_details:
@@ -318,8 +322,7 @@ class ModelSummary(object):
         :type: list[str]
         """
         allowed_values = ["TEXT_GENERATION", "TEXT_SUMMARIZATION", "TEXT_EMBEDDINGS", "FINE_TUNE", "CHAT", "TEXT_RERANK", "TEXT_TO_IMAGE", "IMAGE_TEXT_TO_IMAGE", "IMAGE_TEXT_TO_TEXT", "IMAGE_TEXT_TO_VIDEO", "IMAGE_TO_IMAGE", "REALTIME", "AUDIO_TO_AUDIO", "AUDIO_TO_TEXT", "TEXT_TO_AUDIO", "TEXT_TO_VIDEO", "AUDIO_TEXT_TO_TEXT", "AUDIO_TRANSLATION", "VIDEO_TEXT_TO_TEXT"]
-        if capabilities:
-            capabilities[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in capabilities]
+        capabilities = (capabilities if capabilities is None or capabilities is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in capabilities])
         self._capabilities = capabilities
 
     @property
@@ -334,6 +337,9 @@ class ModelSummary(object):
         - DELETING
         - DELETED
         - FAILED
+
+        Allowed values for this property are: "ACTIVE", "CREATING", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this ModelSummary.
@@ -358,6 +364,9 @@ class ModelSummary(object):
         :param lifecycle_state: The lifecycle_state of this ModelSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "CREATING", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -514,6 +523,9 @@ class ModelSummary(object):
         - BASE
         - CUSTOM
 
+        Allowed values for this property are: "BASE", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this ModelSummary.
         :rtype: str
@@ -534,6 +546,9 @@ class ModelSummary(object):
         :param type: The type of this ModelSummary.
         :type: str
         """
+        allowed_values = ["BASE", "CUSTOM"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property

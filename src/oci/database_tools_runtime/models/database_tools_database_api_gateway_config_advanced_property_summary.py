@@ -266,8 +266,7 @@ class DatabaseToolsDatabaseApiGatewayConfigAdvancedPropertySummary(object):
         :type: list[str]
         """
         allowed_values = ["GLOBAL", "POOL"]
-        if config_types:
-            config_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in config_types]
+        config_types = (config_types if config_types is None or config_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in config_types])
         self._config_types = config_types
 
     @property
@@ -348,8 +347,7 @@ class DatabaseToolsDatabaseApiGatewayConfigAdvancedPropertySummary(object):
         :type: list[str]
         """
         allowed_values = ["ORACLE_DATABASE", "MYSQL"]
-        if database_tools_connection_types:
-            database_tools_connection_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in database_tools_connection_types]
+        database_tools_connection_types = (database_tools_connection_types if database_tools_connection_types is None or database_tools_connection_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in database_tools_connection_types])
         self._database_tools_connection_types = database_tools_connection_types
 
     @property

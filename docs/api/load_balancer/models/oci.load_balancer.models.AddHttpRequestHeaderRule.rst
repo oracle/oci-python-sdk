@@ -1,4 +1,4 @@
-AddHttpRequestHeaderRule
+﻿AddHttpRequestHeaderRule
 ========================
 
 .. currentmodule:: oci.load_balancer.models

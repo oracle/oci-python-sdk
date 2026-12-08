@@ -1,4 +1,4 @@
-ReportSummary
+﻿ReportSummary
 =============
 
 .. currentmodule:: oci.data_safe.models

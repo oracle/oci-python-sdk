@@ -1,4 +1,4 @@
-StorageDetails
+﻿StorageDetails
 ==============
 
 .. currentmodule:: oci.psql.models

@@ -1,4 +1,4 @@
-ScheduleProtectedDatabaseDeletionDetails
+﻿ScheduleProtectedDatabaseDeletionDetails
 ========================================
 
 .. currentmodule:: oci.recovery.models

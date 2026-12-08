@@ -23,7 +23,8 @@ class GlueIcebergCatalog(IcebergCatalog):
 
         :param catalog_type:
             The value to assign to the catalog_type property of this GlueIcebergCatalog.
-            Allowed values for this property are: "GLUE", "HADOOP", "NESSIE", "POLARIS", "REST", "OADC"
+            Allowed values for this property are: "GLUE", "HADOOP", "NESSIE", "POLARIS", "REST", "OADC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type catalog_type: str
 
         :param glue_id:

@@ -62,6 +62,8 @@ class CcdCommitment(object):
 
         :param source_type:
             The value to assign to the source_type property of this CcdCommitment.
+            Allowed values for this property are: "CONTRACT_COMMITMENT", "CONTRACT_OFFER", "FLEX", "OCI_GENERATED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param reclaim_term:
@@ -70,6 +72,8 @@ class CcdCommitment(object):
 
         :param reclaim_term_unit:
             The value to assign to the reclaim_term_unit property of this CcdCommitment.
+            Allowed values for this property are: "DAYS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type reclaim_term_unit: str
 
         :param time_ccd_commitment_starts:
@@ -347,6 +351,9 @@ class CcdCommitment(object):
         **[Required]** Gets the source_type of this CcdCommitment.
         The commercial workflow of the associated CCD offer.
 
+        Allowed values for this property are: "CONTRACT_COMMITMENT", "CONTRACT_OFFER", "FLEX", "OCI_GENERATED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The source_type of this CcdCommitment.
         :rtype: str
@@ -363,6 +370,9 @@ class CcdCommitment(object):
         :param source_type: The source_type of this CcdCommitment.
         :type: str
         """
+        allowed_values = ["CONTRACT_COMMITMENT", "CONTRACT_OFFER", "FLEX", "OCI_GENERATED"]
+        if not value_allowed_none_or_none_sentinel(source_type, allowed_values):
+            source_type = 'UNKNOWN_ENUM_VALUE'
         self._source_type = source_type
 
     @property
@@ -397,6 +407,9 @@ class CcdCommitment(object):
         Gets the reclaim_term_unit of this CcdCommitment.
         The unit used to measure `reclaimTerm`, copied from the offer when the commitment is created.
 
+        Allowed values for this property are: "DAYS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The reclaim_term_unit of this CcdCommitment.
         :rtype: str
@@ -413,6 +426,9 @@ class CcdCommitment(object):
         :param reclaim_term_unit: The reclaim_term_unit of this CcdCommitment.
         :type: str
         """
+        allowed_values = ["DAYS"]
+        if not value_allowed_none_or_none_sentinel(reclaim_term_unit, allowed_values):
+            reclaim_term_unit = 'UNKNOWN_ENUM_VALUE'
         self._reclaim_term_unit = reclaim_term_unit
 
     @property

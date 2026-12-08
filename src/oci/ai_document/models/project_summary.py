@@ -46,6 +46,8 @@ class ProjectSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ProjectSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -253,6 +255,9 @@ class ProjectSummary(object):
         **[Required]** Gets the lifecycle_state of this ProjectSummary.
         The current state of the project.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ProjectSummary.
         :rtype: str
@@ -269,6 +274,9 @@ class ProjectSummary(object):
         :param lifecycle_state: The lifecycle_state of this ProjectSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

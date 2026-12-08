@@ -23,7 +23,8 @@ class KeyRangePartitionConfig(PartitionConfig):
 
         :param model_type:
             The value to assign to the model_type property of this KeyRangePartitionConfig.
-            Allowed values for this property are: "KEYRANGEPARTITIONCONFIG"
+            Allowed values for this property are: "KEYRANGEPARTITIONCONFIG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type model_type: str
 
         :param partition_number:

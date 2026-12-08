@@ -1,4 +1,4 @@
-SelectionDetails
+﻿SelectionDetails
 ================
 
 .. currentmodule:: oci.data_safe.models

@@ -23,7 +23,8 @@ class UnifiedAgentLoggingConfiguration(UnifiedAgentServiceConfigurationDetails):
 
         :param configuration_type:
             The value to assign to the configuration_type property of this UnifiedAgentLoggingConfiguration.
-            Allowed values for this property are: "LOGGING", "MONITORING"
+            Allowed values for this property are: "LOGGING", "MONITORING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type configuration_type: str
 
         :param sources:

@@ -1,4 +1,4 @@
-ReferentialRelationSummary
+﻿ReferentialRelationSummary
 ==========================
 
 .. currentmodule:: oci.data_safe.models

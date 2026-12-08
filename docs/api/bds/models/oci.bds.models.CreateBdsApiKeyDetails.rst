@@ -1,4 +1,4 @@
-CreateBdsApiKeyDetails
+﻿CreateBdsApiKeyDetails
 ======================
 
 .. currentmodule:: oci.bds.models

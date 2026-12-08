@@ -23,7 +23,8 @@ class ImageMetadata(RecordMetadata):
 
         :param record_type:
             The value to assign to the record_type property of this ImageMetadata.
-            Allowed values for this property are: "IMAGE_METADATA", "TEXT_METADATA", "DOCUMENT_METADATA"
+            Allowed values for this property are: "IMAGE_METADATA", "TEXT_METADATA", "DOCUMENT_METADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type record_type: str
 
         :param height:

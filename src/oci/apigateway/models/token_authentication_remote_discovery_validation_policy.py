@@ -24,7 +24,8 @@ class TokenAuthenticationRemoteDiscoveryValidationPolicy(TokenAuthenticationVali
 
         :param type:
             The value to assign to the type property of this TokenAuthenticationRemoteDiscoveryValidationPolicy.
-            Allowed values for this property are: "STATIC_KEYS", "REMOTE_JWKS", "REMOTE_DISCOVERY"
+            Allowed values for this property are: "STATIC_KEYS", "REMOTE_JWKS", "REMOTE_DISCOVERY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param additional_validation_policy:

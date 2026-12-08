@@ -42,10 +42,14 @@ class MultiCloudResourceDiscoverySummary(object):
 
         :param resource_type:
             The value to assign to the resource_type property of this MultiCloudResourceDiscoverySummary.
+            Allowed values for this property are: "VAULTS", "STORAGE", "GCP_KEY_RINGS", "AWS_KEYS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type resource_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MultiCloudResourceDiscoverySummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "SUCCEEDED", "UPDATING", "CANCELING", "CANCELED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_state_details:
@@ -262,6 +266,9 @@ class MultiCloudResourceDiscoverySummary(object):
         Gets the resource_type of this MultiCloudResourceDiscoverySummary.
         Resource Type to discover.
 
+        Allowed values for this property are: "VAULTS", "STORAGE", "GCP_KEY_RINGS", "AWS_KEYS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The resource_type of this MultiCloudResourceDiscoverySummary.
         :rtype: str
@@ -278,6 +285,9 @@ class MultiCloudResourceDiscoverySummary(object):
         :param resource_type: The resource_type of this MultiCloudResourceDiscoverySummary.
         :type: str
         """
+        allowed_values = ["VAULTS", "STORAGE", "GCP_KEY_RINGS", "AWS_KEYS"]
+        if not value_allowed_none_or_none_sentinel(resource_type, allowed_values):
+            resource_type = 'UNKNOWN_ENUM_VALUE'
         self._resource_type = resource_type
 
     @property
@@ -285,6 +295,9 @@ class MultiCloudResourceDiscoverySummary(object):
         """
         Gets the lifecycle_state of this MultiCloudResourceDiscoverySummary.
         The current lifecycle state of the discovered resource.
+
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "SUCCEEDED", "UPDATING", "CANCELING", "CANCELED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this MultiCloudResourceDiscoverySummary.
@@ -302,6 +315,9 @@ class MultiCloudResourceDiscoverySummary(object):
         :param lifecycle_state: The lifecycle_state of this MultiCloudResourceDiscoverySummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "WAITING", "SUCCEEDED", "UPDATING", "CANCELING", "CANCELED", "FAILED", "NEEDS_ATTENTION"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

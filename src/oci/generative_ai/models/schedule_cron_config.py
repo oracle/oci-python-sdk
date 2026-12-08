@@ -23,12 +23,14 @@ class ScheduleCronConfig(ScheduleConfig):
 
         :param state:
             The value to assign to the state property of this ScheduleCronConfig.
-            Allowed values for this property are: "ENABLED", "DISABLED"
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type state: str
 
         :param config_type:
             The value to assign to the config_type property of this ScheduleCronConfig.
-            Allowed values for this property are: "INTERVAL", "CRON"
+            Allowed values for this property are: "INTERVAL", "CRON", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_type: str
 
         :param time_start:

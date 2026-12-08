@@ -23,12 +23,14 @@ class CronSchedule(Schedule):
 
         :param type:
             The value to assign to the type property of this CronSchedule.
-            Allowed values for this property are: "FIXED_FREQUENCY", "CRON", "AUTO"
+            Allowed values for this property are: "FIXED_FREQUENCY", "CRON", "AUTO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param misfire_policy:
             The value to assign to the misfire_policy property of this CronSchedule.
-            Allowed values for this property are: "RETRY_ONCE", "RETRY_INDEFINITELY", "SKIP"
+            Allowed values for this property are: "RETRY_ONCE", "RETRY_INDEFINITELY", "SKIP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type misfire_policy: str
 
         :param time_of_first_execution:

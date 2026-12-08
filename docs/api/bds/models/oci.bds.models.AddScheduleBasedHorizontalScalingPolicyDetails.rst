@@ -1,4 +1,4 @@
-AddScheduleBasedHorizontalScalingPolicyDetails
+﻿AddScheduleBasedHorizontalScalingPolicyDetails
 ==============================================
 
 .. currentmodule:: oci.bds.models

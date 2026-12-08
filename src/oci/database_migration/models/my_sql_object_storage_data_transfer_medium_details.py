@@ -23,7 +23,8 @@ class MySqlObjectStorageDataTransferMediumDetails(MySqlDataTransferMediumDetails
 
         :param type:
             The value to assign to the type property of this MySqlObjectStorageDataTransferMediumDetails.
-            Allowed values for this property are: "OBJECT_STORAGE"
+            Allowed values for this property are: "OBJECT_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param object_storage_bucket:

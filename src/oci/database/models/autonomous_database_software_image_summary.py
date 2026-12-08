@@ -38,6 +38,8 @@ class AutonomousDatabaseSoftwareImageSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AutonomousDatabaseSoftwareImageSummary.
+            Allowed values for this property are: "AVAILABLE", "FAILED", "PROVISIONING", "EXPIRED", "TERMINATED", "TERMINATING", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -70,6 +72,8 @@ class AutonomousDatabaseSoftwareImageSummary(object):
 
         :param image_shape_family:
             The value to assign to the image_shape_family property of this AutonomousDatabaseSoftwareImageSummary.
+            Allowed values for this property are: "EXACC_SHAPE", "EXADATA_SHAPE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type image_shape_family: str
 
         :param dst_file_version:
@@ -234,6 +238,9 @@ class AutonomousDatabaseSoftwareImageSummary(object):
         **[Required]** Gets the lifecycle_state of this AutonomousDatabaseSoftwareImageSummary.
         The current state of the Autonomous AI Database Software Image.
 
+        Allowed values for this property are: "AVAILABLE", "FAILED", "PROVISIONING", "EXPIRED", "TERMINATED", "TERMINATING", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AutonomousDatabaseSoftwareImageSummary.
         :rtype: str
@@ -250,6 +257,9 @@ class AutonomousDatabaseSoftwareImageSummary(object):
         :param lifecycle_state: The lifecycle_state of this AutonomousDatabaseSoftwareImageSummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "FAILED", "PROVISIONING", "EXPIRED", "TERMINATED", "TERMINATING", "UPDATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -448,6 +458,9 @@ class AutonomousDatabaseSoftwareImageSummary(object):
         **[Required]** Gets the image_shape_family of this AutonomousDatabaseSoftwareImageSummary.
         To what shape the image is meant for.
 
+        Allowed values for this property are: "EXACC_SHAPE", "EXADATA_SHAPE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The image_shape_family of this AutonomousDatabaseSoftwareImageSummary.
         :rtype: str
@@ -464,6 +477,9 @@ class AutonomousDatabaseSoftwareImageSummary(object):
         :param image_shape_family: The image_shape_family of this AutonomousDatabaseSoftwareImageSummary.
         :type: str
         """
+        allowed_values = ["EXACC_SHAPE", "EXADATA_SHAPE"]
+        if not value_allowed_none_or_none_sentinel(image_shape_family, allowed_values):
+            image_shape_family = 'UNKNOWN_ENUM_VALUE'
         self._image_shape_family = image_shape_family
 
     @property

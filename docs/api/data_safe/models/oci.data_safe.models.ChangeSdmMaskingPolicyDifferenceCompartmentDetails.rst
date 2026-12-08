@@ -1,4 +1,4 @@
-ChangeSdmMaskingPolicyDifferenceCompartmentDetails
+﻿ChangeSdmMaskingPolicyDifferenceCompartmentDetails
 ==================================================
 
 .. currentmodule:: oci.data_safe.models

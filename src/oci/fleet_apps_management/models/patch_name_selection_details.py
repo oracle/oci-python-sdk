@@ -24,7 +24,8 @@ class PatchNameSelectionDetails(PatchSelectionDetails):
 
         :param selection_type:
             The value to assign to the selection_type property of this PatchNameSelectionDetails.
-            Allowed values for this property are: "PATCH_LEVEL", "PATCH_NAME", "PATCH_RELEASE_DATE"
+            Allowed values for this property are: "PATCH_LEVEL", "PATCH_NAME", "PATCH_RELEASE_DATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type selection_type: str
 
         :param patch_name:

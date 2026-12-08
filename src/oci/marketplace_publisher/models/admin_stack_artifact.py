@@ -35,11 +35,14 @@ class AdminStackArtifact(AdminArtifact):
 
         :param artifact_type:
             The value to assign to the artifact_type property of this AdminStackArtifact.
-            Allowed values for this property are: "CONTAINER_IMAGE", "HELM_CHART", "MACHINE_IMAGE", "STACK"
+            Allowed values for this property are: "CONTAINER_IMAGE", "HELM_CHART", "MACHINE_IMAGE", "STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type artifact_type: str
 
         :param status:
             The value to assign to the status property of this AdminStackArtifact.
+            Allowed values for this property are: "IN_PROGRESS", "AVAILABLE", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param status_notes:
@@ -48,6 +51,8 @@ class AdminStackArtifact(AdminArtifact):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminStackArtifact.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:

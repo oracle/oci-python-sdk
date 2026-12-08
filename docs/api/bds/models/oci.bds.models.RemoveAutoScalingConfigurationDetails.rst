@@ -1,4 +1,4 @@
-RemoveAutoScalingConfigurationDetails
+﻿RemoveAutoScalingConfigurationDetails
 =====================================
 
 .. currentmodule:: oci.bds.models

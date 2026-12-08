@@ -1,4 +1,4 @@
-RefreshConfidentialApplicationDetails
+﻿RefreshConfidentialApplicationDetails
 =====================================
 
 .. currentmodule:: oci.bds.models

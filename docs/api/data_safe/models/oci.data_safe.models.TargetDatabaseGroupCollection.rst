@@ -1,4 +1,4 @@
-TargetDatabaseGroupCollection
+﻿TargetDatabaseGroupCollection
 =============================
 
 .. currentmodule:: oci.data_safe.models

@@ -1,4 +1,4 @@
-CertificateServiceInfoSummary
+﻿CertificateServiceInfoSummary
 =============================
 
 .. currentmodule:: oci.bds.models

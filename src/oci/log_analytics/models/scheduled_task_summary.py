@@ -92,6 +92,8 @@ class ScheduledTaskSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ScheduledTaskSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param task_status:
@@ -102,6 +104,8 @@ class ScheduledTaskSummary(object):
 
         :param pause_reason:
             The value to assign to the pause_reason property of this ScheduledTaskSummary.
+            Allowed values for this property are: "METRIC_EXTRACTION_NOT_VALID", "SAVED_SEARCH_NOT_VALID", "SAVED_SEARCH_NOT_FOUND", "QUERY_STRING_NOT_VALID", "USER_ACTION", "TENANCY_LIFECYCLE", "PURGE_RESOURCE_NOT_FOUND", "LIMIT_EXCEEDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type pause_reason: str
 
         :param work_request_id:
@@ -354,6 +358,9 @@ class ScheduledTaskSummary(object):
         **[Required]** Gets the lifecycle_state of this ScheduledTaskSummary.
         The current state of the scheduled task.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ScheduledTaskSummary.
         :rtype: str
@@ -370,6 +377,9 @@ class ScheduledTaskSummary(object):
         :param lifecycle_state: The lifecycle_state of this ScheduledTaskSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -408,6 +418,9 @@ class ScheduledTaskSummary(object):
         Gets the pause_reason of this ScheduledTaskSummary.
         reason for taskStatus PAUSED.
 
+        Allowed values for this property are: "METRIC_EXTRACTION_NOT_VALID", "SAVED_SEARCH_NOT_VALID", "SAVED_SEARCH_NOT_FOUND", "QUERY_STRING_NOT_VALID", "USER_ACTION", "TENANCY_LIFECYCLE", "PURGE_RESOURCE_NOT_FOUND", "LIMIT_EXCEEDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The pause_reason of this ScheduledTaskSummary.
         :rtype: str
@@ -424,6 +437,9 @@ class ScheduledTaskSummary(object):
         :param pause_reason: The pause_reason of this ScheduledTaskSummary.
         :type: str
         """
+        allowed_values = ["METRIC_EXTRACTION_NOT_VALID", "SAVED_SEARCH_NOT_VALID", "SAVED_SEARCH_NOT_FOUND", "QUERY_STRING_NOT_VALID", "USER_ACTION", "TENANCY_LIFECYCLE", "PURGE_RESOURCE_NOT_FOUND", "LIMIT_EXCEEDED"]
+        if not value_allowed_none_or_none_sentinel(pause_reason, allowed_values):
+            pause_reason = 'UNKNOWN_ENUM_VALUE'
         self._pause_reason = pause_reason
 
     @property

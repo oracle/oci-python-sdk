@@ -1,4 +1,4 @@
-NodeTypeLevelDetails
+﻿NodeTypeLevelDetails
 ====================
 
 .. currentmodule:: oci.bds.models

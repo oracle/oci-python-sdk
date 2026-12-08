@@ -1,4 +1,4 @@
-LoadBalancerHealthSummary
+﻿LoadBalancerHealthSummary
 =========================
 
 .. currentmodule:: oci.load_balancer.models

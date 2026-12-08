@@ -52,6 +52,8 @@ class OciCacheDefaultConfigSet(object):
 
         :param software_version:
             The value to assign to the software_version property of this OciCacheDefaultConfigSet.
+            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_version: str
 
         :param default_configuration_details:
@@ -225,6 +227,9 @@ class OciCacheDefaultConfigSet(object):
         **[Required]** Gets the software_version of this OciCacheDefaultConfigSet.
         The engine version of the OCI Cache Default Config Set.
 
+        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The software_version of this OciCacheDefaultConfigSet.
         :rtype: str
@@ -241,6 +246,9 @@ class OciCacheDefaultConfigSet(object):
         :param software_version: The software_version of this OciCacheDefaultConfigSet.
         :type: str
         """
+        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+        if not value_allowed_none_or_none_sentinel(software_version, allowed_values):
+            software_version = 'UNKNOWN_ENUM_VALUE'
         self._software_version = software_version
 
     @property

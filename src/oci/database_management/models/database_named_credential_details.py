@@ -23,7 +23,8 @@ class DatabaseNamedCredentialDetails(DatabaseCredentialDetails):
 
         :param credential_type:
             The value to assign to the credential_type property of this DatabaseNamedCredentialDetails.
-            Allowed values for this property are: "SECRET", "PASSWORD", "NAMED_CREDENTIAL"
+            Allowed values for this property are: "SECRET", "PASSWORD", "NAMED_CREDENTIAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type credential_type: str
 
         :param named_credential_id:

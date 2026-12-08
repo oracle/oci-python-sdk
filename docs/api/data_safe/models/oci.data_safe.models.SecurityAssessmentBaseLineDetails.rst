@@ -1,4 +1,4 @@
-SecurityAssessmentBaseLineDetails
+﻿SecurityAssessmentBaseLineDetails
 =================================
 
 .. currentmodule:: oci.data_safe.models

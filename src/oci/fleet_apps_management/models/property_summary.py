@@ -74,6 +74,8 @@ class PropertySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this PropertySummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -104,6 +106,8 @@ class PropertySummary(object):
 
         :param type:
             The value to assign to the type property of this PropertySummary.
+            Allowed values for this property are: "USER_DEFINED", "ORACLE_DEFINED", "SYSTEM_DEFINED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param freeform_tags:
@@ -328,6 +332,9 @@ class PropertySummary(object):
         **[Required]** Gets the lifecycle_state of this PropertySummary.
         The current state of the Property.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this PropertySummary.
         :rtype: str
@@ -344,6 +351,9 @@ class PropertySummary(object):
         :param lifecycle_state: The lifecycle_state of this PropertySummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED", "FAILED", "UPDATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -490,6 +500,9 @@ class PropertySummary(object):
         Gets the type of this PropertySummary.
         The type of the property.
 
+        Allowed values for this property are: "USER_DEFINED", "ORACLE_DEFINED", "SYSTEM_DEFINED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this PropertySummary.
         :rtype: str
@@ -506,6 +519,9 @@ class PropertySummary(object):
         :param type: The type of this PropertySummary.
         :type: str
         """
+        allowed_values = ["USER_DEFINED", "ORACLE_DEFINED", "SYSTEM_DEFINED"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property

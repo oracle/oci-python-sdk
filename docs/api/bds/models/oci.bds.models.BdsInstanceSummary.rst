@@ -1,4 +1,4 @@
-BdsInstanceSummary
+﻿BdsInstanceSummary
 ==================
 
 .. currentmodule:: oci.bds.models

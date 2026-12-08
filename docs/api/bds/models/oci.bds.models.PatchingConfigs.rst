@@ -1,4 +1,4 @@
-PatchingConfigs
+﻿PatchingConfigs
 ===============
 
 .. currentmodule:: oci.bds.models

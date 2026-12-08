@@ -1,4 +1,4 @@
-PasswordDetails
+﻿PasswordDetails
 ===============
 
 .. currentmodule:: oci.psql.models

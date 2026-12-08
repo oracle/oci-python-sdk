@@ -1,4 +1,4 @@
-OsPatchPackageSummary
+﻿OsPatchPackageSummary
 =====================
 
 .. currentmodule:: oci.bds.models

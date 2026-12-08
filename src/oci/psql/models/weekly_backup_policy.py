@@ -121,8 +121,7 @@ class WeeklyBackupPolicy(BackupPolicy):
         :type: list[str]
         """
         allowed_values = ["SUNDAY", "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY"]
-        if days_of_the_week:
-            days_of_the_week[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in days_of_the_week]
+        days_of_the_week = (days_of_the_week if days_of_the_week is None or days_of_the_week is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in days_of_the_week])
         self._days_of_the_week = days_of_the_week
 
     @property

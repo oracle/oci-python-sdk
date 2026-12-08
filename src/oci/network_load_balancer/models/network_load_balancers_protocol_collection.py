@@ -23,11 +23,13 @@ class NetworkLoadBalancersProtocolCollection(object):
 
         :param items:
             The value to assign to the items property of this NetworkLoadBalancersProtocolCollection.
-        :type items: list[oci.network_load_balancer.models.NetworkLoadBalancersProtocolSummary]
+            Allowed values for items in this list are: "ANY", "TCP", "UDP", "TCP_AND_UDP", "L3IP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type items: list[str]
 
         """
         self.swagger_types = {
-            'items': 'list[NetworkLoadBalancersProtocolSummary]'
+            'items': 'list[str]'
         }
         self.attribute_map = {
             'items': 'items'
@@ -40,9 +42,12 @@ class NetworkLoadBalancersProtocolCollection(object):
         Gets the items of this NetworkLoadBalancersProtocolCollection.
         Array of NetworkLoadBalancersProtocolSummary objects.
 
+        Allowed values for items in this list are: "ANY", "TCP", "UDP", "TCP_AND_UDP", "L3IP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The items of this NetworkLoadBalancersProtocolCollection.
-        :rtype: list[oci.network_load_balancer.models.NetworkLoadBalancersProtocolSummary]
+        :rtype: list[str]
         """
         return self._items
 
@@ -54,8 +59,10 @@ class NetworkLoadBalancersProtocolCollection(object):
 
 
         :param items: The items of this NetworkLoadBalancersProtocolCollection.
-        :type: list[oci.network_load_balancer.models.NetworkLoadBalancersProtocolSummary]
+        :type: list[str]
         """
+        allowed_values = ["ANY", "TCP", "UDP", "TCP_AND_UDP", "L3IP"]
+        items = (items if items is None or items is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in items])
         self._items = items
 
     def __repr__(self):

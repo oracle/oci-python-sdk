@@ -1,4 +1,4 @@
-AlertSummary
+﻿AlertSummary
 ============
 
 .. currentmodule:: oci.data_safe.models

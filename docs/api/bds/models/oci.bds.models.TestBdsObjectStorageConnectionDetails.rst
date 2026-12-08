@@ -1,4 +1,4 @@
-TestBdsObjectStorageConnectionDetails
+﻿TestBdsObjectStorageConnectionDetails
 =====================================
 
 .. currentmodule:: oci.bds.models

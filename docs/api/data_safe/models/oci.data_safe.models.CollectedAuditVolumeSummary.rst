@@ -1,4 +1,4 @@
-CollectedAuditVolumeSummary
+﻿CollectedAuditVolumeSummary
 ===========================
 
 .. currentmodule:: oci.data_safe.models

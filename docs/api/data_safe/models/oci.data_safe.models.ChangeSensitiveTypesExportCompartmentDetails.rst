@@ -1,4 +1,4 @@
-ChangeSensitiveTypesExportCompartmentDetails
+﻿ChangeSensitiveTypesExportCompartmentDetails
 ============================================
 
 .. currentmodule:: oci.data_safe.models

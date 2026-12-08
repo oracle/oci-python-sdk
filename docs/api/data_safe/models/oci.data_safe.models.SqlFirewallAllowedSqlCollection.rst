@@ -1,4 +1,4 @@
-SqlFirewallAllowedSqlCollection
+﻿SqlFirewallAllowedSqlCollection
 ===============================
 
 .. currentmodule:: oci.data_safe.models

@@ -1,4 +1,4 @@
-PathMatchType
+﻿PathMatchType
 =============
 
 .. currentmodule:: oci.load_balancer.models

@@ -1,4 +1,4 @@
-ChangeRoleToStandaloneDetails
+﻿ChangeRoleToStandaloneDetails
 =============================
 
 .. currentmodule:: oci.psql.models

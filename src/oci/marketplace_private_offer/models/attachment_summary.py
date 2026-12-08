@@ -38,14 +38,20 @@ class AttachmentSummary(object):
 
         :param type:
             The value to assign to the type property of this AttachmentSummary.
+            Allowed values for this property are: "CONTRACT_T_AND_C", "QUOTE", "EULA", "TERMS_OF_USE", "MISC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AttachmentSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param offer_type:
             The value to assign to the offer_type property of this AttachmentSummary.
+            Allowed values for this property are: "DIRECT", "MULTI_PARTY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type offer_type: str
 
         :param freeform_tags:
@@ -198,6 +204,9 @@ class AttachmentSummary(object):
         **[Required]** Gets the type of this AttachmentSummary.
         The type of offer attachment.
 
+        Allowed values for this property are: "CONTRACT_T_AND_C", "QUOTE", "EULA", "TERMS_OF_USE", "MISC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this AttachmentSummary.
         :rtype: str
@@ -214,6 +223,9 @@ class AttachmentSummary(object):
         :param type: The type of this AttachmentSummary.
         :type: str
         """
+        allowed_values = ["CONTRACT_T_AND_C", "QUOTE", "EULA", "TERMS_OF_USE", "MISC"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property
@@ -221,6 +233,9 @@ class AttachmentSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this AttachmentSummary.
         The current state of the Attachment.
+
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this AttachmentSummary.
@@ -238,6 +253,9 @@ class AttachmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this AttachmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -245,6 +263,9 @@ class AttachmentSummary(object):
         """
         Gets the offer_type of this AttachmentSummary.
         The type of the offer.
+
+        Allowed values for this property are: "DIRECT", "MULTI_PARTY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The offer_type of this AttachmentSummary.
@@ -262,6 +283,9 @@ class AttachmentSummary(object):
         :param offer_type: The offer_type of this AttachmentSummary.
         :type: str
         """
+        allowed_values = ["DIRECT", "MULTI_PARTY"]
+        if not value_allowed_none_or_none_sentinel(offer_type, allowed_values):
+            offer_type = 'UNKNOWN_ENUM_VALUE'
         self._offer_type = offer_type
 
     @property

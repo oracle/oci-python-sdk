@@ -1,4 +1,4 @@
-ChangeSqlFirewallPolicyCompartmentDetails
+﻿ChangeSqlFirewallPolicyCompartmentDetails
 =========================================
 
 .. currentmodule:: oci.data_safe.models

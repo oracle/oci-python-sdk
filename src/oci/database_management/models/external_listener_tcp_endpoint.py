@@ -23,7 +23,8 @@ class ExternalListenerTcpEndpoint(ExternalListenerEndpoint):
 
         :param protocol:
             The value to assign to the protocol property of this ExternalListenerTcpEndpoint.
-            Allowed values for this property are: "IPC", "TCP", "TCPS"
+            Allowed values for this property are: "IPC", "TCP", "TCPS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type protocol: str
 
         :param services:

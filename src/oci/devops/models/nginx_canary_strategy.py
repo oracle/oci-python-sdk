@@ -23,7 +23,8 @@ class NginxCanaryStrategy(OkeCanaryStrategy):
 
         :param strategy_type:
             The value to assign to the strategy_type property of this NginxCanaryStrategy.
-            Allowed values for this property are: "NGINX_CANARY_STRATEGY"
+            Allowed values for this property are: "NGINX_CANARY_STRATEGY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy_type: str
 
         :param namespace:

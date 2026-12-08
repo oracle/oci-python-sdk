@@ -46,6 +46,8 @@ class AttributeSetSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AttributeSetSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "FAILED", "DELETING", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -58,6 +60,8 @@ class AttributeSetSummary(object):
 
         :param attribute_set_type:
             The value to assign to the attribute_set_type property of this AttributeSetSummary.
+            Allowed values for this property are: "IP_ADDRESS", "CLIENT_PROGRAM", "OS_USER", "DATABASE_USER", "DATABASE_OBJECT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type attribute_set_type: str
 
         :param is_user_defined:
@@ -229,6 +233,9 @@ class AttributeSetSummary(object):
         **[Required]** Gets the lifecycle_state of this AttributeSetSummary.
         The current state of an attribute set.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "FAILED", "DELETING", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AttributeSetSummary.
         :rtype: str
@@ -245,6 +252,9 @@ class AttributeSetSummary(object):
         :param lifecycle_state: The lifecycle_state of this AttributeSetSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "FAILED", "DELETING", "UPDATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -309,6 +319,9 @@ class AttributeSetSummary(object):
         **[Required]** Gets the attribute_set_type of this AttributeSetSummary.
         The type of attribute set.
 
+        Allowed values for this property are: "IP_ADDRESS", "CLIENT_PROGRAM", "OS_USER", "DATABASE_USER", "DATABASE_OBJECT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The attribute_set_type of this AttributeSetSummary.
         :rtype: str
@@ -325,6 +338,9 @@ class AttributeSetSummary(object):
         :param attribute_set_type: The attribute_set_type of this AttributeSetSummary.
         :type: str
         """
+        allowed_values = ["IP_ADDRESS", "CLIENT_PROGRAM", "OS_USER", "DATABASE_USER", "DATABASE_OBJECT"]
+        if not value_allowed_none_or_none_sentinel(attribute_set_type, allowed_values):
+            attribute_set_type = 'UNKNOWN_ENUM_VALUE'
         self._attribute_set_type = attribute_set_type
 
     @property

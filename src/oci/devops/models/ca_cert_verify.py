@@ -23,7 +23,8 @@ class CaCertVerify(TlsVerifyConfig):
 
         :param tls_verify_mode:
             The value to assign to the tls_verify_mode property of this CaCertVerify.
-            Allowed values for this property are: "CA_CERTIFICATE_VERIFY"
+            Allowed values for this property are: "CA_CERTIFICATE_VERIFY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type tls_verify_mode: str
 
         :param ca_certificate_bundle_id:

@@ -24,7 +24,8 @@ class HuggingFaceModel(ModelDataSource):
 
         :param source_type:
             The value to assign to the source_type property of this HuggingFaceModel.
-            Allowed values for this property are: "HUGGING_FACE_MODEL", "OBJECT_STORAGE_OBJECT"
+            Allowed values for this property are: "HUGGING_FACE_MODEL", "OBJECT_STORAGE_OBJECT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param model_id:

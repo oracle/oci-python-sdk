@@ -23,7 +23,8 @@ class ComputeCapacityReservation(Reservation):
 
         :param type:
             The value to assign to the type property of this ComputeCapacityReservation.
-            Allowed values for this property are: "COMPUTE_CAPACITY_RESERVATION"
+            Allowed values for this property are: "COMPUTE_CAPACITY_RESERVATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param capacity_reservation_ids:

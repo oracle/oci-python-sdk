@@ -50,6 +50,8 @@ class ByoasnSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ByoasnSummary.
+            Allowed values for this property are: "UPDATING", "ACTIVE", "DELETED", "FAILED", "CREATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -295,6 +297,9 @@ class ByoasnSummary(object):
         **[Required]** Gets the lifecycle_state of this ByoasnSummary.
         The `Byoasn` resource's current state.
 
+        Allowed values for this property are: "UPDATING", "ACTIVE", "DELETED", "FAILED", "CREATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ByoasnSummary.
         :rtype: str
@@ -311,6 +316,9 @@ class ByoasnSummary(object):
         :param lifecycle_state: The lifecycle_state of this ByoasnSummary.
         :type: str
         """
+        allowed_values = ["UPDATING", "ACTIVE", "DELETED", "FAILED", "CREATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

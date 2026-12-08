@@ -23,7 +23,8 @@ class PipelineOcirContainerConfigurationDetails(PipelineContainerConfigurationDe
 
         :param container_type:
             The value to assign to the container_type property of this PipelineOcirContainerConfigurationDetails.
-            Allowed values for this property are: "OCIR_CONTAINER"
+            Allowed values for this property are: "OCIR_CONTAINER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type container_type: str
 
         :param image:

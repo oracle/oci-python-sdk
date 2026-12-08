@@ -342,8 +342,7 @@ class ServiceProviderAction(object):
         :type: list[str]
         """
         allowed_values = ["TROUBLESHOOTING", "ASSISTED_PATCHING", "MANAGED_SOFTWARE_UPDATES"]
-        if service_provider_service_types:
-            service_provider_service_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in service_provider_service_types]
+        service_provider_service_types = (service_provider_service_types if service_provider_service_types is None or service_provider_service_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in service_provider_service_types])
         self._service_provider_service_types = service_provider_service_types
 
     @property

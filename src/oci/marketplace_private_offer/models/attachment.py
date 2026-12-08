@@ -106,6 +106,8 @@ class Attachment(object):
 
         :param offer_type:
             The value to assign to the offer_type property of this Attachment.
+            Allowed values for this property are: "DIRECT", "MULTI_PARTY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type offer_type: str
 
         :param freeform_tags:
@@ -399,6 +401,9 @@ class Attachment(object):
         Gets the offer_type of this Attachment.
         The type of the offer.
 
+        Allowed values for this property are: "DIRECT", "MULTI_PARTY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The offer_type of this Attachment.
         :rtype: str
@@ -415,6 +420,9 @@ class Attachment(object):
         :param offer_type: The offer_type of this Attachment.
         :type: str
         """
+        allowed_values = ["DIRECT", "MULTI_PARTY"]
+        if not value_allowed_none_or_none_sentinel(offer_type, allowed_values):
+            offer_type = 'UNKNOWN_ENUM_VALUE'
         self._offer_type = offer_type
 
     @property

@@ -30,7 +30,9 @@ class Availability(object):
 
         :param serving_modes:
             The value to assign to the serving_modes property of this Availability.
-        :type serving_modes: list[oci.generative_ai.models.ServingMode]
+            Allowed values for items in this list are: "ON_DEMAND", "DEDICATED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type serving_modes: list[str]
 
         :param time_deprecated:
             The value to assign to the time_deprecated property of this Availability.
@@ -52,7 +54,7 @@ class Availability(object):
         self.swagger_types = {
             'realm': 'str',
             'region': 'str',
-            'serving_modes': 'list[ServingMode]',
+            'serving_modes': 'list[str]',
             'time_deprecated': 'datetime',
             'time_on_demand_retired': 'datetime',
             'time_dedicated_retired': 'datetime',
@@ -129,9 +131,12 @@ class Availability(object):
         Gets the serving_modes of this Availability.
         The supported deployment modes for the model in this region (e.g., on-demand or dedicated).
 
+        Allowed values for items in this list are: "ON_DEMAND", "DEDICATED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The serving_modes of this Availability.
-        :rtype: list[oci.generative_ai.models.ServingMode]
+        :rtype: list[str]
         """
         return self._serving_modes
 
@@ -143,8 +148,10 @@ class Availability(object):
 
 
         :param serving_modes: The serving_modes of this Availability.
-        :type: list[oci.generative_ai.models.ServingMode]
+        :type: list[str]
         """
+        allowed_values = ["ON_DEMAND", "DEDICATED"]
+        serving_modes = (serving_modes if serving_modes is None or serving_modes is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in serving_modes])
         self._serving_modes = serving_modes
 
     @property

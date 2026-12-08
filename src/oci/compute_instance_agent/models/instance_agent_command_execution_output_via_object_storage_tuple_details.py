@@ -23,7 +23,8 @@ class InstanceAgentCommandExecutionOutputViaObjectStorageTupleDetails(InstanceAg
 
         :param output_type:
             The value to assign to the output_type property of this InstanceAgentCommandExecutionOutputViaObjectStorageTupleDetails.
-            Allowed values for this property are: "TEXT", "OBJECT_STORAGE_URI", "OBJECT_STORAGE_TUPLE"
+            Allowed values for this property are: "TEXT", "OBJECT_STORAGE_URI", "OBJECT_STORAGE_TUPLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type output_type: str
 
         :param exit_code:

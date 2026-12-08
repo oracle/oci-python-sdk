@@ -1,4 +1,4 @@
-MaskDataDetails
+﻿MaskDataDetails
 ===============
 
 .. currentmodule:: oci.data_safe.models

@@ -13,6 +13,19 @@ from oci.decorators import init_model_state_from_kwargs
 class ChatDetails(object):
     """
     Details of the conversation for the model to respond.
+
+    To use a region-only routing profile, set `servingMode.servingType` to `ON_DEMAND` and
+    `servingMode.modelId` to `<routing-profile-ocid>/<model-id>`. The profile's allowed regions
+    constrain every execution attempt; their order is not a routing priority. The service
+    selects an eligible region using the requested model and routing signals. It does not
+    substitute another model or fall back to a region outside the profile. The entry region
+    can execute the request only when it is allowed and eligible.
+
+    The caller must be authorized to use the profile in its own compartment and to invoke the
+    requested model under the existing inference authorization rules. `compartmentId` remains
+    the inference request compartment; it is not replaced by the profile's compartment.
+    Routing inputs cannot widen the profile's allowed regions. The allowed regions constrain
+    inference execution, not the location of request ingress or all service processing.
     """
 
     def __init__(self, **kwargs):

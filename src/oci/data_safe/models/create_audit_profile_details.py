@@ -65,6 +65,14 @@ class CreateAuditProfileDetails(object):
             The value to assign to the is_override_global_paid_usage property of this CreateAuditProfileDetails.
         :type is_override_global_paid_usage: bool
 
+        :param is_override_global_retention_setting:
+            The value to assign to the is_override_global_retention_setting property of this CreateAuditProfileDetails.
+        :type is_override_global_retention_setting: bool
+
+        :param is_audit_trail_collection_continued_after_member_removal:
+            The value to assign to the is_audit_trail_collection_continued_after_member_removal property of this CreateAuditProfileDetails.
+        :type is_audit_trail_collection_continued_after_member_removal: bool
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this CreateAuditProfileDetails.
         :type freeform_tags: dict(str, str)
@@ -84,6 +92,8 @@ class CreateAuditProfileDetails(object):
             'online_months': 'int',
             'offline_months': 'int',
             'is_override_global_paid_usage': 'bool',
+            'is_override_global_retention_setting': 'bool',
+            'is_audit_trail_collection_continued_after_member_removal': 'bool',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -97,6 +107,8 @@ class CreateAuditProfileDetails(object):
             'online_months': 'onlineMonths',
             'offline_months': 'offlineMonths',
             'is_override_global_paid_usage': 'isOverrideGlobalPaidUsage',
+            'is_override_global_retention_setting': 'isOverrideGlobalRetentionSetting',
+            'is_audit_trail_collection_continued_after_member_removal': 'isAuditTrailCollectionContinuedAfterMemberRemoval',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
@@ -109,6 +121,8 @@ class CreateAuditProfileDetails(object):
         self._online_months = None
         self._offline_months = None
         self._is_override_global_paid_usage = None
+        self._is_override_global_retention_setting = None
+        self._is_audit_trail_collection_continued_after_member_removal = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -352,6 +366,62 @@ class CreateAuditProfileDetails(object):
         :type: bool
         """
         self._is_override_global_paid_usage = is_override_global_paid_usage
+
+    @property
+    def is_override_global_retention_setting(self):
+        """
+        Gets the is_override_global_retention_setting of this CreateAuditProfileDetails.
+        Indicates whether audit retention settings specified at the target database or target database group level override the global retention settings.
+        Target database group level retention settings will only override the target database level retention settings
+        if isOverrideGlobalRetentionSetting is not set at target database level.
+
+
+        :return: The is_override_global_retention_setting of this CreateAuditProfileDetails.
+        :rtype: bool
+        """
+        return self._is_override_global_retention_setting
+
+    @is_override_global_retention_setting.setter
+    def is_override_global_retention_setting(self, is_override_global_retention_setting):
+        """
+        Sets the is_override_global_retention_setting of this CreateAuditProfileDetails.
+        Indicates whether audit retention settings specified at the target database or target database group level override the global retention settings.
+        Target database group level retention settings will only override the target database level retention settings
+        if isOverrideGlobalRetentionSetting is not set at target database level.
+
+
+        :param is_override_global_retention_setting: The is_override_global_retention_setting of this CreateAuditProfileDetails.
+        :type: bool
+        """
+        self._is_override_global_retention_setting = is_override_global_retention_setting
+
+    @property
+    def is_audit_trail_collection_continued_after_member_removal(self):
+        """
+        Gets the is_audit_trail_collection_continued_after_member_removal of this CreateAuditProfileDetails.
+        Indicates whether audit collection should continue on a target database audit trail
+        after the target database is removed from this target database group.
+        This property applies only to target database group audit profiles.
+
+
+        :return: The is_audit_trail_collection_continued_after_member_removal of this CreateAuditProfileDetails.
+        :rtype: bool
+        """
+        return self._is_audit_trail_collection_continued_after_member_removal
+
+    @is_audit_trail_collection_continued_after_member_removal.setter
+    def is_audit_trail_collection_continued_after_member_removal(self, is_audit_trail_collection_continued_after_member_removal):
+        """
+        Sets the is_audit_trail_collection_continued_after_member_removal of this CreateAuditProfileDetails.
+        Indicates whether audit collection should continue on a target database audit trail
+        after the target database is removed from this target database group.
+        This property applies only to target database group audit profiles.
+
+
+        :param is_audit_trail_collection_continued_after_member_removal: The is_audit_trail_collection_continued_after_member_removal of this CreateAuditProfileDetails.
+        :type: bool
+        """
+        self._is_audit_trail_collection_continued_after_member_removal = is_audit_trail_collection_continued_after_member_removal
 
     @property
     def freeform_tags(self):

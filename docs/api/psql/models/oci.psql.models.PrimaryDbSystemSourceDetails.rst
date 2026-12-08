@@ -1,4 +1,4 @@
-PrimaryDbSystemSourceDetails
+﻿PrimaryDbSystemSourceDetails
 ============================
 
 .. currentmodule:: oci.psql.models

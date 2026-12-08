@@ -23,7 +23,8 @@ class DefaultIndexConfig(IndexConfig):
 
         :param index_config_type:
             The value to assign to the index_config_type property of this DefaultIndexConfig.
-            Allowed values for this property are: "DEFAULT_INDEX_CONFIG", "OCI_OPEN_SEARCH_INDEX_CONFIG", "OCI_DATABASE_CONFIG"
+            Allowed values for this property are: "DEFAULT_INDEX_CONFIG", "OCI_OPEN_SEARCH_INDEX_CONFIG", "OCI_DATABASE_CONFIG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type index_config_type: str
 
         :param should_enable_hybrid_search:

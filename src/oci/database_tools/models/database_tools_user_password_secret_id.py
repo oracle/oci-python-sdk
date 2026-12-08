@@ -23,7 +23,8 @@ class DatabaseToolsUserPasswordSecretId(DatabaseToolsUserPassword):
 
         :param value_type:
             The value to assign to the value_type property of this DatabaseToolsUserPasswordSecretId.
-            Allowed values for this property are: "SECRETID"
+            Allowed values for this property are: "SECRETID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type value_type: str
 
         :param secret_id:

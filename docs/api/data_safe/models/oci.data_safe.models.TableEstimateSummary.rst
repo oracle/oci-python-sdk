@@ -1,4 +1,4 @@
-TableEstimateSummary
+﻿TableEstimateSummary
 ====================
 
 .. currentmodule:: oci.data_safe.models

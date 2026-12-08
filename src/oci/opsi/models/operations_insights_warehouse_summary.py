@@ -62,6 +62,8 @@ class OperationsInsightsWarehouseSummary(object):
 
         :param compute_model:
             The value to assign to the compute_model property of this OperationsInsightsWarehouseSummary.
+            Allowed values for this property are: "OCPU", "ECPU", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type compute_model: str
 
         :param cpu_used:
@@ -284,6 +286,9 @@ class OperationsInsightsWarehouseSummary(object):
         Gets the compute_model of this OperationsInsightsWarehouseSummary.
         The compute model for the OPSI warehouse ADW (OCPU or ECPU)
 
+        Allowed values for this property are: "OCPU", "ECPU", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The compute_model of this OperationsInsightsWarehouseSummary.
         :rtype: str
@@ -300,6 +305,9 @@ class OperationsInsightsWarehouseSummary(object):
         :param compute_model: The compute_model of this OperationsInsightsWarehouseSummary.
         :type: str
         """
+        allowed_values = ["OCPU", "ECPU"]
+        if not value_allowed_none_or_none_sentinel(compute_model, allowed_values):
+            compute_model = 'UNKNOWN_ENUM_VALUE'
         self._compute_model = compute_model
 
     @property

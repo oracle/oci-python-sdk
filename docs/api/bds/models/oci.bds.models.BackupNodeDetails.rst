@@ -1,4 +1,4 @@
-BackupNodeDetails
+﻿BackupNodeDetails
 =================
 
 .. currentmodule:: oci.bds.models

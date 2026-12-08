@@ -1,4 +1,4 @@
-SubstringFormatEntry
+﻿SubstringFormatEntry
 ====================
 
 .. currentmodule:: oci.data_safe.models

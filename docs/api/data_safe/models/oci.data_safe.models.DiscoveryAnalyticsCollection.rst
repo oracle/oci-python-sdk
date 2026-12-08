@@ -1,4 +1,4 @@
-DiscoveryAnalyticsCollection
+﻿DiscoveryAnalyticsCollection
 ============================
 
 .. currentmodule:: oci.data_safe.models

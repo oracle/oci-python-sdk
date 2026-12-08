@@ -22,10 +22,14 @@ class WorkRequestSummary(object):
 
         :param operation_type:
             The value to assign to the operation_type property of this WorkRequestSummary.
+            Allowed values for this property are: "CREATE_FUSION_ENVIRONMENT", "UPDATE_FUSION_ENVIRONMENT", "RESET_FUSION_ENVIRONMENT_ADMIN_PASSWORD", "SCALE_FUSION_ENVIRONMENT", "ARCHIVE_FUSION_ENVIRONMENT", "RESTORE_FUSION_ENVIRONMENT", "CREATE_SERVICE_INSTANCE", "UPDATE_SERVICE_INSTANCE", "DETACH_SERVICE_INSTANCE", "ADD_USER", "REMOVE_USER", "DELETE_FUSION_ENVIRONMENT", "CHANGE_FUSION_ENVIRONMENT_COMPARTMENT", "UPGRADE_FUSION_ENVIRONMENT", "CREATE_FUSION_ENVIRONMENT_FAMILY", "DELETE_FUSION_ENVIRONMENT_FAMILY", "UPDATE_FUSION_ENVIRONMENT_FAMILY", "CHANGE_FUSION_ENVIRONMENT_FAMILY_COMPARTMENT", "REFRESH_FUSION_ENVIRONMENT", "EXECUTE_COLD_PATCH", "DATA_MASK_FUSION_ENVIRONMENT", "ENABLE_VANITY_DOMAIN", "DELETE_VANITY_DOMAIN", "INITIATE_EXTRACT", "SUBSCRIPTION_SUSPEND", "SUBSCRIPTION_EXPIRE", "SUBSCRIPTION_UPDATE", "SUBSCRIPTION_RESUME", "SUBSCRIPTION_TERMINATE", "CONFIGURE_EMAIL_SUBDOMAIN", "CONFIGURE_MICROSITE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation_type: str
 
         :param status:
             The value to assign to the status property of this WorkRequestSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param id:
@@ -95,6 +99,9 @@ class WorkRequestSummary(object):
         **[Required]** Gets the operation_type of this WorkRequestSummary.
         Possible operation types.
 
+        Allowed values for this property are: "CREATE_FUSION_ENVIRONMENT", "UPDATE_FUSION_ENVIRONMENT", "RESET_FUSION_ENVIRONMENT_ADMIN_PASSWORD", "SCALE_FUSION_ENVIRONMENT", "ARCHIVE_FUSION_ENVIRONMENT", "RESTORE_FUSION_ENVIRONMENT", "CREATE_SERVICE_INSTANCE", "UPDATE_SERVICE_INSTANCE", "DETACH_SERVICE_INSTANCE", "ADD_USER", "REMOVE_USER", "DELETE_FUSION_ENVIRONMENT", "CHANGE_FUSION_ENVIRONMENT_COMPARTMENT", "UPGRADE_FUSION_ENVIRONMENT", "CREATE_FUSION_ENVIRONMENT_FAMILY", "DELETE_FUSION_ENVIRONMENT_FAMILY", "UPDATE_FUSION_ENVIRONMENT_FAMILY", "CHANGE_FUSION_ENVIRONMENT_FAMILY_COMPARTMENT", "REFRESH_FUSION_ENVIRONMENT", "EXECUTE_COLD_PATCH", "DATA_MASK_FUSION_ENVIRONMENT", "ENABLE_VANITY_DOMAIN", "DELETE_VANITY_DOMAIN", "INITIATE_EXTRACT", "SUBSCRIPTION_SUSPEND", "SUBSCRIPTION_EXPIRE", "SUBSCRIPTION_UPDATE", "SUBSCRIPTION_RESUME", "SUBSCRIPTION_TERMINATE", "CONFIGURE_EMAIL_SUBDOMAIN", "CONFIGURE_MICROSITE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The operation_type of this WorkRequestSummary.
         :rtype: str
@@ -111,6 +118,9 @@ class WorkRequestSummary(object):
         :param operation_type: The operation_type of this WorkRequestSummary.
         :type: str
         """
+        allowed_values = ["CREATE_FUSION_ENVIRONMENT", "UPDATE_FUSION_ENVIRONMENT", "RESET_FUSION_ENVIRONMENT_ADMIN_PASSWORD", "SCALE_FUSION_ENVIRONMENT", "ARCHIVE_FUSION_ENVIRONMENT", "RESTORE_FUSION_ENVIRONMENT", "CREATE_SERVICE_INSTANCE", "UPDATE_SERVICE_INSTANCE", "DETACH_SERVICE_INSTANCE", "ADD_USER", "REMOVE_USER", "DELETE_FUSION_ENVIRONMENT", "CHANGE_FUSION_ENVIRONMENT_COMPARTMENT", "UPGRADE_FUSION_ENVIRONMENT", "CREATE_FUSION_ENVIRONMENT_FAMILY", "DELETE_FUSION_ENVIRONMENT_FAMILY", "UPDATE_FUSION_ENVIRONMENT_FAMILY", "CHANGE_FUSION_ENVIRONMENT_FAMILY_COMPARTMENT", "REFRESH_FUSION_ENVIRONMENT", "EXECUTE_COLD_PATCH", "DATA_MASK_FUSION_ENVIRONMENT", "ENABLE_VANITY_DOMAIN", "DELETE_VANITY_DOMAIN", "INITIATE_EXTRACT", "SUBSCRIPTION_SUSPEND", "SUBSCRIPTION_EXPIRE", "SUBSCRIPTION_UPDATE", "SUBSCRIPTION_RESUME", "SUBSCRIPTION_TERMINATE", "CONFIGURE_EMAIL_SUBDOMAIN", "CONFIGURE_MICROSITE"]
+        if not value_allowed_none_or_none_sentinel(operation_type, allowed_values):
+            operation_type = 'UNKNOWN_ENUM_VALUE'
         self._operation_type = operation_type
 
     @property
@@ -118,6 +128,9 @@ class WorkRequestSummary(object):
         """
         **[Required]** Gets the status of this WorkRequestSummary.
         Possible operation status.
+
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The status of this WorkRequestSummary.
@@ -135,6 +148,9 @@ class WorkRequestSummary(object):
         :param status: The status of this WorkRequestSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

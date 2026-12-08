@@ -1,4 +1,4 @@
-DownloadUserAssessmentReportDetails
+﻿DownloadUserAssessmentReportDetails
 ===================================
 
 .. currentmodule:: oci.data_safe.models

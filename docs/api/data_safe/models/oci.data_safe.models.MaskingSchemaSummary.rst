@@ -1,4 +1,4 @@
-MaskingSchemaSummary
+﻿MaskingSchemaSummary
 ====================
 
 .. currentmodule:: oci.data_safe.models

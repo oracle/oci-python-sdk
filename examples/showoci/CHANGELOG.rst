@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on `Keep a Changelog <http://keepachangelog.com/>`_.
 
 =====================
+26.12.10 - 26.12.10
+=====================
+* Fixed Functions collection to read image and image_digest from container image source details, while supporting older SDK responses with top-level image fields
+* Leave image fields empty for pre-built, archive, and unknown function source types
+* Added Functions application image policy KMS key IDs and resolved key names to reports and application CSV exports
+
+=====================
 26.10.27 - 26.10.27
 =====================
 * Added structured remote peering details to the DRG CSV and a separate network_drg_remote_peerings CSV with RPC, peer, DRG, attachment, peer tenancy, peer region, and route table identifiers

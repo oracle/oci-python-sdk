@@ -1,4 +1,4 @@
-OdspInsightDetails
+﻿OdspInsightDetails
 ==================
 
 .. currentmodule:: oci.psql.models

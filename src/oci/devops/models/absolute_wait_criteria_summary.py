@@ -23,7 +23,8 @@ class AbsoluteWaitCriteriaSummary(WaitCriteriaSummary):
 
         :param wait_type:
             The value to assign to the wait_type property of this AbsoluteWaitCriteriaSummary.
-            Allowed values for this property are: "ABSOLUTE_WAIT"
+            Allowed values for this property are: "ABSOLUTE_WAIT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type wait_type: str
 
         :param wait_duration:

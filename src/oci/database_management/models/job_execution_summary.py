@@ -174,6 +174,8 @@ class JobExecutionSummary(object):
 
         :param status:
             The value to assign to the status property of this JobExecutionSummary.
+            Allowed values for this property are: "SUCCEEDED", "FAILED", "IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -596,6 +598,9 @@ class JobExecutionSummary(object):
         **[Required]** Gets the status of this JobExecutionSummary.
         The status of the job execution.
 
+        Allowed values for this property are: "SUCCEEDED", "FAILED", "IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this JobExecutionSummary.
         :rtype: str
@@ -612,6 +617,9 @@ class JobExecutionSummary(object):
         :param status: The status of this JobExecutionSummary.
         :type: str
         """
+        allowed_values = ["SUCCEEDED", "FAILED", "IN_PROGRESS"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

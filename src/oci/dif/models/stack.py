@@ -402,8 +402,7 @@ class Stack(object):
         :type: list[str]
         """
         allowed_values = ["DATALAKE", "DATAPIPELINE", "AISERVICES", "DATATRANSFORMATION", "DEVOPSTOOLKIT"]
-        if stack_templates:
-            stack_templates[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in stack_templates]
+        stack_templates = (stack_templates if stack_templates is None or stack_templates is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in stack_templates])
         self._stack_templates = stack_templates
 
     @property
@@ -432,8 +431,7 @@ class Stack(object):
         :type: list[str]
         """
         allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"]
-        if services:
-            services[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in services]
+        services = (services if services is None or services is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in services])
         self._services = services
 
     @property

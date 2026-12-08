@@ -1,4 +1,4 @@
-HealthChecker
+﻿HealthChecker
 =============
 
 .. currentmodule:: oci.load_balancer.models

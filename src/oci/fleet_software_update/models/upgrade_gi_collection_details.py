@@ -23,7 +23,8 @@ class UpgradeGiCollectionDetails(UpgradeDetails):
 
         :param collection_type:
             The value to assign to the collection_type property of this UpgradeGiCollectionDetails.
-            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK"
+            Allowed values for this property are: "DB", "GI", "GUEST_OS", "EXADB_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type collection_type: str
 
         :param is_ignore_prerequisites:

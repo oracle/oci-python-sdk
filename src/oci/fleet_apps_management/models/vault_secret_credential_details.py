@@ -23,7 +23,8 @@ class VaultSecretCredentialDetails(CredentialDetails):
 
         :param credential_type:
             The value to assign to the credential_type property of this VaultSecretCredentialDetails.
-            Allowed values for this property are: "PLAIN_TEXT", "VAULT_SECRET", "KEY_ENCRYPTION"
+            Allowed values for this property are: "PLAIN_TEXT", "VAULT_SECRET", "KEY_ENCRYPTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type credential_type: str
 
         :param secret_id:

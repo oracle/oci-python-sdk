@@ -43,17 +43,20 @@ class ScreenShotAttachment(ListingRevisionAttachment):
 
         :param attachment_type:
             The value to assign to the attachment_type property of this ScreenShotAttachment.
-            Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES"
+            Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type attachment_type: str
 
         :param source_type:
             The value to assign to the source_type property of this ScreenShotAttachment.
-            Allowed values for this property are: "EXTERNAL", "INTERNAL"
+            Allowed values for this property are: "EXTERNAL", "INTERNAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ScreenShotAttachment.
-            Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED"
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:

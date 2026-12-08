@@ -23,7 +23,8 @@ class BinaryBackupContent(BackupContent):
 
         :param content_type:
             The value to assign to the content_type property of this BinaryBackupContent.
-            Allowed values for this property are: "BINARY"
+            Allowed values for this property are: "BINARY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type content_type: str
 
         :param middleware:

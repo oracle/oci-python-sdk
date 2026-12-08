@@ -29,6 +29,8 @@ class CatalogSourcePayload(object):
 
         :param config_source_type:
             The value to assign to the config_source_type property of this CatalogSourcePayload.
+            Allowed values for this property are: "PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_source_type: str
 
         :param working_directory:
@@ -75,6 +77,9 @@ class CatalogSourcePayload(object):
         **[Required]** Gets the config_source_type of this CatalogSourcePayload.
         config source type.
 
+        Allowed values for this property are: "PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The config_source_type of this CatalogSourcePayload.
         :rtype: str
@@ -91,6 +96,9 @@ class CatalogSourcePayload(object):
         :param config_source_type: The config_source_type of this CatalogSourcePayload.
         :type: str
         """
+        allowed_values = ["PAR_CATALOG_SOURCE", "GIT_CATALOG_SOURCE", "MARKETPLACE_CATALOG_SOURCE", "STACK_TEMPLATE_CATALOG_SOURCE"]
+        if not value_allowed_none_or_none_sentinel(config_source_type, allowed_values):
+            config_source_type = 'UNKNOWN_ENUM_VALUE'
         self._config_source_type = config_source_type
 
     @property

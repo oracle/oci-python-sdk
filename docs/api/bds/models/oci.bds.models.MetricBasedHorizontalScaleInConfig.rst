@@ -1,4 +1,4 @@
-MetricBasedHorizontalScaleInConfig
+﻿MetricBasedHorizontalScaleInConfig
 ==================================
 
 .. currentmodule:: oci.bds.models

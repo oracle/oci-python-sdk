@@ -38,10 +38,14 @@ class DomainSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DomainSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param status:
             The value to assign to the status property of this DomainSummary.
+            Allowed values for this property are: "PENDING", "RELEASING", "RELEASED", "EXPIRING", "REVOKING", "REVOKED", "ACTIVE", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param txt_record:
@@ -212,6 +216,9 @@ class DomainSummary(object):
         **[Required]** Gets the lifecycle_state of this DomainSummary.
         The lifecycle state of the domain.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DomainSummary.
         :rtype: str
@@ -228,6 +235,9 @@ class DomainSummary(object):
         :param lifecycle_state: The lifecycle_state of this DomainSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -235,6 +245,9 @@ class DomainSummary(object):
         """
         **[Required]** Gets the status of this DomainSummary.
         Status of the domain.
+
+        Allowed values for this property are: "PENDING", "RELEASING", "RELEASED", "EXPIRING", "REVOKING", "REVOKED", "ACTIVE", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The status of this DomainSummary.
@@ -252,6 +265,9 @@ class DomainSummary(object):
         :param status: The status of this DomainSummary.
         :type: str
         """
+        allowed_values = ["PENDING", "RELEASING", "RELEASED", "EXPIRING", "REVOKING", "REVOKED", "ACTIVE", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

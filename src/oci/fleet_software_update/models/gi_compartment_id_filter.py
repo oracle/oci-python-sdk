@@ -23,12 +23,14 @@ class GiCompartmentIdFilter(GiFleetDiscoveryFilter):
 
         :param type:
             The value to assign to the type property of this GiCompartmentIdFilter.
-            Allowed values for this property are: "COMPARTMENT_ID", "VERSION", "FREEFORM_TAG", "DEFINED_TAG", "RESOURCE_ID"
+            Allowed values for this property are: "COMPARTMENT_ID", "VERSION", "FREEFORM_TAG", "DEFINED_TAG", "RESOURCE_ID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param mode:
             The value to assign to the mode property of this GiCompartmentIdFilter.
-            Allowed values for this property are: "INCLUDE", "EXCLUDE"
+            Allowed values for this property are: "INCLUDE", "EXCLUDE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type mode: str
 
         :param identifiers:

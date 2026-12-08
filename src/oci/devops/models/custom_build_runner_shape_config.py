@@ -23,7 +23,8 @@ class CustomBuildRunnerShapeConfig(BuildRunnerShapeConfig):
 
         :param build_runner_type:
             The value to assign to the build_runner_type property of this CustomBuildRunnerShapeConfig.
-            Allowed values for this property are: "CUSTOM", "DEFAULT"
+            Allowed values for this property are: "CUSTOM", "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_runner_type: str
 
         :param ocpus:

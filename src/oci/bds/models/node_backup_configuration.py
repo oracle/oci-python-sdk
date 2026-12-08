@@ -88,6 +88,8 @@ class NodeBackupConfiguration(object):
 
         :param backup_type:
             The value to assign to the backup_type property of this NodeBackupConfiguration.
+            Allowed values for this property are: "FULL", "INCREMENTAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_type: str
 
         """
@@ -377,6 +379,9 @@ class NodeBackupConfiguration(object):
         Gets the backup_type of this NodeBackupConfiguration.
         Incremental backup type includes only the changes since the last backup. Full backup type includes all changes since the volume was created.
 
+        Allowed values for this property are: "FULL", "INCREMENTAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The backup_type of this NodeBackupConfiguration.
         :rtype: str
@@ -393,6 +398,9 @@ class NodeBackupConfiguration(object):
         :param backup_type: The backup_type of this NodeBackupConfiguration.
         :type: str
         """
+        allowed_values = ["FULL", "INCREMENTAL"]
+        if not value_allowed_none_or_none_sentinel(backup_type, allowed_values):
+            backup_type = 'UNKNOWN_ENUM_VALUE'
         self._backup_type = backup_type
 
     def __repr__(self):

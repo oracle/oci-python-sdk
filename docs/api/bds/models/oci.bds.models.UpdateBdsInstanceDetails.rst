@@ -1,4 +1,4 @@
-UpdateBdsInstanceDetails
+﻿UpdateBdsInstanceDetails
 ========================
 
 .. currentmodule:: oci.bds.models

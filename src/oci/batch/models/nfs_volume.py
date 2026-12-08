@@ -23,7 +23,8 @@ class NfsVolume(BatchTaskEnvironmentVolume):
 
         :param type:
             The value to assign to the type property of this NfsVolume.
-            Allowed values for this property are: "NFS"
+            Allowed values for this property are: "NFS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:

@@ -1,4 +1,4 @@
-ChangeRoleToReplicaDetails
+﻿ChangeRoleToReplicaDetails
 ==========================
 
 .. currentmodule:: oci.psql.models

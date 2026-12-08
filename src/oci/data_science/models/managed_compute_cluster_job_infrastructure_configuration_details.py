@@ -23,7 +23,8 @@ class ManagedComputeClusterJobInfrastructureConfigurationDetails(JobInfrastructu
 
         :param job_infrastructure_type:
             The value to assign to the job_infrastructure_type property of this ManagedComputeClusterJobInfrastructureConfigurationDetails.
-            Allowed values for this property are: "STANDALONE", "ME_STANDALONE", "MULTI_NODE", "EMPTY", "MANAGED_COMPUTE_CLUSTER"
+            Allowed values for this property are: "STANDALONE", "ME_STANDALONE", "MULTI_NODE", "EMPTY", "MANAGED_COMPUTE_CLUSTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type job_infrastructure_type: str
 
         :param compute_target_id:

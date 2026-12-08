@@ -1,4 +1,4 @@
-CreateHostnameDetails
+﻿CreateHostnameDetails
 =====================
 
 .. currentmodule:: oci.load_balancer.models

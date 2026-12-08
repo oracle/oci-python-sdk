@@ -1,4 +1,4 @@
-PlainTextPasswordDetails
+﻿PlainTextPasswordDetails
 ========================
 
 .. currentmodule:: oci.psql.models

@@ -23,7 +23,8 @@ class OciVcnIpNativeClusterPodNetworkOptionDetails(ClusterPodNetworkOptionDetail
 
         :param cni_type:
             The value to assign to the cni_type property of this OciVcnIpNativeClusterPodNetworkOptionDetails.
-            Allowed values for this property are: "OCI_VCN_IP_NATIVE", "FLANNEL_OVERLAY"
+            Allowed values for this property are: "OCI_VCN_IP_NATIVE", "FLANNEL_OVERLAY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cni_type: str
 
         """

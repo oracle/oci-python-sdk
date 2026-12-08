@@ -36,7 +36,8 @@ class CustomerSelectedBundleSku(BundleSku):
 
         :param quantity_rule:
             The value to assign to the quantity_rule property of this CustomerSelectedBundleSku.
-            Allowed values for this property are: "FIXED_RATIO", "CUSTOMER_SELECTED"
+            Allowed values for this property are: "FIXED_RATIO", "CUSTOMER_SELECTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type quantity_rule: str
 
         :param list_price:

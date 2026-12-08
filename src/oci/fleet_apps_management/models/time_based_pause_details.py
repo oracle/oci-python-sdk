@@ -23,7 +23,8 @@ class TimeBasedPauseDetails(PauseDetails):
 
         :param kind:
             The value to assign to the kind property of this TimeBasedPauseDetails.
-            Allowed values for this property are: "USER_ACTION", "TIME_BASED"
+            Allowed values for this property are: "USER_ACTION", "TIME_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param duration_in_minutes:

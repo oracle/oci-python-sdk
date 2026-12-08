@@ -1,4 +1,4 @@
-InsightDataContract
+﻿InsightDataContract
 ===================
 
 .. currentmodule:: oci.psql.models

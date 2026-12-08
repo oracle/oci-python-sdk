@@ -23,6 +23,8 @@ class OciOptimizedStorageDetails(StorageDetails):
 
         :param system_type:
             The value to assign to the system_type property of this OciOptimizedStorageDetails.
+            Allowed values for this property are: "OCI_OPTIMIZED_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type system_type: str
 
         :param is_regionally_durable:

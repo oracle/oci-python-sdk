@@ -84,6 +84,8 @@ class UnifiedAuditPolicyDefinitionSummary(object):
 
         :param audit_policy_category:
             The value to assign to the audit_policy_category property of this UnifiedAuditPolicyDefinitionSummary.
+            Allowed values for this property are: "BASIC_ACTIVITY", "ADMIN_USER_ACTIVITY", "USER_ACTIVITY", "ORACLE_PREDEFINED", "COMPLIANCE_STANDARD", "SQL_FIREWALL_AUDITING", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type audit_policy_category: str
 
         :param time_created:
@@ -365,6 +367,9 @@ class UnifiedAuditPolicyDefinitionSummary(object):
         Gets the audit_policy_category of this UnifiedAuditPolicyDefinitionSummary.
         The category to which the unified audit policy belongs.
 
+        Allowed values for this property are: "BASIC_ACTIVITY", "ADMIN_USER_ACTIVITY", "USER_ACTIVITY", "ORACLE_PREDEFINED", "COMPLIANCE_STANDARD", "SQL_FIREWALL_AUDITING", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The audit_policy_category of this UnifiedAuditPolicyDefinitionSummary.
         :rtype: str
@@ -381,6 +386,9 @@ class UnifiedAuditPolicyDefinitionSummary(object):
         :param audit_policy_category: The audit_policy_category of this UnifiedAuditPolicyDefinitionSummary.
         :type: str
         """
+        allowed_values = ["BASIC_ACTIVITY", "ADMIN_USER_ACTIVITY", "USER_ACTIVITY", "ORACLE_PREDEFINED", "COMPLIANCE_STANDARD", "SQL_FIREWALL_AUDITING", "CUSTOM"]
+        if not value_allowed_none_or_none_sentinel(audit_policy_category, allowed_values):
+            audit_policy_category = 'UNKNOWN_ENUM_VALUE'
         self._audit_policy_category = audit_policy_category
 
     @property

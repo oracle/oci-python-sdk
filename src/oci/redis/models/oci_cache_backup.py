@@ -102,6 +102,8 @@ class OciCacheBackup(object):
 
         :param cluster_mode:
             The value to assign to the cluster_mode property of this OciCacheBackup.
+            Allowed values for this property are: "SHARDED", "NONSHARDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_mode: str
 
         :param cluster_memory_in_gbs:
@@ -114,6 +116,8 @@ class OciCacheBackup(object):
 
         :param software_version:
             The value to assign to the software_version property of this OciCacheBackup.
+            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_version: str
 
         :param time_created:
@@ -439,6 +443,9 @@ class OciCacheBackup(object):
         **[Required]** Gets the cluster_mode of this OciCacheBackup.
         Specifies whether the cluster is sharded or non-sharded.
 
+        Allowed values for this property are: "SHARDED", "NONSHARDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cluster_mode of this OciCacheBackup.
         :rtype: str
@@ -455,6 +462,9 @@ class OciCacheBackup(object):
         :param cluster_mode: The cluster_mode of this OciCacheBackup.
         :type: str
         """
+        allowed_values = ["SHARDED", "NONSHARDED"]
+        if not value_allowed_none_or_none_sentinel(cluster_mode, allowed_values):
+            cluster_mode = 'UNKNOWN_ENUM_VALUE'
         self._cluster_mode = cluster_mode
 
     @property
@@ -511,6 +521,9 @@ class OciCacheBackup(object):
         **[Required]** Gets the software_version of this OciCacheBackup.
         The OCI Cache engine version that the cluster is running.
 
+        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The software_version of this OciCacheBackup.
         :rtype: str
@@ -527,6 +540,9 @@ class OciCacheBackup(object):
         :param software_version: The software_version of this OciCacheBackup.
         :type: str
         """
+        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+        if not value_allowed_none_or_none_sentinel(software_version, allowed_values):
+            software_version = 'UNKNOWN_ENUM_VALUE'
         self._software_version = software_version
 
     @property

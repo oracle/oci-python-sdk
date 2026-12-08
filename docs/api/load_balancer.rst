@@ -52,6 +52,7 @@ Load Balancer
     oci.load_balancer.models.Hostname
     oci.load_balancer.models.HostnameDetails
     oci.load_balancer.models.HttpHeaderRule
+    oci.load_balancer.models.IcmpConfig
     oci.load_balancer.models.IpAddress
     oci.load_balancer.models.IpBasedMaxConnectionsRule
     oci.load_balancer.models.IpMaxConnections
@@ -95,6 +96,7 @@ Load Balancer
     oci.load_balancer.models.UpdateBackendSetDetails
     oci.load_balancer.models.UpdateHealthCheckerDetails
     oci.load_balancer.models.UpdateHostnameDetails
+    oci.load_balancer.models.UpdateIcmpConfigDetails
     oci.load_balancer.models.UpdateListenerDetails
     oci.load_balancer.models.UpdateLoadBalancerDetails
     oci.load_balancer.models.UpdateLoadBalancerShapeDetails

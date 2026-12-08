@@ -49,6 +49,8 @@ class ExternalMacsConnectorSummary(ExternalDatabaseConnectorSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ExternalMacsConnectorSummary.
+            Allowed values for this property are: "PROVISIONING", "AVAILABLE", "UPDATING", "TERMINATING", "TERMINATED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -61,7 +63,8 @@ class ExternalMacsConnectorSummary(ExternalDatabaseConnectorSummary):
 
         :param connector_type:
             The value to assign to the connector_type property of this ExternalMacsConnectorSummary.
-            Allowed values for this property are: "MACS"
+            Allowed values for this property are: "MACS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connector_type: str
 
         :param external_database_id:

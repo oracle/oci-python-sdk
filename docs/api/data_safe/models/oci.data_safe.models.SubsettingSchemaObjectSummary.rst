@@ -1,4 +1,4 @@
-SubsettingSchemaObjectSummary
+﻿SubsettingSchemaObjectSummary
 =============================
 
 .. currentmodule:: oci.data_safe.models

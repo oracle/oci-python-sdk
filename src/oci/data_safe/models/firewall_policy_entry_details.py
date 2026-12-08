@@ -23,7 +23,8 @@ class FirewallPolicyEntryDetails(EntryDetails):
 
         :param entry_type:
             The value to assign to the entry_type property of this FirewallPolicyEntryDetails.
-            Allowed values for this property are: "FIREWALL_POLICY", "AUDIT_POLICY"
+            Allowed values for this property are: "FIREWALL_POLICY", "AUDIT_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entry_type: str
 
         :param time_generated:

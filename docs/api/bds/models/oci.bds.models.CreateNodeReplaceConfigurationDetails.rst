@@ -1,4 +1,4 @@
-CreateNodeReplaceConfigurationDetails
+﻿CreateNodeReplaceConfigurationDetails
 =====================================
 
 .. currentmodule:: oci.bds.models

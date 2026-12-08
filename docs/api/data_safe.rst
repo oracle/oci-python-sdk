@@ -389,6 +389,7 @@ Data Safe
     oci.data_safe.models.Report
     oci.data_safe.models.ReportCollection
     oci.data_safe.models.ReportDefinition
+    oci.data_safe.models.ReportDefinitionAttestation
     oci.data_safe.models.ReportDefinitionCollection
     oci.data_safe.models.ReportDefinitionSummary
     oci.data_safe.models.ReportDetails
@@ -562,6 +563,9 @@ Data Safe
     oci.data_safe.models.TemplateBaselineDiffs
     oci.data_safe.models.TemplateBaselineDiffsPerTarget
     oci.data_safe.models.TlsConfig
+    oci.data_safe.models.TrailDeviationCollection
+    oci.data_safe.models.TrailDeviationItem
+    oci.data_safe.models.TrailDeviationSummary
     oci.data_safe.models.TruncateTableFormatEntry
     oci.data_safe.models.UDFFormatEntry
     oci.data_safe.models.UnifiedAuditPolicy

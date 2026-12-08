@@ -1,4 +1,4 @@
-LoadBalancerShape
+﻿LoadBalancerShape
 =================
 
 .. currentmodule:: oci.load_balancer.models

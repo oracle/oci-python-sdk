@@ -23,7 +23,8 @@ class JobExecProbeDetails(JobProbeDetails):
 
         :param job_probe_check_type:
             The value to assign to the job_probe_check_type property of this JobExecProbeDetails.
-            Allowed values for this property are: "EXEC"
+            Allowed values for this property are: "EXEC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type job_probe_check_type: str
 
         :param command:

@@ -92,10 +92,14 @@ class UnifiedAuditPolicySummary(object):
 
         :param status:
             The value to assign to the status property of this UnifiedAuditPolicySummary.
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param enabled_entities:
             The value to assign to the enabled_entities property of this UnifiedAuditPolicySummary.
+            Allowed values for this property are: "ALL_USERS", "INCLUDE_USERS", "INCLUDE_ROLES", "EXCLUDE_USERS", "INCLUDE_USERS_ROLES", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type enabled_entities: str
 
         :param time_created:
@@ -400,6 +404,9 @@ class UnifiedAuditPolicySummary(object):
         Gets the status of this UnifiedAuditPolicySummary.
         Indicates whether the policy has been enabled or disabled.
 
+        Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this UnifiedAuditPolicySummary.
         :rtype: str
@@ -416,6 +423,9 @@ class UnifiedAuditPolicySummary(object):
         :param status: The status of this UnifiedAuditPolicySummary.
         :type: str
         """
+        allowed_values = ["ENABLED", "DISABLED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property
@@ -423,6 +433,9 @@ class UnifiedAuditPolicySummary(object):
         """
         Gets the enabled_entities of this UnifiedAuditPolicySummary.
         Indicates the users for which the unified audit policy is enabled.
+
+        Allowed values for this property are: "ALL_USERS", "INCLUDE_USERS", "INCLUDE_ROLES", "EXCLUDE_USERS", "INCLUDE_USERS_ROLES", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The enabled_entities of this UnifiedAuditPolicySummary.
@@ -440,6 +453,9 @@ class UnifiedAuditPolicySummary(object):
         :param enabled_entities: The enabled_entities of this UnifiedAuditPolicySummary.
         :type: str
         """
+        allowed_values = ["ALL_USERS", "INCLUDE_USERS", "INCLUDE_ROLES", "EXCLUDE_USERS", "INCLUDE_USERS_ROLES", "DISABLED"]
+        if not value_allowed_none_or_none_sentinel(enabled_entities, allowed_values):
+            enabled_entities = 'UNKNOWN_ENUM_VALUE'
         self._enabled_entities = enabled_entities
 
     @property

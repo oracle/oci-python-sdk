@@ -43,14 +43,20 @@ class AdminSupportedServiceAttachment(AdminListingRevisionAttachment):
 
         :param attachment_type:
             The value to assign to the attachment_type property of this AdminSupportedServiceAttachment.
+            Allowed values for this property are: "RELATED_DOCUMENT", "SCREENSHOT", "VIDEO", "REVIEW_SUPPORT_DOCUMENT", "CUSTOMER_SUCCESS", "SUPPORTED_SERVICES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type attachment_type: str
 
         :param source_type:
             The value to assign to the source_type property of this AdminSupportedServiceAttachment.
+            Allowed values for this property are: "EXTERNAL", "INTERNAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminSupportedServiceAttachment.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -87,6 +93,8 @@ class AdminSupportedServiceAttachment(AdminListingRevisionAttachment):
 
         :param type:
             The value to assign to the type property of this AdminSupportedServiceAttachment.
+            Allowed values for this property are: "IMPLEMENTATION_SERVICE", "CONSULTING_SERVICE", "APP_DEVELOPMENT_SERVICE", "MANAGED_SERVICE", "OTHER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param content_url:
@@ -239,6 +247,9 @@ class AdminSupportedServiceAttachment(AdminListingRevisionAttachment):
         **[Required]** Gets the type of this AdminSupportedServiceAttachment.
         Type of service
 
+        Allowed values for this property are: "IMPLEMENTATION_SERVICE", "CONSULTING_SERVICE", "APP_DEVELOPMENT_SERVICE", "MANAGED_SERVICE", "OTHER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this AdminSupportedServiceAttachment.
         :rtype: str
@@ -255,6 +266,9 @@ class AdminSupportedServiceAttachment(AdminListingRevisionAttachment):
         :param type: The type of this AdminSupportedServiceAttachment.
         :type: str
         """
+        allowed_values = ["IMPLEMENTATION_SERVICE", "CONSULTING_SERVICE", "APP_DEVELOPMENT_SERVICE", "MANAGED_SERVICE", "OTHER"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property

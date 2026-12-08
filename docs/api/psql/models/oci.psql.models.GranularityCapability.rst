@@ -1,4 +1,4 @@
-GranularityCapability
+﻿GranularityCapability
 =====================
 
 .. currentmodule:: oci.psql.models

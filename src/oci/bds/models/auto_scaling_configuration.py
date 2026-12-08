@@ -60,8 +60,14 @@ class AutoScalingConfiguration(object):
             The value to assign to the secret_id property of this AutoScalingConfiguration.
         :type secret_id: str
 
+        :param shape:
+            The value to assign to the shape property of this AutoScalingConfiguration.
+        :type shape: str
+
         :param node_type:
             The value to assign to the node_type property of this AutoScalingConfiguration.
+            Allowed values for this property are: "MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type node_type: str
 
         :param lifecycle_state:
@@ -91,6 +97,7 @@ class AutoScalingConfiguration(object):
             'id': 'str',
             'display_name': 'str',
             'secret_id': 'str',
+            'shape': 'str',
             'node_type': 'str',
             'lifecycle_state': 'str',
             'time_created': 'datetime',
@@ -102,6 +109,7 @@ class AutoScalingConfiguration(object):
             'id': 'id',
             'display_name': 'displayName',
             'secret_id': 'secretId',
+            'shape': 'shape',
             'node_type': 'nodeType',
             'lifecycle_state': 'lifecycleState',
             'time_created': 'timeCreated',
@@ -112,6 +120,7 @@ class AutoScalingConfiguration(object):
         self._id = None
         self._display_name = None
         self._secret_id = None
+        self._shape = None
         self._node_type = None
         self._lifecycle_state = None
         self._time_created = None
@@ -192,10 +201,37 @@ class AutoScalingConfiguration(object):
         self._secret_id = secret_id
 
     @property
+    def shape(self):
+        """
+        Gets the shape of this AutoScalingConfiguration.
+        Shape to be used for autoscale
+
+
+        :return: The shape of this AutoScalingConfiguration.
+        :rtype: str
+        """
+        return self._shape
+
+    @shape.setter
+    def shape(self, shape):
+        """
+        Sets the shape of this AutoScalingConfiguration.
+        Shape to be used for autoscale
+
+
+        :param shape: The shape of this AutoScalingConfiguration.
+        :type: str
+        """
+        self._shape = shape
+
+    @property
     def node_type(self):
         """
         **[Required]** Gets the node_type of this AutoScalingConfiguration.
         A node type that is managed by an autoscale configuration. The only supported types are WORKER and COMPUTE_ONLY_WORKER.
+
+        Allowed values for this property are: "MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The node_type of this AutoScalingConfiguration.
@@ -213,6 +249,9 @@ class AutoScalingConfiguration(object):
         :param node_type: The node_type of this AutoScalingConfiguration.
         :type: str
         """
+        allowed_values = ["MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL"]
+        if not value_allowed_none_or_none_sentinel(node_type, allowed_values):
+            node_type = 'UNKNOWN_ENUM_VALUE'
         self._node_type = node_type
 
     @property

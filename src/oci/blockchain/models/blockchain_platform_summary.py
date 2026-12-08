@@ -46,10 +46,14 @@ class BlockchainPlatformSummary(object):
 
         :param platform_role:
             The value to assign to the platform_role property of this BlockchainPlatformSummary.
+            Allowed values for this property are: "FOUNDER", "PARTICIPANT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type platform_role: str
 
         :param compute_shape:
             The value to assign to the compute_shape property of this BlockchainPlatformSummary.
+            Allowed values for this property are: "STANDARD", "ENTERPRISE_SMALL", "ENTERPRISE_MEDIUM", "ENTERPRISE_LARGE", "ENTERPRISE_EXTRA_LARGE", "ENTERPRISE_CUSTOM", "DIGITAL_ASSETS_MEDIUM", "DIGITAL_ASSETS_LARGE", "DIGITAL_ASSETS_EXTRA_LARGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type compute_shape: str
 
         :param service_endpoint:
@@ -58,6 +62,8 @@ class BlockchainPlatformSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BlockchainPlatformSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "SCALING", "INACTIVE", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -267,6 +273,9 @@ class BlockchainPlatformSummary(object):
         Gets the platform_role of this BlockchainPlatformSummary.
         Role of platform - founder or participant
 
+        Allowed values for this property are: "FOUNDER", "PARTICIPANT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The platform_role of this BlockchainPlatformSummary.
         :rtype: str
@@ -283,6 +292,9 @@ class BlockchainPlatformSummary(object):
         :param platform_role: The platform_role of this BlockchainPlatformSummary.
         :type: str
         """
+        allowed_values = ["FOUNDER", "PARTICIPANT"]
+        if not value_allowed_none_or_none_sentinel(platform_role, allowed_values):
+            platform_role = 'UNKNOWN_ENUM_VALUE'
         self._platform_role = platform_role
 
     @property
@@ -290,6 +302,9 @@ class BlockchainPlatformSummary(object):
         """
         **[Required]** Gets the compute_shape of this BlockchainPlatformSummary.
         Compute shape - STANDARD or ENTERPRISE_SMALL or ENTERPRISE_MEDIUM or ENTERPRISE_LARGE or ENTERPRISE_EXTRA_LARGE or ENTERPRISE_CUSTOM
+
+        Allowed values for this property are: "STANDARD", "ENTERPRISE_SMALL", "ENTERPRISE_MEDIUM", "ENTERPRISE_LARGE", "ENTERPRISE_EXTRA_LARGE", "ENTERPRISE_CUSTOM", "DIGITAL_ASSETS_MEDIUM", "DIGITAL_ASSETS_LARGE", "DIGITAL_ASSETS_EXTRA_LARGE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The compute_shape of this BlockchainPlatformSummary.
@@ -307,6 +322,9 @@ class BlockchainPlatformSummary(object):
         :param compute_shape: The compute_shape of this BlockchainPlatformSummary.
         :type: str
         """
+        allowed_values = ["STANDARD", "ENTERPRISE_SMALL", "ENTERPRISE_MEDIUM", "ENTERPRISE_LARGE", "ENTERPRISE_EXTRA_LARGE", "ENTERPRISE_CUSTOM", "DIGITAL_ASSETS_MEDIUM", "DIGITAL_ASSETS_LARGE", "DIGITAL_ASSETS_EXTRA_LARGE"]
+        if not value_allowed_none_or_none_sentinel(compute_shape, allowed_values):
+            compute_shape = 'UNKNOWN_ENUM_VALUE'
         self._compute_shape = compute_shape
 
     @property
@@ -339,6 +357,9 @@ class BlockchainPlatformSummary(object):
         Gets the lifecycle_state of this BlockchainPlatformSummary.
         The current state of the Platform Instance.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "SCALING", "INACTIVE", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BlockchainPlatformSummary.
         :rtype: str
@@ -355,6 +376,9 @@ class BlockchainPlatformSummary(object):
         :param lifecycle_state: The lifecycle_state of this BlockchainPlatformSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "SCALING", "INACTIVE", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

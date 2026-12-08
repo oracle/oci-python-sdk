@@ -23,7 +23,8 @@ class DataScienceLabelingDataset(DatasetDetails):
 
         :param dataset_type:
             The value to assign to the dataset_type property of this DataScienceLabelingDataset.
-            Allowed values for this property are: "OBJECT_STORAGE", "DATA_SCIENCE_LABELING"
+            Allowed values for this property are: "OBJECT_STORAGE", "DATA_SCIENCE_LABELING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dataset_type: str
 
         :param dataset_id:

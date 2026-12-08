@@ -23,7 +23,8 @@ class GpuFleetShapeExecutionDetails(FleetShapeExecutionDetails):
 
         :param type:
             The value to assign to the type property of this GpuFleetShapeExecutionDetails.
-            Allowed values for this property are: "CPU_FLEET_SHAPE_EXECUTION_DETAILS", "GPU_FLEET_SHAPE_EXECUTION_DETAILS"
+            Allowed values for this property are: "CPU_FLEET_SHAPE_EXECUTION_DETAILS", "GPU_FLEET_SHAPE_EXECUTION_DETAILS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param shape_name:

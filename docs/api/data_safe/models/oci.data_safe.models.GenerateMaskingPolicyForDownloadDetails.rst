@@ -1,4 +1,4 @@
-GenerateMaskingPolicyForDownloadDetails
+﻿GenerateMaskingPolicyForDownloadDetails
 =======================================
 
 .. currentmodule:: oci.data_safe.models

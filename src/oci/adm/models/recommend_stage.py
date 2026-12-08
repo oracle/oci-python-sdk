@@ -23,7 +23,8 @@ class RecommendStage(RemediationRunStage):
 
         :param status:
             The value to assign to the status property of this RecommendStage.
-            Allowed values for this property are: "CREATED", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED"
+            Allowed values for this property are: "CREATED", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -40,7 +41,8 @@ class RecommendStage(RemediationRunStage):
 
         :param type:
             The value to assign to the type property of this RecommendStage.
-            Allowed values for this property are: "DETECT", "RECOMMEND", "VERIFY", "APPLY"
+            Allowed values for this property are: "DETECT", "RECOMMEND", "VERIFY", "APPLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param summary:
@@ -53,12 +55,14 @@ class RecommendStage(RemediationRunStage):
 
         :param previous_stage_type:
             The value to assign to the previous_stage_type property of this RecommendStage.
-            Allowed values for this property are: "DETECT", "RECOMMEND", "VERIFY", "APPLY"
+            Allowed values for this property are: "DETECT", "RECOMMEND", "VERIFY", "APPLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type previous_stage_type: str
 
         :param next_stage_type:
             The value to assign to the next_stage_type property of this RecommendStage.
-            Allowed values for this property are: "DETECT", "RECOMMEND", "VERIFY", "APPLY"
+            Allowed values for this property are: "DETECT", "RECOMMEND", "VERIFY", "APPLY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type next_stage_type: str
 
         :param recommended_updates_count:

@@ -23,7 +23,8 @@ class VisibleTrafficNode(TrafficNode):
 
         :param type:
             The value to assign to the type property of this VisibleTrafficNode.
-            Allowed values for this property are: "VISIBLE", "ACCESS_DENIED"
+            Allowed values for this property are: "VISIBLE", "ACCESS_DENIED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param egress_traffic:

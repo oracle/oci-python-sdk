@@ -1,4 +1,4 @@
-DowntimeBasedPatchingConfigs
+﻿DowntimeBasedPatchingConfigs
 ============================
 
 .. currentmodule:: oci.bds.models

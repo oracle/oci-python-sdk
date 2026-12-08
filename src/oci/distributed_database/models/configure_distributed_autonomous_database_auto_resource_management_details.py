@@ -54,17 +54,20 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
 
         :param max_move_ru_unit:
             The value to assign to the max_move_ru_unit property of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
-            Allowed values for this property are: "HOUR", "DAY"
+            Allowed values for this property are: "HOUR", "DAY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type max_move_ru_unit: str
 
         :param mode:
             The value to assign to the mode property of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
-            Allowed values for this property are: "AUTOMATIC", "RECOMMENDATION"
+            Allowed values for this property are: "AUTOMATIC", "RECOMMENDATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type mode: str
 
         :param action_type:
             The value to assign to the action_type property of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
-            Allowed values for this property are: "MOVE"
+            Allowed values for this property are: "MOVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type action_type: str
 
         :param notification_topic_ids:
@@ -183,7 +186,8 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
         Gets the max_move_ru_unit of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
         Time unit applicable to maxMoveRuAttempts.
 
-        Allowed values for this property are: "HOUR", "DAY"
+        Allowed values for this property are: "HOUR", "DAY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The max_move_ru_unit of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
@@ -203,9 +207,7 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
         """
         allowed_values = ["HOUR", "DAY"]
         if not value_allowed_none_or_none_sentinel(max_move_ru_unit, allowed_values):
-            raise ValueError(
-                f"Invalid value for `max_move_ru_unit`, must be None or one of {allowed_values}"
-            )
+            max_move_ru_unit = 'UNKNOWN_ENUM_VALUE'
         self._max_move_ru_unit = max_move_ru_unit
 
     @property
@@ -214,7 +216,8 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
         Gets the mode of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
         Mode of autoResourceManagement execution.
 
-        Allowed values for this property are: "AUTOMATIC", "RECOMMENDATION"
+        Allowed values for this property are: "AUTOMATIC", "RECOMMENDATION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The mode of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
@@ -234,9 +237,7 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
         """
         allowed_values = ["AUTOMATIC", "RECOMMENDATION"]
         if not value_allowed_none_or_none_sentinel(mode, allowed_values):
-            raise ValueError(
-                f"Invalid value for `mode`, must be None or one of {allowed_values}"
-            )
+            mode = 'UNKNOWN_ENUM_VALUE'
         self._mode = mode
 
     @property
@@ -245,7 +246,8 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
         Gets the action_type of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
         The action that will be taken when autoResourceManagement is triggered.
 
-        Allowed values for this property are: "MOVE"
+        Allowed values for this property are: "MOVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The action_type of this ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails.
@@ -265,9 +267,7 @@ class ConfigureDistributedAutonomousDatabaseAutoResourceManagementDetails(object
         """
         allowed_values = ["MOVE"]
         if not value_allowed_none_or_none_sentinel(action_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `action_type`, must be None or one of {allowed_values}"
-            )
+            action_type = 'UNKNOWN_ENUM_VALUE'
         self._action_type = action_type
 
     @property

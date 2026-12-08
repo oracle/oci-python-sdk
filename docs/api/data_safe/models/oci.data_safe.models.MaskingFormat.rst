@@ -1,4 +1,4 @@
-MaskingFormat
+﻿MaskingFormat
 =============
 
 .. currentmodule:: oci.data_safe.models

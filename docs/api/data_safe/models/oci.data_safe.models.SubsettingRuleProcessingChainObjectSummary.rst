@@ -1,4 +1,4 @@
-SubsettingRuleProcessingChainObjectSummary
+﻿SubsettingRuleProcessingChainObjectSummary
 ==========================================
 
 .. currentmodule:: oci.data_safe.models

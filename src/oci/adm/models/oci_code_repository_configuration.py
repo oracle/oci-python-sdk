@@ -23,7 +23,8 @@ class OciCodeRepositoryConfiguration(ScmConfiguration):
 
         :param scm_type:
             The value to assign to the scm_type property of this OciCodeRepositoryConfiguration.
-            Allowed values for this property are: "OCI_CODE_REPOSITORY", "EXTERNAL_SCM"
+            Allowed values for this property are: "OCI_CODE_REPOSITORY", "EXTERNAL_SCM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type scm_type: str
 
         :param branch:

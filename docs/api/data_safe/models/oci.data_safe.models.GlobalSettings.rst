@@ -1,4 +1,4 @@
-GlobalSettings
+﻿GlobalSettings
 ==============
 
 .. currentmodule:: oci.data_safe.models

@@ -54,6 +54,8 @@ class ContainerInstanceSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ContainerInstanceSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -90,6 +92,8 @@ class ContainerInstanceSummary(object):
 
         :param container_restart_policy:
             The value to assign to the container_restart_policy property of this ContainerInstanceSummary.
+            Allowed values for this property are: "ALWAYS", "NEVER", "ON_FAILURE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type container_restart_policy: str
 
         :param security_context:
@@ -363,6 +367,9 @@ class ContainerInstanceSummary(object):
         **[Required]** Gets the lifecycle_state of this ContainerInstanceSummary.
         The current state of the container instance.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ContainerInstanceSummary.
         :rtype: str
@@ -379,6 +386,9 @@ class ContainerInstanceSummary(object):
         :param lifecycle_state: The lifecycle_state of this ContainerInstanceSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -577,6 +587,9 @@ class ContainerInstanceSummary(object):
         **[Required]** Gets the container_restart_policy of this ContainerInstanceSummary.
         Container Restart Policy
 
+        Allowed values for this property are: "ALWAYS", "NEVER", "ON_FAILURE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The container_restart_policy of this ContainerInstanceSummary.
         :rtype: str
@@ -593,6 +606,9 @@ class ContainerInstanceSummary(object):
         :param container_restart_policy: The container_restart_policy of this ContainerInstanceSummary.
         :type: str
         """
+        allowed_values = ["ALWAYS", "NEVER", "ON_FAILURE"]
+        if not value_allowed_none_or_none_sentinel(container_restart_policy, allowed_values):
+            container_restart_policy = 'UNKNOWN_ENUM_VALUE'
         self._container_restart_policy = container_restart_policy
 
     @property

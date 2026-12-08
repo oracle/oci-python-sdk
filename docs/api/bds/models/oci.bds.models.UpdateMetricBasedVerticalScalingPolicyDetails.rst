@@ -1,4 +1,4 @@
-UpdateMetricBasedVerticalScalingPolicyDetails
+﻿UpdateMetricBasedVerticalScalingPolicyDetails
 =============================================
 
 .. currentmodule:: oci.bds.models

@@ -1,4 +1,4 @@
-ChangeRegistrationPolicyCompartmentDetails
+﻿ChangeRegistrationPolicyCompartmentDetails
 ==========================================
 
 .. currentmodule:: oci.data_safe.models

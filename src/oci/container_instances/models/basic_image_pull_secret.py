@@ -23,7 +23,8 @@ class BasicImagePullSecret(ImagePullSecret):
 
         :param secret_type:
             The value to assign to the secret_type property of this BasicImagePullSecret.
-            Allowed values for this property are: "BASIC", "VAULT"
+            Allowed values for this property are: "BASIC", "VAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type secret_type: str
 
         :param registry_endpoint:

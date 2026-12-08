@@ -23,7 +23,8 @@ class UnifiedAgentUrlConfigurationDetails(UnifiedAgentMonitoringApplicationConfi
 
         :param source_type:
             The value to assign to the source_type property of this UnifiedAgentUrlConfigurationDetails.
-            Allowed values for this property are: "KUBERNETES", "TAIL", "URL"
+            Allowed values for this property are: "KUBERNETES", "TAIL", "URL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param source:

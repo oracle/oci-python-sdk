@@ -1,4 +1,4 @@
-ExecuteBootstrapScriptDetails
+﻿ExecuteBootstrapScriptDetails
 =============================
 
 .. currentmodule:: oci.bds.models

@@ -50,6 +50,8 @@ class JobRunSummary(object):
 
         :param run_status:
             The value to assign to the run_status property of this JobRunSummary.
+            Allowed values for this property are: "COMPLETED", "FAILED", "IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type run_status: str
 
         :param time_submitted:
@@ -286,6 +288,9 @@ class JobRunSummary(object):
         **[Required]** Gets the run_status of this JobRunSummary.
         The status of the job run.
 
+        Allowed values for this property are: "COMPLETED", "FAILED", "IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The run_status of this JobRunSummary.
         :rtype: str
@@ -302,6 +307,9 @@ class JobRunSummary(object):
         :param run_status: The run_status of this JobRunSummary.
         :type: str
         """
+        allowed_values = ["COMPLETED", "FAILED", "IN_PROGRESS"]
+        if not value_allowed_none_or_none_sentinel(run_status, allowed_values):
+            run_status = 'UNKNOWN_ENUM_VALUE'
         self._run_status = run_status
 
     @property

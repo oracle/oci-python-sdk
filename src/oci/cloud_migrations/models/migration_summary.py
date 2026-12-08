@@ -42,6 +42,8 @@ class MigrationSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MigrationSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -58,6 +60,8 @@ class MigrationSummary(object):
 
         :param migration_type:
             The value to assign to the migration_type property of this MigrationSummary.
+            Allowed values for this property are: "OCI", "OLVM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type migration_type: str
 
         :param migration_config:
@@ -257,6 +261,9 @@ class MigrationSummary(object):
         **[Required]** Gets the lifecycle_state of this MigrationSummary.
         The current state of migration.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this MigrationSummary.
         :rtype: str
@@ -273,6 +280,9 @@ class MigrationSummary(object):
         :param lifecycle_state: The lifecycle_state of this MigrationSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -353,6 +363,9 @@ class MigrationSummary(object):
         Gets the migration_type of this MigrationSummary.
         Type of migration project (OCI/OLVM). This determines the target environment for the migration.
 
+        Allowed values for this property are: "OCI", "OLVM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The migration_type of this MigrationSummary.
         :rtype: str
@@ -369,6 +382,9 @@ class MigrationSummary(object):
         :param migration_type: The migration_type of this MigrationSummary.
         :type: str
         """
+        allowed_values = ["OCI", "OLVM"]
+        if not value_allowed_none_or_none_sentinel(migration_type, allowed_values):
+            migration_type = 'UNKNOWN_ENUM_VALUE'
         self._migration_type = migration_type
 
     @property

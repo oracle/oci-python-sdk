@@ -349,11 +349,15 @@ class DeploymentTypeSummary(object):
 
         :param supported_credential_stores:
             The value to assign to the supported_credential_stores property of this DeploymentTypeSummary.
-        :type supported_credential_stores: list[oci.golden_gate.models.CredentialStore]
+            Allowed values for items in this list are: "GOLDENGATE", "IAM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type supported_credential_stores: list[str]
 
         :param supported_license_types:
             The value to assign to the supported_license_types property of this DeploymentTypeSummary.
-        :type supported_license_types: list[oci.golden_gate.models.LicenseModel]
+            Allowed values for items in this list are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type supported_license_types: list[str]
 
         """
         self.swagger_types = {
@@ -367,8 +371,8 @@ class DeploymentTypeSummary(object):
             'supported_technologies_url': 'str',
             'default_username': 'str',
             'supported_capabilities': 'list[str]',
-            'supported_credential_stores': 'list[CredentialStore]',
-            'supported_license_types': 'list[LicenseModel]'
+            'supported_credential_stores': 'list[str]',
+            'supported_license_types': 'list[str]'
         }
         self.attribute_map = {
             'category': 'category',
@@ -513,8 +517,7 @@ class DeploymentTypeSummary(object):
         :type: list[str]
         """
         allowed_values = ["GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL"]
-        if connection_types:
-            connection_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in connection_types]
+        connection_types = (connection_types if connection_types is None or connection_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in connection_types])
         self._connection_types = connection_types
 
     @property
@@ -671,8 +674,7 @@ class DeploymentTypeSummary(object):
         :type: list[str]
         """
         allowed_values = ["GROUP_TO_ROLE", "GROUP_TO_ROLE_REQUIRED", "BACKUP_RESTORE", "COPY_BACKUP", "MANUAL_BACKUP", "PLACEMENT", "DISASTER_RECOVERY", "SCHEDULE_MANUAL_BACKUP", "MULTICLOUD", "TRAIL_FILES", "MASTER_KEY_OPERATIONS", "TRUSTSTORE_CERTIFICATES", "DEPLOYMENT_DIAGNOSTICS", "CREDENTIALS", "CONSOLE_ACCESS", "NETWORK_CONFIGURATION"]
-        if supported_capabilities:
-            supported_capabilities[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in supported_capabilities]
+        supported_capabilities = (supported_capabilities if supported_capabilities is None or supported_capabilities is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_capabilities])
         self._supported_capabilities = supported_capabilities
 
     @property
@@ -681,9 +683,12 @@ class DeploymentTypeSummary(object):
         Gets the supported_credential_stores of this DeploymentTypeSummary.
         The list of credential stores supported by the deployment type.
 
+        Allowed values for items in this list are: "GOLDENGATE", "IAM", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The supported_credential_stores of this DeploymentTypeSummary.
-        :rtype: list[oci.golden_gate.models.CredentialStore]
+        :rtype: list[str]
         """
         return self._supported_credential_stores
 
@@ -695,8 +700,10 @@ class DeploymentTypeSummary(object):
 
 
         :param supported_credential_stores: The supported_credential_stores of this DeploymentTypeSummary.
-        :type: list[oci.golden_gate.models.CredentialStore]
+        :type: list[str]
         """
+        allowed_values = ["GOLDENGATE", "IAM"]
+        supported_credential_stores = (supported_credential_stores if supported_credential_stores is None or supported_credential_stores is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_credential_stores])
         self._supported_credential_stores = supported_credential_stores
 
     @property
@@ -705,9 +712,12 @@ class DeploymentTypeSummary(object):
         Gets the supported_license_types of this DeploymentTypeSummary.
         The list of Oracle license models supported by the deployment type.
 
+        Allowed values for items in this list are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The supported_license_types of this DeploymentTypeSummary.
-        :rtype: list[oci.golden_gate.models.LicenseModel]
+        :rtype: list[str]
         """
         return self._supported_license_types
 
@@ -719,8 +729,10 @@ class DeploymentTypeSummary(object):
 
 
         :param supported_license_types: The supported_license_types of this DeploymentTypeSummary.
-        :type: list[oci.golden_gate.models.LicenseModel]
+        :type: list[str]
         """
+        allowed_values = ["LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE"]
+        supported_license_types = (supported_license_types if supported_license_types is None or supported_license_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_license_types])
         self._supported_license_types = supported_license_types
 
     def __repr__(self):

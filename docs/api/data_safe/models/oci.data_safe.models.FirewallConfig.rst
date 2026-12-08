@@ -1,4 +1,4 @@
-FirewallConfig
+﻿FirewallConfig
 ==============
 
 .. currentmodule:: oci.data_safe.models

@@ -1,4 +1,4 @@
-DefaultConfiguration
+﻿DefaultConfiguration
 ====================
 
 .. currentmodule:: oci.psql.models

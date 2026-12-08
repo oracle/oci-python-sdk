@@ -27,7 +27,8 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolApiSpecDefaultSummary(DatabaseToo
 
         :param type:
             The value to assign to the type property of this DatabaseToolsDatabaseApiGatewayConfigPoolApiSpecDefaultSummary.
-            Allowed values for this property are: "DEFAULT"
+            Allowed values for this property are: "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param display_name:

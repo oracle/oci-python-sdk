@@ -34,14 +34,20 @@ class OciCacheUserSummary(object):
 
         :param authentication_type:
             The value to assign to the authentication_type property of this OciCacheUserSummary.
+            Allowed values for this property are: "IAM", "PASSWORD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_type: str
 
         :param status:
             The value to assign to the status property of this OciCacheUserSummary.
+            Allowed values for this property are: "ON", "OFF", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OciCacheUserSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -181,6 +187,9 @@ class OciCacheUserSummary(object):
         **[Required]** Gets the authentication_type of this OciCacheUserSummary.
         OCI Cache user authentication type.
 
+        Allowed values for this property are: "IAM", "PASSWORD", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The authentication_type of this OciCacheUserSummary.
         :rtype: str
@@ -197,6 +206,9 @@ class OciCacheUserSummary(object):
         :param authentication_type: The authentication_type of this OciCacheUserSummary.
         :type: str
         """
+        allowed_values = ["IAM", "PASSWORD"]
+        if not value_allowed_none_or_none_sentinel(authentication_type, allowed_values):
+            authentication_type = 'UNKNOWN_ENUM_VALUE'
         self._authentication_type = authentication_type
 
     @property
@@ -204,6 +216,9 @@ class OciCacheUserSummary(object):
         """
         **[Required]** Gets the status of this OciCacheUserSummary.
         OCI Cache user status. ON enables and OFF disables the OCI cache user to use the cluster.
+
+        Allowed values for this property are: "ON", "OFF", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The status of this OciCacheUserSummary.
@@ -221,6 +236,9 @@ class OciCacheUserSummary(object):
         :param status: The status of this OciCacheUserSummary.
         :type: str
         """
+        allowed_values = ["ON", "OFF"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property
@@ -228,6 +246,9 @@ class OciCacheUserSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this OciCacheUserSummary.
         OCI Cache user lifecycle state.
+
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this OciCacheUserSummary.
@@ -245,6 +266,9 @@ class OciCacheUserSummary(object):
         :param lifecycle_state: The lifecycle_state of this OciCacheUserSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

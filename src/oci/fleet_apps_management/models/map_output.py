@@ -23,7 +23,8 @@ class MapOutput(BaseOutput):
 
         :param type:
             The value to assign to the type property of this MapOutput.
-            Allowed values for this property are: "ARRAY", "BOOLEAN", "NUMBER", "STRING", "COPYABLESTRING", "MAP", "LIST", "JSON", "CSV", "LINK", "OCID"
+            Allowed values for this property are: "ARRAY", "BOOLEAN", "NUMBER", "STRING", "COPYABLESTRING", "MAP", "LIST", "JSON", "CSV", "LINK", "OCID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param title:

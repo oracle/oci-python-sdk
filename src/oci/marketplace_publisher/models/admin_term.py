@@ -34,6 +34,8 @@ class AdminTerm(object):
 
         :param author:
             The value to assign to the author property of this AdminTerm.
+            Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type author: str
 
         :param compartment_id:
@@ -46,6 +48,8 @@ class AdminTerm(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminTerm.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -188,6 +192,9 @@ class AdminTerm(object):
         **[Required]** Gets the author of this AdminTerm.
         Who authored the term. Publisher terms will be defaulted to 'PARTNER'.
 
+        Allowed values for this property are: "ORACLE", "PARTNER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The author of this AdminTerm.
         :rtype: str
@@ -204,6 +211,9 @@ class AdminTerm(object):
         :param author: The author of this AdminTerm.
         :type: str
         """
+        allowed_values = ["ORACLE", "PARTNER"]
+        if not value_allowed_none_or_none_sentinel(author, allowed_values):
+            author = 'UNKNOWN_ENUM_VALUE'
         self._author = author
 
     @property
@@ -260,6 +270,9 @@ class AdminTerm(object):
         **[Required]** Gets the lifecycle_state of this AdminTerm.
         The current state for the Term.
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this AdminTerm.
         :rtype: str
@@ -276,6 +289,9 @@ class AdminTerm(object):
         :param lifecycle_state: The lifecycle_state of this AdminTerm.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

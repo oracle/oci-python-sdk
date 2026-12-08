@@ -30,10 +30,14 @@ class OciCacheDefaultConfigSetSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OciCacheDefaultConfigSetSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param software_version:
             The value to assign to the software_version property of this OciCacheDefaultConfigSetSummary.
+            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_version: str
 
         :param time_created:
@@ -119,6 +123,9 @@ class OciCacheDefaultConfigSetSummary(object):
         Gets the lifecycle_state of this OciCacheDefaultConfigSetSummary.
         The current state of the OCI Cache Default Config Set.
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OciCacheDefaultConfigSetSummary.
         :rtype: str
@@ -135,6 +142,9 @@ class OciCacheDefaultConfigSetSummary(object):
         :param lifecycle_state: The lifecycle_state of this OciCacheDefaultConfigSetSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -142,6 +152,9 @@ class OciCacheDefaultConfigSetSummary(object):
         """
         **[Required]** Gets the software_version of this OciCacheDefaultConfigSetSummary.
         The engine version of the OCI Cache Default Config Set.
+
+        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The software_version of this OciCacheDefaultConfigSetSummary.
@@ -159,6 +172,9 @@ class OciCacheDefaultConfigSetSummary(object):
         :param software_version: The software_version of this OciCacheDefaultConfigSetSummary.
         :type: str
         """
+        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+        if not value_allowed_none_or_none_sentinel(software_version, allowed_values):
+            software_version = 'UNKNOWN_ENUM_VALUE'
         self._software_version = software_version
 
     @property

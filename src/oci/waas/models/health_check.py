@@ -276,8 +276,7 @@ class HealthCheck(object):
         :type: list[str]
         """
         allowed_values = ["2XX", "3XX", "4XX", "5XX"]
-        if expected_response_code_group:
-            expected_response_code_group[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in expected_response_code_group]
+        expected_response_code_group = (expected_response_code_group if expected_response_code_group is None or expected_response_code_group is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in expected_response_code_group])
         self._expected_response_code_group = expected_response_code_group
 
     @property

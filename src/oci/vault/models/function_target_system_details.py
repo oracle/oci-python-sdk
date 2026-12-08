@@ -23,7 +23,8 @@ class FunctionTargetSystemDetails(TargetSystemDetails):
 
         :param target_system_type:
             The value to assign to the target_system_type property of this FunctionTargetSystemDetails.
-            Allowed values for this property are: "ADB", "FUNCTION"
+            Allowed values for this property are: "ADB", "FUNCTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_system_type: str
 
         :param function_id:

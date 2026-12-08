@@ -27,7 +27,8 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault(DatabaseToolsD
 
         :param type:
             The value to assign to the type property of this DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault.
-            Allowed values for this property are: "DEFAULT"
+            Allowed values for this property are: "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param display_name:
@@ -40,7 +41,8 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault(DatabaseToolsD
 
         :param database_object_type:
             The value to assign to the database_object_type property of this DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault.
-            Allowed values for this property are: "FUNCTION", "MVIEW", "PACKAGE", "PROCEDURE", "TABLE", "VIEW", "DUALITYVIEW"
+            Allowed values for this property are: "FUNCTION", "MVIEW", "PACKAGE", "PROCEDURE", "TABLE", "VIEW", "DUALITYVIEW", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_object_type: str
 
         :param description:
@@ -53,12 +55,14 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault(DatabaseToolsD
 
         :param operations:
             The value to assign to the operations property of this DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault.
-            Allowed values for items in this list are: "READ", "WRITE"
+            Allowed values for items in this list are: "READ", "WRITE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operations: list[str]
 
         :param security_schemes:
             The value to assign to the security_schemes property of this DatabaseToolsDatabaseApiGatewayConfigPoolAutoApiSpecDefault.
-            Allowed values for items in this list are: "BASIC", "BEARER"
+            Allowed values for items in this list are: "BASIC", "BEARER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_schemes: list[str]
 
         :param scope:

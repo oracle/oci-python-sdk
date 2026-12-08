@@ -142,8 +142,7 @@ class GuestOsExadataReleaseVersionFilter(GuestOsFleetDiscoveryFilter):
         :type: list[str]
         """
         allowed_values = ["EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2"]
-        if exadata_releases:
-            exadata_releases[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in exadata_releases]
+        exadata_releases = (exadata_releases if exadata_releases is None or exadata_releases is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in exadata_releases])
         self._exadata_releases = exadata_releases
 
     def __repr__(self):

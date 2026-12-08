@@ -27,7 +27,8 @@ class CronExecutionSchedule(ExecutionSchedule):
 
         :param timezone:
             The value to assign to the timezone property of this CronExecutionSchedule.
-            Allowed values for this property are: "UTC"
+            Allowed values for this property are: "UTC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type timezone: str
 
         :param expression:

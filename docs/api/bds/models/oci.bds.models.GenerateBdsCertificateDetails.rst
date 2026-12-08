@@ -1,4 +1,4 @@
-GenerateBdsCertificateDetails
+﻿GenerateBdsCertificateDetails
 =============================
 
 .. currentmodule:: oci.bds.models

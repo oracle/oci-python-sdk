@@ -30,6 +30,8 @@ class GdpPipelineSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this GdpPipelineSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param display_name:
@@ -46,6 +48,8 @@ class GdpPipelineSummary(object):
 
         :param pipeline_type:
             The value to assign to the pipeline_type property of this GdpPipelineSummary.
+            Allowed values for this property are: "SENDER", "RECEIVER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type pipeline_type: str
 
         :param peering_region:
@@ -206,6 +210,9 @@ class GdpPipelineSummary(object):
         **[Required]** Gets the lifecycle_state of this GdpPipelineSummary.
         The current state of the pipeline.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this GdpPipelineSummary.
         :rtype: str
@@ -222,6 +229,9 @@ class GdpPipelineSummary(object):
         :param lifecycle_state: The lifecycle_state of this GdpPipelineSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -302,6 +312,9 @@ class GdpPipelineSummary(object):
         **[Required]** Gets the pipeline_type of this GdpPipelineSummary.
         Type of pipeline. Can be SENDER or RECEIVER.
 
+        Allowed values for this property are: "SENDER", "RECEIVER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The pipeline_type of this GdpPipelineSummary.
         :rtype: str
@@ -318,6 +331,9 @@ class GdpPipelineSummary(object):
         :param pipeline_type: The pipeline_type of this GdpPipelineSummary.
         :type: str
         """
+        allowed_values = ["SENDER", "RECEIVER"]
+        if not value_allowed_none_or_none_sentinel(pipeline_type, allowed_values):
+            pipeline_type = 'UNKNOWN_ENUM_VALUE'
         self._pipeline_type = pipeline_type
 
     @property

@@ -39,6 +39,8 @@ class BitbucketServerFilter(Filter):
 
         :param trigger_source:
             The value to assign to the trigger_source property of this BitbucketServerFilter.
+            Allowed values for this property are: "GITHUB", "GITLAB", "GITLAB_SERVER", "BITBUCKET_CLOUD", "BITBUCKET_SERVER", "VBS", "DEVOPS_CODE_REPOSITORY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type trigger_source: str
 
         :param events:
@@ -93,8 +95,7 @@ class BitbucketServerFilter(Filter):
         :type: list[str]
         """
         allowed_values = ["PUSH", "PULL_REQUEST_OPENED", "PULL_REQUEST_MODIFIED", "PULL_REQUEST_MERGED"]
-        if events:
-            events[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in events]
+        events = (events if events is None or events is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in events])
         self._events = events
 
     @property

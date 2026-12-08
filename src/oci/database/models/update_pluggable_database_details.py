@@ -30,17 +30,24 @@ class UpdatePluggableDatabaseDetails(object):
             The value to assign to the defined_tags property of this UpdatePluggableDatabaseDetails.
         :type defined_tags: dict(str, dict(str, object))
 
+        :param workload_identity_config:
+            The value to assign to the workload_identity_config property of this UpdatePluggableDatabaseDetails.
+        :type workload_identity_config: oci.database.models.WorkloadIdentityConfigDetails
+
         """
         self.swagger_types = {
             'freeform_tags': 'dict(str, str)',
-            'defined_tags': 'dict(str, dict(str, object))'
+            'defined_tags': 'dict(str, dict(str, object))',
+            'workload_identity_config': 'WorkloadIdentityConfigDetails'
         }
         self.attribute_map = {
             'freeform_tags': 'freeformTags',
-            'defined_tags': 'definedTags'
+            'defined_tags': 'definedTags',
+            'workload_identity_config': 'workloadIdentityConfig'
         }
         self._freeform_tags = None
         self._defined_tags = None
+        self._workload_identity_config = None
 
     @property
     def freeform_tags(self):
@@ -105,6 +112,26 @@ class UpdatePluggableDatabaseDetails(object):
         :type: dict(str, dict(str, object))
         """
         self._defined_tags = defined_tags
+
+    @property
+    def workload_identity_config(self):
+        """
+        Gets the workload_identity_config of this UpdatePluggableDatabaseDetails.
+
+        :return: The workload_identity_config of this UpdatePluggableDatabaseDetails.
+        :rtype: oci.database.models.WorkloadIdentityConfigDetails
+        """
+        return self._workload_identity_config
+
+    @workload_identity_config.setter
+    def workload_identity_config(self, workload_identity_config):
+        """
+        Sets the workload_identity_config of this UpdatePluggableDatabaseDetails.
+
+        :param workload_identity_config: The workload_identity_config of this UpdatePluggableDatabaseDetails.
+        :type: oci.database.models.WorkloadIdentityConfigDetails
+        """
+        self._workload_identity_config = workload_identity_config
 
     def __repr__(self):
         return formatted_flat_dict(self)

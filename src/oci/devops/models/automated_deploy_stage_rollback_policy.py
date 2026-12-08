@@ -23,7 +23,8 @@ class AutomatedDeployStageRollbackPolicy(DeployStageRollbackPolicy):
 
         :param policy_type:
             The value to assign to the policy_type property of this AutomatedDeployStageRollbackPolicy.
-            Allowed values for this property are: "AUTOMATED_STAGE_ROLLBACK_POLICY", "NO_STAGE_ROLLBACK_POLICY"
+            Allowed values for this property are: "AUTOMATED_STAGE_ROLLBACK_POLICY", "NO_STAGE_ROLLBACK_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type policy_type: str
 
         """

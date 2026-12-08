@@ -1,4 +1,4 @@
-ProtectedDatabaseSummary
+﻿ProtectedDatabaseSummary
 ========================
 
 .. currentmodule:: oci.recovery.models

@@ -1,4 +1,4 @@
-CreateBdsCapacityReportDetails
+﻿CreateBdsCapacityReportDetails
 ==============================
 
 .. currentmodule:: oci.bds.models

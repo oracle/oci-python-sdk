@@ -1,4 +1,4 @@
-CreateDataSafePrivateEndpointDetails
+﻿CreateDataSafePrivateEndpointDetails
 ====================================
 
 .. currentmodule:: oci.data_safe.models

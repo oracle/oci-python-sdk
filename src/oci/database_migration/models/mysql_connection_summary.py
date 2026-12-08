@@ -23,7 +23,8 @@ class MysqlConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this MysqlConnectionSummary.
-            Allowed values for this property are: "MYSQL", "ORACLE"
+            Allowed values for this property are: "MYSQL", "ORACLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param id:
@@ -56,6 +57,8 @@ class MysqlConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MysqlConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -92,6 +95,8 @@ class MysqlConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this MysqlConnectionSummary.
+            Allowed values for this property are: "AMAZON_AURORA_MYSQL", "AMAZON_RDS_MYSQL", "AZURE_MYSQL", "GOOGLE_CLOUD_SQL_MYSQL", "MYSQL_SERVER", "OCI_MYSQL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param host:
@@ -108,10 +113,14 @@ class MysqlConnectionSummary(ConnectionSummary):
 
         :param security_protocol:
             The value to assign to the security_protocol property of this MysqlConnectionSummary.
+            Allowed values for this property are: "PLAIN", "TLS", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_protocol: str
 
         :param ssl_mode:
             The value to assign to the ssl_mode property of this MysqlConnectionSummary.
+            Allowed values for this property are: "DISABLED", "PREFERRED", "REQUIRED", "VERIFY_CA", "VERIFY_IDENTITY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type ssl_mode: str
 
         :param additional_attributes:
@@ -211,6 +220,9 @@ class MysqlConnectionSummary(ConnectionSummary):
         The type of MySQL source or target connection.
         Example: OCI_MYSQL represents OCI MySQL HeatWave Database Service
 
+        Allowed values for this property are: "AMAZON_AURORA_MYSQL", "AMAZON_RDS_MYSQL", "AZURE_MYSQL", "GOOGLE_CLOUD_SQL_MYSQL", "MYSQL_SERVER", "OCI_MYSQL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this MysqlConnectionSummary.
         :rtype: str
@@ -228,6 +240,9 @@ class MysqlConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this MysqlConnectionSummary.
         :type: str
         """
+        allowed_values = ["AMAZON_AURORA_MYSQL", "AMAZON_RDS_MYSQL", "AZURE_MYSQL", "GOOGLE_CLOUD_SQL_MYSQL", "MYSQL_SERVER", "OCI_MYSQL"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property
@@ -308,6 +323,9 @@ class MysqlConnectionSummary(ConnectionSummary):
         **[Required]** Gets the security_protocol of this MysqlConnectionSummary.
         Security Type for MySQL.
 
+        Allowed values for this property are: "PLAIN", "TLS", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The security_protocol of this MysqlConnectionSummary.
         :rtype: str
@@ -324,6 +342,9 @@ class MysqlConnectionSummary(ConnectionSummary):
         :param security_protocol: The security_protocol of this MysqlConnectionSummary.
         :type: str
         """
+        allowed_values = ["PLAIN", "TLS", "MTLS"]
+        if not value_allowed_none_or_none_sentinel(security_protocol, allowed_values):
+            security_protocol = 'UNKNOWN_ENUM_VALUE'
         self._security_protocol = security_protocol
 
     @property
@@ -331,6 +352,9 @@ class MysqlConnectionSummary(ConnectionSummary):
         """
         Gets the ssl_mode of this MysqlConnectionSummary.
         SSL modes for MySQL.
+
+        Allowed values for this property are: "DISABLED", "PREFERRED", "REQUIRED", "VERIFY_CA", "VERIFY_IDENTITY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The ssl_mode of this MysqlConnectionSummary.
@@ -348,6 +372,9 @@ class MysqlConnectionSummary(ConnectionSummary):
         :param ssl_mode: The ssl_mode of this MysqlConnectionSummary.
         :type: str
         """
+        allowed_values = ["DISABLED", "PREFERRED", "REQUIRED", "VERIFY_CA", "VERIFY_IDENTITY"]
+        if not value_allowed_none_or_none_sentinel(ssl_mode, allowed_values):
+            ssl_mode = 'UNKNOWN_ENUM_VALUE'
         self._ssl_mode = ssl_mode
 
     @property

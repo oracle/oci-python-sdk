@@ -1,4 +1,4 @@
-GuardrailVersionCollection
+﻿GuardrailVersionCollection
 ==========================
 
 .. currentmodule:: oci.generative_ai_inference.models

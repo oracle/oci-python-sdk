@@ -38,10 +38,14 @@ class AdminTermVersionSummary(object):
 
         :param status:
             The value to assign to the status property of this AdminTermVersionSummary.
+            Allowed values for this property are: "AVAILABLE", "NOT_AVAILABLE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AdminTermVersionSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -205,6 +209,9 @@ class AdminTermVersionSummary(object):
         **[Required]** Gets the status of this AdminTermVersionSummary.
         The current status for the term version.
 
+        Allowed values for this property are: "AVAILABLE", "NOT_AVAILABLE", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this AdminTermVersionSummary.
         :rtype: str
@@ -221,6 +228,9 @@ class AdminTermVersionSummary(object):
         :param status: The status of this AdminTermVersionSummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "NOT_AVAILABLE", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property
@@ -228,6 +238,9 @@ class AdminTermVersionSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this AdminTermVersionSummary.
         The current state for the Term version.
+
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this AdminTermVersionSummary.
@@ -245,6 +258,9 @@ class AdminTermVersionSummary(object):
         :param lifecycle_state: The lifecycle_state of this AdminTermVersionSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

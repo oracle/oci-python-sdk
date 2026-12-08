@@ -23,7 +23,8 @@ class ForwardToBackendSet(Action):
 
         :param name:
             The value to assign to the name property of this ForwardToBackendSet.
-            Allowed values for this property are: "FORWARD_TO_BACKENDSET"
+            Allowed values for this property are: "FORWARD_TO_BACKENDSET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type name: str
 
         :param backend_set_name:

@@ -23,7 +23,8 @@ class SubsetScopeForAllObjects(SubsetScope):
 
         :param scope_type:
             The value to assign to the scope_type property of this SubsetScopeForAllObjects.
-            Allowed values for this property are: "ALL", "SPECIFIC"
+            Allowed values for this property are: "ALL", "SPECIFIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type scope_type: str
 
         :param schema_name:

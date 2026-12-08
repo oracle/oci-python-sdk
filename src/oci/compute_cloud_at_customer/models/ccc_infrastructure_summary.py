@@ -46,10 +46,14 @@ class CccInfrastructureSummary(object):
 
         :param connection_state:
             The value to assign to the connection_state property of this CccInfrastructureSummary.
+            Allowed values for this property are: "REJECT", "REQUEST", "READY", "CONNECTED", "DISCONNECTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_state: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this CccInfrastructureSummary.
+            Allowed values for this property are: "ACTIVE", "NEEDS_ATTENTION", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:
@@ -285,6 +289,9 @@ class CccInfrastructureSummary(object):
         Gets the connection_state of this CccInfrastructureSummary.
         The current connection state of the infrastructure.
 
+        Allowed values for this property are: "REJECT", "REQUEST", "READY", "CONNECTED", "DISCONNECTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The connection_state of this CccInfrastructureSummary.
         :rtype: str
@@ -301,6 +308,9 @@ class CccInfrastructureSummary(object):
         :param connection_state: The connection_state of this CccInfrastructureSummary.
         :type: str
         """
+        allowed_values = ["REJECT", "REQUEST", "READY", "CONNECTED", "DISCONNECTED"]
+        if not value_allowed_none_or_none_sentinel(connection_state, allowed_values):
+            connection_state = 'UNKNOWN_ENUM_VALUE'
         self._connection_state = connection_state
 
     @property
@@ -308,6 +318,9 @@ class CccInfrastructureSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this CccInfrastructureSummary.
         The current state of the Compute Cloud@Customer infrastructure.
+
+        Allowed values for this property are: "ACTIVE", "NEEDS_ATTENTION", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this CccInfrastructureSummary.
@@ -325,6 +338,9 @@ class CccInfrastructureSummary(object):
         :param lifecycle_state: The lifecycle_state of this CccInfrastructureSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "NEEDS_ATTENTION", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

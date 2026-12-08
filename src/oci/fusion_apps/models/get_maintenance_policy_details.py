@@ -28,10 +28,14 @@ class GetMaintenancePolicyDetails(object):
 
         :param monthly_patching_override:
             The value to assign to the monthly_patching_override property of this GetMaintenancePolicyDetails.
+            Allowed values for this property are: "ENABLED", "DISABLED", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type monthly_patching_override: str
 
         :param environment_maintenance_override:
             The value to assign to the environment_maintenance_override property of this GetMaintenancePolicyDetails.
+            Allowed values for this property are: "PROD", "NON_PROD", "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type environment_maintenance_override: str
 
         """
@@ -75,6 +79,9 @@ class GetMaintenancePolicyDetails(object):
         Gets the monthly_patching_override of this GetMaintenancePolicyDetails.
         Whether the Fusion environment will be updated monthly or updated on the quarterly cycle. This setting overrides the monthly patching setting of its Fusion environment family.
 
+        Allowed values for this property are: "ENABLED", "DISABLED", "NONE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The monthly_patching_override of this GetMaintenancePolicyDetails.
         :rtype: str
@@ -91,6 +98,9 @@ class GetMaintenancePolicyDetails(object):
         :param monthly_patching_override: The monthly_patching_override of this GetMaintenancePolicyDetails.
         :type: str
         """
+        allowed_values = ["ENABLED", "DISABLED", "NONE"]
+        if not value_allowed_none_or_none_sentinel(monthly_patching_override, allowed_values):
+            monthly_patching_override = 'UNKNOWN_ENUM_VALUE'
         self._monthly_patching_override = monthly_patching_override
 
     @property
@@ -98,6 +108,9 @@ class GetMaintenancePolicyDetails(object):
         """
         Gets the environment_maintenance_override of this GetMaintenancePolicyDetails.
         User choice to upgrade both production and non-production environments at the same time. Overrides the Fusion environment family setting.
+
+        Allowed values for this property are: "PROD", "NON_PROD", "NONE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The environment_maintenance_override of this GetMaintenancePolicyDetails.
@@ -115,6 +128,9 @@ class GetMaintenancePolicyDetails(object):
         :param environment_maintenance_override: The environment_maintenance_override of this GetMaintenancePolicyDetails.
         :type: str
         """
+        allowed_values = ["PROD", "NON_PROD", "NONE"]
+        if not value_allowed_none_or_none_sentinel(environment_maintenance_override, allowed_values):
+            environment_maintenance_override = 'UNKNOWN_ENUM_VALUE'
         self._environment_maintenance_override = environment_maintenance_override
 
     def __repr__(self):

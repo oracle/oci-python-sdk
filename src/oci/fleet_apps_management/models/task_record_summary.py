@@ -34,10 +34,14 @@ class TaskRecordSummary(object):
 
         :param type:
             The value to assign to the type property of this TaskRecordSummary.
+            Allowed values for this property are: "USER_DEFINED", "ORACLE_DEFINED", "SYSTEM_DEFINED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this TaskRecordSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", "DELETING", "FAILED", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -217,6 +221,9 @@ class TaskRecordSummary(object):
         **[Required]** Gets the type of this TaskRecordSummary.
         Task type.
 
+        Allowed values for this property are: "USER_DEFINED", "ORACLE_DEFINED", "SYSTEM_DEFINED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this TaskRecordSummary.
         :rtype: str
@@ -233,6 +240,9 @@ class TaskRecordSummary(object):
         :param type: The type of this TaskRecordSummary.
         :type: str
         """
+        allowed_values = ["USER_DEFINED", "ORACLE_DEFINED", "SYSTEM_DEFINED"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property
@@ -240,6 +250,9 @@ class TaskRecordSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this TaskRecordSummary.
         The current state of the task record.
+
+        Allowed values for this property are: "ACTIVE", "INACTIVE", "DELETED", "DELETING", "FAILED", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this TaskRecordSummary.
@@ -257,6 +270,9 @@ class TaskRecordSummary(object):
         :param lifecycle_state: The lifecycle_state of this TaskRecordSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE", "DELETED", "DELETING", "FAILED", "UPDATING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

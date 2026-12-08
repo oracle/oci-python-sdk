@@ -119,8 +119,7 @@ class SpmEvolveTaskParameters(object):
         :type: list[str]
         """
         allowed_values = ["AUTO", "AUTOMATIC_WORKLOAD_REPOSITORY", "CURSOR_CACHE", "SQL_TUNING_SET"]
-        if alternate_plan_sources:
-            alternate_plan_sources[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in alternate_plan_sources]
+        alternate_plan_sources = (alternate_plan_sources if alternate_plan_sources is None or alternate_plan_sources is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in alternate_plan_sources])
         self._alternate_plan_sources = alternate_plan_sources
 
     @property
@@ -149,8 +148,7 @@ class SpmEvolveTaskParameters(object):
         :type: list[str]
         """
         allowed_values = ["AUTO", "EXISTING", "NEW"]
-        if alternate_plan_baselines:
-            alternate_plan_baselines[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in alternate_plan_baselines]
+        alternate_plan_baselines = (alternate_plan_baselines if alternate_plan_baselines is None or alternate_plan_baselines is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in alternate_plan_baselines])
         self._alternate_plan_baselines = alternate_plan_baselines
 
     @property

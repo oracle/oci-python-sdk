@@ -23,7 +23,8 @@ class DedicatedAiClusterHostingCapacity(DedicatedAiClusterCapacity):
 
         :param capacity_type:
             The value to assign to the capacity_type property of this DedicatedAiClusterHostingCapacity.
-            Allowed values for this property are: "HOSTING_CAPACITY"
+            Allowed values for this property are: "HOSTING_CAPACITY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type capacity_type: str
 
         :param total_endpoint_capacity:

@@ -50,6 +50,8 @@ class QueueSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this QueueSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -266,6 +268,9 @@ class QueueSummary(object):
         **[Required]** Gets the lifecycle_state of this QueueSummary.
         The current state of the queue.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this QueueSummary.
         :rtype: str
@@ -282,6 +287,9 @@ class QueueSummary(object):
         :param lifecycle_state: The lifecycle_state of this QueueSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -436,8 +444,7 @@ class QueueSummary(object):
         :type: list[str]
         """
         allowed_values = ["CONSUMER_GROUPS", "LARGE_MESSAGES"]
-        if capabilities:
-            capabilities[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in capabilities]
+        capabilities = (capabilities if capabilities is None or capabilities is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in capabilities])
         self._capabilities = capabilities
 
     def __repr__(self):

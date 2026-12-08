@@ -42,6 +42,8 @@ class MigrationPlanSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MigrationPlanSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -271,6 +273,9 @@ class MigrationPlanSummary(object):
         **[Required]** Gets the lifecycle_state of this MigrationPlanSummary.
         The current state of the migration plan.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this MigrationPlanSummary.
         :rtype: str
@@ -287,6 +292,9 @@ class MigrationPlanSummary(object):
         :param lifecycle_state: The lifecycle_state of this MigrationPlanSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "NEEDS_ATTENTION", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

@@ -1,4 +1,4 @@
-UpdateOnPremConnectorDetails
+﻿UpdateOnPremConnectorDetails
 ============================
 
 .. currentmodule:: oci.data_safe.models

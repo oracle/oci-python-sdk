@@ -23,7 +23,8 @@ class NoContentValidation(ContentValidation):
 
         :param validation_type:
             The value to assign to the validation_type property of this NoContentValidation.
-            Allowed values for this property are: "NONE"
+            Allowed values for this property are: "NONE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type validation_type: str
 
         """

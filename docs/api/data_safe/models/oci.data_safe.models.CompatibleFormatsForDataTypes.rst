@@ -1,4 +1,4 @@
-CompatibleFormatsForDataTypes
+﻿CompatibleFormatsForDataTypes
 =============================
 
 .. currentmodule:: oci.data_safe.models

@@ -76,10 +76,14 @@ class RemediationRunSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this RemediationRunSummary.
+            Allowed values for this property are: "ACCEPTED", "CANCELED", "CANCELING", "FAILED", "IN_PROGRESS", "SUCCEEDED", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param remediation_run_source:
             The value to assign to the remediation_run_source property of this RemediationRunSummary.
+            Allowed values for this property are: "MANUAL", "KNOWLEDGE_BASE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type remediation_run_source: str
 
         :param freeform_tags:
@@ -398,6 +402,9 @@ class RemediationRunSummary(object):
         **[Required]** Gets the lifecycle_state of this RemediationRunSummary.
         The current lifecycle state of the remediation run.
 
+        Allowed values for this property are: "ACCEPTED", "CANCELED", "CANCELING", "FAILED", "IN_PROGRESS", "SUCCEEDED", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this RemediationRunSummary.
         :rtype: str
@@ -414,6 +421,9 @@ class RemediationRunSummary(object):
         :param lifecycle_state: The lifecycle_state of this RemediationRunSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "CANCELED", "CANCELING", "FAILED", "IN_PROGRESS", "SUCCEEDED", "DELETING", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -421,6 +431,9 @@ class RemediationRunSummary(object):
         """
         **[Required]** Gets the remediation_run_source of this RemediationRunSummary.
         The source from which the remediation run was triggered.
+
+        Allowed values for this property are: "MANUAL", "KNOWLEDGE_BASE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The remediation_run_source of this RemediationRunSummary.
@@ -438,6 +451,9 @@ class RemediationRunSummary(object):
         :param remediation_run_source: The remediation_run_source of this RemediationRunSummary.
         :type: str
         """
+        allowed_values = ["MANUAL", "KNOWLEDGE_BASE"]
+        if not value_allowed_none_or_none_sentinel(remediation_run_source, allowed_values):
+            remediation_run_source = 'UNKNOWN_ENUM_VALUE'
         self._remediation_run_source = remediation_run_source
 
     @property

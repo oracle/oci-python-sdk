@@ -1,4 +1,4 @@
-GenerateUserAssessmentReportDetails
+﻿GenerateUserAssessmentReportDetails
 ===================================
 
 .. currentmodule:: oci.data_safe.models

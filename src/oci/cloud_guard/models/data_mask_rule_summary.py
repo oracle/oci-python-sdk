@@ -363,8 +363,7 @@ class DataMaskRuleSummary(object):
         :type: list[str]
         """
         allowed_values = ["ACTOR", "PII", "PHI", "FINANCIAL", "LOCATION", "CUSTOM"]
-        if data_mask_categories:
-            data_mask_categories[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in data_mask_categories]
+        data_mask_categories = (data_mask_categories if data_mask_categories is None or data_mask_categories is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in data_mask_categories])
         self._data_mask_categories = data_mask_categories
 
     @property

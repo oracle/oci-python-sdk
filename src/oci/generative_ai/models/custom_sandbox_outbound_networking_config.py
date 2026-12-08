@@ -24,7 +24,8 @@ class CustomSandboxOutboundNetworkingConfig(SandboxOutboundNetworkingConfig):
 
         :param network_mode:
             The value to assign to the network_mode property of this CustomSandboxOutboundNetworkingConfig.
-            Allowed values for this property are: "MANAGED", "CUSTOM"
+            Allowed values for this property are: "MANAGED", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type network_mode: str
 
         :param subnet_id:

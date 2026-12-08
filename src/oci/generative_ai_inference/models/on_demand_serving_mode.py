@@ -47,7 +47,27 @@ class OnDemandServingMode(ServingMode):
     def model_id(self):
         """
         **[Required]** Gets the model_id of this OnDemandServingMode.
-        The unique ID of a model to use. You can use the :func:`list_models` API to list the available models.
+        The ID of the on-demand model or routing profile to use. Use ListModels to list available models and ListRoutingProfiles to list available routing profiles.
+
+        For Chat, EmbedText, and RerankText, a region-only routing profile requires
+        `<routing-profile-ocid>/<model-id>`.
+        The routing profile must belong to the region receiving the request. The model ID
+        selects the model for this request; it does not change the stored profile.
+        The separator is the first `/` after the complete routing profile OCID. The remaining
+        model ID is preserved, including any `/` characters. Do not URL-encode this value.
+        A direct model ID, including a provider-qualified ID containing `/`, remains a direct
+        model ID and is not interpreted as a routing profile reference.
+
+        Use a model-bound routing profile's OCID without a model suffix to select its stored
+        model. A region-only profile without a model suffix, a model-bound profile with a
+        model suffix, an empty suffix, and a suffix referencing another routing profile or
+        a dedicated endpoint are invalid. The compound form is supported for Chat, EmbedText,
+        and RerankText only; it does not enable unsupported API/model combinations or other
+        operations using this serving mode. The profile's allowed regions constrain every
+        execution attempt. Providing both a routing profile and the
+        opc-genai-preferred-routing-regions header returns HTTP 400, even if their regions match.
+        Existing profile READ and operation-specific model authorization still apply; the
+        inference compartment is not replaced by the profile's compartment.
 
 
         :return: The model_id of this OnDemandServingMode.
@@ -59,7 +79,27 @@ class OnDemandServingMode(ServingMode):
     def model_id(self, model_id):
         """
         Sets the model_id of this OnDemandServingMode.
-        The unique ID of a model to use. You can use the :func:`list_models` API to list the available models.
+        The ID of the on-demand model or routing profile to use. Use ListModels to list available models and ListRoutingProfiles to list available routing profiles.
+
+        For Chat, EmbedText, and RerankText, a region-only routing profile requires
+        `<routing-profile-ocid>/<model-id>`.
+        The routing profile must belong to the region receiving the request. The model ID
+        selects the model for this request; it does not change the stored profile.
+        The separator is the first `/` after the complete routing profile OCID. The remaining
+        model ID is preserved, including any `/` characters. Do not URL-encode this value.
+        A direct model ID, including a provider-qualified ID containing `/`, remains a direct
+        model ID and is not interpreted as a routing profile reference.
+
+        Use a model-bound routing profile's OCID without a model suffix to select its stored
+        model. A region-only profile without a model suffix, a model-bound profile with a
+        model suffix, an empty suffix, and a suffix referencing another routing profile or
+        a dedicated endpoint are invalid. The compound form is supported for Chat, EmbedText,
+        and RerankText only; it does not enable unsupported API/model combinations or other
+        operations using this serving mode. The profile's allowed regions constrain every
+        execution attempt. Providing both a routing profile and the
+        opc-genai-preferred-routing-regions header returns HTTP 400, even if their regions match.
+        Existing profile READ and operation-specific model authorization still apply; the
+        inference compartment is not replaced by the profile's compartment.
 
 
         :param model_id: The model_id of this OnDemandServingMode.

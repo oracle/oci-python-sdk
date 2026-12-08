@@ -1,4 +1,4 @@
-CreateUserAssessmentDetails
+﻿CreateUserAssessmentDetails
 ===========================
 
 .. currentmodule:: oci.data_safe.models

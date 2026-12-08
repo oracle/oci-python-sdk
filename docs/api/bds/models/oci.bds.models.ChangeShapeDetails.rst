@@ -1,4 +1,4 @@
-ChangeShapeDetails
+﻿ChangeShapeDetails
 ==================
 
 .. currentmodule:: oci.bds.models

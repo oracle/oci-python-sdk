@@ -23,7 +23,8 @@ class OracleGuestOsGoalVersionDetails(GuestOsGoalVersionDetails):
 
         :param goal_type:
             The value to assign to the goal_type property of this OracleGuestOsGoalVersionDetails.
-            Allowed values for this property are: "GUEST_OS_ORACLE_IMAGE"
+            Allowed values for this property are: "GUEST_OS_ORACLE_IMAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type goal_type: str
 
         :param goal_version:

@@ -1,4 +1,4 @@
-UpdateLoadBalancerShapeDetails
+﻿UpdateLoadBalancerShapeDetails
 ==============================
 
 .. currentmodule:: oci.load_balancer.models

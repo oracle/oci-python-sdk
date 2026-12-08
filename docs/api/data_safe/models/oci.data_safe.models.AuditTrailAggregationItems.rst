@@ -1,4 +1,4 @@
-AuditTrailAggregationItems
+﻿AuditTrailAggregationItems
 ==========================
 
 .. currentmodule:: oci.data_safe.models

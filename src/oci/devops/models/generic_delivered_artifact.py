@@ -31,7 +31,8 @@ class GenericDeliveredArtifact(DeliveredArtifact):
 
         :param artifact_type:
             The value to assign to the artifact_type property of this GenericDeliveredArtifact.
-            Allowed values for this property are: "GENERIC_ARTIFACT", "OCIR"
+            Allowed values for this property are: "GENERIC_ARTIFACT", "OCIR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type artifact_type: str
 
         :param artifact_repository_id:

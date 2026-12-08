@@ -1,4 +1,4 @@
-TimeAndHorizontalScalingConfig
+﻿TimeAndHorizontalScalingConfig
 ==============================
 
 .. currentmodule:: oci.bds.models

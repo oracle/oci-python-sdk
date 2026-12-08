@@ -23,7 +23,8 @@ class GiFiltersDiscovery(GiFleetDiscoveryDetails):
 
         :param strategy:
             The value to assign to the strategy property of this GiFiltersDiscovery.
-            Allowed values for this property are: "SEARCH_QUERY", "FILTERS", "TARGET_LIST", "DISCOVERY_RESULTS"
+            Allowed values for this property are: "SEARCH_QUERY", "FILTERS", "TARGET_LIST", "DISCOVERY_RESULTS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy: str
 
         :param filters:

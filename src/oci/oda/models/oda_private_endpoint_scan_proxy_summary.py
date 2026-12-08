@@ -26,10 +26,14 @@ class OdaPrivateEndpointScanProxySummary(object):
 
         :param scan_listener_type:
             The value to assign to the scan_listener_type property of this OdaPrivateEndpointScanProxySummary.
+            Allowed values for this property are: "FQDN", "IP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type scan_listener_type: str
 
         :param protocol:
             The value to assign to the protocol property of this OdaPrivateEndpointScanProxySummary.
+            Allowed values for this property are: "TCP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type protocol: str
 
         :param scan_listener_infos:
@@ -38,6 +42,8 @@ class OdaPrivateEndpointScanProxySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OdaPrivateEndpointScanProxySummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -102,6 +108,9 @@ class OdaPrivateEndpointScanProxySummary(object):
         **[Required]** Gets the scan_listener_type of this OdaPrivateEndpointScanProxySummary.
         Type indicating whether Scan listener is specified by its FQDN or list of IPs
 
+        Allowed values for this property are: "FQDN", "IP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The scan_listener_type of this OdaPrivateEndpointScanProxySummary.
         :rtype: str
@@ -118,6 +127,9 @@ class OdaPrivateEndpointScanProxySummary(object):
         :param scan_listener_type: The scan_listener_type of this OdaPrivateEndpointScanProxySummary.
         :type: str
         """
+        allowed_values = ["FQDN", "IP"]
+        if not value_allowed_none_or_none_sentinel(scan_listener_type, allowed_values):
+            scan_listener_type = 'UNKNOWN_ENUM_VALUE'
         self._scan_listener_type = scan_listener_type
 
     @property
@@ -125,6 +137,9 @@ class OdaPrivateEndpointScanProxySummary(object):
         """
         **[Required]** Gets the protocol of this OdaPrivateEndpointScanProxySummary.
         The protocol used for communication between client, scanProxy and RAC's scan listeners
+
+        Allowed values for this property are: "TCP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The protocol of this OdaPrivateEndpointScanProxySummary.
@@ -142,6 +157,9 @@ class OdaPrivateEndpointScanProxySummary(object):
         :param protocol: The protocol of this OdaPrivateEndpointScanProxySummary.
         :type: str
         """
+        allowed_values = ["TCP"]
+        if not value_allowed_none_or_none_sentinel(protocol, allowed_values):
+            protocol = 'UNKNOWN_ENUM_VALUE'
         self._protocol = protocol
 
     @property
@@ -174,6 +192,9 @@ class OdaPrivateEndpointScanProxySummary(object):
         Gets the lifecycle_state of this OdaPrivateEndpointScanProxySummary.
         The current state of the ODA Private Endpoint Scan Proxy.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OdaPrivateEndpointScanProxySummary.
         :rtype: str
@@ -190,6 +211,9 @@ class OdaPrivateEndpointScanProxySummary(object):
         :param lifecycle_state: The lifecycle_state of this OdaPrivateEndpointScanProxySummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

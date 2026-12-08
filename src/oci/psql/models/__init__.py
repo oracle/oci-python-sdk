@@ -6,6 +6,12 @@
 
 from __future__ import absolute_import
 
+from .autoscaling_execution_schedule import AutoscalingExecutionSchedule
+from .autoscaling_metric import AutoscalingMetric
+from .autoscaling_policy import AutoscalingPolicy
+from .autoscaling_policy_details import AutoscalingPolicyDetails
+from .autoscaling_target import AutoscalingTarget
+from .autoscaling_threshold_rule import AutoscalingThresholdRule
 from .backup import Backup
 from .backup_collection import BackupCollection
 from .backup_copy_details import BackupCopyDetails
@@ -91,10 +97,13 @@ from .plain_text_password_details import PlainTextPasswordDetails
 from .point_in_time_db_system_source_details import PointInTimeDbSystemSourceDetails
 from .primary_db_instance_details import PrimaryDbInstanceDetails
 from .primary_db_system_source_details import PrimaryDbSystemSourceDetails
+from .read_replicas_autoscaling_target import ReadReplicasAutoscalingTarget
+from .read_replicas_autoscaling_target_capacity import ReadReplicasAutoscalingTargetCapacity
 from .replication_config import ReplicationConfig
 from .reset_master_user_password_details import ResetMasterUserPasswordDetails
 from .restart_db_instance_in_db_system_details import RestartDbInstanceInDbSystemDetails
 from .restore_db_system_details import RestoreDbSystemDetails
+from .scheduled_autoscaling_policy import ScheduledAutoscalingPolicy
 from .shape_collection import ShapeCollection
 from .shape_memory_options import ShapeMemoryOptions
 from .shape_ocpu_options import ShapeOcpuOptions
@@ -107,6 +116,7 @@ from .standard_pitr_policy import StandardPitrPolicy
 from .start_db_system_details import StartDbSystemDetails
 from .storage_details import StorageDetails
 from .switch_over_details import SwitchOverDetails
+from .threshold_autoscaling_policy import ThresholdAutoscalingPolicy
 from .update_backup_details import UpdateBackupDetails
 from .update_configuration_details import UpdateConfigurationDetails
 from .update_db_config_params import UpdateDbConfigParams
@@ -129,6 +139,12 @@ from .work_request_summary_collection import WorkRequestSummaryCollection
 
 # Maps type names to classes for psql services.
 psql_type_mapping = {
+    "AutoscalingExecutionSchedule": AutoscalingExecutionSchedule,
+    "AutoscalingMetric": AutoscalingMetric,
+    "AutoscalingPolicy": AutoscalingPolicy,
+    "AutoscalingPolicyDetails": AutoscalingPolicyDetails,
+    "AutoscalingTarget": AutoscalingTarget,
+    "AutoscalingThresholdRule": AutoscalingThresholdRule,
     "Backup": Backup,
     "BackupCollection": BackupCollection,
     "BackupCopyDetails": BackupCopyDetails,
@@ -214,10 +230,13 @@ psql_type_mapping = {
     "PointInTimeDbSystemSourceDetails": PointInTimeDbSystemSourceDetails,
     "PrimaryDbInstanceDetails": PrimaryDbInstanceDetails,
     "PrimaryDbSystemSourceDetails": PrimaryDbSystemSourceDetails,
+    "ReadReplicasAutoscalingTarget": ReadReplicasAutoscalingTarget,
+    "ReadReplicasAutoscalingTargetCapacity": ReadReplicasAutoscalingTargetCapacity,
     "ReplicationConfig": ReplicationConfig,
     "ResetMasterUserPasswordDetails": ResetMasterUserPasswordDetails,
     "RestartDbInstanceInDbSystemDetails": RestartDbInstanceInDbSystemDetails,
     "RestoreDbSystemDetails": RestoreDbSystemDetails,
+    "ScheduledAutoscalingPolicy": ScheduledAutoscalingPolicy,
     "ShapeCollection": ShapeCollection,
     "ShapeMemoryOptions": ShapeMemoryOptions,
     "ShapeOcpuOptions": ShapeOcpuOptions,
@@ -230,6 +249,7 @@ psql_type_mapping = {
     "StartDbSystemDetails": StartDbSystemDetails,
     "StorageDetails": StorageDetails,
     "SwitchOverDetails": SwitchOverDetails,
+    "ThresholdAutoscalingPolicy": ThresholdAutoscalingPolicy,
     "UpdateBackupDetails": UpdateBackupDetails,
     "UpdateConfigurationDetails": UpdateConfigurationDetails,
     "UpdateDbConfigParams": UpdateDbConfigParams,

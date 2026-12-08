@@ -1,4 +1,4 @@
-ChangeUserAssessmentCompartmentDetails
+﻿ChangeUserAssessmentCompartmentDetails
 ======================================
 
 .. currentmodule:: oci.data_safe.models

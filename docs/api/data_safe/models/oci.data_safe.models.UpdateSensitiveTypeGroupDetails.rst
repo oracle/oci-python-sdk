@@ -1,4 +1,4 @@
-UpdateSensitiveTypeGroupDetails
+﻿UpdateSensitiveTypeGroupDetails
 ===============================
 
 .. currentmodule:: oci.data_safe.models

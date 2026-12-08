@@ -23,7 +23,8 @@ class OciFssSysSecurity(OciFssSecurity):
 
         :param auth:
             The value to assign to the auth property of this OciFssSysSecurity.
-            Allowed values for this property are: "SYS"
+            Allowed values for this property are: "SYS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type auth: str
 
         :param is_encrypted_in_transit:

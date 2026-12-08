@@ -58,6 +58,8 @@ class OfferQuoteSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OfferQuoteSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -66,6 +68,8 @@ class OfferQuoteSummary(object):
 
         :param offer_quote_status:
             The value to assign to the offer_quote_status property of this OfferQuoteSummary.
+            Allowed values for this property are: "DRAFT", "PENDING_ISV", "PENDING_ISV_UPDATE", "PENDING_RESELLER", "RESELLER_ACCEPTED", "BUYER_ACCEPTED", "ACTIVE", "ENDED", "EXPIRED", "FAILED_SEND", "FAILED_ACCEPT", "FAILED_RESPOND", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type offer_quote_status: str
 
         :param reseller_information:
@@ -388,6 +392,9 @@ class OfferQuoteSummary(object):
         **[Required]** Gets the lifecycle_state of this OfferQuoteSummary.
         The current state of the offer quote.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OfferQuoteSummary.
         :rtype: str
@@ -404,6 +411,9 @@ class OfferQuoteSummary(object):
         :param lifecycle_state: The lifecycle_state of this OfferQuoteSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -436,6 +446,9 @@ class OfferQuoteSummary(object):
         Gets the offer_quote_status of this OfferQuoteSummary.
         The human readable representation of where the offer quote is at in its contract lifecycle.
 
+        Allowed values for this property are: "DRAFT", "PENDING_ISV", "PENDING_ISV_UPDATE", "PENDING_RESELLER", "RESELLER_ACCEPTED", "BUYER_ACCEPTED", "ACTIVE", "ENDED", "EXPIRED", "FAILED_SEND", "FAILED_ACCEPT", "FAILED_RESPOND", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The offer_quote_status of this OfferQuoteSummary.
         :rtype: str
@@ -452,6 +465,9 @@ class OfferQuoteSummary(object):
         :param offer_quote_status: The offer_quote_status of this OfferQuoteSummary.
         :type: str
         """
+        allowed_values = ["DRAFT", "PENDING_ISV", "PENDING_ISV_UPDATE", "PENDING_RESELLER", "RESELLER_ACCEPTED", "BUYER_ACCEPTED", "ACTIVE", "ENDED", "EXPIRED", "FAILED_SEND", "FAILED_ACCEPT", "FAILED_RESPOND"]
+        if not value_allowed_none_or_none_sentinel(offer_quote_status, allowed_values):
+            offer_quote_status = 'UNKNOWN_ENUM_VALUE'
         self._offer_quote_status = offer_quote_status
 
     @property

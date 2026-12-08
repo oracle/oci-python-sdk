@@ -1,4 +1,4 @@
-UpdateBdsCapacityReservationDetails
+﻿UpdateBdsCapacityReservationDetails
 ===================================
 
 .. currentmodule:: oci.bds.models

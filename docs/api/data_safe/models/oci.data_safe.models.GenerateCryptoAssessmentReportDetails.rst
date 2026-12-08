@@ -1,4 +1,4 @@
-GenerateCryptoAssessmentReportDetails
+﻿GenerateCryptoAssessmentReportDetails
 =====================================
 
 .. currentmodule:: oci.data_safe.models

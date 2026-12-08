@@ -356,8 +356,7 @@ class MatchingRule(object):
         :type: list[str]
         """
         allowed_values = ["ORACLE_LINUX", "UBUNTU", "WINDOWS_SERVER"]
-        if os_names:
-            os_names[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in os_names]
+        os_names = (os_names if os_names is None or os_names is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in os_names])
         self._os_names = os_names
 
     @property
@@ -386,8 +385,7 @@ class MatchingRule(object):
         :type: list[str]
         """
         allowed_values = ["X86_64", "AARCH64"]
-        if architectures:
-            architectures[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in architectures]
+        architectures = (architectures if architectures is None or architectures is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in architectures])
         self._architectures = architectures
 
     @property
@@ -416,8 +414,7 @@ class MatchingRule(object):
         :type: list[str]
         """
         allowed_values = ["ORACLE_LINUX_10", "ORACLE_LINUX_9", "ORACLE_LINUX_8", "ORACLE_LINUX_7", "ORACLE_LINUX_6", "WINDOWS_SERVER_2016", "WINDOWS_SERVER_2019", "WINDOWS_SERVER_2022", "WINDOWS_SERVER_2025", "WINDOWS_11", "ALL", "UBUNTU_20_04", "UBUNTU_22_04", "UBUNTU_24_04"]
-        if os_families:
-            os_families[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in os_families]
+        os_families = (os_families if os_families is None or os_families is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in os_families])
         self._os_families = os_families
 
     @property
@@ -446,8 +443,7 @@ class MatchingRule(object):
         :type: list[str]
         """
         allowed_values = ["NORMAL", "UNREACHABLE", "ERROR", "WARNING", "REGISTRATION_ERROR", "DELETING", "ONBOARDING", "REBOOTING"]
-        if statuses:
-            statuses[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in statuses]
+        statuses = (statuses if statuses is None or statuses is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in statuses])
         self._statuses = statuses
 
     @property
@@ -476,8 +472,7 @@ class MatchingRule(object):
         :type: list[str]
         """
         allowed_values = ["ON_PREMISE", "OCI_COMPUTE", "AZURE", "EC2", "GCP"]
-        if locations:
-            locations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in locations]
+        locations = (locations if locations is None or locations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in locations])
         self._locations = locations
 
     @property

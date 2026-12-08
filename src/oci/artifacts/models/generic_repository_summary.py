@@ -35,6 +35,8 @@ class GenericRepositorySummary(RepositorySummary):
 
         :param repository_type:
             The value to assign to the repository_type property of this GenericRepositorySummary.
+            Allowed values for this property are: "GENERIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type repository_type: str
 
         :param description:
@@ -47,6 +49,8 @@ class GenericRepositorySummary(RepositorySummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this GenericRepositorySummary.
+            Allowed values for this property are: "AVAILABLE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param freeform_tags:

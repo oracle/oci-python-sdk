@@ -23,7 +23,8 @@ class IPHashLoadBalancingMethod(LoadBalancingMethod):
 
         :param method:
             The value to assign to the method property of this IPHashLoadBalancingMethod.
-            Allowed values for this property are: "IP_HASH", "ROUND_ROBIN", "STICKY_COOKIE"
+            Allowed values for this property are: "IP_HASH", "ROUND_ROBIN", "STICKY_COOKIE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type method: str
 
         """

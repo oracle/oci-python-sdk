@@ -147,6 +147,10 @@ class AutonomousDwDatabase(object):
     #: This constant has a value of "LH"
     DB_WORKLOAD_LH = "LH"
 
+    #: A constant which can be used with the db_workload property of a AutonomousDwDatabase.
+    #: This constant has a value of "VEC"
+    DB_WORKLOAD_VEC = "VEC"
+
     #: A constant which can be used with the data_safe_status property of a AutonomousDwDatabase.
     #: This constant has a value of "REGISTERING"
     DATA_SAFE_STATUS_REGISTERING = "REGISTERING"
@@ -342,7 +346,8 @@ class AutonomousDwDatabase(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this AutonomousDwDatabase.
-            Allowed values for this property are: "PROVISIONING", "AVAILABLE", "STOPPING", "STOPPED", "STARTING", "TERMINATING", "TERMINATED", "UNAVAILABLE", "RESTORE_IN_PROGRESS", "RESTORE_FAILED", "BACKUP_IN_PROGRESS", "SCALE_IN_PROGRESS", "AVAILABLE_NEEDS_ATTENTION", "UPDATING", "MAINTENANCE_IN_PROGRESS", "RESTARTING", "RECREATING", "ROLE_CHANGE_IN_PROGRESS", "UPGRADING", "INACCESSIBLE", "STANDBY", "TRANSPORTING"
+            Allowed values for this property are: "PROVISIONING", "AVAILABLE", "STOPPING", "STOPPED", "STARTING", "TERMINATING", "TERMINATED", "UNAVAILABLE", "RESTORE_IN_PROGRESS", "RESTORE_FAILED", "BACKUP_IN_PROGRESS", "SCALE_IN_PROGRESS", "AVAILABLE_NEEDS_ATTENTION", "UPDATING", "MAINTENANCE_IN_PROGRESS", "RESTARTING", "RECREATING", "ROLE_CHANGE_IN_PROGRESS", "UPGRADING", "INACCESSIBLE", "STANDBY", "TRANSPORTING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -439,7 +444,8 @@ class AutonomousDwDatabase(object):
 
         :param compute_model:
             The value to assign to the compute_model property of this AutonomousDwDatabase.
-            Allowed values for this property are: "ECPU", "OCPU"
+            Allowed values for this property are: "ECPU", "OCPU", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type compute_model: str
 
         :param compute_count:
@@ -484,7 +490,8 @@ class AutonomousDwDatabase(object):
 
         :param infrastructure_type:
             The value to assign to the infrastructure_type property of this AutonomousDwDatabase.
-            Allowed values for this property are: "CLOUD", "CLOUD_AT_CUSTOMER"
+            Allowed values for this property are: "CLOUD", "CLOUD_AT_CUSTOMER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type infrastructure_type: str
 
         :param is_dedicated:
@@ -545,7 +552,8 @@ class AutonomousDwDatabase(object):
 
         :param license_model:
             The value to assign to the license_model property of this AutonomousDwDatabase.
-            Allowed values for this property are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE"
+            Allowed values for this property are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type license_model: str
 
         :param byol_compute_count_limit:
@@ -602,7 +610,8 @@ class AutonomousDwDatabase(object):
 
         :param db_workload:
             The value to assign to the db_workload property of this AutonomousDwDatabase.
-            Allowed values for this property are: "OLTP", "DW", "AJD", "APEX", "LH"
+            Allowed values for this property are: "OLTP", "DW", "AJD", "APEX", "LH", "VEC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type db_workload: str
 
         :param is_dev_tier:
@@ -635,17 +644,20 @@ class AutonomousDwDatabase(object):
 
         :param data_safe_status:
             The value to assign to the data_safe_status property of this AutonomousDwDatabase.
-            Allowed values for this property are: "REGISTERING", "REGISTERED", "DEREGISTERING", "NOT_REGISTERED", "FAILED"
+            Allowed values for this property are: "REGISTERING", "REGISTERED", "DEREGISTERING", "NOT_REGISTERED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type data_safe_status: str
 
         :param operations_insights_status:
             The value to assign to the operations_insights_status property of this AutonomousDwDatabase.
-            Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING"
+            Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operations_insights_status: str
 
         :param database_management_status:
             The value to assign to the database_management_status property of this AutonomousDwDatabase.
-            Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING"
+            Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_management_status: str
 
         :param time_maintenance_begin:
@@ -678,17 +690,20 @@ class AutonomousDwDatabase(object):
 
         :param open_mode:
             The value to assign to the open_mode property of this AutonomousDwDatabase.
-            Allowed values for this property are: "READ_ONLY", "READ_WRITE"
+            Allowed values for this property are: "READ_ONLY", "READ_WRITE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type open_mode: str
 
         :param refreshable_status:
             The value to assign to the refreshable_status property of this AutonomousDwDatabase.
-            Allowed values for this property are: "REFRESHING", "NOT_REFRESHING"
+            Allowed values for this property are: "REFRESHING", "NOT_REFRESHING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type refreshable_status: str
 
         :param refreshable_mode:
             The value to assign to the refreshable_mode property of this AutonomousDwDatabase.
-            Allowed values for this property are: "AUTOMATIC", "MANUAL"
+            Allowed values for this property are: "AUTOMATIC", "MANUAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type refreshable_mode: str
 
         :param source_id:
@@ -697,7 +712,8 @@ class AutonomousDwDatabase(object):
 
         :param permission_level:
             The value to assign to the permission_level property of this AutonomousDwDatabase.
-            Allowed values for this property are: "RESTRICTED", "UNRESTRICTED"
+            Allowed values for this property are: "RESTRICTED", "UNRESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type permission_level: str
 
         :param time_of_last_switchover:
@@ -734,7 +750,8 @@ class AutonomousDwDatabase(object):
 
         :param role:
             The value to assign to the role property of this AutonomousDwDatabase.
-            Allowed values for this property are: "PRIMARY", "STANDBY", "DISABLED_STANDBY", "BACKUP_COPY", "SNAPSHOT_STANDBY"
+            Allowed values for this property are: "PRIMARY", "STANDBY", "DISABLED_STANDBY", "BACKUP_COPY", "SNAPSHOT_STANDBY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type role: str
 
         :param available_upgrade_versions:
@@ -775,7 +792,8 @@ class AutonomousDwDatabase(object):
 
         :param dataguard_region_type:
             The value to assign to the dataguard_region_type property of this AutonomousDwDatabase.
-            Allowed values for this property are: "PRIMARY_DG_REGION", "REMOTE_STANDBY_DG_REGION"
+            Allowed values for this property are: "PRIMARY_DG_REGION", "REMOTE_STANDBY_DG_REGION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type dataguard_region_type: str
 
         :param time_data_guard_role_changed:
@@ -812,7 +830,8 @@ class AutonomousDwDatabase(object):
 
         :param autonomous_maintenance_schedule_type:
             The value to assign to the autonomous_maintenance_schedule_type property of this AutonomousDwDatabase.
-            Allowed values for this property are: "EARLY", "REGULAR"
+            Allowed values for this property are: "EARLY", "REGULAR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type autonomous_maintenance_schedule_type: str
 
         :param autonomous_database_maintenance_window:
@@ -849,7 +868,8 @@ class AutonomousDwDatabase(object):
 
         :param database_edition:
             The value to assign to the database_edition property of this AutonomousDwDatabase.
-            Allowed values for this property are: "STANDARD_EDITION", "ENTERPRISE_EDITION"
+            Allowed values for this property are: "STANDARD_EDITION", "ENTERPRISE_EDITION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_edition: str
 
         :param db_tools_details:
@@ -862,11 +882,14 @@ class AutonomousDwDatabase(object):
 
         :param local_disaster_recovery_type:
             The value to assign to the local_disaster_recovery_type property of this AutonomousDwDatabase.
+            Allowed values for this property are: "ADG", "BACKUP_BASED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type local_disaster_recovery_type: str
 
         :param disaster_recovery_region_type:
             The value to assign to the disaster_recovery_region_type property of this AutonomousDwDatabase.
-            Allowed values for this property are: "PRIMARY", "REMOTE"
+            Allowed values for this property are: "PRIMARY", "REMOTE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type disaster_recovery_region_type: str
 
         :param time_disaster_recovery_role_changed:
@@ -883,7 +906,8 @@ class AutonomousDwDatabase(object):
 
         :param net_services_architecture:
             The value to assign to the net_services_architecture property of this AutonomousDwDatabase.
-            Allowed values for this property are: "DEDICATED", "SHARED", "DRCP"
+            Allowed values for this property are: "DEDICATED", "SHARED", "DRCP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type net_services_architecture: str
 
         :param availability_domain:
@@ -916,7 +940,8 @@ class AutonomousDwDatabase(object):
 
         :param clone_type:
             The value to assign to the clone_type property of this AutonomousDwDatabase.
-            Allowed values for this property are: "FULL", "METADATA", "PARTIAL"
+            Allowed values for this property are: "FULL", "METADATA", "PARTIAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type clone_type: str
 
         :param additional_attributes:
@@ -1458,7 +1483,8 @@ class AutonomousDwDatabase(object):
         **[Required]** Gets the lifecycle_state of this AutonomousDwDatabase.
         The current state of the Autonomous AI Database.
 
-        Allowed values for this property are: "PROVISIONING", "AVAILABLE", "STOPPING", "STOPPED", "STARTING", "TERMINATING", "TERMINATED", "UNAVAILABLE", "RESTORE_IN_PROGRESS", "RESTORE_FAILED", "BACKUP_IN_PROGRESS", "SCALE_IN_PROGRESS", "AVAILABLE_NEEDS_ATTENTION", "UPDATING", "MAINTENANCE_IN_PROGRESS", "RESTARTING", "RECREATING", "ROLE_CHANGE_IN_PROGRESS", "UPGRADING", "INACCESSIBLE", "STANDBY", "TRANSPORTING"
+        Allowed values for this property are: "PROVISIONING", "AVAILABLE", "STOPPING", "STOPPED", "STARTING", "TERMINATING", "TERMINATED", "UNAVAILABLE", "RESTORE_IN_PROGRESS", "RESTORE_FAILED", "BACKUP_IN_PROGRESS", "SCALE_IN_PROGRESS", "AVAILABLE_NEEDS_ATTENTION", "UPDATING", "MAINTENANCE_IN_PROGRESS", "RESTARTING", "RECREATING", "ROLE_CHANGE_IN_PROGRESS", "UPGRADING", "INACCESSIBLE", "STANDBY", "TRANSPORTING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this AutonomousDwDatabase.
@@ -1478,9 +1504,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["PROVISIONING", "AVAILABLE", "STOPPING", "STOPPED", "STARTING", "TERMINATING", "TERMINATED", "UNAVAILABLE", "RESTORE_IN_PROGRESS", "RESTORE_FAILED", "BACKUP_IN_PROGRESS", "SCALE_IN_PROGRESS", "AVAILABLE_NEEDS_ATTENTION", "UPDATING", "MAINTENANCE_IN_PROGRESS", "RESTARTING", "RECREATING", "ROLE_CHANGE_IN_PROGRESS", "UPGRADING", "INACCESSIBLE", "STANDBY", "TRANSPORTING"]
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
-            raise ValueError(
-                f"Invalid value for `lifecycle_state`, must be None or one of {allowed_values}"
-            )
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -2055,7 +2079,8 @@ class AutonomousDwDatabase(object):
         Gets the compute_model of this AutonomousDwDatabase.
         The compute model of the Autonomous AI Database. This is required if using the `computeCount` parameter. If using `cpuCoreCount` then it is an error to specify `computeModel` to a non-null value. ECPU compute model is the recommended model and OCPU compute model is legacy.
 
-        Allowed values for this property are: "ECPU", "OCPU"
+        Allowed values for this property are: "ECPU", "OCPU", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The compute_model of this AutonomousDwDatabase.
@@ -2075,9 +2100,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["ECPU", "OCPU"]
         if not value_allowed_none_or_none_sentinel(compute_model, allowed_values):
-            raise ValueError(
-                f"Invalid value for `compute_model`, must be None or one of {allowed_values}"
-            )
+            compute_model = 'UNKNOWN_ENUM_VALUE'
         self._compute_model = compute_model
 
     @property
@@ -2362,7 +2385,8 @@ class AutonomousDwDatabase(object):
         Gets the infrastructure_type of this AutonomousDwDatabase.
         The infrastructure type this resource belongs to.
 
-        Allowed values for this property are: "CLOUD", "CLOUD_AT_CUSTOMER"
+        Allowed values for this property are: "CLOUD", "CLOUD_AT_CUSTOMER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The infrastructure_type of this AutonomousDwDatabase.
@@ -2382,9 +2406,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["CLOUD", "CLOUD_AT_CUSTOMER"]
         if not value_allowed_none_or_none_sentinel(infrastructure_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `infrastructure_type`, must be None or one of {allowed_values}"
-            )
+            infrastructure_type = 'UNKNOWN_ENUM_VALUE'
         self._infrastructure_type = infrastructure_type
 
     @property
@@ -2737,7 +2759,8 @@ class AutonomousDwDatabase(object):
         __ https://docs.oracle.com/en/cloud/paas/autonomous-database/index.html
         __ https://docs.oracle.com/en/cloud/paas/autonomous-database/index.html
 
-        Allowed values for this property are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE"
+        Allowed values for this property are: "LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The license_model of this AutonomousDwDatabase.
@@ -2765,9 +2788,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["LICENSE_INCLUDED", "BRING_YOUR_OWN_LICENSE"]
         if not value_allowed_none_or_none_sentinel(license_model, allowed_values):
-            raise ValueError(
-                f"Invalid value for `license_model`, must be None or one of {allowed_values}"
-            )
+            license_model = 'UNKNOWN_ENUM_VALUE'
         self._license_model = license_model
 
     @property
@@ -3167,19 +3188,19 @@ class AutonomousDwDatabase(object):
         """
         Gets the db_workload of this AutonomousDwDatabase.
         The Autonomous AI Database workload type. The following values are valid:
+
         - OLTP - indicates an Autonomous AI Transaction Processing database
         - DW - indicates an Autonomous AI Lakehouse database
         - AJD - indicates an Autonomous AI JSON Database
-        - APEX - indicates an Autonomous AI Database with the Oracle APEX AI Application Development workload type.
+        - APEX - indicates an Autonomous AI Database with the Oracle APEX Application Development workload type.
         - LH - indicates an Oracle Autonomous AI Lakehouse database
-
-        **Note** Starting December 2026, DW will not be supported as a valid value for this parameter.
+        - VEC - indicates an Autonomous AI Vector Database
         When creating an Autonomous AI Database, if this parameter is not specified, the default value is `OLTP`.
-
 
         This cannot be updated in parallel with any of the following: licenseModel, dbEdition, cpuCoreCount, computeCount, computeModel, adminPassword, whitelistedIps, isMTLSConnectionRequired, privateEndpointLabel, nsgIds, dbVersion, isRefreshable, dbName, scheduledOperations, dbToolsDetails, isLocalDataGuardEnabled, or isFreeTier.
 
-        Allowed values for this property are: "OLTP", "DW", "AJD", "APEX", "LH"
+        Allowed values for this property are: "OLTP", "DW", "AJD", "APEX", "LH", "VEC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The db_workload of this AutonomousDwDatabase.
@@ -3192,15 +3213,14 @@ class AutonomousDwDatabase(object):
         """
         Sets the db_workload of this AutonomousDwDatabase.
         The Autonomous AI Database workload type. The following values are valid:
+
         - OLTP - indicates an Autonomous AI Transaction Processing database
         - DW - indicates an Autonomous AI Lakehouse database
         - AJD - indicates an Autonomous AI JSON Database
-        - APEX - indicates an Autonomous AI Database with the Oracle APEX AI Application Development workload type.
+        - APEX - indicates an Autonomous AI Database with the Oracle APEX Application Development workload type.
         - LH - indicates an Oracle Autonomous AI Lakehouse database
-
-        **Note** Starting December 2026, DW will not be supported as a valid value for this parameter.
+        - VEC - indicates an Autonomous AI Vector Database
         When creating an Autonomous AI Database, if this parameter is not specified, the default value is `OLTP`.
-
 
         This cannot be updated in parallel with any of the following: licenseModel, dbEdition, cpuCoreCount, computeCount, computeModel, adminPassword, whitelistedIps, isMTLSConnectionRequired, privateEndpointLabel, nsgIds, dbVersion, isRefreshable, dbName, scheduledOperations, dbToolsDetails, isLocalDataGuardEnabled, or isFreeTier.
 
@@ -3208,11 +3228,9 @@ class AutonomousDwDatabase(object):
         :param db_workload: The db_workload of this AutonomousDwDatabase.
         :type: str
         """
-        allowed_values = ["OLTP", "DW", "AJD", "APEX", "LH"]
+        allowed_values = ["OLTP", "DW", "AJD", "APEX", "LH", "VEC"]
         if not value_allowed_none_or_none_sentinel(db_workload, allowed_values):
-            raise ValueError(
-                f"Invalid value for `db_workload`, must be None or one of {allowed_values}"
-            )
+            db_workload = 'UNKNOWN_ENUM_VALUE'
         self._db_workload = db_workload
 
     @property
@@ -3461,7 +3479,8 @@ class AutonomousDwDatabase(object):
         Gets the data_safe_status of this AutonomousDwDatabase.
         Status of the Data Safe registration for this Autonomous AI Database.
 
-        Allowed values for this property are: "REGISTERING", "REGISTERED", "DEREGISTERING", "NOT_REGISTERED", "FAILED"
+        Allowed values for this property are: "REGISTERING", "REGISTERED", "DEREGISTERING", "NOT_REGISTERED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The data_safe_status of this AutonomousDwDatabase.
@@ -3481,9 +3500,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["REGISTERING", "REGISTERED", "DEREGISTERING", "NOT_REGISTERED", "FAILED"]
         if not value_allowed_none_or_none_sentinel(data_safe_status, allowed_values):
-            raise ValueError(
-                f"Invalid value for `data_safe_status`, must be None or one of {allowed_values}"
-            )
+            data_safe_status = 'UNKNOWN_ENUM_VALUE'
         self._data_safe_status = data_safe_status
 
     @property
@@ -3492,7 +3509,8 @@ class AutonomousDwDatabase(object):
         Gets the operations_insights_status of this AutonomousDwDatabase.
         Status of Operations Insights for this Autonomous AI Database.
 
-        Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING"
+        Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The operations_insights_status of this AutonomousDwDatabase.
@@ -3512,9 +3530,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING"]
         if not value_allowed_none_or_none_sentinel(operations_insights_status, allowed_values):
-            raise ValueError(
-                f"Invalid value for `operations_insights_status`, must be None or one of {allowed_values}"
-            )
+            operations_insights_status = 'UNKNOWN_ENUM_VALUE'
         self._operations_insights_status = operations_insights_status
 
     @property
@@ -3523,7 +3539,8 @@ class AutonomousDwDatabase(object):
         Gets the database_management_status of this AutonomousDwDatabase.
         Status of Database Management for this Autonomous AI Database.
 
-        Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING"
+        Allowed values for this property are: "ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The database_management_status of this AutonomousDwDatabase.
@@ -3543,9 +3560,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["ENABLING", "ENABLED", "DISABLING", "NOT_ENABLED", "FAILED_ENABLING", "FAILED_DISABLING"]
         if not value_allowed_none_or_none_sentinel(database_management_status, allowed_values):
-            raise ValueError(
-                f"Invalid value for `database_management_status`, must be None or one of {allowed_values}"
-            )
+            database_management_status = 'UNKNOWN_ENUM_VALUE'
         self._database_management_status = database_management_status
 
     @property
@@ -3728,7 +3743,8 @@ class AutonomousDwDatabase(object):
 
         This cannot be updated in parallel with any of the following: cpuCoreCount, computeCount, computeModel, adminPassword, whitelistedIps, isMTLSConnectionRequired, dbVersion, isRefreshable, dbName, scheduledOperations, dbToolsDetails, or isFreeTier.
 
-        Allowed values for this property are: "READ_ONLY", "READ_WRITE"
+        Allowed values for this property are: "READ_ONLY", "READ_WRITE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The open_mode of this AutonomousDwDatabase.
@@ -3750,9 +3766,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["READ_ONLY", "READ_WRITE"]
         if not value_allowed_none_or_none_sentinel(open_mode, allowed_values):
-            raise ValueError(
-                f"Invalid value for `open_mode`, must be None or one of {allowed_values}"
-            )
+            open_mode = 'UNKNOWN_ENUM_VALUE'
         self._open_mode = open_mode
 
     @property
@@ -3761,7 +3775,8 @@ class AutonomousDwDatabase(object):
         Gets the refreshable_status of this AutonomousDwDatabase.
         The refresh status of the clone. REFRESHING indicates that the clone is currently being refreshed with data from the source Autonomous AI Database.
 
-        Allowed values for this property are: "REFRESHING", "NOT_REFRESHING"
+        Allowed values for this property are: "REFRESHING", "NOT_REFRESHING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The refreshable_status of this AutonomousDwDatabase.
@@ -3781,9 +3796,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["REFRESHING", "NOT_REFRESHING"]
         if not value_allowed_none_or_none_sentinel(refreshable_status, allowed_values):
-            raise ValueError(
-                f"Invalid value for `refreshable_status`, must be None or one of {allowed_values}"
-            )
+            refreshable_status = 'UNKNOWN_ENUM_VALUE'
         self._refreshable_status = refreshable_status
 
     @property
@@ -3792,7 +3805,8 @@ class AutonomousDwDatabase(object):
         Gets the refreshable_mode of this AutonomousDwDatabase.
         The refresh mode of the clone. AUTOMATIC indicates that the clone is automatically being refreshed with data from the source Autonomous AI Database.
 
-        Allowed values for this property are: "AUTOMATIC", "MANUAL"
+        Allowed values for this property are: "AUTOMATIC", "MANUAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The refreshable_mode of this AutonomousDwDatabase.
@@ -3812,9 +3826,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["AUTOMATIC", "MANUAL"]
         if not value_allowed_none_or_none_sentinel(refreshable_mode, allowed_values):
-            raise ValueError(
-                f"Invalid value for `refreshable_mode`, must be None or one of {allowed_values}"
-            )
+            refreshable_mode = 'UNKNOWN_ENUM_VALUE'
         self._refreshable_mode = refreshable_mode
 
     @property
@@ -3853,7 +3865,8 @@ class AutonomousDwDatabase(object):
 
         This cannot be updated in parallel with any of the following: cpuCoreCount, computeCount, computeModel, adminPassword, whitelistedIps, isMTLSConnectionRequired, nsgIds, dbVersion, isRefreshable, dbName, scheduledOperations, dbToolsDetails, or isFreeTier.
 
-        Allowed values for this property are: "RESTRICTED", "UNRESTRICTED"
+        Allowed values for this property are: "RESTRICTED", "UNRESTRICTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The permission_level of this AutonomousDwDatabase.
@@ -3875,9 +3888,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["RESTRICTED", "UNRESTRICTED"]
         if not value_allowed_none_or_none_sentinel(permission_level, allowed_values):
-            raise ValueError(
-                f"Invalid value for `permission_level`, must be None or one of {allowed_values}"
-            )
+            permission_level = 'UNKNOWN_ENUM_VALUE'
         self._permission_level = permission_level
 
     @property
@@ -4074,7 +4085,8 @@ class AutonomousDwDatabase(object):
         Gets the role of this AutonomousDwDatabase.
         The Data Guard role of the Autonomous Container Database or Autonomous AI Database, if Autonomous Data Guard is enabled.
 
-        Allowed values for this property are: "PRIMARY", "STANDBY", "DISABLED_STANDBY", "BACKUP_COPY", "SNAPSHOT_STANDBY"
+        Allowed values for this property are: "PRIMARY", "STANDBY", "DISABLED_STANDBY", "BACKUP_COPY", "SNAPSHOT_STANDBY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The role of this AutonomousDwDatabase.
@@ -4094,9 +4106,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["PRIMARY", "STANDBY", "DISABLED_STANDBY", "BACKUP_COPY", "SNAPSHOT_STANDBY"]
         if not value_allowed_none_or_none_sentinel(role, allowed_values):
-            raise ValueError(
-                f"Invalid value for `role`, must be None or one of {allowed_values}"
-            )
+            role = 'UNKNOWN_ENUM_VALUE'
         self._role = role
 
     @property
@@ -4325,7 +4335,8 @@ class AutonomousDwDatabase(object):
         Gets the dataguard_region_type of this AutonomousDwDatabase.
         **Deprecated.** The Autonomous Data Guard region type of the Autonomous AI Database. For Autonomous AI Database Serverless, Autonomous Data Guard associations have designated primary and standby regions, and these region types do not change when the database changes roles. The standby regions in Autonomous Data Guard associations can be the same region designated as the primary region, or they can be remote regions. Certain database administrative operations may be available only in the primary region of the Autonomous Data Guard association, and cannot be performed when the database using the primary role is operating in a remote Autonomous Data Guard standby region.
 
-        Allowed values for this property are: "PRIMARY_DG_REGION", "REMOTE_STANDBY_DG_REGION"
+        Allowed values for this property are: "PRIMARY_DG_REGION", "REMOTE_STANDBY_DG_REGION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The dataguard_region_type of this AutonomousDwDatabase.
@@ -4345,9 +4356,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["PRIMARY_DG_REGION", "REMOTE_STANDBY_DG_REGION"]
         if not value_allowed_none_or_none_sentinel(dataguard_region_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `dataguard_region_type`, must be None or one of {allowed_values}"
-            )
+            dataguard_region_type = 'UNKNOWN_ENUM_VALUE'
         self._dataguard_region_type = dataguard_region_type
 
     @property
@@ -4573,7 +4582,8 @@ class AutonomousDwDatabase(object):
         The maintenance schedule type of the Autonomous AI Database Serverless. An EARLY maintenance schedule
         follows a schedule applying patches prior to the REGULAR schedule. A REGULAR maintenance schedule follows the normal cycle
 
-        Allowed values for this property are: "EARLY", "REGULAR"
+        Allowed values for this property are: "EARLY", "REGULAR", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The autonomous_maintenance_schedule_type of this AutonomousDwDatabase.
@@ -4594,9 +4604,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["EARLY", "REGULAR"]
         if not value_allowed_none_or_none_sentinel(autonomous_maintenance_schedule_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `autonomous_maintenance_schedule_type`, must be None or one of {allowed_values}"
-            )
+            autonomous_maintenance_schedule_type = 'UNKNOWN_ENUM_VALUE'
         self._autonomous_maintenance_schedule_type = autonomous_maintenance_schedule_type
 
     @property
@@ -4797,7 +4805,8 @@ class AutonomousDwDatabase(object):
         Gets the database_edition of this AutonomousDwDatabase.
         The Oracle AI Database Edition that applies to the Autonomous AI Databases.
 
-        Allowed values for this property are: "STANDARD_EDITION", "ENTERPRISE_EDITION"
+        Allowed values for this property are: "STANDARD_EDITION", "ENTERPRISE_EDITION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The database_edition of this AutonomousDwDatabase.
@@ -4817,9 +4826,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["STANDARD_EDITION", "ENTERPRISE_EDITION"]
         if not value_allowed_none_or_none_sentinel(database_edition, allowed_values):
-            raise ValueError(
-                f"Invalid value for `database_edition`, must be None or one of {allowed_values}"
-            )
+            database_edition = 'UNKNOWN_ENUM_VALUE'
         self._database_edition = database_edition
 
     @property
@@ -4878,6 +4885,9 @@ class AutonomousDwDatabase(object):
         Autonomous Data Guard (ADG) DR type provides business critical DR with a faster recovery time objective (RTO) during failover or switchover.
         Backup-based DR type provides lower cost DR with a slower RTO during failover or switchover.
 
+        Allowed values for this property are: "ADG", "BACKUP_BASED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The local_disaster_recovery_type of this AutonomousDwDatabase.
         :rtype: str
@@ -4896,6 +4906,9 @@ class AutonomousDwDatabase(object):
         :param local_disaster_recovery_type: The local_disaster_recovery_type of this AutonomousDwDatabase.
         :type: str
         """
+        allowed_values = ["ADG", "BACKUP_BASED"]
+        if not value_allowed_none_or_none_sentinel(local_disaster_recovery_type, allowed_values):
+            local_disaster_recovery_type = 'UNKNOWN_ENUM_VALUE'
         self._local_disaster_recovery_type = local_disaster_recovery_type
 
     @property
@@ -4904,7 +4917,8 @@ class AutonomousDwDatabase(object):
         Gets the disaster_recovery_region_type of this AutonomousDwDatabase.
         **Deprecated.** The disaster recovery (DR) region type of the Autonomous AI Database. For Autonomous AI Database Serverless instances, DR associations have designated primary and standby regions. These region types do not change when the database changes roles. The standby region in DR associations can be the same region as the primary region, or they can be in a remote regions. Some database administration operations may be available only in the primary region of the DR association, and cannot be performed when the database using the primary role is operating in a remote region.
 
-        Allowed values for this property are: "PRIMARY", "REMOTE"
+        Allowed values for this property are: "PRIMARY", "REMOTE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The disaster_recovery_region_type of this AutonomousDwDatabase.
@@ -4924,9 +4938,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["PRIMARY", "REMOTE"]
         if not value_allowed_none_or_none_sentinel(disaster_recovery_region_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `disaster_recovery_region_type`, must be None or one of {allowed_values}"
-            )
+            disaster_recovery_region_type = 'UNKNOWN_ENUM_VALUE'
         self._disaster_recovery_region_type = disaster_recovery_region_type
 
     @property
@@ -5003,7 +5015,8 @@ class AutonomousDwDatabase(object):
         Gets the net_services_architecture of this AutonomousDwDatabase.
         Enabling SHARED server architecture enables a database server to allow many client processes to share very few server processes, thereby increasing the number of supported users.
 
-        Allowed values for this property are: "DEDICATED", "SHARED", "DRCP"
+        Allowed values for this property are: "DEDICATED", "SHARED", "DRCP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The net_services_architecture of this AutonomousDwDatabase.
@@ -5023,9 +5036,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["DEDICATED", "SHARED", "DRCP"]
         if not value_allowed_none_or_none_sentinel(net_services_architecture, allowed_values):
-            raise ValueError(
-                f"Invalid value for `net_services_architecture`, must be None or one of {allowed_values}"
-            )
+            net_services_architecture = 'UNKNOWN_ENUM_VALUE'
         self._net_services_architecture = net_services_architecture
 
     @property
@@ -5206,7 +5217,8 @@ class AutonomousDwDatabase(object):
         Gets the clone_type of this AutonomousDwDatabase.
         The Autonomous AI Database clone type.
 
-        Allowed values for this property are: "FULL", "METADATA", "PARTIAL"
+        Allowed values for this property are: "FULL", "METADATA", "PARTIAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The clone_type of this AutonomousDwDatabase.
@@ -5226,9 +5238,7 @@ class AutonomousDwDatabase(object):
         """
         allowed_values = ["FULL", "METADATA", "PARTIAL"]
         if not value_allowed_none_or_none_sentinel(clone_type, allowed_values):
-            raise ValueError(
-                f"Invalid value for `clone_type`, must be None or one of {allowed_values}"
-            )
+            clone_type = 'UNKNOWN_ENUM_VALUE'
         self._clone_type = clone_type
 
     @property

@@ -27,7 +27,8 @@ class PrometheusEmitterDataSource(DataSource):
 
         :param type:
             The value to assign to the type property of this PrometheusEmitterDataSource.
-            Allowed values for this property are: "KUBERNETES_CLUSTER", "PROMETHEUS_EMITTER"
+            Allowed values for this property are: "KUBERNETES_CLUSTER", "PROMETHEUS_EMITTER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param name:
@@ -40,7 +41,8 @@ class PrometheusEmitterDataSource(DataSource):
 
         :param state:
             The value to assign to the state property of this PrometheusEmitterDataSource.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "TERMINATED", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "TERMINATED", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type state: str
 
         :param time_created:

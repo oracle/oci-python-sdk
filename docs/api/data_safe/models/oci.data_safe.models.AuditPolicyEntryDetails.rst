@@ -1,4 +1,4 @@
-AuditPolicyEntryDetails
+﻿AuditPolicyEntryDetails
 =======================
 
 .. currentmodule:: oci.data_safe.models

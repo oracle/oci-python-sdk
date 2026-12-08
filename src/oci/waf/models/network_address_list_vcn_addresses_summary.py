@@ -43,6 +43,8 @@ class NetworkAddressListVcnAddressesSummary(NetworkAddressListSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this NetworkAddressListVcnAddressesSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -51,7 +53,8 @@ class NetworkAddressListVcnAddressesSummary(NetworkAddressListSummary):
 
         :param type:
             The value to assign to the type property of this NetworkAddressListVcnAddressesSummary.
-            Allowed values for this property are: "ADDRESSES", "VCN_ADDRESSES"
+            Allowed values for this property are: "ADDRESSES", "VCN_ADDRESSES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param freeform_tags:

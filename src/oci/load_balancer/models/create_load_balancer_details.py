@@ -54,6 +54,10 @@ class CreateLoadBalancerDetails(object):
             The value to assign to the is_delete_protection_enabled property of this CreateLoadBalancerDetails.
         :type is_delete_protection_enabled: bool
 
+        :param icmp_backend_set_names:
+            The value to assign to the icmp_backend_set_names property of this CreateLoadBalancerDetails.
+        :type icmp_backend_set_names: list[str]
+
         :param ip_mode:
             The value to assign to the ip_mode property of this CreateLoadBalancerDetails.
             Allowed values for this property are: "IPV4", "IPV6"
@@ -131,6 +135,7 @@ class CreateLoadBalancerDetails(object):
             'shape_details': 'ShapeDetails',
             'is_private': 'bool',
             'is_delete_protection_enabled': 'bool',
+            'icmp_backend_set_names': 'list[str]',
             'ip_mode': 'str',
             'ipv6_subnet_cidr': 'str',
             'is_request_id_enabled': 'bool',
@@ -156,6 +161,7 @@ class CreateLoadBalancerDetails(object):
             'shape_details': 'shapeDetails',
             'is_private': 'isPrivate',
             'is_delete_protection_enabled': 'isDeleteProtectionEnabled',
+            'icmp_backend_set_names': 'icmpBackendSetNames',
             'ip_mode': 'ipMode',
             'ipv6_subnet_cidr': 'ipv6SubnetCidr',
             'is_request_id_enabled': 'isRequestIdEnabled',
@@ -180,6 +186,7 @@ class CreateLoadBalancerDetails(object):
         self._shape_details = None
         self._is_private = None
         self._is_delete_protection_enabled = None
+        self._icmp_backend_set_names = None
         self._ip_mode = None
         self._ipv6_subnet_cidr = None
         self._is_request_id_enabled = None
@@ -403,6 +410,64 @@ class CreateLoadBalancerDetails(object):
         :type: bool
         """
         self._is_delete_protection_enabled = is_delete_protection_enabled
+
+    @property
+    def icmp_backend_set_names(self):
+        """
+        Gets the icmp_backend_set_names of this CreateLoadBalancerDetails.
+        The list of backend set names that determine whether the load balancer responds to
+        ICMP echo (ping) requests. Ping requests are commonly used to verify that a network
+        endpoint is reachable.
+        The current API supports specifying at most one backend set name.
+
+        If this field is omitted, null, or empty, ICMP backend set monitoring is not configured,
+        and the load balancer uses its default ping response behavior.
+
+        If this field contains a backend set name, the backend set must be included in the same
+        create request and must be reachable through at least one listener's effective data path.
+
+        The effective data path includes a listener's default backend set, path route set, or
+        routing policy.
+
+        After the configuration is accepted, the Load Balancer service evaluates backend health
+        at runtime to determine whether to respond to ping requests.
+
+        Example: `[\"example_backend_set\"]`
+
+
+        :return: The icmp_backend_set_names of this CreateLoadBalancerDetails.
+        :rtype: list[str]
+        """
+        return self._icmp_backend_set_names
+
+    @icmp_backend_set_names.setter
+    def icmp_backend_set_names(self, icmp_backend_set_names):
+        """
+        Sets the icmp_backend_set_names of this CreateLoadBalancerDetails.
+        The list of backend set names that determine whether the load balancer responds to
+        ICMP echo (ping) requests. Ping requests are commonly used to verify that a network
+        endpoint is reachable.
+        The current API supports specifying at most one backend set name.
+
+        If this field is omitted, null, or empty, ICMP backend set monitoring is not configured,
+        and the load balancer uses its default ping response behavior.
+
+        If this field contains a backend set name, the backend set must be included in the same
+        create request and must be reachable through at least one listener's effective data path.
+
+        The effective data path includes a listener's default backend set, path route set, or
+        routing policy.
+
+        After the configuration is accepted, the Load Balancer service evaluates backend health
+        at runtime to determine whether to respond to ping requests.
+
+        Example: `[\"example_backend_set\"]`
+
+
+        :param icmp_backend_set_names: The icmp_backend_set_names of this CreateLoadBalancerDetails.
+        :type: list[str]
+        """
+        self._icmp_backend_set_names = icmp_backend_set_names
 
     @property
     def ip_mode(self):

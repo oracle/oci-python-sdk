@@ -23,7 +23,8 @@ class JobCustomNetworkConfiguration(JobNetworkConfiguration):
 
         :param job_network_type:
             The value to assign to the job_network_type property of this JobCustomNetworkConfiguration.
-            Allowed values for this property are: "CUSTOM_NETWORK", "DEFAULT_NETWORK"
+            Allowed values for this property are: "CUSTOM_NETWORK", "DEFAULT_NETWORK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type job_network_type: str
 
         :param subnet_id:

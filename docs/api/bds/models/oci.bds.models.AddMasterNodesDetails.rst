@@ -1,4 +1,4 @@
-AddMasterNodesDetails
+﻿AddMasterNodesDetails
 =====================
 
 .. currentmodule:: oci.bds.models

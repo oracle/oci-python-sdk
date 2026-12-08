@@ -23,7 +23,8 @@ class PemCaCertificate(CaCertificate):
 
         :param certificate_type:
             The value to assign to the certificate_type property of this PemCaCertificate.
-            Allowed values for this property are: "PEM"
+            Allowed values for this property are: "PEM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type certificate_type: str
 
         :param contents:

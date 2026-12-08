@@ -1,4 +1,4 @@
-ChangeDiscoveryJobCompartmentDetails
+﻿ChangeDiscoveryJobCompartmentDetails
 ====================================
 
 .. currentmodule:: oci.data_safe.models

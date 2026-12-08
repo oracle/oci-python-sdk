@@ -1,4 +1,4 @@
-FetchProtectedDatabaseConfigurationDetails
+﻿FetchProtectedDatabaseConfigurationDetails
 ==========================================
 
 .. currentmodule:: oci.recovery.models

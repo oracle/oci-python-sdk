@@ -27,7 +27,8 @@ class AutomaticDrConfigurationMemberAutonomousDatabase(AutomaticDrConfigurationM
 
         :param member_type:
             The value to assign to the member_type property of this AutomaticDrConfigurationMemberAutonomousDatabase.
-            Allowed values for this property are: "DATABASE", "AUTONOMOUS_DATABASE", "AUTONOMOUS_CONTAINER_DATABASE"
+            Allowed values for this property are: "DATABASE", "AUTONOMOUS_DATABASE", "AUTONOMOUS_CONTAINER_DATABASE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type member_type: str
 
         :param is_auto_switchover_enabled:

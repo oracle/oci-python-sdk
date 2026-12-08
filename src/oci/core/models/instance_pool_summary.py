@@ -70,6 +70,8 @@ class InstancePoolSummary(object):
 
         :param pool_type:
             The value to assign to the pool_type property of this InstancePoolSummary.
+            Allowed values for this property are: "INSTANCE", "GMC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type pool_type: str
 
         :param lifecycle_state:
@@ -262,6 +264,9 @@ class InstancePoolSummary(object):
         Gets the pool_type of this InstancePoolSummary.
         The type of resources managed by the pool.
 
+        Allowed values for this property are: "INSTANCE", "GMC", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The pool_type of this InstancePoolSummary.
         :rtype: str
@@ -278,6 +283,9 @@ class InstancePoolSummary(object):
         :param pool_type: The pool_type of this InstancePoolSummary.
         :type: str
         """
+        allowed_values = ["INSTANCE", "GMC"]
+        if not value_allowed_none_or_none_sentinel(pool_type, allowed_values):
+            pool_type = 'UNKNOWN_ENUM_VALUE'
         self._pool_type = pool_type
 
     @property

@@ -42,10 +42,14 @@ class MacDeviceSummary(object):
 
         :param shape:
             The value to assign to the shape property of this MacDeviceSummary.
+            Allowed values for this property are: "M2_PRO_MAC_MINI_32GB_1TB", "M2_ULTRA_MAC_STUDIO_64GB_4TB", "M2_ULTRA_MAC_STUDIO_192GB_4TB", "M4_PRO_MAC_MINI_64GB_2TB", "M4_PRO_MAC_MINI_64GB_4TB", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type shape: str
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this MacDeviceSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param time_created:
@@ -229,6 +233,9 @@ class MacDeviceSummary(object):
         **[Required]** Gets the shape of this MacDeviceSummary.
         The shape of the MacDevice.
 
+        Allowed values for this property are: "M2_PRO_MAC_MINI_32GB_1TB", "M2_ULTRA_MAC_STUDIO_64GB_4TB", "M2_ULTRA_MAC_STUDIO_192GB_4TB", "M4_PRO_MAC_MINI_64GB_2TB", "M4_PRO_MAC_MINI_64GB_4TB", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The shape of this MacDeviceSummary.
         :rtype: str
@@ -245,6 +252,9 @@ class MacDeviceSummary(object):
         :param shape: The shape of this MacDeviceSummary.
         :type: str
         """
+        allowed_values = ["M2_PRO_MAC_MINI_32GB_1TB", "M2_ULTRA_MAC_STUDIO_64GB_4TB", "M2_ULTRA_MAC_STUDIO_192GB_4TB", "M4_PRO_MAC_MINI_64GB_2TB", "M4_PRO_MAC_MINI_64GB_4TB"]
+        if not value_allowed_none_or_none_sentinel(shape, allowed_values):
+            shape = 'UNKNOWN_ENUM_VALUE'
         self._shape = shape
 
     @property
@@ -252,6 +262,9 @@ class MacDeviceSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this MacDeviceSummary.
         The current status of the MacDevice.
+
+        Allowed values for this property are: "CREATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this MacDeviceSummary.
@@ -269,6 +282,9 @@ class MacDeviceSummary(object):
         :param lifecycle_state: The lifecycle_state of this MacDeviceSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

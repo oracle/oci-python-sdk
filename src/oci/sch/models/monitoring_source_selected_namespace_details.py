@@ -23,7 +23,8 @@ class MonitoringSourceSelectedNamespaceDetails(MonitoringSourceNamespaceDetails)
 
         :param kind:
             The value to assign to the kind property of this MonitoringSourceSelectedNamespaceDetails.
-            Allowed values for this property are: "selected"
+            Allowed values for this property are: "selected", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type kind: str
 
         :param namespaces:

@@ -35,7 +35,8 @@ class LdapBindAccountSummary(OutboundConnectorSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this LdapBindAccountSummary.
-            Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED"
+            Allowed values for this property are: "CREATING", "ACTIVE", "DELETING", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param display_name:
@@ -52,6 +53,8 @@ class LdapBindAccountSummary(OutboundConnectorSummary):
 
         :param connector_type:
             The value to assign to the connector_type property of this LdapBindAccountSummary.
+            Allowed values for this property are: "LDAPBIND", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connector_type: str
 
         :param freeform_tags:

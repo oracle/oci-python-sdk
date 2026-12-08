@@ -176,6 +176,8 @@ class ProfileSummary(object):
 
         :param registration_type:
             The value to assign to the registration_type property of this ProfileSummary.
+            Allowed values for this property are: "OCI_LINUX", "NON_OCI_LINUX", "OCI_WINDOWS", "AUTONOMOUS_LINUX", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type registration_type: str
 
         :param vendor_name:
@@ -202,6 +204,8 @@ class ProfileSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ProfileSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param is_default_profile:
@@ -451,6 +455,9 @@ class ProfileSummary(object):
         Gets the registration_type of this ProfileSummary.
         The type of instance to register.
 
+        Allowed values for this property are: "OCI_LINUX", "NON_OCI_LINUX", "OCI_WINDOWS", "AUTONOMOUS_LINUX", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The registration_type of this ProfileSummary.
         :rtype: str
@@ -467,6 +474,9 @@ class ProfileSummary(object):
         :param registration_type: The registration_type of this ProfileSummary.
         :type: str
         """
+        allowed_values = ["OCI_LINUX", "NON_OCI_LINUX", "OCI_WINDOWS", "AUTONOMOUS_LINUX"]
+        if not value_allowed_none_or_none_sentinel(registration_type, allowed_values):
+            registration_type = 'UNKNOWN_ENUM_VALUE'
         self._registration_type = registration_type
 
     @property
@@ -593,6 +603,9 @@ class ProfileSummary(object):
         Gets the lifecycle_state of this ProfileSummary.
         The current state of the registration profile.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ProfileSummary.
         :rtype: str
@@ -609,6 +622,9 @@ class ProfileSummary(object):
         :param lifecycle_state: The lifecycle_state of this ProfileSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "INACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

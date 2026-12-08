@@ -92,6 +92,8 @@ class TargetAlertPolicyAssociationSummary(object):
 
         :param target_type:
             The value to assign to the target_type property of this TargetAlertPolicyAssociationSummary.
+            Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type target_type: str
 
         :param freeform_tags:
@@ -434,6 +436,9 @@ class TargetAlertPolicyAssociationSummary(object):
         Gets the target_type of this TargetAlertPolicyAssociationSummary.
         The resource type that is represented by the target alert policy association.
 
+        Allowed values for this property are: "TARGET_DATABASE", "TARGET_DATABASE_GROUP", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The target_type of this TargetAlertPolicyAssociationSummary.
         :rtype: str
@@ -450,6 +455,9 @@ class TargetAlertPolicyAssociationSummary(object):
         :param target_type: The target_type of this TargetAlertPolicyAssociationSummary.
         :type: str
         """
+        allowed_values = ["TARGET_DATABASE", "TARGET_DATABASE_GROUP"]
+        if not value_allowed_none_or_none_sentinel(target_type, allowed_values):
+            target_type = 'UNKNOWN_ENUM_VALUE'
         self._target_type = target_type
 
     @property

@@ -1,4 +1,4 @@
-UDFFormatEntry
+﻿UDFFormatEntry
 ==============
 
 .. currentmodule:: oci.data_safe.models

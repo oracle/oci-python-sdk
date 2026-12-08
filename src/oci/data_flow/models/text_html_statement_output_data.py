@@ -23,7 +23,8 @@ class TextHtmlStatementOutputData(StatementOutputData):
 
         :param type:
             The value to assign to the type property of this TextHtmlStatementOutputData.
-            Allowed values for this property are: "TEXT_PLAIN", "TEXT_HTML", "IMAGE_PNG"
+            Allowed values for this property are: "TEXT_PLAIN", "TEXT_HTML", "IMAGE_PNG", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param value:

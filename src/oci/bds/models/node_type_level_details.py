@@ -23,11 +23,14 @@ class NodeTypeLevelDetails(LevelTypeDetails):
 
         :param level_type:
             The value to assign to the level_type property of this NodeTypeLevelDetails.
-            Allowed values for this property are: "NODE_LEVEL", "NODE_TYPE_LEVEL"
+            Allowed values for this property are: "NODE_LEVEL", "NODE_TYPE_LEVEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type level_type: str
 
         :param node_type:
             The value to assign to the node_type property of this NodeTypeLevelDetails.
+            Allowed values for this property are: "MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type node_type: str
 
         """
@@ -49,6 +52,9 @@ class NodeTypeLevelDetails(LevelTypeDetails):
         **[Required]** Gets the node_type of this NodeTypeLevelDetails.
         Type of the node or nodes of the node backup configuration or node replacement configuration which are going to be created.
 
+        Allowed values for this property are: "MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The node_type of this NodeTypeLevelDetails.
         :rtype: str
@@ -65,6 +71,9 @@ class NodeTypeLevelDetails(LevelTypeDetails):
         :param node_type: The node_type of this NodeTypeLevelDetails.
         :type: str
         """
+        allowed_values = ["MASTER", "EDGE", "UTILITY", "WORKER", "COMPUTE_ONLY_WORKER", "KAFKA_BROKER", "BURSTING", "CLOUD_SQL"]
+        if not value_allowed_none_or_none_sentinel(node_type, allowed_values):
+            node_type = 'UNKNOWN_ENUM_VALUE'
         self._node_type = node_type
 
     def __repr__(self):

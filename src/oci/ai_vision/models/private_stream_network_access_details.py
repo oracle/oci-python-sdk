@@ -23,7 +23,8 @@ class PrivateStreamNetworkAccessDetails(StreamNetworkAccessDetails):
 
         :param stream_access_type:
             The value to assign to the stream_access_type property of this PrivateStreamNetworkAccessDetails.
-            Allowed values for this property are: "PRIVATE"
+            Allowed values for this property are: "PRIVATE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type stream_access_type: str
 
         :param private_endpoint_id:

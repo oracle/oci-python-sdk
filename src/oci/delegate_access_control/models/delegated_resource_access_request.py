@@ -855,8 +855,7 @@ class DelegatedResourceAccessRequest(object):
         :type: list[str]
         """
         allowed_values = ["TROUBLESHOOTING", "ASSISTED_PATCHING", "MANAGED_SOFTWARE_UPDATES"]
-        if provided_service_types:
-            provided_service_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in provided_service_types]
+        provided_service_types = (provided_service_types if provided_service_types is None or provided_service_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in provided_service_types])
         self._provided_service_types = provided_service_types
 
     @property
@@ -1273,8 +1272,7 @@ class DelegatedResourceAccessRequest(object):
         :type: list[str]
         """
         allowed_values = ["COMMAND_AUDIT", "COMMAND_KEYSTROKE_AUDIT"]
-        if audit_types:
-            audit_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in audit_types]
+        audit_types = (audit_types if audit_types is None or audit_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in audit_types])
         self._audit_types = audit_types
 
     @property

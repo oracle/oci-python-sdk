@@ -27,7 +27,8 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolDefault(DatabaseToolsDatabaseApiG
 
         :param type:
             The value to assign to the type property of this DatabaseToolsDatabaseApiGatewayConfigPoolDefault.
-            Allowed values for this property are: "DEFAULT"
+            Allowed values for this property are: "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param display_name:
@@ -72,12 +73,14 @@ class DatabaseToolsDatabaseApiGatewayConfigPoolDefault(DatabaseToolsDatabaseApiG
 
         :param database_actions_status:
             The value to assign to the database_actions_status property of this DatabaseToolsDatabaseApiGatewayConfigPoolDefault.
-            Allowed values for this property are: "ENABLED", "DISABLED"
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_actions_status: str
 
         :param rest_enabled_sql_status:
             The value to assign to the rest_enabled_sql_status property of this DatabaseToolsDatabaseApiGatewayConfigPoolDefault.
-            Allowed values for this property are: "ENABLED", "DISABLED"
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rest_enabled_sql_status: str
 
         :param advanced_properties:

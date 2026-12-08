@@ -24,7 +24,8 @@ class PatchFileObjectStorageBucketContentDetails(PatchFileContentDetails):
 
         :param source_type:
             The value to assign to the source_type property of this PatchFileObjectStorageBucketContentDetails.
-            Allowed values for this property are: "OBJECT_STORAGE_BUCKET"
+            Allowed values for this property are: "OBJECT_STORAGE_BUCKET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_type: str
 
         :param namespace_name:

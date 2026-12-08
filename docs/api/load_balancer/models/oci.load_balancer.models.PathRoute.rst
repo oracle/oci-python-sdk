@@ -1,4 +1,4 @@
-PathRoute
+﻿PathRoute
 =========
 
 .. currentmodule:: oci.load_balancer.models

@@ -149,8 +149,7 @@ class ConnectionConfiguration(object):
         :type: list[str]
         """
         allowed_values = ["PP2_TYPE_AUTHORITY"]
-        if backend_tcp_proxy_protocol_options:
-            backend_tcp_proxy_protocol_options[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in backend_tcp_proxy_protocol_options]
+        backend_tcp_proxy_protocol_options = (backend_tcp_proxy_protocol_options if backend_tcp_proxy_protocol_options is None or backend_tcp_proxy_protocol_options is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in backend_tcp_proxy_protocol_options])
         self._backend_tcp_proxy_protocol_options = backend_tcp_proxy_protocol_options
 
     def __repr__(self):

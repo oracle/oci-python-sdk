@@ -39,12 +39,14 @@ class SingleDockerArtifact(Artifact):
 
         :param status:
             The value to assign to the status property of this SingleDockerArtifact.
-            Allowed values for this property are: "ACTIVE", "INACTIVE", "UPDATING", "FAILED"
+            Allowed values for this property are: "ACTIVE", "INACTIVE", "UPDATING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param artifact_type:
             The value to assign to the artifact_type property of this SingleDockerArtifact.
-            Allowed values for this property are: "SIMPLE_DOCKER_ARTIFACT"
+            Allowed values for this property are: "SIMPLE_DOCKER_ARTIFACT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type artifact_type: str
 
         :param container_uri:

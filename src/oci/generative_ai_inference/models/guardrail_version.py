@@ -42,8 +42,7 @@ class GuardrailVersion(object):
 
         :param state:
             The value to assign to the state property of this GuardrailVersion.
-            Allowed values for this property are: "ACTIVE", "PREVIEW", "DEPRECATED", "RETIRED", 'UNKNOWN_ENUM_VALUE'.
-            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "ACTIVE", "PREVIEW", "DEPRECATED", "RETIRED"
         :type state: str
 
         :param time_previewed:
@@ -123,8 +122,7 @@ class GuardrailVersion(object):
         **[Required]** Gets the state of this GuardrailVersion.
         The state of the guardrail version.
 
-        Allowed values for this property are: "ACTIVE", "PREVIEW", "DEPRECATED", "RETIRED", 'UNKNOWN_ENUM_VALUE'.
-        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "ACTIVE", "PREVIEW", "DEPRECATED", "RETIRED"
 
 
         :return: The state of this GuardrailVersion.
@@ -144,7 +142,9 @@ class GuardrailVersion(object):
         """
         allowed_values = ["ACTIVE", "PREVIEW", "DEPRECATED", "RETIRED"]
         if not value_allowed_none_or_none_sentinel(state, allowed_values):
-            state = 'UNKNOWN_ENUM_VALUE'
+            raise ValueError(
+                f"Invalid value for `state`, must be None or one of {allowed_values}"
+            )
         self._state = state
 
     @property

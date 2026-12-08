@@ -50,6 +50,8 @@ class PlatformConfigurationSummary(object):
 
         :param type:
             The value to assign to the type property of this PlatformConfigurationSummary.
+            Allowed values for this property are: "USER_DEFINED", "ORACLE_DEFINED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param config_category_details:
@@ -58,6 +60,8 @@ class PlatformConfigurationSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this PlatformConfigurationSummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", "DELETING", "UPDATING", "CREATING", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -306,6 +310,9 @@ class PlatformConfigurationSummary(object):
         Gets the type of this PlatformConfigurationSummary.
         The type of the configuration.
 
+        Allowed values for this property are: "USER_DEFINED", "ORACLE_DEFINED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this PlatformConfigurationSummary.
         :rtype: str
@@ -322,6 +329,9 @@ class PlatformConfigurationSummary(object):
         :param type: The type of this PlatformConfigurationSummary.
         :type: str
         """
+        allowed_values = ["USER_DEFINED", "ORACLE_DEFINED"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property
@@ -350,6 +360,9 @@ class PlatformConfigurationSummary(object):
         **[Required]** Gets the lifecycle_state of this PlatformConfigurationSummary.
         The current state of the PlatformConfiguration.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", "FAILED", "DELETING", "UPDATING", "CREATING", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this PlatformConfigurationSummary.
         :rtype: str
@@ -366,6 +379,9 @@ class PlatformConfigurationSummary(object):
         :param lifecycle_state: The lifecycle_state of this PlatformConfigurationSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED", "FAILED", "DELETING", "UPDATING", "CREATING", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

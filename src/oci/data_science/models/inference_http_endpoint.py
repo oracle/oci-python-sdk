@@ -26,12 +26,14 @@ class InferenceHttpEndpoint(object):
 
         :param http_methods:
             The value to assign to the http_methods property of this InferenceHttpEndpoint.
-        :type http_methods: list[oci.data_science.models.HttpMethod]
+            Allowed values for items in this list are: "GET", "PUT", "POST", "DELETE", "HEAD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type http_methods: list[str]
 
         """
         self.swagger_types = {
             'endpoint_uri_suffix': 'str',
-            'http_methods': 'list[HttpMethod]'
+            'http_methods': 'list[str]'
         }
         self.attribute_map = {
             'endpoint_uri_suffix': 'endpointUriSuffix',
@@ -70,9 +72,12 @@ class InferenceHttpEndpoint(object):
         **[Required]** Gets the http_methods of this InferenceHttpEndpoint.
         List of HTTP methods acceptable by the URI.
 
+        Allowed values for items in this list are: "GET", "PUT", "POST", "DELETE", "HEAD", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The http_methods of this InferenceHttpEndpoint.
-        :rtype: list[oci.data_science.models.HttpMethod]
+        :rtype: list[str]
         """
         return self._http_methods
 
@@ -84,8 +89,10 @@ class InferenceHttpEndpoint(object):
 
 
         :param http_methods: The http_methods of this InferenceHttpEndpoint.
-        :type: list[oci.data_science.models.HttpMethod]
+        :type: list[str]
         """
+        allowed_values = ["GET", "PUT", "POST", "DELETE", "HEAD"]
+        http_methods = (http_methods if http_methods is None or http_methods is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in http_methods])
         self._http_methods = http_methods
 
     def __repr__(self):

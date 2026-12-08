@@ -1,4 +1,4 @@
-ColumnSummary
+﻿ColumnSummary
 =============
 
 .. currentmodule:: oci.data_safe.models

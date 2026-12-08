@@ -1,4 +1,4 @@
-UpdateAttributeSetDetails
+﻿UpdateAttributeSetDetails
 =========================
 
 .. currentmodule:: oci.data_safe.models

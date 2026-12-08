@@ -23,7 +23,8 @@ class ValidateDatabaseToolsConnectionMySqlResult(ValidateDatabaseToolsConnection
 
         :param type:
             The value to assign to the type property of this ValidateDatabaseToolsConnectionMySqlResult.
-            Allowed values for this property are: "ORACLE_DATABASE", "MYSQL", "POSTGRESQL"
+            Allowed values for this property are: "ORACLE_DATABASE", "MYSQL", "POSTGRESQL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param code:

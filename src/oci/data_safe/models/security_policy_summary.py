@@ -62,6 +62,8 @@ class SecurityPolicySummary(object):
 
         :param security_policy_type:
             The value to assign to the security_policy_type property of this SecurityPolicySummary.
+            Allowed values for this property are: "DATASAFE_MANAGED", "SEEDED_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_policy_type: str
 
         :param time_created:
@@ -238,6 +240,9 @@ class SecurityPolicySummary(object):
         Gets the security_policy_type of this SecurityPolicySummary.
         The type of the security policy.
 
+        Allowed values for this property are: "DATASAFE_MANAGED", "SEEDED_POLICY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The security_policy_type of this SecurityPolicySummary.
         :rtype: str
@@ -254,6 +259,9 @@ class SecurityPolicySummary(object):
         :param security_policy_type: The security_policy_type of this SecurityPolicySummary.
         :type: str
         """
+        allowed_values = ["DATASAFE_MANAGED", "SEEDED_POLICY"]
+        if not value_allowed_none_or_none_sentinel(security_policy_type, allowed_values):
+            security_policy_type = 'UNKNOWN_ENUM_VALUE'
         self._security_policy_type = security_policy_type
 
     @property

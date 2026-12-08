@@ -47,7 +47,8 @@ class GcpCloudServiceProviderMetadataItem(CloudServiceProviderMetadataItem):
 
         :param subscription_type:
             The value to assign to the subscription_type property of this GcpCloudServiceProviderMetadataItem.
-            Allowed values for this property are: "ORACLEDBATAZURE", "ORACLEDBATGOOGLE", "ORACLEDBATAWS"
+            Allowed values for this property are: "ORACLEDBATAZURE", "ORACLEDBATGOOGLE", "ORACLEDBATAWS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type subscription_type: str
 
         :param project_number:

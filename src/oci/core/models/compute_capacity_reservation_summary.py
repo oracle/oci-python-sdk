@@ -42,6 +42,8 @@ class ComputeCapacityReservationSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeCapacityReservationSummary.
+            Allowed values for this property are: "ACTIVE", "CREATING", "UPDATING", "MOVING", "DELETED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param availability_domain:
@@ -251,6 +253,9 @@ class ComputeCapacityReservationSummary(object):
         Gets the lifecycle_state of this ComputeCapacityReservationSummary.
         The current state of the capacity reservation.
 
+        Allowed values for this property are: "ACTIVE", "CREATING", "UPDATING", "MOVING", "DELETED", "DELETING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ComputeCapacityReservationSummary.
         :rtype: str
@@ -267,6 +272,9 @@ class ComputeCapacityReservationSummary(object):
         :param lifecycle_state: The lifecycle_state of this ComputeCapacityReservationSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "CREATING", "UPDATING", "MOVING", "DELETED", "DELETING"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

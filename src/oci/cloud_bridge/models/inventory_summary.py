@@ -30,6 +30,8 @@ class InventorySummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this InventorySummary.
+            Allowed values for this property are: "ACTIVE", "DELETED", "DELETING", "CREATING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -150,6 +152,9 @@ class InventorySummary(object):
         **[Required]** Gets the lifecycle_state of this InventorySummary.
         The current state of the inventory.
 
+        Allowed values for this property are: "ACTIVE", "DELETED", "DELETING", "CREATING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this InventorySummary.
         :rtype: str
@@ -166,6 +171,9 @@ class InventorySummary(object):
         :param lifecycle_state: The lifecycle_state of this InventorySummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "DELETED", "DELETING", "CREATING", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

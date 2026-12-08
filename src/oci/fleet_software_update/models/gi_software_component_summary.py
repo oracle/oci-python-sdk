@@ -39,12 +39,14 @@ class GiSoftwareComponentSummary(SoftwareComponentSummary):
 
         :param component_type:
             The value to assign to the component_type property of this GiSoftwareComponentSummary.
-            Allowed values for this property are: "GI", "GUEST_OS"
+            Allowed values for this property are: "GI", "GUEST_OS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type component_type: str
 
         :param source_major_version:
             The value to assign to the source_major_version property of this GiSoftwareComponentSummary.
-            Allowed values for this property are: "GI_18", "GI_19", "GI_23", "GI_26"
+            Allowed values for this property are: "GI_18", "GI_19", "GI_23", "GI_26", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_major_version: str
 
         """
@@ -67,7 +69,8 @@ class GiSoftwareComponentSummary(SoftwareComponentSummary):
         Grid Infrastructure Major Version of targets to be included in the Exadata Fleet Update Collection.
         Only GI targets that match the version specified in this value would be added to the Exadata Fleet Update Collection.
 
-        Allowed values for this property are: "GI_18", "GI_19", "GI_23", "GI_26"
+        Allowed values for this property are: "GI_18", "GI_19", "GI_23", "GI_26", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The source_major_version of this GiSoftwareComponentSummary.
@@ -88,9 +91,7 @@ class GiSoftwareComponentSummary(SoftwareComponentSummary):
         """
         allowed_values = ["GI_18", "GI_19", "GI_23", "GI_26"]
         if not value_allowed_none_or_none_sentinel(source_major_version, allowed_values):
-            raise ValueError(
-                f"Invalid value for `source_major_version`, must be None or one of {allowed_values}"
-            )
+            source_major_version = 'UNKNOWN_ENUM_VALUE'
         self._source_major_version = source_major_version
 
     def __repr__(self):

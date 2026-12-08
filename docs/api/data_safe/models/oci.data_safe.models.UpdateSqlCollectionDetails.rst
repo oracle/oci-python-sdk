@@ -1,4 +1,4 @@
-UpdateSqlCollectionDetails
+﻿UpdateSqlCollectionDetails
 ==========================
 
 .. currentmodule:: oci.data_safe.models

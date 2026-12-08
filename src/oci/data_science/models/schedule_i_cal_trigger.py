@@ -23,7 +23,8 @@ class ScheduleICalTrigger(ScheduleTrigger):
 
         :param trigger_type:
             The value to assign to the trigger_type property of this ScheduleICalTrigger.
-            Allowed values for this property are: "CRON", "INTERVAL", "ICAL"
+            Allowed values for this property are: "CRON", "INTERVAL", "ICAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type trigger_type: str
 
         :param time_start:

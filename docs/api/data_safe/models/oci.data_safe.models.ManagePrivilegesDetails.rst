@@ -1,4 +1,4 @@
-ManagePrivilegesDetails
+﻿ManagePrivilegesDetails
 =======================
 
 .. currentmodule:: oci.data_safe.models

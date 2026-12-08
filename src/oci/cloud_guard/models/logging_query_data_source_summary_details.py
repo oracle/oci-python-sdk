@@ -23,7 +23,8 @@ class LoggingQueryDataSourceSummaryDetails(DataSourceSummaryDetails):
 
         :param data_source_feed_provider:
             The value to assign to the data_source_feed_provider property of this LoggingQueryDataSourceSummaryDetails.
-            Allowed values for this property are: "LOGGINGQUERY", "SCHEDULEDQUERY"
+            Allowed values for this property are: "LOGGINGQUERY", "SCHEDULEDQUERY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type data_source_feed_provider: str
 
         :param regions:

@@ -1,4 +1,4 @@
-StartClusterShapeConfigs
+﻿StartClusterShapeConfigs
 ========================
 
 .. currentmodule:: oci.bds.models

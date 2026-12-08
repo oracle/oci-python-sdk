@@ -1,4 +1,4 @@
-DatabaseTableAccessEntryCollection
+﻿DatabaseTableAccessEntryCollection
 ==================================
 
 .. currentmodule:: oci.data_safe.models

@@ -30,6 +30,8 @@ class ServiceAttachmentSummary(object):
 
         :param service_instance_type:
             The value to assign to the service_instance_type property of this ServiceAttachmentSummary.
+            Allowed values for this property are: "DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "VBCS", "VISUAL_BUILDER_STUDIO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_instance_type: str
 
         :param service_instance_id:
@@ -50,6 +52,8 @@ class ServiceAttachmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ServiceAttachmentSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -164,6 +168,9 @@ class ServiceAttachmentSummary(object):
         **[Required]** Gets the service_instance_type of this ServiceAttachmentSummary.
         Type of the service.
 
+        Allowed values for this property are: "DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "VBCS", "VISUAL_BUILDER_STUDIO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The service_instance_type of this ServiceAttachmentSummary.
         :rtype: str
@@ -180,6 +187,9 @@ class ServiceAttachmentSummary(object):
         :param service_instance_type: The service_instance_type of this ServiceAttachmentSummary.
         :type: str
         """
+        allowed_values = ["DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "VBCS", "VISUAL_BUILDER_STUDIO"]
+        if not value_allowed_none_or_none_sentinel(service_instance_type, allowed_values):
+            service_instance_type = 'UNKNOWN_ENUM_VALUE'
         self._service_instance_type = service_instance_type
 
     @property
@@ -284,6 +294,9 @@ class ServiceAttachmentSummary(object):
         **[Required]** Gets the lifecycle_state of this ServiceAttachmentSummary.
         The current state of the ServiceInstance.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ServiceAttachmentSummary.
         :rtype: str
@@ -300,6 +313,9 @@ class ServiceAttachmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this ServiceAttachmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

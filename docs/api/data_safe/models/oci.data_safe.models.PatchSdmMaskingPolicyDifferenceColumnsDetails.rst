@@ -1,4 +1,4 @@
-PatchSdmMaskingPolicyDifferenceColumnsDetails
+﻿PatchSdmMaskingPolicyDifferenceColumnsDetails
 =============================================
 
 .. currentmodule:: oci.data_safe.models

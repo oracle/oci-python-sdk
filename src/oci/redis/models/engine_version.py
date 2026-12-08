@@ -26,6 +26,8 @@ class EngineVersion(object):
 
         :param version:
             The value to assign to the version property of this EngineVersion.
+            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type version: str
 
         """
@@ -70,6 +72,9 @@ class EngineVersion(object):
         **[Required]** Gets the version of this EngineVersion.
         OCI Cache engine version
 
+        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The version of this EngineVersion.
         :rtype: str
@@ -86,6 +91,9 @@ class EngineVersion(object):
         :param version: The version of this EngineVersion.
         :type: str
         """
+        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+        if not value_allowed_none_or_none_sentinel(version, allowed_values):
+            version = 'UNKNOWN_ENUM_VALUE'
         self._version = version
 
     def __repr__(self):

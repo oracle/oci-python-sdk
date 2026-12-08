@@ -23,7 +23,8 @@ class PlatformSpecificArtifactDetails(ArtifactDetails):
 
         :param category:
             The value to assign to the category property of this PlatformSpecificArtifactDetails.
-            Allowed values for this property are: "GENERIC", "PLATFORM_SPECIFIC"
+            Allowed values for this property are: "GENERIC", "PLATFORM_SPECIFIC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type category: str
 
         :param artifacts:

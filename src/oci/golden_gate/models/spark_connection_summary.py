@@ -23,7 +23,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param connection_type:
             The value to assign to the connection_type property of this SparkConnectionSummary.
-            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL"
+            Allowed values for this property are: "GOLDENGATE", "KAFKA", "KAFKA_SCHEMA_REGISTRY", "MYSQL", "JAVA_MESSAGE_SERVICE", "MICROSOFT_SQLSERVER", "OCI_OBJECT_STORAGE", "ORACLE", "AZURE_DATA_LAKE_STORAGE", "POSTGRESQL", "AZURE_SYNAPSE_ANALYTICS", "SNOWFLAKE", "AMAZON_S3", "HDFS", "ORACLE_AI_DATA_PLATFORM", "ORACLE_AI_DATA_PLATFORM_ENGINE", "ORACLE_AI_DATA_CATALOG_STORAGE", "ORACLE_NOSQL", "MONGODB", "AMAZON_KINESIS", "AMAZON_REDSHIFT", "DB2", "REDIS", "ELASTICSEARCH", "GENERIC", "GOOGLE_CLOUD_STORAGE", "GOOGLE_BIGQUERY", "DATABRICKS", "DATABRICKS_ENGINE", "GOOGLE_PUBSUB", "MICROSOFT_FABRIC", "SPARK", "ICEBERG", "AI_PROVIDER", "AI_MODEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type connection_type: str
 
         :param id:
@@ -56,6 +57,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this SparkConnectionSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -92,7 +95,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param routing_method:
             The value to assign to the routing_method property of this SparkConnectionSummary.
-            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT"
+            Allowed values for this property are: "SHARED_SERVICE_ENDPOINT", "SHARED_DEPLOYMENT_ENDPOINT", "DEDICATED_ENDPOINT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type routing_method: str
 
         :param locks:
@@ -117,18 +121,26 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param technology_type:
             The value to assign to the technology_type property of this SparkConnectionSummary.
+            Allowed values for this property are: "APACHE_SPARK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type technology_type: str
 
         :param submit_mode:
             The value to assign to the submit_mode property of this SparkConnectionSummary.
+            Allowed values for this property are: "SUBMIT", "REST", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type submit_mode: str
 
         :param authentication_type:
             The value to assign to the authentication_type property of this SparkConnectionSummary.
+            Allowed values for this property are: "NONE", "SHARED_SECRET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_type: str
 
         :param security_protocol:
             The value to assign to the security_protocol property of this SparkConnectionSummary.
+            Allowed values for this property are: "PLAINTEXT", "TLS", "AES_RPC", "SASL_ENCRYPTED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_protocol: str
 
         :param cluster_endpoint:
@@ -145,6 +157,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param rpc_cipher:
             The value to assign to the rpc_cipher property of this SparkConnectionSummary.
+            Allowed values for this property are: "AES_CTR_NOPADDING", "AES_GCM_NOPADDING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type rpc_cipher: str
 
         :param rest_auth_secret_key_secret_id:
@@ -161,6 +175,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param trust_store_type:
             The value to assign to the trust_store_type property of this SparkConnectionSummary.
+            Allowed values for this property are: "JKS", "PKCS12", "JCEKS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type trust_store_type: str
 
         :param key_store_secret_id:
@@ -173,6 +189,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param key_store_type:
             The value to assign to the key_store_type property of this SparkConnectionSummary.
+            Allowed values for this property are: "JKS", "PKCS12", "JCEKS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type key_store_type: str
 
         :param ssl_key_password_secret_id:
@@ -181,6 +199,8 @@ class SparkConnectionSummary(ConnectionSummary):
 
         :param tls_protocol:
             The value to assign to the tls_protocol property of this SparkConnectionSummary.
+            Allowed values for this property are: "TLS_V1_2", "TLS_V1_3", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type tls_protocol: str
 
         :param artifact_location:
@@ -323,6 +343,9 @@ class SparkConnectionSummary(ConnectionSummary):
         **[Required]** Gets the technology_type of this SparkConnectionSummary.
         The Spark technology type.
 
+        Allowed values for this property are: "APACHE_SPARK", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The technology_type of this SparkConnectionSummary.
         :rtype: str
@@ -339,6 +362,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param technology_type: The technology_type of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["APACHE_SPARK"]
+        if not value_allowed_none_or_none_sentinel(technology_type, allowed_values):
+            technology_type = 'UNKNOWN_ENUM_VALUE'
         self._technology_type = technology_type
 
     @property
@@ -348,6 +374,9 @@ class SparkConnectionSummary(ConnectionSummary):
         Selects the submission channel.
         SUBMIT uses the Spark master RPC endpoint.
         REST uses the Spark standalone REST submission gateway.
+
+        Allowed values for this property are: "SUBMIT", "REST", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The submit_mode of this SparkConnectionSummary.
@@ -367,6 +396,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param submit_mode: The submit_mode of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["SUBMIT", "REST"]
+        if not value_allowed_none_or_none_sentinel(submit_mode, allowed_values):
+            submit_mode = 'UNKNOWN_ENUM_VALUE'
         self._submit_mode = submit_mode
 
     @property
@@ -376,6 +408,9 @@ class SparkConnectionSummary(ConnectionSummary):
         Authentication type for Spark.
         AES_RPC and SASL_ENCRYPTED securityProtocol values require authenticationType to be SHARED_SECRET.
         Use SHARED_SECRET only when the target cluster is configured with spark.authenticate=true.
+
+        Allowed values for this property are: "NONE", "SHARED_SECRET", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The authentication_type of this SparkConnectionSummary.
@@ -395,6 +430,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param authentication_type: The authentication_type of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["NONE", "SHARED_SECRET"]
+        if not value_allowed_none_or_none_sentinel(authentication_type, allowed_values):
+            authentication_type = 'UNKNOWN_ENUM_VALUE'
         self._authentication_type = authentication_type
 
     @property
@@ -405,6 +443,9 @@ class SparkConnectionSummary(ConnectionSummary):
         PLAINTEXT uses an unencrypted channel, TLS uses TLS for the selected submission endpoint,
         AES_RPC uses Spark RPC AES encryption, and SASL_ENCRYPTED uses legacy SASL encryption.
         AES_RPC and SASL_ENCRYPTED require authenticationType to be SHARED_SECRET.
+
+        Allowed values for this property are: "PLAINTEXT", "TLS", "AES_RPC", "SASL_ENCRYPTED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The security_protocol of this SparkConnectionSummary.
@@ -425,6 +466,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param security_protocol: The security_protocol of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["PLAINTEXT", "TLS", "AES_RPC", "SASL_ENCRYPTED"]
+        if not value_allowed_none_or_none_sentinel(security_protocol, allowed_values):
+            security_protocol = 'UNKNOWN_ENUM_VALUE'
         self._security_protocol = security_protocol
 
     @property
@@ -526,6 +570,9 @@ class SparkConnectionSummary(ConnectionSummary):
         Cipher transform used for Spark RPC encryption.
         Applicable when securityProtocol is AES_RPC. Defaults to AES_CTR_NOPADDING when not provided.
 
+        Allowed values for this property are: "AES_CTR_NOPADDING", "AES_GCM_NOPADDING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The rpc_cipher of this SparkConnectionSummary.
         :rtype: str
@@ -543,6 +590,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param rpc_cipher: The rpc_cipher of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["AES_CTR_NOPADDING", "AES_GCM_NOPADDING"]
+        if not value_allowed_none_or_none_sentinel(rpc_cipher, allowed_values):
+            rpc_cipher = 'UNKNOWN_ENUM_VALUE'
         self._rpc_cipher = rpc_cipher
 
     @property
@@ -655,6 +705,9 @@ class SparkConnectionSummary(ConnectionSummary):
         Applicable when securityProtocol is TLS and a trust store is provided. Defaults to JKS when not provided.
         Provide this only when a trust store is provided.
 
+        Allowed values for this property are: "JKS", "PKCS12", "JCEKS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The trust_store_type of this SparkConnectionSummary.
         :rtype: str
@@ -673,6 +726,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param trust_store_type: The trust_store_type of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["JKS", "PKCS12", "JCEKS"]
+        if not value_allowed_none_or_none_sentinel(trust_store_type, allowed_values):
+            trust_store_type = 'UNKNOWN_ENUM_VALUE'
         self._trust_store_type = trust_store_type
 
     @property
@@ -749,6 +805,9 @@ class SparkConnectionSummary(ConnectionSummary):
         Applicable when securityProtocol is TLS and a client key store is provided. Defaults to JKS when not provided.
         Provide this only when a client key store is provided.
 
+        Allowed values for this property are: "JKS", "PKCS12", "JCEKS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The key_store_type of this SparkConnectionSummary.
         :rtype: str
@@ -767,6 +826,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param key_store_type: The key_store_type of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["JKS", "PKCS12", "JCEKS"]
+        if not value_allowed_none_or_none_sentinel(key_store_type, allowed_values):
+            key_store_type = 'UNKNOWN_ENUM_VALUE'
         self._key_store_type = key_store_type
 
     @property
@@ -809,6 +871,9 @@ class SparkConnectionSummary(ConnectionSummary):
         Applicable when securityProtocol is TLS. Defaults to TLS_V1_3 when not provided.
         Must be supported by the target cluster.
 
+        Allowed values for this property are: "TLS_V1_2", "TLS_V1_3", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The tls_protocol of this SparkConnectionSummary.
         :rtype: str
@@ -827,6 +892,9 @@ class SparkConnectionSummary(ConnectionSummary):
         :param tls_protocol: The tls_protocol of this SparkConnectionSummary.
         :type: str
         """
+        allowed_values = ["TLS_V1_2", "TLS_V1_3"]
+        if not value_allowed_none_or_none_sentinel(tls_protocol, allowed_values):
+            tls_protocol = 'UNKNOWN_ENUM_VALUE'
         self._tls_protocol = tls_protocol
 
     @property

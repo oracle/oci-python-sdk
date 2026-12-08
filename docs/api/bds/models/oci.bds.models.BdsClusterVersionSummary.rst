@@ -1,4 +1,4 @@
-BdsClusterVersionSummary
+﻿BdsClusterVersionSummary
 ========================
 
 .. currentmodule:: oci.bds.models

@@ -34,6 +34,8 @@ class OpensearchClusterBackupSummary(object):
 
         :param backup_type:
             The value to assign to the backup_type property of this OpensearchClusterBackupSummary.
+            Allowed values for this property are: "SCHEDULED", "MANUAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type backup_type: str
 
         :param source_cluster_id:
@@ -50,6 +52,8 @@ class OpensearchClusterBackupSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OpensearchClusterBackupSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -209,6 +213,9 @@ class OpensearchClusterBackupSummary(object):
         **[Required]** Gets the backup_type of this OpensearchClusterBackupSummary.
         Specifies whether the cluster backup was created manually, or automatically as a scheduled backup.
 
+        Allowed values for this property are: "SCHEDULED", "MANUAL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The backup_type of this OpensearchClusterBackupSummary.
         :rtype: str
@@ -225,6 +232,9 @@ class OpensearchClusterBackupSummary(object):
         :param backup_type: The backup_type of this OpensearchClusterBackupSummary.
         :type: str
         """
+        allowed_values = ["SCHEDULED", "MANUAL"]
+        if not value_allowed_none_or_none_sentinel(backup_type, allowed_values):
+            backup_type = 'UNKNOWN_ENUM_VALUE'
         self._backup_type = backup_type
 
     @property
@@ -313,6 +323,9 @@ class OpensearchClusterBackupSummary(object):
         **[Required]** Gets the lifecycle_state of this OpensearchClusterBackupSummary.
         The current state of the cluster backup.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this OpensearchClusterBackupSummary.
         :rtype: str
@@ -329,6 +342,9 @@ class OpensearchClusterBackupSummary(object):
         :param lifecycle_state: The lifecycle_state of this OpensearchClusterBackupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

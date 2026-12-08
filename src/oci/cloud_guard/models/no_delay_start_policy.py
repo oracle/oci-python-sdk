@@ -23,7 +23,8 @@ class NoDelayStartPolicy(ContinuousQueryStartPolicy):
 
         :param start_policy_type:
             The value to assign to the start_policy_type property of this NoDelayStartPolicy.
-            Allowed values for this property are: "NO_DELAY_START_POLICY", "ABSOLUTE_TIME_START_POLICY"
+            Allowed values for this property are: "NO_DELAY_START_POLICY", "ABSOLUTE_TIME_START_POLICY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type start_policy_type: str
 
         """

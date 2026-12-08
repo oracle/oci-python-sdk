@@ -23,7 +23,8 @@ class ServiceAvailabilityFactorBatchingStrategyDetails(BatchingStrategyDetails):
 
         :param type:
             The value to assign to the type property of this ServiceAvailabilityFactorBatchingStrategyDetails.
-            Allowed values for this property are: "SEQUENTIAL", "FIFTY_FIFTY", "SERVICE_AVAILABILITY_FACTOR", "NON_ROLLING"
+            Allowed values for this property are: "SEQUENTIAL", "FIFTY_FIFTY", "SERVICE_AVAILABILITY_FACTOR", "NON_ROLLING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param percentage:

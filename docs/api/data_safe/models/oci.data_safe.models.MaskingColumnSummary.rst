@@ -1,4 +1,4 @@
-MaskingColumnSummary
+﻿MaskingColumnSummary
 ====================
 
 .. currentmodule:: oci.data_safe.models

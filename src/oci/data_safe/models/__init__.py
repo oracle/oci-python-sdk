@@ -377,6 +377,7 @@ from .regular_expression_format_entry import RegularExpressionFormatEntry
 from .report import Report
 from .report_collection import ReportCollection
 from .report_definition import ReportDefinition
+from .report_definition_attestation import ReportDefinitionAttestation
 from .report_definition_collection import ReportDefinitionCollection
 from .report_definition_summary import ReportDefinitionSummary
 from .report_details import ReportDetails
@@ -550,6 +551,9 @@ from .template_association_analytics_summary import TemplateAssociationAnalytics
 from .template_baseline_diffs import TemplateBaselineDiffs
 from .template_baseline_diffs_per_target import TemplateBaselineDiffsPerTarget
 from .tls_config import TlsConfig
+from .trail_deviation_collection import TrailDeviationCollection
+from .trail_deviation_item import TrailDeviationItem
+from .trail_deviation_summary import TrailDeviationSummary
 from .truncate_table_format_entry import TruncateTableFormatEntry
 from .udf_format_entry import UDFFormatEntry
 from .unified_audit_policy import UnifiedAuditPolicy
@@ -1002,6 +1006,7 @@ data_safe_type_mapping = {
     "Report": Report,
     "ReportCollection": ReportCollection,
     "ReportDefinition": ReportDefinition,
+    "ReportDefinitionAttestation": ReportDefinitionAttestation,
     "ReportDefinitionCollection": ReportDefinitionCollection,
     "ReportDefinitionSummary": ReportDefinitionSummary,
     "ReportDetails": ReportDetails,
@@ -1175,6 +1180,9 @@ data_safe_type_mapping = {
     "TemplateBaselineDiffs": TemplateBaselineDiffs,
     "TemplateBaselineDiffsPerTarget": TemplateBaselineDiffsPerTarget,
     "TlsConfig": TlsConfig,
+    "TrailDeviationCollection": TrailDeviationCollection,
+    "TrailDeviationItem": TrailDeviationItem,
+    "TrailDeviationSummary": TrailDeviationSummary,
     "TruncateTableFormatEntry": TruncateTableFormatEntry,
     "UDFFormatEntry": UDFFormatEntry,
     "UnifiedAuditPolicy": UnifiedAuditPolicy,

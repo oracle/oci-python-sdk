@@ -1,4 +1,4 @@
-CapacityReportShapeAvailability
+﻿CapacityReportShapeAvailability
 ===============================
 
 .. currentmodule:: oci.bds.models

@@ -23,7 +23,8 @@ class OracleKeyVaultKeyManagementSystemDetails(KeyManagementSystemDetails):
 
         :param key_management_system:
             The value to assign to the key_management_system property of this OracleKeyVaultKeyManagementSystemDetails.
-            Allowed values for this property are: "THALES", "ORACLE_KEY_VAULT", "OCI_VAULT", "ORACLE_MANAGED_KEYS"
+            Allowed values for this property are: "THALES", "ORACLE_KEY_VAULT", "OCI_VAULT", "ORACLE_MANAGED_KEYS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type key_management_system: str
 
         :param is_exclusive:

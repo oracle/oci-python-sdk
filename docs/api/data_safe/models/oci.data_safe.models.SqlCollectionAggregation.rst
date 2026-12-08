@@ -1,4 +1,4 @@
-SqlCollectionAggregation
+﻿SqlCollectionAggregation
 ========================
 
 .. currentmodule:: oci.data_safe.models

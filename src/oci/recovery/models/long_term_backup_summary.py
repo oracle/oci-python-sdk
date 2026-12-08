@@ -78,10 +78,14 @@ class LongTermBackupSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this LongTermBackupSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_substate:
             The value to assign to the lifecycle_substate property of this LongTermBackupSummary.
+            Allowed values for this property are: "WAITING_FOR_BACKUP_FROM_DB", "SCHEDULED_FOR_ARCHIVAL", "ARCHIVAL_IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_substate: str
 
         :param lifecycle_details:
@@ -177,7 +181,7 @@ class LongTermBackupSummary(object):
     def id(self):
         """
         **[Required]** Gets the id of this LongTermBackupSummary.
-        The Long Term Backup OCID.
+        The OCID of the long-term backup.
 
 
         :return: The id of this LongTermBackupSummary.
@@ -189,7 +193,7 @@ class LongTermBackupSummary(object):
     def id(self, id):
         """
         Sets the id of this LongTermBackupSummary.
-        The Long Term Backup OCID.
+        The OCID of the long-term backup.
 
 
         :param id: The id of this LongTermBackupSummary.
@@ -201,7 +205,7 @@ class LongTermBackupSummary(object):
     def display_name(self):
         """
         Gets the display_name of this LongTermBackupSummary.
-        The long term backup name. You can change the displayName. Avoid entering confidential information.
+        The user-provided name for the long-term backup.
 
 
         :return: The display_name of this LongTermBackupSummary.
@@ -213,7 +217,7 @@ class LongTermBackupSummary(object):
     def display_name(self, display_name):
         """
         Sets the display_name of this LongTermBackupSummary.
-        The long term backup name. You can change the displayName. Avoid entering confidential information.
+        The user-provided name for the long-term backup.
 
 
         :param display_name: The display_name of this LongTermBackupSummary.
@@ -225,7 +229,7 @@ class LongTermBackupSummary(object):
     def compartment_id(self):
         """
         **[Required]** Gets the compartment_id of this LongTermBackupSummary.
-        The OCID of the compartment that contains the long term backup.
+        The OCID of the compartment containing the long-term backup.
 
 
         :return: The compartment_id of this LongTermBackupSummary.
@@ -237,7 +241,7 @@ class LongTermBackupSummary(object):
     def compartment_id(self, compartment_id):
         """
         Sets the compartment_id of this LongTermBackupSummary.
-        The OCID of the compartment that contains the long term backup.
+        The OCID of the compartment containing the long-term backup.
 
 
         :param compartment_id: The compartment_id of this LongTermBackupSummary.
@@ -249,7 +253,7 @@ class LongTermBackupSummary(object):
     def protected_database_id(self):
         """
         **[Required]** Gets the protected_database_id of this LongTermBackupSummary.
-        The protected database ocid.
+        The OCID of the protected database associated with the long-term backup.
 
 
         :return: The protected_database_id of this LongTermBackupSummary.
@@ -261,7 +265,7 @@ class LongTermBackupSummary(object):
     def protected_database_id(self, protected_database_id):
         """
         Sets the protected_database_id of this LongTermBackupSummary.
-        The protected database ocid.
+        The OCID of the protected database associated with the long-term backup.
 
 
         :param protected_database_id: The protected_database_id of this LongTermBackupSummary.
@@ -273,7 +277,7 @@ class LongTermBackupSummary(object):
     def retention_scn(self):
         """
         Gets the retention_scn of this LongTermBackupSummary.
-        System Change Number (SCN) to which backup is consistent.
+        The unique system change number (SCN) or the target point in the database until which the long-term backup is consistent.
 
 
         :return: The retention_scn of this LongTermBackupSummary.
@@ -285,7 +289,7 @@ class LongTermBackupSummary(object):
     def retention_scn(self, retention_scn):
         """
         Sets the retention_scn of this LongTermBackupSummary.
-        System Change Number (SCN) to which backup is consistent.
+        The unique system change number (SCN) or the target point in the database until which the long-term backup is consistent.
 
 
         :param retention_scn: The retention_scn of this LongTermBackupSummary.
@@ -297,7 +301,7 @@ class LongTermBackupSummary(object):
     def retention_point_in_time(self):
         """
         Gets the retention_point_in_time of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time for a long term backup to be initiated.
+        An RFC3339 formatted datetime string that indicates the target point in time until which the long-term backup is consistent. For example: '2020-05-22T21:10:29.600Z'.
 
 
         :return: The retention_point_in_time of this LongTermBackupSummary.
@@ -309,7 +313,7 @@ class LongTermBackupSummary(object):
     def retention_point_in_time(self, retention_point_in_time):
         """
         Sets the retention_point_in_time of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time for a long term backup to be initiated.
+        An RFC3339 formatted datetime string that indicates the target point in time until which the long-term backup is consistent. For example: '2020-05-22T21:10:29.600Z'.
 
 
         :param retention_point_in_time: The retention_point_in_time of this LongTermBackupSummary.
@@ -321,7 +325,7 @@ class LongTermBackupSummary(object):
     def time_backup_initiated(self):
         """
         Gets the time_backup_initiated of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time when the backup was actually taken. For example '2020-05-22T21:10:29.600Z'
+        An RFC3339 formatted datetime string that indicates the time when the long-term backup was created. For example '2020-05-22T21:10:29.600Z'
 
 
         :return: The time_backup_initiated of this LongTermBackupSummary.
@@ -333,7 +337,7 @@ class LongTermBackupSummary(object):
     def time_backup_initiated(self, time_backup_initiated):
         """
         Sets the time_backup_initiated of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time when the backup was actually taken. For example '2020-05-22T21:10:29.600Z'
+        An RFC3339 formatted datetime string that indicates the time when the long-term backup was created. For example '2020-05-22T21:10:29.600Z'
 
 
         :param time_backup_initiated: The time_backup_initiated of this LongTermBackupSummary.
@@ -345,7 +349,7 @@ class LongTermBackupSummary(object):
     def time_backup_completed(self):
         """
         Gets the time_backup_completed of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time when the backup was actually completed. For example '2020-05-22T21:10:29.600Z'
+        An RFC3339 formatted datetime string that indicates the time when the long-term backup completed. For example '2020-05-22T21:10:29.600Z'
 
 
         :return: The time_backup_completed of this LongTermBackupSummary.
@@ -357,7 +361,7 @@ class LongTermBackupSummary(object):
     def time_backup_completed(self, time_backup_completed):
         """
         Sets the time_backup_completed of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time when the backup was actually completed. For example '2020-05-22T21:10:29.600Z'
+        An RFC3339 formatted datetime string that indicates the time when the long-term backup completed. For example '2020-05-22T21:10:29.600Z'
 
 
         :param time_backup_completed: The time_backup_completed of this LongTermBackupSummary.
@@ -369,7 +373,7 @@ class LongTermBackupSummary(object):
     def retention_period(self):
         """
         **[Required]** Gets the retention_period of this LongTermBackupSummary.
-        Retain the long-term backup as per the backup retention period specified
+        The maximum number of DAYS or YEARS to store the long-term backup. You can retain a long-term backup for a period ranging from 90-3650 days or 1-10 years.
 
 
         :return: The retention_period of this LongTermBackupSummary.
@@ -381,7 +385,7 @@ class LongTermBackupSummary(object):
     def retention_period(self, retention_period):
         """
         Sets the retention_period of this LongTermBackupSummary.
-        Retain the long-term backup as per the backup retention period specified
+        The maximum number of DAYS or YEARS to store the long-term backup. You can retain a long-term backup for a period ranging from 90-3650 days or 1-10 years.
 
 
         :param retention_period: The retention_period of this LongTermBackupSummary.
@@ -393,7 +397,7 @@ class LongTermBackupSummary(object):
     def retention_until_date_time(self):
         """
         **[Required]** Gets the retention_until_date_time of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time after which the long term backup will be deleted. For example '2020-05-22T21:10:29.600Z'. This timestamp has to be 95 days-10 years from the current timestamp
+        Indicates that Recovery Service must retain the backup for the specified long-term retention period.
 
 
         :return: The retention_until_date_time of this LongTermBackupSummary.
@@ -405,7 +409,7 @@ class LongTermBackupSummary(object):
     def retention_until_date_time(self, retention_until_date_time):
         """
         Sets the retention_until_date_time of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the time after which the long term backup will be deleted. For example '2020-05-22T21:10:29.600Z'. This timestamp has to be 95 days-10 years from the current timestamp
+        Indicates that Recovery Service must retain the backup for the specified long-term retention period.
 
 
         :param retention_until_date_time: The retention_until_date_time of this LongTermBackupSummary.
@@ -441,7 +445,7 @@ class LongTermBackupSummary(object):
     def database_size_in_gbs(self):
         """
         Gets the database_size_in_gbs of this LongTermBackupSummary.
-        Database size
+        The size of the Database, in gigabytes.
 
 
         :return: The database_size_in_gbs of this LongTermBackupSummary.
@@ -453,7 +457,7 @@ class LongTermBackupSummary(object):
     def database_size_in_gbs(self, database_size_in_gbs):
         """
         Sets the database_size_in_gbs of this LongTermBackupSummary.
-        Database size
+        The size of the Database, in gigabytes.
 
 
         :param database_size_in_gbs: The database_size_in_gbs of this LongTermBackupSummary.
@@ -465,7 +469,7 @@ class LongTermBackupSummary(object):
     def time_created(self):
         """
         Gets the time_created of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the created time for the long term backup. For example: '2020-05-22T21:10:29.600Z'.
+        An RFC3339 formatted datetime string that indicates the time when the long term backup was created. For example: '2020-05-22T21:10:29.600Z'.
 
 
         :return: The time_created of this LongTermBackupSummary.
@@ -477,7 +481,7 @@ class LongTermBackupSummary(object):
     def time_created(self, time_created):
         """
         Sets the time_created of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the created time for the long term backup. For example: '2020-05-22T21:10:29.600Z'.
+        An RFC3339 formatted datetime string that indicates the time when the long term backup was created. For example: '2020-05-22T21:10:29.600Z'.
 
 
         :param time_created: The time_created of this LongTermBackupSummary.
@@ -489,7 +493,7 @@ class LongTermBackupSummary(object):
     def time_updated(self):
         """
         Gets the time_updated of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the updated time for the long term backup. For example: '2020-05-22T21:10:29.600Z'.
+        An RFC3339 formatted datetime string that indicates the time when the long term backup was last updated. For example: '2020-05-22T21:10:29.600Z'.
 
 
         :return: The time_updated of this LongTermBackupSummary.
@@ -501,7 +505,7 @@ class LongTermBackupSummary(object):
     def time_updated(self, time_updated):
         """
         Sets the time_updated of this LongTermBackupSummary.
-        An RFC3339 formatted datetime string that indicates the updated time for the long term backup. For example: '2020-05-22T21:10:29.600Z'.
+        An RFC3339 formatted datetime string that indicates the time when the long term backup was last updated. For example: '2020-05-22T21:10:29.600Z'.
 
 
         :param time_updated: The time_updated of this LongTermBackupSummary.
@@ -514,6 +518,9 @@ class LongTermBackupSummary(object):
         """
         **[Required]** Gets the lifecycle_state of this LongTermBackupSummary.
         The current state of the long term backup.
+
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_state of this LongTermBackupSummary.
@@ -531,6 +538,9 @@ class LongTermBackupSummary(object):
         :param lifecycle_state: The lifecycle_state of this LongTermBackupSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -538,6 +548,9 @@ class LongTermBackupSummary(object):
         """
         Gets the lifecycle_substate of this LongTermBackupSummary.
         More details on the state of the backup when it is in Creating lifecycleState.
+
+        Allowed values for this property are: "WAITING_FOR_BACKUP_FROM_DB", "SCHEDULED_FOR_ARCHIVAL", "ARCHIVAL_IN_PROGRESS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The lifecycle_substate of this LongTermBackupSummary.
@@ -555,13 +568,16 @@ class LongTermBackupSummary(object):
         :param lifecycle_substate: The lifecycle_substate of this LongTermBackupSummary.
         :type: str
         """
+        allowed_values = ["WAITING_FOR_BACKUP_FROM_DB", "SCHEDULED_FOR_ARCHIVAL", "ARCHIVAL_IN_PROGRESS"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_substate, allowed_values):
+            lifecycle_substate = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_substate = lifecycle_substate
 
     @property
     def lifecycle_details(self):
         """
         Gets the lifecycle_details of this LongTermBackupSummary.
-        Detailed description about the current lifecycle state of the long term backup. For example, it can be used to provide actionable information for a resource in a Failed state.
+        A detailed message about the current lifecycle state of the long-term backup.
 
 
         :return: The lifecycle_details of this LongTermBackupSummary.
@@ -573,7 +589,7 @@ class LongTermBackupSummary(object):
     def lifecycle_details(self, lifecycle_details):
         """
         Sets the lifecycle_details of this LongTermBackupSummary.
-        Detailed description about the current lifecycle state of the long term backup. For example, it can be used to provide actionable information for a resource in a Failed state.
+        A detailed message about the current lifecycle state of the long-term backup.
 
 
         :param lifecycle_details: The lifecycle_details of this LongTermBackupSummary.
@@ -609,8 +625,10 @@ class LongTermBackupSummary(object):
     def freeform_tags(self):
         """
         Gets the freeform_tags of this LongTermBackupSummary.
-        Simple key-value pair that is applied without any predefined name, type or scope. Exists for cross-compatibility only.
-        Example: `{\"bar-key\": \"value\"}`
+        Free-form tags for this resource. Each tag is a simple key-value pair with no predefined name, type, or namespace. For more information, see `Resource Tags`__.
+        Example: `{\"Department\": \"Finance\"}`
+
+        __ https://docs.oracle.com/en-us/iaas/Content/General/Concepts/resourcetags.htm
 
 
         :return: The freeform_tags of this LongTermBackupSummary.
@@ -622,8 +640,10 @@ class LongTermBackupSummary(object):
     def freeform_tags(self, freeform_tags):
         """
         Sets the freeform_tags of this LongTermBackupSummary.
-        Simple key-value pair that is applied without any predefined name, type or scope. Exists for cross-compatibility only.
-        Example: `{\"bar-key\": \"value\"}`
+        Free-form tags for this resource. Each tag is a simple key-value pair with no predefined name, type, or namespace. For more information, see `Resource Tags`__.
+        Example: `{\"Department\": \"Finance\"}`
+
+        __ https://docs.oracle.com/en-us/iaas/Content/General/Concepts/resourcetags.htm
 
 
         :param freeform_tags: The freeform_tags of this LongTermBackupSummary.

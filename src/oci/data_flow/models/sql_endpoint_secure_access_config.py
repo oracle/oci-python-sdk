@@ -23,7 +23,8 @@ class SqlEndpointSecureAccessConfig(SqlEndpointNetworkConfiguration):
 
         :param network_type:
             The value to assign to the network_type property of this SqlEndpointSecureAccessConfig.
-            Allowed values for this property are: "VCN", "SECURE_ACCESS"
+            Allowed values for this property are: "VCN", "SECURE_ACCESS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type network_type: str
 
         :param access_control_rules:

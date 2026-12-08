@@ -23,7 +23,8 @@ class ClassificationMultiClassModeDetails(ClassificationType):
 
         :param classification_mode:
             The value to assign to the classification_mode property of this ClassificationMultiClassModeDetails.
-            Allowed values for this property are: "MULTI_CLASS", "MULTI_LABEL"
+            Allowed values for this property are: "MULTI_CLASS", "MULTI_LABEL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type classification_mode: str
 
         :param version:

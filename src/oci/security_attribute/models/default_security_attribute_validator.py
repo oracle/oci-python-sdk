@@ -25,7 +25,8 @@ class DefaultSecurityAttributeValidator(BaseSecurityAttributeValidator):
 
         :param validator_type:
             The value to assign to the validator_type property of this DefaultSecurityAttributeValidator.
-            Allowed values for this property are: "ENUM", "DEFAULT"
+            Allowed values for this property are: "ENUM", "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type validator_type: str
 
         """

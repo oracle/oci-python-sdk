@@ -88,7 +88,9 @@ class ListingSummary(object):
 
         :param pricing_types:
             The value to assign to the pricing_types property of this ListingSummary.
-        :type pricing_types: list[oci.marketplace.models.PricingTypeEnum]
+            Allowed values for items in this list are: "FREE", "BYOL", "PAYGO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type pricing_types: list[str]
 
         :param compatible_architectures:
             The value to assign to the compatible_architectures property of this ListingSummary.
@@ -131,7 +133,7 @@ class ListingSummary(object):
             'tagline': 'str',
             'icon': 'UploadData',
             'package_type': 'str',
-            'pricing_types': 'list[PricingTypeEnum]',
+            'pricing_types': 'list[str]',
             'compatible_architectures': 'list[str]',
             'regions': 'list[Region]',
             'is_featured': 'bool',
@@ -349,9 +351,12 @@ class ListingSummary(object):
         Gets the pricing_types of this ListingSummary.
         Summary of the pricing types available across all packages in the listing.
 
+        Allowed values for items in this list are: "FREE", "BYOL", "PAYGO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The pricing_types of this ListingSummary.
-        :rtype: list[oci.marketplace.models.PricingTypeEnum]
+        :rtype: list[str]
         """
         return self._pricing_types
 
@@ -363,8 +368,10 @@ class ListingSummary(object):
 
 
         :param pricing_types: The pricing_types of this ListingSummary.
-        :type: list[oci.marketplace.models.PricingTypeEnum]
+        :type: list[str]
         """
+        allowed_values = ["FREE", "BYOL", "PAYGO"]
+        pricing_types = (pricing_types if pricing_types is None or pricing_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in pricing_types])
         self._pricing_types = pricing_types
 
     @property
@@ -393,8 +400,7 @@ class ListingSummary(object):
         :type: list[str]
         """
         allowed_values = ["X86", "ARM"]
-        if compatible_architectures:
-            compatible_architectures[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in compatible_architectures]
+        compatible_architectures = (compatible_architectures if compatible_architectures is None or compatible_architectures is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in compatible_architectures])
         self._compatible_architectures = compatible_architectures
 
     @property

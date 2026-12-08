@@ -23,7 +23,8 @@ class DatabaseToolsConnectionOracleDatabaseProxyClientUserNameSummary(DatabaseTo
 
         :param proxy_authentication_type:
             The value to assign to the proxy_authentication_type property of this DatabaseToolsConnectionOracleDatabaseProxyClientUserNameSummary.
-            Allowed values for this property are: "USER_NAME", "USER_NAME_AUTO_DETECT", "NO_PROXY"
+            Allowed values for this property are: "USER_NAME", "USER_NAME_AUTO_DETECT", "NO_PROXY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type proxy_authentication_type: str
 
         :param user_name:

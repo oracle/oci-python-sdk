@@ -23,7 +23,8 @@ class FieldArgument(Argument):
 
         :param type:
             The value to assign to the type property of this FieldArgument.
-            Allowed values for this property are: "FIELD", "LITERAL"
+            Allowed values for this property are: "FIELD", "LITERAL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param value:

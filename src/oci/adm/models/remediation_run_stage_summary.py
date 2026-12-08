@@ -38,6 +38,8 @@ class RemediationRunStageSummary(object):
 
         :param status:
             The value to assign to the status property of this RemediationRunStageSummary.
+            Allowed values for this property are: "CREATED", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type status: str
 
         :param time_created:
@@ -99,6 +101,9 @@ class RemediationRunStageSummary(object):
         **[Required]** Gets the status of this RemediationRunStageSummary.
         The current status of remediation run stage.
 
+        Allowed values for this property are: "CREATED", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The status of this RemediationRunStageSummary.
         :rtype: str
@@ -115,6 +120,9 @@ class RemediationRunStageSummary(object):
         :param status: The status of this RemediationRunStageSummary.
         :type: str
         """
+        allowed_values = ["CREATED", "IN_PROGRESS", "SUCCEEDED", "FAILED", "CANCELING", "CANCELED"]
+        if not value_allowed_none_or_none_sentinel(status, allowed_values):
+            status = 'UNKNOWN_ENUM_VALUE'
         self._status = status
 
     @property

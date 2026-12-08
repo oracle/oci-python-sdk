@@ -1,4 +1,4 @@
-ChangeShapeNodes
+﻿ChangeShapeNodes
 ================
 
 .. currentmodule:: oci.bds.models

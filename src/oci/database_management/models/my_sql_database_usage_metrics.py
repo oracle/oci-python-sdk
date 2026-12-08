@@ -68,6 +68,8 @@ class MySqlDatabaseUsageMetrics(object):
 
         :param heat_wave_management_type:
             The value to assign to the heat_wave_management_type property of this MySqlDatabaseUsageMetrics.
+            Allowed values for this property are: "BASIC", "FULL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type heat_wave_management_type: str
 
         :param is_heat_wave_enabled:
@@ -337,6 +339,9 @@ class MySqlDatabaseUsageMetrics(object):
         Gets the heat_wave_management_type of this MySqlDatabaseUsageMetrics.
         The selected management type for a HeatWave MySQL DB system.
 
+        Allowed values for this property are: "BASIC", "FULL", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The heat_wave_management_type of this MySqlDatabaseUsageMetrics.
         :rtype: str
@@ -353,6 +358,9 @@ class MySqlDatabaseUsageMetrics(object):
         :param heat_wave_management_type: The heat_wave_management_type of this MySqlDatabaseUsageMetrics.
         :type: str
         """
+        allowed_values = ["BASIC", "FULL"]
+        if not value_allowed_none_or_none_sentinel(heat_wave_management_type, allowed_values):
+            heat_wave_management_type = 'UNKNOWN_ENUM_VALUE'
         self._heat_wave_management_type = heat_wave_management_type
 
     @property

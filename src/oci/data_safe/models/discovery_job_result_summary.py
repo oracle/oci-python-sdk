@@ -62,6 +62,8 @@ class DiscoveryJobResultSummary(object):
 
         :param discovery_type:
             The value to assign to the discovery_type property of this DiscoveryJobResultSummary.
+            Allowed values for this property are: "NEW", "MODIFIED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type discovery_type: str
 
         :param sensitive_columnkey:
@@ -114,6 +116,8 @@ class DiscoveryJobResultSummary(object):
 
         :param planned_action:
             The value to assign to the planned_action property of this DiscoveryJobResultSummary.
+            Allowed values for this property are: "NONE", "ACCEPT", "INVALIDATE", "REJECT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type planned_action: str
 
         :param is_result_applied:
@@ -220,6 +224,9 @@ class DiscoveryJobResultSummary(object):
         DELETED: A column that is present in the sensitive data model but has been deleted from the target database.
         MODIFIED: A column that is present in the target database as well as the sensitive data model but some of its attributes have been modified.
 
+        Allowed values for this property are: "NEW", "MODIFIED", "DELETED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The discovery_type of this DiscoveryJobResultSummary.
         :rtype: str
@@ -239,6 +246,9 @@ class DiscoveryJobResultSummary(object):
         :param discovery_type: The discovery_type of this DiscoveryJobResultSummary.
         :type: str
         """
+        allowed_values = ["NEW", "MODIFIED", "DELETED"]
+        if not value_allowed_none_or_none_sentinel(discovery_type, allowed_values):
+            discovery_type = 'UNKNOWN_ENUM_VALUE'
         self._discovery_type = discovery_type
 
     @property
@@ -537,6 +547,9 @@ class DiscoveryJobResultSummary(object):
         INVALIDATE: To invalidate a newly discovered column. It adds the column to the sensitive data model but marks it as invalid. It helps track false positives and ensure that they aren't reported by future discovery jobs.
         After specifying the planned action, you can use the ApplyDiscoveryJobResults operation to automatically process the discovery results.
 
+        Allowed values for this property are: "NONE", "ACCEPT", "INVALIDATE", "REJECT", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The planned_action of this DiscoveryJobResultSummary.
         :rtype: str
@@ -557,6 +570,9 @@ class DiscoveryJobResultSummary(object):
         :param planned_action: The planned_action of this DiscoveryJobResultSummary.
         :type: str
         """
+        allowed_values = ["NONE", "ACCEPT", "INVALIDATE", "REJECT"]
+        if not value_allowed_none_or_none_sentinel(planned_action, allowed_values):
+            planned_action = 'UNKNOWN_ENUM_VALUE'
         self._planned_action = planned_action
 
     @property

@@ -57,6 +57,8 @@ class BuildPipelineStageRunProgress(object):
 
         :param build_pipeline_stage_type:
             The value to assign to the build_pipeline_stage_type property of this BuildPipelineStageRunProgress.
+            Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type build_pipeline_stage_type: str
 
         :param build_pipeline_stage_id:
@@ -160,6 +162,9 @@ class BuildPipelineStageRunProgress(object):
         Gets the build_pipeline_stage_type of this BuildPipelineStageRunProgress.
         Stage types.
 
+        Allowed values for this property are: "WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The build_pipeline_stage_type of this BuildPipelineStageRunProgress.
         :rtype: str
@@ -176,6 +181,9 @@ class BuildPipelineStageRunProgress(object):
         :param build_pipeline_stage_type: The build_pipeline_stage_type of this BuildPipelineStageRunProgress.
         :type: str
         """
+        allowed_values = ["WAIT", "BUILD", "DELIVER_ARTIFACT", "TRIGGER_DEPLOYMENT_PIPELINE"]
+        if not value_allowed_none_or_none_sentinel(build_pipeline_stage_type, allowed_values):
+            build_pipeline_stage_type = 'UNKNOWN_ENUM_VALUE'
         self._build_pipeline_stage_type = build_pipeline_stage_type
 
     @property

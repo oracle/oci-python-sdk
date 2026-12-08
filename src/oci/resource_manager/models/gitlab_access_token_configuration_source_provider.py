@@ -44,12 +44,14 @@ class GitlabAccessTokenConfigurationSourceProvider(ConfigurationSourceProvider):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this GitlabAccessTokenConfigurationSourceProvider.
-            Allowed values for this property are: "ACTIVE"
+            Allowed values for this property are: "ACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param config_source_provider_type:
             The value to assign to the config_source_provider_type property of this GitlabAccessTokenConfigurationSourceProvider.
-            Allowed values for this property are: "BITBUCKET_CLOUD_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITHUB_ACCESS_TOKEN"
+            Allowed values for this property are: "BITBUCKET_CLOUD_ACCESS_TOKEN", "BITBUCKET_SERVER_ACCESS_TOKEN", "GITLAB_ACCESS_TOKEN", "GITHUB_ACCESS_TOKEN", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type config_source_provider_type: str
 
         :param private_server_config_details:

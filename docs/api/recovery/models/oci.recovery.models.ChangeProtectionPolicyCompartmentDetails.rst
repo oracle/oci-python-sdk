@@ -1,4 +1,4 @@
-ChangeProtectionPolicyCompartmentDetails
+﻿ChangeProtectionPolicyCompartmentDetails
 ========================================
 
 .. currentmodule:: oci.recovery.models

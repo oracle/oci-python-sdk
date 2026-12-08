@@ -27,7 +27,8 @@ class ExadataExaccConfigurationSummary(ExadataConfigurationSummary):
 
         :param entity_source:
             The value to assign to the entity_source property of this ExadataExaccConfigurationSummary.
-            Allowed values for this property are: "EM_MANAGED_EXTERNAL_EXADATA", "PE_COMANAGED_EXADATA", "MACS_MANAGED_CLOUD_EXADATA"
+            Allowed values for this property are: "EM_MANAGED_EXTERNAL_EXADATA", "PE_COMANAGED_EXADATA", "MACS_MANAGED_CLOUD_EXADATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type entity_source: str
 
         :param compartment_id:
@@ -44,12 +45,14 @@ class ExadataExaccConfigurationSummary(ExadataConfigurationSummary):
 
         :param exadata_type:
             The value to assign to the exadata_type property of this ExadataExaccConfigurationSummary.
-            Allowed values for this property are: "DBMACHINE", "EXACS", "EXACC"
+            Allowed values for this property are: "DBMACHINE", "EXACS", "EXACC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type exadata_type: str
 
         :param exadata_rack_type:
             The value to assign to the exadata_rack_type property of this ExadataExaccConfigurationSummary.
-            Allowed values for this property are: "FULL", "HALF", "QUARTER", "EIGHTH", "FLEX", "BASE", "ELASTIC", "ELASTIC_BASE", "ELASTIC_LARGE", "ELASTIC_EXTRA_LARGE"
+            Allowed values for this property are: "FULL", "HALF", "QUARTER", "EIGHTH", "FLEX", "BASE", "ELASTIC", "ELASTIC_BASE", "ELASTIC_LARGE", "ELASTIC_EXTRA_LARGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type exadata_rack_type: str
 
         :param defined_tags:

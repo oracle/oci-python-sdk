@@ -1,4 +1,4 @@
-GrantSummary
+﻿GrantSummary
 ============
 
 .. currentmodule:: oci.data_safe.models

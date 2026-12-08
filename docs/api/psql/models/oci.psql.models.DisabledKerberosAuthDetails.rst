@@ -1,4 +1,4 @@
-DisabledKerberosAuthDetails
+﻿DisabledKerberosAuthDetails
 ===========================
 
 .. currentmodule:: oci.psql.models

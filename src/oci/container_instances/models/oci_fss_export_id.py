@@ -23,7 +23,8 @@ class OciFssExportId(OciFssExport):
 
         :param oci_fss_export_type:
             The value to assign to the oci_fss_export_type property of this OciFssExportId.
-            Allowed values for this property are: "OCID"
+            Allowed values for this property are: "OCID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type oci_fss_export_type: str
 
         :param id:

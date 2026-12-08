@@ -27,7 +27,8 @@ class EnumIntegerImageCapabilityDescriptor(ImageCapabilitySchemaDescriptor):
 
         :param source:
             The value to assign to the source property of this EnumIntegerImageCapabilityDescriptor.
-            Allowed values for this property are: "GLOBAL", "IMAGE"
+            Allowed values for this property are: "GLOBAL", "IMAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source: str
 
         :param values:

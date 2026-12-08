@@ -23,7 +23,8 @@ class ValidateDatabaseToolsConnectionPostgresqlResult(ValidateDatabaseToolsConne
 
         :param type:
             The value to assign to the type property of this ValidateDatabaseToolsConnectionPostgresqlResult.
-            Allowed values for this property are: "ORACLE_DATABASE", "MYSQL", "POSTGRESQL", "GENERIC_JDBC"
+            Allowed values for this property are: "ORACLE_DATABASE", "MYSQL", "POSTGRESQL", "GENERIC_JDBC", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param code:

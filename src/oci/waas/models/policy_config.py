@@ -288,8 +288,7 @@ class PolicyConfig(object):
         :type: list[str]
         """
         allowed_values = ["TLS_V1", "TLS_V1_1", "TLS_V1_2", "TLS_V1_3"]
-        if tls_protocols:
-            tls_protocols[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in tls_protocols]
+        tls_protocols = (tls_protocols if tls_protocols is None or tls_protocols is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in tls_protocols])
         self._tls_protocols = tls_protocols
 
     @property

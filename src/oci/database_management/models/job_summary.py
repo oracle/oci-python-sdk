@@ -76,6 +76,8 @@ class JobSummary(object):
 
         :param schedule_type:
             The value to assign to the schedule_type property of this JobSummary.
+            Allowed values for this property are: "IMMEDIATE", "LATER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type schedule_type: str
 
         :param schedule_details:
@@ -90,6 +92,8 @@ class JobSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this JobSummary.
+            Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param timeout:
@@ -376,6 +380,9 @@ class JobSummary(object):
         **[Required]** Gets the schedule_type of this JobSummary.
         The schedule type of the job.
 
+        Allowed values for this property are: "IMMEDIATE", "LATER", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The schedule_type of this JobSummary.
         :rtype: str
@@ -392,6 +399,9 @@ class JobSummary(object):
         :param schedule_type: The schedule_type of this JobSummary.
         :type: str
         """
+        allowed_values = ["IMMEDIATE", "LATER"]
+        if not value_allowed_none_or_none_sentinel(schedule_type, allowed_values):
+            schedule_type = 'UNKNOWN_ENUM_VALUE'
         self._schedule_type = schedule_type
 
     @property
@@ -450,6 +460,9 @@ class JobSummary(object):
         **[Required]** Gets the lifecycle_state of this JobSummary.
         The lifecycle state of the job.
 
+        Allowed values for this property are: "ACTIVE", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this JobSummary.
         :rtype: str
@@ -466,6 +479,9 @@ class JobSummary(object):
         :param lifecycle_state: The lifecycle_state of this JobSummary.
         :type: str
         """
+        allowed_values = ["ACTIVE", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

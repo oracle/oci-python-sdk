@@ -1,4 +1,4 @@
-UpdateUnifiedAuditPolicyDetails
+﻿UpdateUnifiedAuditPolicyDetails
 ===============================
 
 .. currentmodule:: oci.data_safe.models

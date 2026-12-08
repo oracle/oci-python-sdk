@@ -1,4 +1,4 @@
-SourceDetails
+﻿SourceDetails
 =============
 
 .. currentmodule:: oci.psql.models

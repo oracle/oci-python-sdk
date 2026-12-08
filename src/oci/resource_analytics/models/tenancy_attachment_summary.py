@@ -42,6 +42,8 @@ class TenancyAttachmentSummary(object):
 
         :param data_population_status:
             The value to assign to the data_population_status property of this TenancyAttachmentSummary.
+            Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", "PARTIALLY_SUCCEEDED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type data_population_status: str
 
         :param time_data_population_started:
@@ -62,6 +64,8 @@ class TenancyAttachmentSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this TenancyAttachmentSummary.
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -255,6 +259,9 @@ class TenancyAttachmentSummary(object):
         Gets the data_population_status of this TenancyAttachmentSummary.
         The overall status of the data population from the tenancy.
 
+        Allowed values for this property are: "ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", "PARTIALLY_SUCCEEDED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The data_population_status of this TenancyAttachmentSummary.
         :rtype: str
@@ -271,6 +278,9 @@ class TenancyAttachmentSummary(object):
         :param data_population_status: The data_population_status of this TenancyAttachmentSummary.
         :type: str
         """
+        allowed_values = ["ACCEPTED", "IN_PROGRESS", "WAITING", "FAILED", "SUCCEEDED", "CANCELING", "CANCELED", "NEEDS_ATTENTION", "PARTIALLY_SUCCEEDED"]
+        if not value_allowed_none_or_none_sentinel(data_population_status, allowed_values):
+            data_population_status = 'UNKNOWN_ENUM_VALUE'
         self._data_population_status = data_population_status
 
     @property
@@ -407,6 +417,9 @@ class TenancyAttachmentSummary(object):
         **[Required]** Gets the lifecycle_state of this TenancyAttachmentSummary.
         The current state of the TenancyAttachment.
 
+        Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this TenancyAttachmentSummary.
         :rtype: str
@@ -423,6 +436,9 @@ class TenancyAttachmentSummary(object):
         :param lifecycle_state: The lifecycle_state of this TenancyAttachmentSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "UPDATING", "ACTIVE", "NEEDS_ATTENTION", "DELETING", "DELETED", "FAILED"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property

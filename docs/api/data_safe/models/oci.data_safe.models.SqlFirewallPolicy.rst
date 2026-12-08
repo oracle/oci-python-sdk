@@ -1,4 +1,4 @@
-SqlFirewallPolicy
+﻿SqlFirewallPolicy
 =================
 
 .. currentmodule:: oci.data_safe.models

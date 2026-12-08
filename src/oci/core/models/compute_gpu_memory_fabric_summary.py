@@ -54,10 +54,14 @@ class ComputeGpuMemoryFabricSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this ComputeGpuMemoryFabricSummary.
+            Allowed values for this property are: "AVAILABLE", "OCCUPIED", "PROVISIONING", "DEGRADED", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param fabric_health:
             The value to assign to the fabric_health property of this ComputeGpuMemoryFabricSummary.
+            Allowed values for this property are: "HEALTHY", "UNHEALTHY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type fabric_health: str
 
         :param total_host_count:
@@ -335,6 +339,9 @@ class ComputeGpuMemoryFabricSummary(object):
         **[Required]** Gets the lifecycle_state of this ComputeGpuMemoryFabricSummary.
         The lifecycle state of the GPU memory fabric
 
+        Allowed values for this property are: "AVAILABLE", "OCCUPIED", "PROVISIONING", "DEGRADED", "UNAVAILABLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this ComputeGpuMemoryFabricSummary.
         :rtype: str
@@ -351,6 +358,9 @@ class ComputeGpuMemoryFabricSummary(object):
         :param lifecycle_state: The lifecycle_state of this ComputeGpuMemoryFabricSummary.
         :type: str
         """
+        allowed_values = ["AVAILABLE", "OCCUPIED", "PROVISIONING", "DEGRADED", "UNAVAILABLE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -358,6 +368,9 @@ class ComputeGpuMemoryFabricSummary(object):
         """
         **[Required]** Gets the fabric_health of this ComputeGpuMemoryFabricSummary.
         The health state of the GPU memory fabric
+
+        Allowed values for this property are: "HEALTHY", "UNHEALTHY", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The fabric_health of this ComputeGpuMemoryFabricSummary.
@@ -375,6 +388,9 @@ class ComputeGpuMemoryFabricSummary(object):
         :param fabric_health: The fabric_health of this ComputeGpuMemoryFabricSummary.
         :type: str
         """
+        allowed_values = ["HEALTHY", "UNHEALTHY"]
+        if not value_allowed_none_or_none_sentinel(fabric_health, allowed_values):
+            fabric_health = 'UNKNOWN_ENUM_VALUE'
         self._fabric_health = fabric_health
 
     @property

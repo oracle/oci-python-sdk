@@ -1,4 +1,4 @@
-ChangeConfigurationCompartmentDetails
+﻿ChangeConfigurationCompartmentDetails
 =====================================
 
 .. currentmodule:: oci.psql.models

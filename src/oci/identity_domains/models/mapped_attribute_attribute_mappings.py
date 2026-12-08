@@ -243,8 +243,7 @@ class MappedAttributeAttributeMappings(object):
         :type: list[str]
         """
         allowed_values = ["create", "update"]
-        if applies_to_actions:
-            applies_to_actions[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in applies_to_actions]
+        applies_to_actions = (applies_to_actions if applies_to_actions is None or applies_to_actions is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in applies_to_actions])
         self._applies_to_actions = applies_to_actions
 
     @property

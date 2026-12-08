@@ -23,7 +23,8 @@ class ValidationBlockClientAppDetails(ClientAppDetails):
 
         :param type:
             The value to assign to the type property of this ValidationBlockClientAppDetails.
-            Allowed values for this property are: "VALIDATION_BLOCK", "CUSTOM"
+            Allowed values for this property are: "VALIDATION_BLOCK", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         """

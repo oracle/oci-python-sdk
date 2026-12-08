@@ -1,4 +1,4 @@
-RunSecurityAssessmentDetails
+﻿RunSecurityAssessmentDetails
 ============================
 
 .. currentmodule:: oci.data_safe.models

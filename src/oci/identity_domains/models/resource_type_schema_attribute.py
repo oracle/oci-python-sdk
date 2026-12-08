@@ -958,8 +958,7 @@ class ResourceTypeSchemaAttribute(object):
         :type: list[str]
         """
         allowed_values = ["replace", "update", "delete"]
-        if idcs_prevented_operations:
-            idcs_prevented_operations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in idcs_prevented_operations]
+        idcs_prevented_operations = (idcs_prevented_operations if idcs_prevented_operations is None or idcs_prevented_operations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in idcs_prevented_operations])
         self._idcs_prevented_operations = idcs_prevented_operations
 
     @property
@@ -1898,8 +1897,7 @@ class ResourceTypeSchemaAttribute(object):
         :type: list[str]
         """
         allowed_values = ["readOnly", "readWrite", "immutable", "hidden"]
-        if end_user_mutability_allowed_values:
-            end_user_mutability_allowed_values[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in end_user_mutability_allowed_values]
+        end_user_mutability_allowed_values = (end_user_mutability_allowed_values if end_user_mutability_allowed_values is None or end_user_mutability_allowed_values is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in end_user_mutability_allowed_values])
         self._end_user_mutability_allowed_values = end_user_mutability_allowed_values
 
     @property

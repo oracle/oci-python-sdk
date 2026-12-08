@@ -34,6 +34,8 @@ class DedicatedAiClusterSummary(object):
 
         :param type:
             The value to assign to the type property of this DedicatedAiClusterSummary.
+            Allowed values for this property are: "HOSTING", "FINE_TUNING", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param compartment_id:
@@ -50,6 +52,8 @@ class DedicatedAiClusterSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this DedicatedAiClusterSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param lifecycle_details:
@@ -62,6 +66,8 @@ class DedicatedAiClusterSummary(object):
 
         :param unit_shape:
             The value to assign to the unit_shape property of this DedicatedAiClusterSummary.
+            Allowed values for this property are: "LARGE_COHERE", "LARGE_COHERE_V2", "SMALL_COHERE", "SMALL_COHERE_V2", "SMALL_COHERE_4", "EMBED_COHERE", "LLAMA2_70", "LARGE_GENERIC", "LARGE_COHERE_V2_2", "LARGE_GENERIC_4", "SMALL_GENERIC_V2", "LARGE_GENERIC_2", "LARGE_GENERIC_V2", "LARGE_GENERIC_V3", "LARGE_GENERIC_V4", "LARGE_GENERIC_V5", "COHERE_H100_X1", "COHERE_A100_80G_X1", "COHERE_A100_40G_X1", "COHERE_A10_X1", "COHERE_A100_40G_X2", "COHERE_A100_40G_X4", "COHERE_A100_40G_X8", "COHERE_A100_80G_X2", "COHERE_A100_80G_X4", "COHERE_A100_80G_X8", "COHERE_H100_X2", "COHERE_H100_X4", "COHERE_H100_X8", "COHERE_H200_X1", "COHERE_H200_X2", "COHERE_H200_X4", "COHERE_H200_X8", "COHERE_B200_X1", "COHERE_B200_X2", "COHERE_B200_X4", "COHERE_B200_X8", "META_A100_40G_X1", "META_A100_40G_X2", "META_A100_40G_X4", "META_A100_40G_X8", "META_A100_80G_X1", "META_A100_80G_X2", "META_A100_80G_X4", "META_A100_80G_X8", "META_H100_X1", "META_H100_X2", "META_H100_X4", "META_H100_X8", "META_H200_X1", "META_H200_X2", "META_H200_X4", "META_H200_X8", "META_B200_X1", "META_B200_X2", "META_B200_X4", "META_B200_X8", "COHERE_B300_X1", "META_B300_X1", "OAI_B300_X1", "LARGE_COHERE_V3", "RERANK_COHERE", "SMALL_GENERIC_V1", "MEDIUM_GENERIC_V1", "LARGE_GENERIC_V1", "A10_X1", "A10_X2", "A10_X4", "A100_40G_X1", "A100_40G_X2", "A100_40G_X4", "A100_40G_X8", "A100_80G_X1", "A100_80G_X2", "A100_80G_X4", "A100_80G_X8", "H100_X1", "H100_X2", "H100_X4", "H100_X8", "H100_X16", "H100_X32", "H200_X1", "H200_X2", "H200_X4", "H200_X8", "OAI_H100_X4", "OAI_A10_X2", "OAI_H100_X1", "OAI_H100_X2", "OAI_H200_X1", "OAI_A100_80G_X1", "OAI_A100_80G_X2", "OAI_A100_40G_X1", "OAI_A100_40G_X4", "B200_X1", "B200_X2", "B200_X4", "B200_X8", "OAI_B200_X1", "OAI_B200_X2", "OAI_B200_X4", "OAI_B200_X8", "SB_B200_X1", "B200_X16", "B200_X32", "B300_X1", "B300_X2", "B300_X4", "B300_X8", "B300_X16", "B300_X32", "L40S_X1", "L40S_X2", "L40S_X4", "L40S_X8", "L40S_X16", "L40S_X32", "MI300X_X1", "MI300X_X2", "MI300X_X4", "MI300X_X8", "MI300X_X16", "MI300X_X32", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type unit_shape: str
 
         :param capacity_reservation_id:
@@ -224,6 +230,9 @@ class DedicatedAiClusterSummary(object):
         - HOSTING
         - FINE_TUNING
 
+        Allowed values for this property are: "HOSTING", "FINE_TUNING", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The type of this DedicatedAiClusterSummary.
         :rtype: str
@@ -244,6 +253,9 @@ class DedicatedAiClusterSummary(object):
         :param type: The type of this DedicatedAiClusterSummary.
         :type: str
         """
+        allowed_values = ["HOSTING", "FINE_TUNING"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
         self._type = type
 
     @property
@@ -333,6 +345,9 @@ class DedicatedAiClusterSummary(object):
         - FAILED
         - NEEDS_ATTENTION
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this DedicatedAiClusterSummary.
         :rtype: str
@@ -358,6 +373,9 @@ class DedicatedAiClusterSummary(object):
         :param lifecycle_state: The lifecycle_state of this DedicatedAiClusterSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "DELETING", "DELETED", "FAILED", "NEEDS_ATTENTION"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -414,6 +432,9 @@ class DedicatedAiClusterSummary(object):
         **[Required]** Gets the unit_shape of this DedicatedAiClusterSummary.
         The shape of dedicated unit in this AI cluster.
 
+        Allowed values for this property are: "LARGE_COHERE", "LARGE_COHERE_V2", "SMALL_COHERE", "SMALL_COHERE_V2", "SMALL_COHERE_4", "EMBED_COHERE", "LLAMA2_70", "LARGE_GENERIC", "LARGE_COHERE_V2_2", "LARGE_GENERIC_4", "SMALL_GENERIC_V2", "LARGE_GENERIC_2", "LARGE_GENERIC_V2", "LARGE_GENERIC_V3", "LARGE_GENERIC_V4", "LARGE_GENERIC_V5", "COHERE_H100_X1", "COHERE_A100_80G_X1", "COHERE_A100_40G_X1", "COHERE_A10_X1", "COHERE_A100_40G_X2", "COHERE_A100_40G_X4", "COHERE_A100_40G_X8", "COHERE_A100_80G_X2", "COHERE_A100_80G_X4", "COHERE_A100_80G_X8", "COHERE_H100_X2", "COHERE_H100_X4", "COHERE_H100_X8", "COHERE_H200_X1", "COHERE_H200_X2", "COHERE_H200_X4", "COHERE_H200_X8", "COHERE_B200_X1", "COHERE_B200_X2", "COHERE_B200_X4", "COHERE_B200_X8", "META_A100_40G_X1", "META_A100_40G_X2", "META_A100_40G_X4", "META_A100_40G_X8", "META_A100_80G_X1", "META_A100_80G_X2", "META_A100_80G_X4", "META_A100_80G_X8", "META_H100_X1", "META_H100_X2", "META_H100_X4", "META_H100_X8", "META_H200_X1", "META_H200_X2", "META_H200_X4", "META_H200_X8", "META_B200_X1", "META_B200_X2", "META_B200_X4", "META_B200_X8", "COHERE_B300_X1", "META_B300_X1", "OAI_B300_X1", "LARGE_COHERE_V3", "RERANK_COHERE", "SMALL_GENERIC_V1", "MEDIUM_GENERIC_V1", "LARGE_GENERIC_V1", "A10_X1", "A10_X2", "A10_X4", "A100_40G_X1", "A100_40G_X2", "A100_40G_X4", "A100_40G_X8", "A100_80G_X1", "A100_80G_X2", "A100_80G_X4", "A100_80G_X8", "H100_X1", "H100_X2", "H100_X4", "H100_X8", "H100_X16", "H100_X32", "H200_X1", "H200_X2", "H200_X4", "H200_X8", "OAI_H100_X4", "OAI_A10_X2", "OAI_H100_X1", "OAI_H100_X2", "OAI_H200_X1", "OAI_A100_80G_X1", "OAI_A100_80G_X2", "OAI_A100_40G_X1", "OAI_A100_40G_X4", "B200_X1", "B200_X2", "B200_X4", "B200_X8", "OAI_B200_X1", "OAI_B200_X2", "OAI_B200_X4", "OAI_B200_X8", "SB_B200_X1", "B200_X16", "B200_X32", "B300_X1", "B300_X2", "B300_X4", "B300_X8", "B300_X16", "B300_X32", "L40S_X1", "L40S_X2", "L40S_X4", "L40S_X8", "L40S_X16", "L40S_X32", "MI300X_X1", "MI300X_X2", "MI300X_X4", "MI300X_X8", "MI300X_X16", "MI300X_X32", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The unit_shape of this DedicatedAiClusterSummary.
         :rtype: str
@@ -430,6 +451,9 @@ class DedicatedAiClusterSummary(object):
         :param unit_shape: The unit_shape of this DedicatedAiClusterSummary.
         :type: str
         """
+        allowed_values = ["LARGE_COHERE", "LARGE_COHERE_V2", "SMALL_COHERE", "SMALL_COHERE_V2", "SMALL_COHERE_4", "EMBED_COHERE", "LLAMA2_70", "LARGE_GENERIC", "LARGE_COHERE_V2_2", "LARGE_GENERIC_4", "SMALL_GENERIC_V2", "LARGE_GENERIC_2", "LARGE_GENERIC_V2", "LARGE_GENERIC_V3", "LARGE_GENERIC_V4", "LARGE_GENERIC_V5", "COHERE_H100_X1", "COHERE_A100_80G_X1", "COHERE_A100_40G_X1", "COHERE_A10_X1", "COHERE_A100_40G_X2", "COHERE_A100_40G_X4", "COHERE_A100_40G_X8", "COHERE_A100_80G_X2", "COHERE_A100_80G_X4", "COHERE_A100_80G_X8", "COHERE_H100_X2", "COHERE_H100_X4", "COHERE_H100_X8", "COHERE_H200_X1", "COHERE_H200_X2", "COHERE_H200_X4", "COHERE_H200_X8", "COHERE_B200_X1", "COHERE_B200_X2", "COHERE_B200_X4", "COHERE_B200_X8", "META_A100_40G_X1", "META_A100_40G_X2", "META_A100_40G_X4", "META_A100_40G_X8", "META_A100_80G_X1", "META_A100_80G_X2", "META_A100_80G_X4", "META_A100_80G_X8", "META_H100_X1", "META_H100_X2", "META_H100_X4", "META_H100_X8", "META_H200_X1", "META_H200_X2", "META_H200_X4", "META_H200_X8", "META_B200_X1", "META_B200_X2", "META_B200_X4", "META_B200_X8", "COHERE_B300_X1", "META_B300_X1", "OAI_B300_X1", "LARGE_COHERE_V3", "RERANK_COHERE", "SMALL_GENERIC_V1", "MEDIUM_GENERIC_V1", "LARGE_GENERIC_V1", "A10_X1", "A10_X2", "A10_X4", "A100_40G_X1", "A100_40G_X2", "A100_40G_X4", "A100_40G_X8", "A100_80G_X1", "A100_80G_X2", "A100_80G_X4", "A100_80G_X8", "H100_X1", "H100_X2", "H100_X4", "H100_X8", "H100_X16", "H100_X32", "H200_X1", "H200_X2", "H200_X4", "H200_X8", "OAI_H100_X4", "OAI_A10_X2", "OAI_H100_X1", "OAI_H100_X2", "OAI_H200_X1", "OAI_A100_80G_X1", "OAI_A100_80G_X2", "OAI_A100_40G_X1", "OAI_A100_40G_X4", "B200_X1", "B200_X2", "B200_X4", "B200_X8", "OAI_B200_X1", "OAI_B200_X2", "OAI_B200_X4", "OAI_B200_X8", "SB_B200_X1", "B200_X16", "B200_X32", "B300_X1", "B300_X2", "B300_X4", "B300_X8", "B300_X16", "B300_X32", "L40S_X1", "L40S_X2", "L40S_X4", "L40S_X8", "L40S_X16", "L40S_X32", "MI300X_X1", "MI300X_X2", "MI300X_X4", "MI300X_X8", "MI300X_X16", "MI300X_X32"]
+        if not value_allowed_none_or_none_sentinel(unit_shape, allowed_values):
+            unit_shape = 'UNKNOWN_ENUM_VALUE'
         self._unit_shape = unit_shape
 
     @property

@@ -1,4 +1,4 @@
-UpdateHostnameDetails
+﻿UpdateHostnameDetails
 =====================
 
 .. currentmodule:: oci.load_balancer.models

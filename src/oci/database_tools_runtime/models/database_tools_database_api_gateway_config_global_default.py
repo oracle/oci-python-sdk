@@ -27,12 +27,14 @@ class DatabaseToolsDatabaseApiGatewayConfigGlobalDefault(DatabaseToolsDatabaseAp
 
         :param type:
             The value to assign to the type property of this DatabaseToolsDatabaseApiGatewayConfigGlobalDefault.
-            Allowed values for this property are: "DEFAULT"
+            Allowed values for this property are: "DEFAULT", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param pool_route:
             The value to assign to the pool_route property of this DatabaseToolsDatabaseApiGatewayConfigGlobalDefault.
-            Allowed values for this property are: "PATH", "HEADER"
+            Allowed values for this property are: "PATH", "HEADER", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type pool_route: str
 
         :param pool_routing_header:
@@ -41,12 +43,14 @@ class DatabaseToolsDatabaseApiGatewayConfigGlobalDefault(DatabaseToolsDatabaseAp
 
         :param database_api_status:
             The value to assign to the database_api_status property of this DatabaseToolsDatabaseApiGatewayConfigGlobalDefault.
-            Allowed values for this property are: "ENABLED", "DISABLED"
+            Allowed values for this property are: "ENABLED", "DISABLED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type database_api_status: str
 
         :param metadata_source:
             The value to assign to the metadata_source property of this DatabaseToolsDatabaseApiGatewayConfigGlobalDefault.
-            Allowed values for this property are: "DATABASE", "CLOUD"
+            Allowed values for this property are: "DATABASE", "CLOUD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type metadata_source: str
 
         :param http_port:

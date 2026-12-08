@@ -1,4 +1,4 @@
-TablesForDiscovery
+﻿TablesForDiscovery
 ==================
 
 .. currentmodule:: oci.data_safe.models

@@ -20,7 +20,11 @@ from .long_term_backup_collection import LongTermBackupCollection
 from .long_term_backup_summary import LongTermBackupSummary
 from .metrics import Metrics
 from .metrics_summary import MetricsSummary
+from .network_security_group import NetworkSecurityGroup
 from .protected_database import ProtectedDatabase
+from .protected_database_aggregation import ProtectedDatabaseAggregation
+from .protected_database_analytics_collection import ProtectedDatabaseAnalyticsCollection
+from .protected_database_analytics_metadata import ProtectedDatabaseAnalyticsMetadata
 from .protected_database_collection import ProtectedDatabaseCollection
 from .protected_database_summary import ProtectedDatabaseSummary
 from .protection_policy import ProtectionPolicy
@@ -33,10 +37,12 @@ from .recovery_service_subnet_input import RecoveryServiceSubnetInput
 from .recovery_service_subnet_summary import RecoveryServiceSubnetSummary
 from .retention_period_value import RetentionPeriodValue
 from .schedule_protected_database_deletion_details import ScheduleProtectedDatabaseDeletionDetails
+from .subnet import Subnet
 from .update_long_term_backup_details import UpdateLongTermBackupDetails
 from .update_protected_database_details import UpdateProtectedDatabaseDetails
 from .update_protection_policy_details import UpdateProtectionPolicyDetails
 from .update_recovery_service_subnet_details import UpdateRecoveryServiceSubnetDetails
+from .vcn import Vcn
 from .work_request import WorkRequest
 from .work_request_error import WorkRequestError
 from .work_request_error_collection import WorkRequestErrorCollection
@@ -62,7 +68,11 @@ recovery_type_mapping = {
     "LongTermBackupSummary": LongTermBackupSummary,
     "Metrics": Metrics,
     "MetricsSummary": MetricsSummary,
+    "NetworkSecurityGroup": NetworkSecurityGroup,
     "ProtectedDatabase": ProtectedDatabase,
+    "ProtectedDatabaseAggregation": ProtectedDatabaseAggregation,
+    "ProtectedDatabaseAnalyticsCollection": ProtectedDatabaseAnalyticsCollection,
+    "ProtectedDatabaseAnalyticsMetadata": ProtectedDatabaseAnalyticsMetadata,
     "ProtectedDatabaseCollection": ProtectedDatabaseCollection,
     "ProtectedDatabaseSummary": ProtectedDatabaseSummary,
     "ProtectionPolicy": ProtectionPolicy,
@@ -75,10 +85,12 @@ recovery_type_mapping = {
     "RecoveryServiceSubnetSummary": RecoveryServiceSubnetSummary,
     "RetentionPeriodValue": RetentionPeriodValue,
     "ScheduleProtectedDatabaseDeletionDetails": ScheduleProtectedDatabaseDeletionDetails,
+    "Subnet": Subnet,
     "UpdateLongTermBackupDetails": UpdateLongTermBackupDetails,
     "UpdateProtectedDatabaseDetails": UpdateProtectedDatabaseDetails,
     "UpdateProtectionPolicyDetails": UpdateProtectionPolicyDetails,
     "UpdateRecoveryServiceSubnetDetails": UpdateRecoveryServiceSubnetDetails,
+    "Vcn": Vcn,
     "WorkRequest": WorkRequest,
     "WorkRequestError": WorkRequestError,
     "WorkRequestErrorCollection": WorkRequestErrorCollection,

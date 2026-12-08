@@ -23,7 +23,8 @@ class ObjectStorageOutputLocation(StreamOutputLocation):
 
         :param output_location_type:
             The value to assign to the output_location_type property of this ObjectStorageOutputLocation.
-            Allowed values for this property are: "OBJECT_STORAGE"
+            Allowed values for this property are: "OBJECT_STORAGE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type output_location_type: str
 
         :param namespace_name:

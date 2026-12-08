@@ -36,6 +36,10 @@ class CreateNodeReplaceConfigurationDetails(object):
             The value to assign to the secret_id property of this CreateNodeReplaceConfigurationDetails.
         :type secret_id: str
 
+        :param shape:
+            The value to assign to the shape property of this CreateNodeReplaceConfigurationDetails.
+        :type shape: str
+
         :param metric_type:
             The value to assign to the metric_type property of this CreateNodeReplaceConfigurationDetails.
         :type metric_type: str
@@ -50,6 +54,7 @@ class CreateNodeReplaceConfigurationDetails(object):
             'display_name': 'str',
             'cluster_admin_password': 'str',
             'secret_id': 'str',
+            'shape': 'str',
             'metric_type': 'str',
             'duration_in_minutes': 'int'
         }
@@ -58,6 +63,7 @@ class CreateNodeReplaceConfigurationDetails(object):
             'display_name': 'displayName',
             'cluster_admin_password': 'clusterAdminPassword',
             'secret_id': 'secretId',
+            'shape': 'shape',
             'metric_type': 'metricType',
             'duration_in_minutes': 'durationInMinutes'
         }
@@ -68,6 +74,7 @@ class CreateNodeReplaceConfigurationDetails(object):
         self._display_name = None
         self._cluster_admin_password = None
         self._secret_id = None
+        self._shape = None
         self._metric_type = None
         self._duration_in_minutes = None
 
@@ -162,6 +169,30 @@ class CreateNodeReplaceConfigurationDetails(object):
         :type: str
         """
         self._secret_id = secret_id
+
+    @property
+    def shape(self):
+        """
+        Gets the shape of this CreateNodeReplaceConfigurationDetails.
+        Shape to be used for node replacement
+
+
+        :return: The shape of this CreateNodeReplaceConfigurationDetails.
+        :rtype: str
+        """
+        return self._shape
+
+    @shape.setter
+    def shape(self, shape):
+        """
+        Sets the shape of this CreateNodeReplaceConfigurationDetails.
+        Shape to be used for node replacement
+
+
+        :param shape: The shape of this CreateNodeReplaceConfigurationDetails.
+        :type: str
+        """
+        self._shape = shape
 
     @property
     def metric_type(self):

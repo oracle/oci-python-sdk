@@ -1,4 +1,4 @@
-InsightDataTypeCapability
+﻿InsightDataTypeCapability
 =========================
 
 .. currentmodule:: oci.psql.models

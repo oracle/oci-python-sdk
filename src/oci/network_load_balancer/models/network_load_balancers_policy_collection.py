@@ -22,11 +22,13 @@ class NetworkLoadBalancersPolicyCollection(object):
 
         :param items:
             The value to assign to the items property of this NetworkLoadBalancersPolicyCollection.
-        :type items: list[oci.network_load_balancer.models.NetworkLoadBalancersPolicySummary]
+            Allowed values for items in this list are: "TWO_TUPLE", "THREE_TUPLE", "FIVE_TUPLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type items: list[str]
 
         """
         self.swagger_types = {
-            'items': 'list[NetworkLoadBalancersPolicySummary]'
+            'items': 'list[str]'
         }
         self.attribute_map = {
             'items': 'items'
@@ -39,9 +41,12 @@ class NetworkLoadBalancersPolicyCollection(object):
         Gets the items of this NetworkLoadBalancersPolicyCollection.
         Array of NetworkLoadBalancersPolicySummary objects.
 
+        Allowed values for items in this list are: "TWO_TUPLE", "THREE_TUPLE", "FIVE_TUPLE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The items of this NetworkLoadBalancersPolicyCollection.
-        :rtype: list[oci.network_load_balancer.models.NetworkLoadBalancersPolicySummary]
+        :rtype: list[str]
         """
         return self._items
 
@@ -53,8 +58,10 @@ class NetworkLoadBalancersPolicyCollection(object):
 
 
         :param items: The items of this NetworkLoadBalancersPolicyCollection.
-        :type: list[oci.network_load_balancer.models.NetworkLoadBalancersPolicySummary]
+        :type: list[str]
         """
+        allowed_values = ["TWO_TUPLE", "THREE_TUPLE", "FIVE_TUPLE"]
+        items = (items if items is None or items is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in items])
         self._items = items
 
     def __repr__(self):

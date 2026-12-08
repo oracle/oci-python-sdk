@@ -1,4 +1,4 @@
-CreateColumnSourceFromSdmDetails
+﻿CreateColumnSourceFromSdmDetails
 ================================
 
 .. currentmodule:: oci.data_safe.models

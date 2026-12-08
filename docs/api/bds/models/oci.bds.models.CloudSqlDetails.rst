@@ -1,4 +1,4 @@
-CloudSqlDetails
+﻿CloudSqlDetails
 ===============
 
 .. currentmodule:: oci.bds.models

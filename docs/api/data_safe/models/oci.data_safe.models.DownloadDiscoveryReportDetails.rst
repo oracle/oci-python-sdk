@@ -1,4 +1,4 @@
-DownloadDiscoveryReportDetails
+﻿DownloadDiscoveryReportDetails
 ==============================
 
 .. currentmodule:: oci.data_safe.models

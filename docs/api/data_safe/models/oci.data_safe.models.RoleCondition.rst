@@ -1,4 +1,4 @@
-RoleCondition
+﻿RoleCondition
 =============
 
 .. currentmodule:: oci.data_safe.models

@@ -31,7 +31,8 @@ class SimpleUrlPattern(UrlPattern):
 
         :param type:
             The value to assign to the type property of this SimpleUrlPattern.
-            Allowed values for this property are: "SIMPLE"
+            Allowed values for this property are: "SIMPLE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param pattern:

@@ -58,6 +58,8 @@ class PreauthenticatedRequestSummary(object):
 
         :param bucket_listing_action:
             The value to assign to the bucket_listing_action property of this PreauthenticatedRequestSummary.
+            Allowed values for this property are: "Deny", "ListObjects", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type bucket_listing_action: str
 
         :param access_type:
@@ -183,6 +185,9 @@ class PreauthenticatedRequestSummary(object):
         Deny: Prevents the user from performing a list operation.
         ListObjects: Authorizes the user to perform a list operation.
 
+        Allowed values for this property are: "Deny", "ListObjects", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The bucket_listing_action of this PreauthenticatedRequestSummary.
         :rtype: str
@@ -201,6 +206,9 @@ class PreauthenticatedRequestSummary(object):
         :param bucket_listing_action: The bucket_listing_action of this PreauthenticatedRequestSummary.
         :type: str
         """
+        allowed_values = ["Deny", "ListObjects"]
+        if not value_allowed_none_or_none_sentinel(bucket_listing_action, allowed_values):
+            bucket_listing_action = 'UNKNOWN_ENUM_VALUE'
         self._bucket_listing_action = bucket_listing_action
 
     @property

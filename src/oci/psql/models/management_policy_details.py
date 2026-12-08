@@ -28,6 +28,10 @@ class ManagementPolicyDetails(object):
             The value to assign to the backup_policy property of this ManagementPolicyDetails.
         :type backup_policy: oci.psql.models.BackupPolicy
 
+        :param autoscaling_policy:
+            The value to assign to the autoscaling_policy property of this ManagementPolicyDetails.
+        :type autoscaling_policy: oci.psql.models.AutoscalingPolicy
+
         :param pitr_policy:
             The value to assign to the pitr_policy property of this ManagementPolicyDetails.
         :type pitr_policy: oci.psql.models.PitrPolicy
@@ -36,15 +40,18 @@ class ManagementPolicyDetails(object):
         self.swagger_types = {
             'maintenance_window_start': 'str',
             'backup_policy': 'BackupPolicy',
+            'autoscaling_policy': 'AutoscalingPolicy',
             'pitr_policy': 'PitrPolicy'
         }
         self.attribute_map = {
             'maintenance_window_start': 'maintenanceWindowStart',
             'backup_policy': 'backupPolicy',
+            'autoscaling_policy': 'autoscalingPolicy',
             'pitr_policy': 'pitrPolicy'
         }
         self._maintenance_window_start = None
         self._backup_policy = None
+        self._autoscaling_policy = None
         self._pitr_policy = None
 
     @property
@@ -98,6 +105,26 @@ class ManagementPolicyDetails(object):
         :type: oci.psql.models.BackupPolicy
         """
         self._backup_policy = backup_policy
+
+    @property
+    def autoscaling_policy(self):
+        """
+        Gets the autoscaling_policy of this ManagementPolicyDetails.
+
+        :return: The autoscaling_policy of this ManagementPolicyDetails.
+        :rtype: oci.psql.models.AutoscalingPolicy
+        """
+        return self._autoscaling_policy
+
+    @autoscaling_policy.setter
+    def autoscaling_policy(self, autoscaling_policy):
+        """
+        Sets the autoscaling_policy of this ManagementPolicyDetails.
+
+        :param autoscaling_policy: The autoscaling_policy of this ManagementPolicyDetails.
+        :type: oci.psql.models.AutoscalingPolicy
+        """
+        self._autoscaling_policy = autoscaling_policy
 
     @property
     def pitr_policy(self):

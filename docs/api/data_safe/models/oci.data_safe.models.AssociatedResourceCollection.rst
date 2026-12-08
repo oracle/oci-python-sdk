@@ -1,4 +1,4 @@
-AssociatedResourceCollection
+﻿AssociatedResourceCollection
 ============================
 
 .. currentmodule:: oci.data_safe.models

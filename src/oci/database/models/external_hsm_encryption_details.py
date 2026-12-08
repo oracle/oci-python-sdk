@@ -23,7 +23,8 @@ class ExternalHsmEncryptionDetails(EncryptionKeyLocationDetails):
 
         :param provider_type:
             The value to assign to the provider_type property of this ExternalHsmEncryptionDetails.
-            Allowed values for this property are: "EXTERNAL", "AZURE", "GCP", "AWS"
+            Allowed values for this property are: "EXTERNAL", "AZURE", "GCP", "AWS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type provider_type: str
 
         :param hsm_password:

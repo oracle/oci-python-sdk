@@ -51,6 +51,8 @@ class BaseAnnouncementsPreferences(object):
 
         :param preference_type:
             The value to assign to the preference_type property of this BaseAnnouncementsPreferences.
+            Allowed values for this property are: "OPT_IN_TENANT_ANNOUNCEMENTS", "OPT_IN_TENANT_AND_INFORMATIONAL_ANNOUNCEMENTS", "OPT_OUT_ALL_ANNOUNCEMENTS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type preference_type: str
 
         :param preferred_time_zone:
@@ -257,6 +259,9 @@ class BaseAnnouncementsPreferences(object):
         Gets the preference_type of this BaseAnnouncementsPreferences.
         The string representing the user's preference regarding receiving announcements by email.
 
+        Allowed values for this property are: "OPT_IN_TENANT_ANNOUNCEMENTS", "OPT_IN_TENANT_AND_INFORMATIONAL_ANNOUNCEMENTS", "OPT_OUT_ALL_ANNOUNCEMENTS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The preference_type of this BaseAnnouncementsPreferences.
         :rtype: str
@@ -273,6 +278,9 @@ class BaseAnnouncementsPreferences(object):
         :param preference_type: The preference_type of this BaseAnnouncementsPreferences.
         :type: str
         """
+        allowed_values = ["OPT_IN_TENANT_ANNOUNCEMENTS", "OPT_IN_TENANT_AND_INFORMATIONAL_ANNOUNCEMENTS", "OPT_OUT_ALL_ANNOUNCEMENTS"]
+        if not value_allowed_none_or_none_sentinel(preference_type, allowed_values):
+            preference_type = 'UNKNOWN_ENUM_VALUE'
         self._preference_type = preference_type
 
     @property

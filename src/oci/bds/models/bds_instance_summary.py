@@ -34,6 +34,8 @@ class BdsInstanceSummary(object):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this BdsInstanceSummary.
+            Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "SUSPENDING", "SUSPENDED", "RESUMING", "DELETING", "DELETED", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param number_of_nodes:
@@ -46,6 +48,8 @@ class BdsInstanceSummary(object):
 
         :param cluster_version:
             The value to assign to the cluster_version property of this BdsInstanceSummary.
+            Allowed values for this property are: "CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", "ODH3_0", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_version: str
 
         :param is_high_availability:
@@ -66,6 +70,8 @@ class BdsInstanceSummary(object):
 
         :param cluster_profile:
             The value to assign to the cluster_profile property of this BdsInstanceSummary.
+            Allowed values for this property are: "HADOOP_EXTENDED", "HADOOP", "HIVE", "SPARK", "HBASE", "TRINO", "KAFKA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type cluster_profile: str
 
         :param time_created:
@@ -216,6 +222,9 @@ class BdsInstanceSummary(object):
         **[Required]** Gets the lifecycle_state of this BdsInstanceSummary.
         The state of the cluster.
 
+        Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "SUSPENDING", "SUSPENDED", "RESUMING", "DELETING", "DELETED", "FAILED", "INACTIVE", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The lifecycle_state of this BdsInstanceSummary.
         :rtype: str
@@ -232,6 +241,9 @@ class BdsInstanceSummary(object):
         :param lifecycle_state: The lifecycle_state of this BdsInstanceSummary.
         :type: str
         """
+        allowed_values = ["CREATING", "ACTIVE", "UPDATING", "SUSPENDING", "SUSPENDED", "RESUMING", "DELETING", "DELETED", "FAILED", "INACTIVE"]
+        if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
+            lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
 
     @property
@@ -288,6 +300,9 @@ class BdsInstanceSummary(object):
         Gets the cluster_version of this BdsInstanceSummary.
         Version of the Hadoop distribution.
 
+        Allowed values for this property are: "CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", "ODH3_0", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cluster_version of this BdsInstanceSummary.
         :rtype: str
@@ -304,6 +319,9 @@ class BdsInstanceSummary(object):
         :param cluster_version: The cluster_version of this BdsInstanceSummary.
         :type: str
         """
+        allowed_values = ["CDH5", "CDH6", "ODH1", "ODH0_9", "ODH2_0", "ODH3_0"]
+        if not value_allowed_none_or_none_sentinel(cluster_version, allowed_values):
+            cluster_version = 'UNKNOWN_ENUM_VALUE'
         self._cluster_version = cluster_version
 
     @property
@@ -408,6 +426,9 @@ class BdsInstanceSummary(object):
         Gets the cluster_profile of this BdsInstanceSummary.
         Profile of the Big Data Service cluster.
 
+        Allowed values for this property are: "HADOOP_EXTENDED", "HADOOP", "HIVE", "SPARK", "HBASE", "TRINO", "KAFKA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The cluster_profile of this BdsInstanceSummary.
         :rtype: str
@@ -424,6 +445,9 @@ class BdsInstanceSummary(object):
         :param cluster_profile: The cluster_profile of this BdsInstanceSummary.
         :type: str
         """
+        allowed_values = ["HADOOP_EXTENDED", "HADOOP", "HIVE", "SPARK", "HBASE", "TRINO", "KAFKA"]
+        if not value_allowed_none_or_none_sentinel(cluster_profile, allowed_values):
+            cluster_profile = 'UNKNOWN_ENUM_VALUE'
         self._cluster_profile = cluster_profile
 
     @property

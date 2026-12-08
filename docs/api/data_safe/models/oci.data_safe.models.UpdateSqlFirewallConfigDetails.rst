@@ -1,4 +1,4 @@
-UpdateSqlFirewallConfigDetails
+﻿UpdateSqlFirewallConfigDetails
 ==============================
 
 .. currentmodule:: oci.data_safe.models

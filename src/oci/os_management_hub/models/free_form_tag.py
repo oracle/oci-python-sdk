@@ -23,7 +23,8 @@ class FreeFormTag(Tag):
 
         :param type:
             The value to assign to the type property of this FreeFormTag.
-            Allowed values for this property are: "DEFINED", "FREEFORM"
+            Allowed values for this property are: "DEFINED", "FREEFORM", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param key:

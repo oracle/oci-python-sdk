@@ -27,6 +27,10 @@ class PatchingConfigs(object):
     #: This constant has a value of "DOMAIN_BASED"
     PATCHING_CONFIG_STRATEGY_DOMAIN_BASED = "DOMAIN_BASED"
 
+    #: A constant which can be used with the patching_config_strategy property of a PatchingConfigs.
+    #: This constant has a value of "NODE_BASED"
+    PATCHING_CONFIG_STRATEGY_NODE_BASED = "NODE_BASED"
+
     def __init__(self, **kwargs):
         """
         Initializes a new PatchingConfigs object with values from keyword arguments. This class has the following subclasses and if you are using this class as input
@@ -34,13 +38,14 @@ class PatchingConfigs(object):
 
         * :class:`~oci.bds.models.BatchingBasedPatchingConfigs`
         * :class:`~oci.bds.models.DowntimeBasedPatchingConfigs`
+        * :class:`~oci.bds.models.NodeBasedPatchingConfigs`
         * :class:`~oci.bds.models.DomainBasedPatchingConfigs`
 
         The following keyword arguments are supported (corresponding to the getters/setters of this class):
 
         :param patching_config_strategy:
             The value to assign to the patching_config_strategy property of this PatchingConfigs.
-            Allowed values for this property are: "DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED"
+            Allowed values for this property are: "DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED", "NODE_BASED"
         :type patching_config_strategy: str
 
         """
@@ -66,6 +71,9 @@ class PatchingConfigs(object):
         if type == 'DOWNTIME_BASED':
             return 'DowntimeBasedPatchingConfigs'
 
+        if type == 'NODE_BASED':
+            return 'NodeBasedPatchingConfigs'
+
         if type == 'DOMAIN_BASED':
             return 'DomainBasedPatchingConfigs'
         else:
@@ -77,7 +85,7 @@ class PatchingConfigs(object):
         **[Required]** Gets the patching_config_strategy of this PatchingConfigs.
         Type of strategy used for detailed patching configuration
 
-        Allowed values for this property are: "DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED"
+        Allowed values for this property are: "DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED", "NODE_BASED"
 
 
         :return: The patching_config_strategy of this PatchingConfigs.
@@ -95,7 +103,7 @@ class PatchingConfigs(object):
         :param patching_config_strategy: The patching_config_strategy of this PatchingConfigs.
         :type: str
         """
-        allowed_values = ["DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED"]
+        allowed_values = ["DOWNTIME_BASED", "BATCHING_BASED", "DOMAIN_BASED", "NODE_BASED"]
         if not value_allowed_none_or_none_sentinel(patching_config_strategy, allowed_values):
             raise ValueError(
                 f"Invalid value for `patching_config_strategy`, must be None or one of {allowed_values}"

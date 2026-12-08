@@ -39,12 +39,14 @@ class GuestOsSoftwareComponentDiscoveryDetails(SoftwareComponentDiscoveryDetails
 
         :param component_type:
             The value to assign to the component_type property of this GuestOsSoftwareComponentDiscoveryDetails.
-            Allowed values for this property are: "GI", "GUEST_OS"
+            Allowed values for this property are: "GI", "GUEST_OS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type component_type: str
 
         :param source_major_version:
             The value to assign to the source_major_version property of this GuestOsSoftwareComponentDiscoveryDetails.
-            Allowed values for this property are: "EXA_OL_5", "EXA_OL_6", "EXA_OL_7", "EXA_OL_8"
+            Allowed values for this property are: "EXA_OL_5", "EXA_OL_6", "EXA_OL_7", "EXA_OL_8", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type source_major_version: str
 
         :param criteria:
@@ -77,7 +79,8 @@ class GuestOsSoftwareComponentDiscoveryDetails(SoftwareComponentDiscoveryDetails
 
         __ https://support.oracle.com/knowledge/Oracle%20Database%20Products/2075007_1.html
 
-        Allowed values for this property are: "EXA_OL_5", "EXA_OL_6", "EXA_OL_7", "EXA_OL_8"
+        Allowed values for this property are: "EXA_OL_5", "EXA_OL_6", "EXA_OL_7", "EXA_OL_8", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The source_major_version of this GuestOsSoftwareComponentDiscoveryDetails.
@@ -101,9 +104,7 @@ class GuestOsSoftwareComponentDiscoveryDetails(SoftwareComponentDiscoveryDetails
         """
         allowed_values = ["EXA_OL_5", "EXA_OL_6", "EXA_OL_7", "EXA_OL_8"]
         if not value_allowed_none_or_none_sentinel(source_major_version, allowed_values):
-            raise ValueError(
-                f"Invalid value for `source_major_version`, must be None or one of {allowed_values}"
-            )
+            source_major_version = 'UNKNOWN_ENUM_VALUE'
         self._source_major_version = source_major_version
 
     @property

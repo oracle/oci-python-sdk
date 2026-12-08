@@ -1,4 +1,4 @@
-UpdateNetworkDetails
+﻿UpdateNetworkDetails
 ====================
 
 .. currentmodule:: oci.psql.models

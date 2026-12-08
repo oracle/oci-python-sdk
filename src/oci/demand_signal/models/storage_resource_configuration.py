@@ -23,7 +23,8 @@ class StorageResourceConfiguration(BaseResourceConfiguration):
 
         :param resource:
             The value to assign to the resource property of this StorageResourceConfiguration.
-            Allowed values for this property are: "COMPUTE", "EXADATA", "STORAGE", "NETWORK"
+            Allowed values for this property are: "COMPUTE", "EXADATA", "STORAGE", "NETWORK", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type resource: str
 
         :param storage_type:

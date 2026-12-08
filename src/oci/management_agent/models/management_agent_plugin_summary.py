@@ -236,8 +236,7 @@ class ManagementAgentPluginSummary(object):
         :type: list[str]
         """
         allowed_values = ["LINUX", "WINDOWS", "SOLARIS", "MACOSX", "AIX"]
-        if supported_platform_types:
-            supported_platform_types[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in supported_platform_types]
+        supported_platform_types = (supported_platform_types if supported_platform_types is None or supported_platform_types is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in supported_platform_types])
         self._supported_platform_types = supported_platform_types
 
     @property

@@ -31,12 +31,14 @@ class GiFreeformTagsFilter(GiFleetDiscoveryFilter):
 
         :param type:
             The value to assign to the type property of this GiFreeformTagsFilter.
-            Allowed values for this property are: "COMPARTMENT_ID", "VERSION", "FREEFORM_TAG", "DEFINED_TAG", "RESOURCE_ID"
+            Allowed values for this property are: "COMPARTMENT_ID", "VERSION", "FREEFORM_TAG", "DEFINED_TAG", "RESOURCE_ID", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type type: str
 
         :param mode:
             The value to assign to the mode property of this GiFreeformTagsFilter.
-            Allowed values for this property are: "INCLUDE", "EXCLUDE"
+            Allowed values for this property are: "INCLUDE", "EXCLUDE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type mode: str
 
         :param tags:
@@ -45,7 +47,8 @@ class GiFreeformTagsFilter(GiFleetDiscoveryFilter):
 
         :param operator:
             The value to assign to the operator property of this GiFreeformTagsFilter.
-            Allowed values for this property are: "AND", "OR"
+            Allowed values for this property are: "AND", "OR", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operator: str
 
         """
@@ -97,7 +100,8 @@ class GiFreeformTagsFilter(GiFleetDiscoveryFilter):
         Gets the operator of this GiFreeformTagsFilter.
         Type of join for each element in this filter.
 
-        Allowed values for this property are: "AND", "OR"
+        Allowed values for this property are: "AND", "OR", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
         :return: The operator of this GiFreeformTagsFilter.
@@ -117,9 +121,7 @@ class GiFreeformTagsFilter(GiFleetDiscoveryFilter):
         """
         allowed_values = ["AND", "OR"]
         if not value_allowed_none_or_none_sentinel(operator, allowed_values):
-            raise ValueError(
-                f"Invalid value for `operator`, must be None or one of {allowed_values}"
-            )
+            operator = 'UNKNOWN_ENUM_VALUE'
         self._operator = operator
 
     def __repr__(self):

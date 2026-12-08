@@ -1,4 +1,4 @@
-DbSystemReplicaSummary
+﻿DbSystemReplicaSummary
 ======================
 
 .. currentmodule:: oci.psql.models

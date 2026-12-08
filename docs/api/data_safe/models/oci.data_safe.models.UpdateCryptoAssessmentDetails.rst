@@ -1,4 +1,4 @@
-UpdateCryptoAssessmentDetails
+﻿UpdateCryptoAssessmentDetails
 =============================
 
 .. currentmodule:: oci.data_safe.models

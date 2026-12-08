@@ -35,7 +35,8 @@ class ImagePublicationPackage(PublicationPackage):
 
         :param package_type:
             The value to assign to the package_type property of this ImagePublicationPackage.
-            Allowed values for this property are: "ORCHESTRATION", "IMAGE", "CONTAINER", "KUBERNETES"
+            Allowed values for this property are: "ORCHESTRATION", "IMAGE", "CONTAINER", "KUBERNETES", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type package_type: str
 
         :param resource_id:

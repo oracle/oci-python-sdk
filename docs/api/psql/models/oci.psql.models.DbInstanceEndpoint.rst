@@ -1,4 +1,4 @@
-DbInstanceEndpoint
+﻿DbInstanceEndpoint
 ==================
 
 .. currentmodule:: oci.psql.models

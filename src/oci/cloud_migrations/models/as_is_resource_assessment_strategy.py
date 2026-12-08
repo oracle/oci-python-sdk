@@ -23,12 +23,14 @@ class AsIsResourceAssessmentStrategy(ResourceAssessmentStrategy):
 
         :param resource_type:
             The value to assign to the resource_type property of this AsIsResourceAssessmentStrategy.
-            Allowed values for this property are: "CPU", "MEMORY", "ALL"
+            Allowed values for this property are: "CPU", "MEMORY", "ALL", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type resource_type: str
 
         :param strategy_type:
             The value to assign to the strategy_type property of this AsIsResourceAssessmentStrategy.
-            Allowed values for this property are: "AS_IS", "AVERAGE", "PEAK", "PERCENTILE"
+            Allowed values for this property are: "AS_IS", "AVERAGE", "PEAK", "PERCENTILE", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type strategy_type: str
 
         :param adjustment_multiplier:

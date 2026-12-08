@@ -1,4 +1,4 @@
-BackupCopyStatusDetails
+﻿BackupCopyStatusDetails
 =======================
 
 .. currentmodule:: oci.psql.models

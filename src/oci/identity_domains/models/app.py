@@ -1165,8 +1165,7 @@ class App(object):
         :type: list[str]
         """
         allowed_values = ["replace", "update", "delete"]
-        if idcs_prevented_operations:
-            idcs_prevented_operations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in idcs_prevented_operations]
+        idcs_prevented_operations = (idcs_prevented_operations if idcs_prevented_operations is None or idcs_prevented_operations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in idcs_prevented_operations])
         self._idcs_prevented_operations = idcs_prevented_operations
 
     @property
@@ -2911,8 +2910,7 @@ class App(object):
         :type: list[str]
         """
         allowed_values = ["introspect", "onBehalfOfUser"]
-        if allowed_operations:
-            allowed_operations[:] = ['UNKNOWN_ENUM_VALUE' if not value_allowed_none_or_none_sentinel(x, allowed_values) else x for x in allowed_operations]
+        allowed_operations = (allowed_operations if allowed_operations is None or allowed_operations is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in allowed_operations])
         self._allowed_operations = allowed_operations
 
     @property

@@ -1,4 +1,4 @@
-HostSpecificCertificateDetails
+﻿HostSpecificCertificateDetails
 ==============================
 
 .. currentmodule:: oci.bds.models

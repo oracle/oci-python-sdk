@@ -47,6 +47,8 @@ class AnnouncementsPreferencesSummary(BaseAnnouncementsPreferences):
 
         :param preference_type:
             The value to assign to the preference_type property of this AnnouncementsPreferencesSummary.
+            Allowed values for this property are: "OPT_IN_TENANT_ANNOUNCEMENTS", "OPT_IN_TENANT_AND_INFORMATIONAL_ANNOUNCEMENTS", "OPT_OUT_ALL_ANNOUNCEMENTS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type preference_type: str
 
         :param preferred_time_zone:

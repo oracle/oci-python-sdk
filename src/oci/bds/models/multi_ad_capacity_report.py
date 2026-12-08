@@ -23,7 +23,8 @@ class MultiAdCapacityReport(DomainTypeCapacityReport):
 
         :param domain_type:
             The value to assign to the domain_type property of this MultiAdCapacityReport.
-            Allowed values for this property are: "MULTI_AD", "SINGLE_AD"
+            Allowed values for this property are: "MULTI_AD", "SINGLE_AD", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type domain_type: str
 
         :param availability_domain:

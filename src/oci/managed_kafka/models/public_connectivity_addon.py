@@ -31,7 +31,8 @@ class PublicConnectivityAddon(KafkaClusterAddon):
 
         :param addon_type:
             The value to assign to the addon_type property of this PublicConnectivityAddon.
-            Allowed values for this property are: "PUBLICCONNECTIVITY"
+            Allowed values for this property are: "PUBLICCONNECTIVITY", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type addon_type: str
 
         :param time_created:
@@ -44,11 +45,14 @@ class PublicConnectivityAddon(KafkaClusterAddon):
 
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this PublicConnectivityAddon.
-            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED"
+            Allowed values for this property are: "CREATING", "UPDATING", "ACTIVE", "DELETING", "DELETED", "FAILED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
 
         :param authentication_mechanism:
             The value to assign to the authentication_mechanism property of this PublicConnectivityAddon.
+            Allowed values for this property are: "SASL", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type authentication_mechanism: str
 
         :param bootstrap_url:
@@ -99,6 +103,9 @@ class PublicConnectivityAddon(KafkaClusterAddon):
         **[Required]** Gets the authentication_mechanism of this PublicConnectivityAddon.
         Authentication mechanism.
 
+        Allowed values for this property are: "SASL", "MTLS", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
 
         :return: The authentication_mechanism of this PublicConnectivityAddon.
         :rtype: str
@@ -115,6 +122,9 @@ class PublicConnectivityAddon(KafkaClusterAddon):
         :param authentication_mechanism: The authentication_mechanism of this PublicConnectivityAddon.
         :type: str
         """
+        allowed_values = ["SASL", "MTLS"]
+        if not value_allowed_none_or_none_sentinel(authentication_mechanism, allowed_values):
+            authentication_mechanism = 'UNKNOWN_ENUM_VALUE'
         self._authentication_mechanism = authentication_mechanism
 
     @property

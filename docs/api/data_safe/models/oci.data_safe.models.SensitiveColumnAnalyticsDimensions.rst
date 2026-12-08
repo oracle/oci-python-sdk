@@ -1,4 +1,4 @@
-SensitiveColumnAnalyticsDimensions
+﻿SensitiveColumnAnalyticsDimensions
 ==================================
 
 .. currentmodule:: oci.data_safe.models

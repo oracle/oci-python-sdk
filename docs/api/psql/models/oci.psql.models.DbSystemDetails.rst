@@ -1,4 +1,4 @@
-DbSystemDetails
+﻿DbSystemDetails
 ===============
 
 .. currentmodule:: oci.psql.models
