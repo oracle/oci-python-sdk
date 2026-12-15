@@ -1,4 +1,4 @@
-LibraryInventory
+﻿LibraryInventory
 ================
 
 .. currentmodule:: oci.jms.models

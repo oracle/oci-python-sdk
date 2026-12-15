@@ -1,4 +1,4 @@
-OciVcnIpNativeClusterPodNetworkOptionDetails
+﻿OciVcnIpNativeClusterPodNetworkOptionDetails
 ============================================
 
 .. currentmodule:: oci.container_engine.models

@@ -150,7 +150,6 @@ API Reference
 * :doc:`Instance <pss/client/oci.pss.InstanceClient>`
 * :doc:`Instance <pss/client/oci.pss.InstanceClient>`
 * :doc:`Integration Instance <integration/client/oci.integration.IntegrationInstanceClient>`
-* :doc:`Internal Demand Signal <capacity_management/client/oci.capacity_management.InternalDemandSignalClient>`
 * :doc:`Inventory <cloud_bridge/client/oci.cloud_bridge.InventoryClient>`
 * :doc:`Invoice Service <osp_gateway/client/oci.osp_gateway.InvoiceServiceClient>`
 * :doc:`Invoice Summary <onesubscription/client/oci.onesubscription.InvoiceSummaryClient>`

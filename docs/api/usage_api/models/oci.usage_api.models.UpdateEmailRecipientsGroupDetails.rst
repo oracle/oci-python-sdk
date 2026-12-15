@@ -1,4 +1,4 @@
-UpdateEmailRecipientsGroupDetails
+﻿UpdateEmailRecipientsGroupDetails
 =================================
 
 .. currentmodule:: oci.usage_api.models

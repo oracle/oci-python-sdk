@@ -1,4 +1,4 @@
-ScanLibraryTaskDetails
+﻿ScanLibraryTaskDetails
 ======================
 
 .. currentmodule:: oci.jms.models

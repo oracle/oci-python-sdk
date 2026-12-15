@@ -1,4 +1,4 @@
-FsuDiscoverySummary
+﻿FsuDiscoverySummary
 ===================
 
 .. currentmodule:: oci.fleet_software_update.models

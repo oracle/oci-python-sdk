@@ -1,4 +1,4 @@
-UpdateImagePolicyConfigDetails
+﻿UpdateImagePolicyConfigDetails
 ==============================
 
 .. currentmodule:: oci.container_engine.models

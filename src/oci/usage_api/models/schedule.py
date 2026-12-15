@@ -15,6 +15,14 @@ class Schedule(object):
     The schedule.
     """
 
+    #: A constant which can be used with the report_type property of a Schedule.
+    #: This constant has a value of "COST_ANALYSIS"
+    REPORT_TYPE_COST_ANALYSIS = "COST_ANALYSIS"
+
+    #: A constant which can be used with the report_type property of a Schedule.
+    #: This constant has a value of "INVOICE_RECONCILIATION"
+    REPORT_TYPE_INVOICE_RECONCILIATION = "INVOICE_RECONCILIATION"
+
     #: A constant which can be used with the output_file_format property of a Schedule.
     #: This constant has a value of "CSV"
     OUTPUT_FILE_FORMAT_CSV = "CSV"
@@ -22,6 +30,10 @@ class Schedule(object):
     #: A constant which can be used with the output_file_format property of a Schedule.
     #: This constant has a value of "PDF"
     OUTPUT_FILE_FORMAT_PDF = "PDF"
+
+    #: A constant which can be used with the output_file_format property of a Schedule.
+    #: This constant has a value of "PARQUET"
+    OUTPUT_FILE_FORMAT_PARQUET = "PARQUET"
 
     #: A constant which can be used with the lifecycle_state property of a Schedule.
     #: This constant has a value of "ACTIVE"
@@ -60,15 +72,33 @@ class Schedule(object):
             The value to assign to the time_next_run property of this Schedule.
         :type time_next_run: datetime
 
+        :param report_type:
+            The value to assign to the report_type property of this Schedule.
+            Allowed values for this property are: "COST_ANALYSIS", "INVOICE_RECONCILIATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type report_type: str
+
+        :param time_schedule_ended:
+            The value to assign to the time_schedule_ended property of this Schedule.
+        :type time_schedule_ended: datetime
+
         :param output_file_format:
             The value to assign to the output_file_format property of this Schedule.
-            Allowed values for this property are: "CSV", "PDF", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "CSV", "PDF", "PARQUET", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type output_file_format: str
+
+        :param output_options:
+            The value to assign to the output_options property of this Schedule.
+        :type output_options: oci.usage_api.models.OutputOptions
 
         :param saved_report_id:
             The value to assign to the saved_report_id property of this Schedule.
         :type saved_report_id: str
+
+        :param invoice_id:
+            The value to assign to the invoice_id property of this Schedule.
+        :type invoice_id: str
 
         :param schedule_recurrences:
             The value to assign to the schedule_recurrences property of this Schedule.
@@ -112,8 +142,12 @@ class Schedule(object):
             'result_location': 'ResultLocation',
             'description': 'str',
             'time_next_run': 'datetime',
+            'report_type': 'str',
+            'time_schedule_ended': 'datetime',
             'output_file_format': 'str',
+            'output_options': 'OutputOptions',
             'saved_report_id': 'str',
+            'invoice_id': 'str',
             'schedule_recurrences': 'str',
             'time_scheduled': 'datetime',
             'query_properties': 'QueryProperties',
@@ -130,8 +164,12 @@ class Schedule(object):
             'result_location': 'resultLocation',
             'description': 'description',
             'time_next_run': 'timeNextRun',
+            'report_type': 'reportType',
+            'time_schedule_ended': 'timeScheduleEnded',
             'output_file_format': 'outputFileFormat',
+            'output_options': 'outputOptions',
             'saved_report_id': 'savedReportId',
+            'invoice_id': 'invoiceId',
             'schedule_recurrences': 'scheduleRecurrences',
             'time_scheduled': 'timeScheduled',
             'query_properties': 'queryProperties',
@@ -147,8 +185,12 @@ class Schedule(object):
         self._result_location = None
         self._description = None
         self._time_next_run = None
+        self._report_type = None
+        self._time_schedule_ended = None
         self._output_file_format = None
+        self._output_options = None
         self._saved_report_id = None
+        self._invoice_id = None
         self._schedule_recurrences = None
         self._time_scheduled = None
         self._query_properties = None
@@ -162,7 +204,7 @@ class Schedule(object):
     def id(self):
         """
         **[Required]** Gets the id of this Schedule.
-        The OCID representing a unique shedule.
+        The OCID representing a unique schedule.
 
 
         :return: The id of this Schedule.
@@ -174,7 +216,7 @@ class Schedule(object):
     def id(self, id):
         """
         Sets the id of this Schedule.
-        The OCID representing a unique shedule.
+        The OCID representing a unique schedule.
 
 
         :param id: The id of this Schedule.
@@ -299,12 +341,72 @@ class Schedule(object):
         self._time_next_run = time_next_run
 
     @property
+    def report_type(self):
+        """
+        Gets the report_type of this Schedule.
+        The scheduled report type.
+        COST_ANALYSIS generates reports from a saved Cost Analysis report
+        or inline query properties.
+        INVOICE_RECONCILIATION generates reports using invoice-aware usage data.
+
+        Allowed values for this property are: "COST_ANALYSIS", "INVOICE_RECONCILIATION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The report_type of this Schedule.
+        :rtype: str
+        """
+        return self._report_type
+
+    @report_type.setter
+    def report_type(self, report_type):
+        """
+        Sets the report_type of this Schedule.
+        The scheduled report type.
+        COST_ANALYSIS generates reports from a saved Cost Analysis report
+        or inline query properties.
+        INVOICE_RECONCILIATION generates reports using invoice-aware usage data.
+
+
+        :param report_type: The report_type of this Schedule.
+        :type: str
+        """
+        allowed_values = ["COST_ANALYSIS", "INVOICE_RECONCILIATION"]
+        if not value_allowed_none_or_none_sentinel(report_type, allowed_values):
+            report_type = 'UNKNOWN_ENUM_VALUE'
+        self._report_type = report_type
+
+    @property
+    def time_schedule_ended(self):
+        """
+        Gets the time_schedule_ended of this Schedule.
+        The date and time after which no new scheduled runs are created. Defaults to one year after timeScheduled when omitted.
+
+
+        :return: The time_schedule_ended of this Schedule.
+        :rtype: datetime
+        """
+        return self._time_schedule_ended
+
+    @time_schedule_ended.setter
+    def time_schedule_ended(self, time_schedule_ended):
+        """
+        Sets the time_schedule_ended of this Schedule.
+        The date and time after which no new scheduled runs are created. Defaults to one year after timeScheduled when omitted.
+
+
+        :param time_schedule_ended: The time_schedule_ended of this Schedule.
+        :type: datetime
+        """
+        self._time_schedule_ended = time_schedule_ended
+
+    @property
     def output_file_format(self):
         """
         Gets the output_file_format of this Schedule.
         Specifies the supported output file format.
 
-        Allowed values for this property are: "CSV", "PDF", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "CSV", "PDF", "PARQUET", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -323,16 +425,37 @@ class Schedule(object):
         :param output_file_format: The output_file_format of this Schedule.
         :type: str
         """
-        allowed_values = ["CSV", "PDF"]
+        allowed_values = ["CSV", "PDF", "PARQUET"]
         if not value_allowed_none_or_none_sentinel(output_file_format, allowed_values):
             output_file_format = 'UNKNOWN_ENUM_VALUE'
         self._output_file_format = output_file_format
 
     @property
+    def output_options(self):
+        """
+        Gets the output_options of this Schedule.
+
+        :return: The output_options of this Schedule.
+        :rtype: oci.usage_api.models.OutputOptions
+        """
+        return self._output_options
+
+    @output_options.setter
+    def output_options(self, output_options):
+        """
+        Sets the output_options of this Schedule.
+
+        :param output_options: The output_options of this Schedule.
+        :type: oci.usage_api.models.OutputOptions
+        """
+        self._output_options = output_options
+
+    @property
     def saved_report_id(self):
         """
         Gets the saved_report_id of this Schedule.
-        The saved report ID which can also be used to generate a query.
+        The identifier of the saved Cost Analysis report used by this schedule.
+        Populated only for schedules created using a saved report.
 
 
         :return: The saved_report_id of this Schedule.
@@ -344,7 +467,8 @@ class Schedule(object):
     def saved_report_id(self, saved_report_id):
         """
         Sets the saved_report_id of this Schedule.
-        The saved report ID which can also be used to generate a query.
+        The identifier of the saved Cost Analysis report used by this schedule.
+        Populated only for schedules created using a saved report.
 
 
         :param saved_report_id: The saved_report_id of this Schedule.
@@ -353,12 +477,38 @@ class Schedule(object):
         self._saved_report_id = saved_report_id
 
     @property
+    def invoice_id(self):
+        """
+        Gets the invoice_id of this Schedule.
+        The OCID of the billing invoice associated with this schedule.
+        Populated only for INVOICE_RECONCILIATION schedules with ONETIME recurrence.
+
+
+        :return: The invoice_id of this Schedule.
+        :rtype: str
+        """
+        return self._invoice_id
+
+    @invoice_id.setter
+    def invoice_id(self, invoice_id):
+        """
+        Sets the invoice_id of this Schedule.
+        The OCID of the billing invoice associated with this schedule.
+        Populated only for INVOICE_RECONCILIATION schedules with ONETIME recurrence.
+
+
+        :param invoice_id: The invoice_id of this Schedule.
+        :type: str
+        """
+        self._invoice_id = invoice_id
+
+    @property
     def schedule_recurrences(self):
         """
         **[Required]** Gets the schedule_recurrences of this Schedule.
         Specifies the frequency according to when the schedule will be run,
         in the x-obmcs-recurring-time format described in `RFC 5545 section 3.3.10`__.
-        Supported values are : ONE_TIME, DAILY, WEEKLY and MONTHLY.
+        Supported values are: ONETIME, DAILY, WEEKLY, MONTHLY for COST_ANALYSIS report type. ONETIME and EVERY_INVOICE for INVOICE_RECONCILIATION report type.
 
         __ https://datatracker.ietf.org/doc/html/rfc5545#section-3.3.10
 
@@ -374,7 +524,7 @@ class Schedule(object):
         Sets the schedule_recurrences of this Schedule.
         Specifies the frequency according to when the schedule will be run,
         in the x-obmcs-recurring-time format described in `RFC 5545 section 3.3.10`__.
-        Supported values are : ONE_TIME, DAILY, WEEKLY and MONTHLY.
+        Supported values are: ONETIME, DAILY, WEEKLY, MONTHLY for COST_ANALYSIS report type. ONETIME and EVERY_INVOICE for INVOICE_RECONCILIATION report type.
 
         __ https://datatracker.ietf.org/doc/html/rfc5545#section-3.3.10
 

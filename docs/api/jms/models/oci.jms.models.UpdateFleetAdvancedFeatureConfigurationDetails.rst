@@ -1,4 +1,4 @@
-UpdateFleetAdvancedFeatureConfigurationDetails
+﻿UpdateFleetAdvancedFeatureConfigurationDetails
 ==============================================
 
 .. currentmodule:: oci.jms.models

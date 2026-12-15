@@ -23,6 +23,10 @@ class UpdateScheduleDetails(object):
     #: This constant has a value of "PDF"
     OUTPUT_FILE_FORMAT_PDF = "PDF"
 
+    #: A constant which can be used with the output_file_format property of a UpdateScheduleDetails.
+    #: This constant has a value of "PARQUET"
+    OUTPUT_FILE_FORMAT_PARQUET = "PARQUET"
+
     def __init__(self, **kwargs):
         """
         Initializes a new UpdateScheduleDetails object with values from keyword arguments.
@@ -32,10 +36,22 @@ class UpdateScheduleDetails(object):
             The value to assign to the description property of this UpdateScheduleDetails.
         :type description: str
 
+        :param report_type:
+            The value to assign to the report_type property of this UpdateScheduleDetails.
+        :type report_type: str
+
+        :param time_schedule_ended:
+            The value to assign to the time_schedule_ended property of this UpdateScheduleDetails.
+        :type time_schedule_ended: datetime
+
         :param output_file_format:
             The value to assign to the output_file_format property of this UpdateScheduleDetails.
-            Allowed values for this property are: "CSV", "PDF"
+            Allowed values for this property are: "CSV", "PDF", "PARQUET"
         :type output_file_format: str
+
+        :param output_options:
+            The value to assign to the output_options property of this UpdateScheduleDetails.
+        :type output_options: oci.usage_api.models.OutputOptions
 
         :param result_location:
             The value to assign to the result_location property of this UpdateScheduleDetails.
@@ -52,20 +68,29 @@ class UpdateScheduleDetails(object):
         """
         self.swagger_types = {
             'description': 'str',
+            'report_type': 'str',
+            'time_schedule_ended': 'datetime',
             'output_file_format': 'str',
+            'output_options': 'OutputOptions',
             'result_location': 'ResultLocation',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
         self.attribute_map = {
             'description': 'description',
+            'report_type': 'reportType',
+            'time_schedule_ended': 'timeScheduleEnded',
             'output_file_format': 'outputFileFormat',
+            'output_options': 'outputOptions',
             'result_location': 'resultLocation',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
         self._description = None
+        self._report_type = None
+        self._time_schedule_ended = None
         self._output_file_format = None
+        self._output_options = None
         self._result_location = None
         self._freeform_tags = None
         self._defined_tags = None
@@ -95,12 +120,60 @@ class UpdateScheduleDetails(object):
         self._description = description
 
     @property
+    def report_type(self):
+        """
+        Gets the report_type of this UpdateScheduleDetails.
+        The scheduled report type.
+
+
+        :return: The report_type of this UpdateScheduleDetails.
+        :rtype: str
+        """
+        return self._report_type
+
+    @report_type.setter
+    def report_type(self, report_type):
+        """
+        Sets the report_type of this UpdateScheduleDetails.
+        The scheduled report type.
+
+
+        :param report_type: The report_type of this UpdateScheduleDetails.
+        :type: str
+        """
+        self._report_type = report_type
+
+    @property
+    def time_schedule_ended(self):
+        """
+        Gets the time_schedule_ended of this UpdateScheduleDetails.
+        The date and time after which no new scheduled runs are created.
+
+
+        :return: The time_schedule_ended of this UpdateScheduleDetails.
+        :rtype: datetime
+        """
+        return self._time_schedule_ended
+
+    @time_schedule_ended.setter
+    def time_schedule_ended(self, time_schedule_ended):
+        """
+        Sets the time_schedule_ended of this UpdateScheduleDetails.
+        The date and time after which no new scheduled runs are created.
+
+
+        :param time_schedule_ended: The time_schedule_ended of this UpdateScheduleDetails.
+        :type: datetime
+        """
+        self._time_schedule_ended = time_schedule_ended
+
+    @property
     def output_file_format(self):
         """
         Gets the output_file_format of this UpdateScheduleDetails.
         Specifies the supported output file format.
 
-        Allowed values for this property are: "CSV", "PDF"
+        Allowed values for this property are: "CSV", "PDF", "PARQUET"
 
 
         :return: The output_file_format of this UpdateScheduleDetails.
@@ -118,12 +191,32 @@ class UpdateScheduleDetails(object):
         :param output_file_format: The output_file_format of this UpdateScheduleDetails.
         :type: str
         """
-        allowed_values = ["CSV", "PDF"]
+        allowed_values = ["CSV", "PDF", "PARQUET"]
         if not value_allowed_none_or_none_sentinel(output_file_format, allowed_values):
             raise ValueError(
                 f"Invalid value for `output_file_format`, must be None or one of {allowed_values}"
             )
         self._output_file_format = output_file_format
+
+    @property
+    def output_options(self):
+        """
+        Gets the output_options of this UpdateScheduleDetails.
+
+        :return: The output_options of this UpdateScheduleDetails.
+        :rtype: oci.usage_api.models.OutputOptions
+        """
+        return self._output_options
+
+    @output_options.setter
+    def output_options(self, output_options):
+        """
+        Sets the output_options of this UpdateScheduleDetails.
+
+        :param output_options: The output_options of this UpdateScheduleDetails.
+        :type: oci.usage_api.models.OutputOptions
+        """
+        self._output_options = output_options
 
     @property
     def result_location(self):

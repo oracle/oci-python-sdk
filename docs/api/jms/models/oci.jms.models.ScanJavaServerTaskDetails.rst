@@ -1,4 +1,4 @@
-ScanJavaServerTaskDetails
+﻿ScanJavaServerTaskDetails
 =========================
 
 .. currentmodule:: oci.jms.models

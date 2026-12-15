@@ -12,8 +12,9 @@ from oci.decorators import init_model_state_from_kwargs
 @init_model_state_from_kwargs
 class ResultLocation(object):
     """
-    The location where usage or cost CSVs will be uploaded defined by `locationType`,
-    which corresponds with type-specific characteristics.
+    The destination where generated report files are uploaded.
+    The destination type is specified by locationType.
+    The report file format is specified by outputFileFormat.
     """
 
     #: A constant which can be used with the location_type property of a ResultLocation.
@@ -61,7 +62,7 @@ class ResultLocation(object):
     def location_type(self):
         """
         **[Required]** Gets the location_type of this ResultLocation.
-        Defines the type of location where the usage or cost CSVs will be stored.
+        The type of destination where generated report files are stored.
 
         Allowed values for this property are: "OBJECT_STORAGE", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
@@ -76,7 +77,7 @@ class ResultLocation(object):
     def location_type(self, location_type):
         """
         Sets the location_type of this ResultLocation.
-        Defines the type of location where the usage or cost CSVs will be stored.
+        The type of destination where generated report files are stored.
 
 
         :param location_type: The location_type of this ResultLocation.

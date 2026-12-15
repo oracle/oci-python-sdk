@@ -1,4 +1,4 @@
-ScheduleDetails
+﻿ScheduleDetails
 ===============
 
 .. currentmodule:: oci.fleet_software_update.models

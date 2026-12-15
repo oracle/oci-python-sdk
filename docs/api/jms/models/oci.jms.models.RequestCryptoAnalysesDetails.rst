@@ -1,4 +1,4 @@
-RequestCryptoAnalysesDetails
+﻿RequestCryptoAnalysesDetails
 ============================
 
 .. currentmodule:: oci.jms.models

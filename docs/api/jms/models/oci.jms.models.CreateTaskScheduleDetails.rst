@@ -1,4 +1,4 @@
-CreateTaskScheduleDetails
+﻿CreateTaskScheduleDetails
 =========================
 
 .. currentmodule:: oci.jms.models

@@ -36,6 +36,10 @@ class DeployedApplicationUsage(object):
             The value to assign to the application_type property of this DeployedApplicationUsage.
         :type application_type: str
 
+        :param labels:
+            The value to assign to the labels property of this DeployedApplicationUsage.
+        :type labels: list[oci.jms.models.ApplicationLabel]
+
         :param is_clustered:
             The value to assign to the is_clustered property of this DeployedApplicationUsage.
         :type is_clustered: bool
@@ -70,6 +74,7 @@ class DeployedApplicationUsage(object):
             'fleet_id': 'str',
             'application_name': 'str',
             'application_type': 'str',
+            'labels': 'list[ApplicationLabel]',
             'is_clustered': 'bool',
             'approximate_java_server_instance_count': 'int',
             'approximate_library_count': 'int',
@@ -83,6 +88,7 @@ class DeployedApplicationUsage(object):
             'fleet_id': 'fleetId',
             'application_name': 'applicationName',
             'application_type': 'applicationType',
+            'labels': 'labels',
             'is_clustered': 'isClustered',
             'approximate_java_server_instance_count': 'approximateJavaServerInstanceCount',
             'approximate_library_count': 'approximateLibraryCount',
@@ -95,6 +101,7 @@ class DeployedApplicationUsage(object):
         self._fleet_id = None
         self._application_name = None
         self._application_type = None
+        self._labels = None
         self._is_clustered = None
         self._approximate_java_server_instance_count = None
         self._approximate_library_count = None
@@ -204,6 +211,30 @@ class DeployedApplicationUsage(object):
         self._application_type = application_type
 
     @property
+    def labels(self):
+        """
+        Gets the labels of this DeployedApplicationUsage.
+        The labels assigned to the deployed application, ordered by name.
+
+
+        :return: The labels of this DeployedApplicationUsage.
+        :rtype: list[oci.jms.models.ApplicationLabel]
+        """
+        return self._labels
+
+    @labels.setter
+    def labels(self, labels):
+        """
+        Sets the labels of this DeployedApplicationUsage.
+        The labels assigned to the deployed application, ordered by name.
+
+
+        :param labels: The labels of this DeployedApplicationUsage.
+        :type: list[oci.jms.models.ApplicationLabel]
+        """
+        self._labels = labels
+
+    @property
     def is_clustered(self):
         """
         Gets the is_clustered of this DeployedApplicationUsage.
@@ -231,7 +262,7 @@ class DeployedApplicationUsage(object):
     def approximate_java_server_instance_count(self):
         """
         Gets the approximate_java_server_instance_count of this DeployedApplicationUsage.
-        The approximate count of Java Server instances running the deployed application.
+        The approximate count of Java Server instances running the deployed application in the last 24 hours.
 
 
         :return: The approximate_java_server_instance_count of this DeployedApplicationUsage.
@@ -243,7 +274,7 @@ class DeployedApplicationUsage(object):
     def approximate_java_server_instance_count(self, approximate_java_server_instance_count):
         """
         Sets the approximate_java_server_instance_count of this DeployedApplicationUsage.
-        The approximate count of Java Server instances running the deployed application.
+        The approximate count of Java Server instances running the deployed application in the last 24 hours.
 
 
         :param approximate_java_server_instance_count: The approximate_java_server_instance_count of this DeployedApplicationUsage.
@@ -255,7 +286,7 @@ class DeployedApplicationUsage(object):
     def approximate_library_count(self):
         """
         Gets the approximate_library_count of this DeployedApplicationUsage.
-        The approximate count of libraries in the deployed application.
+        The approximate count of libraries in the deployed application in the last 24 hours.
 
 
         :return: The approximate_library_count of this DeployedApplicationUsage.
@@ -267,7 +298,7 @@ class DeployedApplicationUsage(object):
     def approximate_library_count(self, approximate_library_count):
         """
         Sets the approximate_library_count of this DeployedApplicationUsage.
-        The approximate count of libraries in the deployed application.
+        The approximate count of libraries in the deployed application in the last 24 hours.
 
 
         :param approximate_library_count: The approximate_library_count of this DeployedApplicationUsage.

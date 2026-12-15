@@ -1,4 +1,4 @@
-MinimumKeySizeSettings
+﻿MinimumKeySizeSettings
 ======================
 
 .. currentmodule:: oci.jms.models

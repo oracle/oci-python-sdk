@@ -1,4 +1,4 @@
-RemoveInstallationSiteTaskDetails
+﻿RemoveInstallationSiteTaskDetails
 =================================
 
 .. currentmodule:: oci.jms.models

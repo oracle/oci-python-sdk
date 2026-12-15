@@ -1,4 +1,4 @@
-QueryCollection
+﻿QueryCollection
 ===============
 
 .. currentmodule:: oci.usage_api.models

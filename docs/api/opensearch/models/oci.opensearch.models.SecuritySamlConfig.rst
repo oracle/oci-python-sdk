@@ -1,4 +1,4 @@
-SecuritySamlConfig
+﻿SecuritySamlConfig
 ==================
 
 .. currentmodule:: oci.opensearch.models

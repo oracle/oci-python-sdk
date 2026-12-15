@@ -1,4 +1,4 @@
-CreateNodePoolNodeConfigDetails
+﻿CreateNodePoolNodeConfigDetails
 ===============================
 
 .. currentmodule:: oci.container_engine.models

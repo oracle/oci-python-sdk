@@ -1,4 +1,4 @@
-VaultSecretSecurityUserPasswordDetails
+﻿VaultSecretSecurityUserPasswordDetails
 ======================================
 
 .. currentmodule:: oci.opensearch.models

@@ -389,6 +389,10 @@ class OpensearchCluster(object):
             The value to assign to the remote_reindex_trust_config property of this OpensearchCluster.
         :type remote_reindex_trust_config: oci.opensearch.models.RemoteReindexTrustConfig
 
+        :param logging_config:
+            The value to assign to the logging_config property of this OpensearchCluster.
+        :type logging_config: oci.opensearch.models.LoggingConfig
+
         """
         self.swagger_types = {
             'id': 'str',
@@ -462,7 +466,8 @@ class OpensearchCluster(object):
             'maintenance_details': 'MaintenanceDetails',
             'load_balancer_config': 'LoadBalancerConfig',
             'certificate_config': 'CertificateConfig',
-            'remote_reindex_trust_config': 'RemoteReindexTrustConfig'
+            'remote_reindex_trust_config': 'RemoteReindexTrustConfig',
+            'logging_config': 'LoggingConfig'
         }
         self.attribute_map = {
             'id': 'id',
@@ -536,7 +541,8 @@ class OpensearchCluster(object):
             'maintenance_details': 'maintenanceDetails',
             'load_balancer_config': 'loadBalancerConfig',
             'certificate_config': 'certificateConfig',
-            'remote_reindex_trust_config': 'remoteReindexTrustConfig'
+            'remote_reindex_trust_config': 'remoteReindexTrustConfig',
+            'logging_config': 'loggingConfig'
         }
         self._id = None
         self._display_name = None
@@ -610,6 +616,7 @@ class OpensearchCluster(object):
         self._load_balancer_config = None
         self._certificate_config = None
         self._remote_reindex_trust_config = None
+        self._logging_config = None
 
     @property
     def id(self):
@@ -2368,6 +2375,26 @@ class OpensearchCluster(object):
         :type: oci.opensearch.models.RemoteReindexTrustConfig
         """
         self._remote_reindex_trust_config = remote_reindex_trust_config
+
+    @property
+    def logging_config(self):
+        """
+        Gets the logging_config of this OpensearchCluster.
+
+        :return: The logging_config of this OpensearchCluster.
+        :rtype: oci.opensearch.models.LoggingConfig
+        """
+        return self._logging_config
+
+    @logging_config.setter
+    def logging_config(self, logging_config):
+        """
+        Sets the logging_config of this OpensearchCluster.
+
+        :param logging_config: The logging_config of this OpensearchCluster.
+        :type: oci.opensearch.models.LoggingConfig
+        """
+        self._logging_config = logging_config
 
     def __repr__(self):
         return formatted_flat_dict(self)

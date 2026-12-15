@@ -1,4 +1,4 @@
-SecurityUserPasswordDetails
+﻿SecurityUserPasswordDetails
 ===========================
 
 .. currentmodule:: oci.opensearch.models

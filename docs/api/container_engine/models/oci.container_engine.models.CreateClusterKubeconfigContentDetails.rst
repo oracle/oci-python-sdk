@@ -1,4 +1,4 @@
-CreateClusterKubeconfigContentDetails
+﻿CreateClusterKubeconfigContentDetails
 =====================================
 
 .. currentmodule:: oci.container_engine.models

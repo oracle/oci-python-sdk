@@ -1,4 +1,4 @@
-NodePoolPlacementConfigDetails
+﻿NodePoolPlacementConfigDetails
 ==============================
 
 .. currentmodule:: oci.container_engine.models

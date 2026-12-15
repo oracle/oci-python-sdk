@@ -431,7 +431,7 @@ class LibraryUsage(object):
     def approximate_application_count(self):
         """
         Gets the approximate_application_count of this LibraryUsage.
-        The approximate count of applications using the library.
+        The approximate count of applications using the library in the last 24 hours.
 
 
         :return: The approximate_application_count of this LibraryUsage.
@@ -443,7 +443,7 @@ class LibraryUsage(object):
     def approximate_application_count(self, approximate_application_count):
         """
         Sets the approximate_application_count of this LibraryUsage.
-        The approximate count of applications using the library.
+        The approximate count of applications using the library in the last 24 hours.
 
 
         :param approximate_application_count: The approximate_application_count of this LibraryUsage.
@@ -455,7 +455,7 @@ class LibraryUsage(object):
     def approximate_java_server_instance_count(self):
         """
         Gets the approximate_java_server_instance_count of this LibraryUsage.
-        The approximate count of Java Server instances using the library.
+        The approximate count of Java Server instances using the library in the last 24 hours.
 
 
         :return: The approximate_java_server_instance_count of this LibraryUsage.
@@ -467,7 +467,7 @@ class LibraryUsage(object):
     def approximate_java_server_instance_count(self, approximate_java_server_instance_count):
         """
         Sets the approximate_java_server_instance_count of this LibraryUsage.
-        The approximate count of Java Server instances using the library.
+        The approximate count of Java Server instances using the library in the last 24 hours.
 
 
         :param approximate_java_server_instance_count: The approximate_java_server_instance_count of this LibraryUsage.
@@ -479,7 +479,7 @@ class LibraryUsage(object):
     def approximate_deployed_application_count(self):
         """
         Gets the approximate_deployed_application_count of this LibraryUsage.
-        The approximate count of deployed applications using the library.
+        The approximate count of deployed applications using the library in the last 24 hours.
 
 
         :return: The approximate_deployed_application_count of this LibraryUsage.
@@ -491,7 +491,7 @@ class LibraryUsage(object):
     def approximate_deployed_application_count(self, approximate_deployed_application_count):
         """
         Sets the approximate_deployed_application_count of this LibraryUsage.
-        The approximate count of deployed applications using the library.
+        The approximate count of deployed applications using the library in the last 24 hours.
 
 
         :param approximate_deployed_application_count: The approximate_deployed_application_count of this LibraryUsage.
@@ -503,7 +503,7 @@ class LibraryUsage(object):
     def approximate_managed_instance_count(self):
         """
         Gets the approximate_managed_instance_count of this LibraryUsage.
-        The approximate count of managed instances using the library.
+        The approximate count of managed instances using the library in the last 24 hours.
 
 
         :return: The approximate_managed_instance_count of this LibraryUsage.
@@ -515,7 +515,7 @@ class LibraryUsage(object):
     def approximate_managed_instance_count(self, approximate_managed_instance_count):
         """
         Sets the approximate_managed_instance_count of this LibraryUsage.
-        The approximate count of managed instances using the library.
+        The approximate count of managed instances using the library in the last 24 hours.
 
 
         :param approximate_managed_instance_count: The approximate_managed_instance_count of this LibraryUsage.

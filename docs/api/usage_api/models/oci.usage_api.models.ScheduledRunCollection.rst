@@ -1,4 +1,4 @@
-ScheduledRunCollection
+﻿ScheduledRunCollection
 ======================
 
 .. currentmodule:: oci.usage_api.models

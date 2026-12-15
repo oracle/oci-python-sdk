@@ -1,4 +1,4 @@
-UpdateTaskScheduleDetails
+﻿UpdateTaskScheduleDetails
 =========================
 
 .. currentmodule:: oci.jms.models

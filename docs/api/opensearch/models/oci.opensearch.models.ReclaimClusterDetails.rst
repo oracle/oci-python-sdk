@@ -1,4 +1,4 @@
-ReclaimClusterDetails
+﻿ReclaimClusterDetails
 =====================
 
 .. currentmodule:: oci.opensearch.models

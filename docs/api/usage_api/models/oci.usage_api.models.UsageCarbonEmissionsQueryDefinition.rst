@@ -1,4 +1,4 @@
-UsageCarbonEmissionsQueryDefinition
+﻿UsageCarbonEmissionsQueryDefinition
 ===================================
 
 .. currentmodule:: oci.usage_api.models

@@ -1,4 +1,4 @@
-ResourceInventory
+﻿ResourceInventory
 =================
 
 .. currentmodule:: oci.jms.models

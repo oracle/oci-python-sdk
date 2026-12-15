@@ -1,4 +1,4 @@
-CreateGiFsuCollectionDetails
+﻿CreateGiFsuCollectionDetails
 ============================
 
 .. currentmodule:: oci.fleet_software_update.models

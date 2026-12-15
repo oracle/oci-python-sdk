@@ -224,7 +224,7 @@ class JavaServerUsage(object):
     def approximate_deployed_application_count(self):
         """
         Gets the approximate_deployed_application_count of this JavaServerUsage.
-        The approximate count of deployed applications in the Java Server.
+        The approximate count of deployed applications in the Java Server in the last 24 hours.
 
 
         :return: The approximate_deployed_application_count of this JavaServerUsage.
@@ -236,7 +236,7 @@ class JavaServerUsage(object):
     def approximate_deployed_application_count(self, approximate_deployed_application_count):
         """
         Sets the approximate_deployed_application_count of this JavaServerUsage.
-        The approximate count of deployed applications in the Java Server.
+        The approximate count of deployed applications in the Java Server in the last 24 hours.
 
 
         :param approximate_deployed_application_count: The approximate_deployed_application_count of this JavaServerUsage.

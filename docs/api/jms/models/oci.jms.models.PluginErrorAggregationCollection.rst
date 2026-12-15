@@ -1,4 +1,4 @@
-PluginErrorAggregationCollection
+﻿PluginErrorAggregationCollection
 ================================
 
 .. currentmodule:: oci.jms.models

@@ -1,4 +1,4 @@
-MaintenanceNotificationDetails
+﻿MaintenanceNotificationDetails
 ==============================
 
 .. currentmodule:: oci.opensearch.models

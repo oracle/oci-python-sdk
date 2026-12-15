@@ -268,7 +268,7 @@ class AgentInstallerSummary(object):
     def platform_architecture(self):
         """
         **[Required]** Gets the platform_architecture of this AgentInstallerSummary.
-        The target operating system architecture for the installer.
+        The target operating system architecture for the installer. Deprecated, X86 enum value.
 
         Allowed values for this property are: "X86_64", "X86", "AARCH64", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
@@ -283,7 +283,7 @@ class AgentInstallerSummary(object):
     def platform_architecture(self, platform_architecture):
         """
         Sets the platform_architecture of this AgentInstallerSummary.
-        The target operating system architecture for the installer.
+        The target operating system architecture for the installer. Deprecated, X86 enum value.
 
 
         :param platform_architecture: The platform_architecture of this AgentInstallerSummary.
@@ -298,7 +298,7 @@ class AgentInstallerSummary(object):
     def package_type(self):
         """
         **[Required]** Gets the package_type of this AgentInstallerSummary.
-        The package type (typically the file extension) of the agent software included in the installer.
+        Deprecated. The package type (typically the file extension) of the agent software included in the installer.
 
         Allowed values for this property are: "RPM", "ZIP", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
@@ -313,7 +313,7 @@ class AgentInstallerSummary(object):
     def package_type(self, package_type):
         """
         Sets the package_type of this AgentInstallerSummary.
-        The package type (typically the file extension) of the agent software included in the installer.
+        Deprecated. The package type (typically the file extension) of the agent software included in the installer.
 
 
         :param package_type: The package_type of this AgentInstallerSummary.

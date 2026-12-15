@@ -1,4 +1,4 @@
-TaskScheduleSummary
+﻿TaskScheduleSummary
 ===================
 
 .. currentmodule:: oci.jms.models

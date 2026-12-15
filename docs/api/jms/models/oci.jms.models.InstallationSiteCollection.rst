@@ -1,4 +1,4 @@
-InstallationSiteCollection
+﻿InstallationSiteCollection
 ==========================
 
 .. currentmodule:: oci.jms.models

@@ -1,4 +1,4 @@
-ShapeNetworkBandwidthOptions
+﻿ShapeNetworkBandwidthOptions
 ============================
 
 .. currentmodule:: oci.container_engine.models

@@ -1,4 +1,4 @@
-QueryDefinition
+﻿QueryDefinition
 ===============
 
 .. currentmodule:: oci.usage_api.models

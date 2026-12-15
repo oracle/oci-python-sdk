@@ -36,6 +36,26 @@ class ScheduleSummary(object):
             The value to assign to the time_next_run property of this ScheduleSummary.
         :type time_next_run: datetime
 
+        :param report_type:
+            The value to assign to the report_type property of this ScheduleSummary.
+            Allowed values for this property are: "COST_ANALYSIS", "INVOICE_RECONCILIATION", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type report_type: str
+
+        :param time_schedule_ended:
+            The value to assign to the time_schedule_ended property of this ScheduleSummary.
+        :type time_schedule_ended: datetime
+
+        :param output_file_format:
+            The value to assign to the output_file_format property of this ScheduleSummary.
+            Allowed values for this property are: "CSV", "PDF", "PARQUET", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type output_file_format: str
+
+        :param output_options:
+            The value to assign to the output_options property of this ScheduleSummary.
+        :type output_options: oci.usage_api.models.OutputOptions
+
         :param schedule_recurrences:
             The value to assign to the schedule_recurrences property of this ScheduleSummary.
         :type schedule_recurrences: str
@@ -68,6 +88,10 @@ class ScheduleSummary(object):
             'name': 'str',
             'description': 'str',
             'time_next_run': 'datetime',
+            'report_type': 'str',
+            'time_schedule_ended': 'datetime',
+            'output_file_format': 'str',
+            'output_options': 'OutputOptions',
             'schedule_recurrences': 'str',
             'time_scheduled': 'datetime',
             'freeform_tags': 'dict(str, str)',
@@ -80,6 +104,10 @@ class ScheduleSummary(object):
             'name': 'name',
             'description': 'description',
             'time_next_run': 'timeNextRun',
+            'report_type': 'reportType',
+            'time_schedule_ended': 'timeScheduleEnded',
+            'output_file_format': 'outputFileFormat',
+            'output_options': 'outputOptions',
             'schedule_recurrences': 'scheduleRecurrences',
             'time_scheduled': 'timeScheduled',
             'freeform_tags': 'freeformTags',
@@ -91,6 +119,10 @@ class ScheduleSummary(object):
         self._name = None
         self._description = None
         self._time_next_run = None
+        self._report_type = None
+        self._time_schedule_ended = None
+        self._output_file_format = None
+        self._output_options = None
         self._schedule_recurrences = None
         self._time_scheduled = None
         self._freeform_tags = None
@@ -195,12 +227,116 @@ class ScheduleSummary(object):
         self._time_next_run = time_next_run
 
     @property
+    def report_type(self):
+        """
+        Gets the report_type of this ScheduleSummary.
+        The scheduled report type.
+
+        Allowed values for this property are: "COST_ANALYSIS", "INVOICE_RECONCILIATION", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The report_type of this ScheduleSummary.
+        :rtype: str
+        """
+        return self._report_type
+
+    @report_type.setter
+    def report_type(self, report_type):
+        """
+        Sets the report_type of this ScheduleSummary.
+        The scheduled report type.
+
+
+        :param report_type: The report_type of this ScheduleSummary.
+        :type: str
+        """
+        allowed_values = ["COST_ANALYSIS", "INVOICE_RECONCILIATION"]
+        if not value_allowed_none_or_none_sentinel(report_type, allowed_values):
+            report_type = 'UNKNOWN_ENUM_VALUE'
+        self._report_type = report_type
+
+    @property
+    def time_schedule_ended(self):
+        """
+        Gets the time_schedule_ended of this ScheduleSummary.
+        The date and time after which no new scheduled runs are created.
+
+
+        :return: The time_schedule_ended of this ScheduleSummary.
+        :rtype: datetime
+        """
+        return self._time_schedule_ended
+
+    @time_schedule_ended.setter
+    def time_schedule_ended(self, time_schedule_ended):
+        """
+        Sets the time_schedule_ended of this ScheduleSummary.
+        The date and time after which no new scheduled runs are created.
+
+
+        :param time_schedule_ended: The time_schedule_ended of this ScheduleSummary.
+        :type: datetime
+        """
+        self._time_schedule_ended = time_schedule_ended
+
+    @property
+    def output_file_format(self):
+        """
+        Gets the output_file_format of this ScheduleSummary.
+        The scheduled report output file format.
+
+        Allowed values for this property are: "CSV", "PDF", "PARQUET", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The output_file_format of this ScheduleSummary.
+        :rtype: str
+        """
+        return self._output_file_format
+
+    @output_file_format.setter
+    def output_file_format(self, output_file_format):
+        """
+        Sets the output_file_format of this ScheduleSummary.
+        The scheduled report output file format.
+
+
+        :param output_file_format: The output_file_format of this ScheduleSummary.
+        :type: str
+        """
+        allowed_values = ["CSV", "PDF", "PARQUET"]
+        if not value_allowed_none_or_none_sentinel(output_file_format, allowed_values):
+            output_file_format = 'UNKNOWN_ENUM_VALUE'
+        self._output_file_format = output_file_format
+
+    @property
+    def output_options(self):
+        """
+        Gets the output_options of this ScheduleSummary.
+
+        :return: The output_options of this ScheduleSummary.
+        :rtype: oci.usage_api.models.OutputOptions
+        """
+        return self._output_options
+
+    @output_options.setter
+    def output_options(self, output_options):
+        """
+        Sets the output_options of this ScheduleSummary.
+
+        :param output_options: The output_options of this ScheduleSummary.
+        :type: oci.usage_api.models.OutputOptions
+        """
+        self._output_options = output_options
+
+    @property
     def schedule_recurrences(self):
         """
         **[Required]** Gets the schedule_recurrences of this ScheduleSummary.
         Specifies the frequency according to when the schedule will be run,
         in the x-obmcs-recurring-time format described in `RFC 5545 section 3.3.10`__.
-        Supported values are : ONE_TIME, DAILY, WEEKLY and MONTHLY.
+        Supported values are: ONETIME, DAILY, WEEKLY, MONTHLY for COST_ANALYSIS report type. ONETIME and EVERY_INVOICE for INVOICE_RECONCILIATION report type.
 
         __ https://datatracker.ietf.org/doc/html/rfc5545#section-3.3.10
 
@@ -216,7 +352,7 @@ class ScheduleSummary(object):
         Sets the schedule_recurrences of this ScheduleSummary.
         Specifies the frequency according to when the schedule will be run,
         in the x-obmcs-recurring-time format described in `RFC 5545 section 3.3.10`__.
-        Supported values are : ONE_TIME, DAILY, WEEKLY and MONTHLY.
+        Supported values are: ONETIME, DAILY, WEEKLY, MONTHLY for COST_ANALYSIS report type. ONETIME and EVERY_INVOICE for INVOICE_RECONCILIATION report type.
 
         __ https://datatracker.ietf.org/doc/html/rfc5545#section-3.3.10
 

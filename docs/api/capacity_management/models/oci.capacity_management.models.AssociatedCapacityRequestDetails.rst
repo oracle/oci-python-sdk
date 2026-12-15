@@ -1,4 +1,4 @@
-AssociatedCapacityRequestDetails
+﻿AssociatedCapacityRequestDetails
 ================================
 
 .. currentmodule:: oci.capacity_management.models

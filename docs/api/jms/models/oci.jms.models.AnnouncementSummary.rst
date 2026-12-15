@@ -1,4 +1,4 @@
-AnnouncementSummary
+﻿AnnouncementSummary
 ===================
 
 .. currentmodule:: oci.jms.models

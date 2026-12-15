@@ -1,4 +1,4 @@
-NodeSourceDetails
+﻿NodeSourceDetails
 =================
 
 .. currentmodule:: oci.container_engine.models

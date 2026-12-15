@@ -1,4 +1,4 @@
-WorkRequestCollection
+﻿WorkRequestCollection
 =====================
 
 .. currentmodule:: oci.opensearch.models

@@ -1,4 +1,4 @@
-GetManifestResponse
+﻿GetManifestResponse
 ===================
 
 .. currentmodule:: oci.opensearch.models

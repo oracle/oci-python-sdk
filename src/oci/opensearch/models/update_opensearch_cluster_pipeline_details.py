@@ -73,6 +73,10 @@ class UpdateOpensearchClusterPipelineDetails(object):
             The value to assign to the reverse_connection_endpoints property of this UpdateOpensearchClusterPipelineDetails.
         :type reverse_connection_endpoints: list[oci.opensearch.models.OpensearchPipelineReverseConnectionEndpoint]
 
+        :param logging_config:
+            The value to assign to the logging_config property of this UpdateOpensearchClusterPipelineDetails.
+        :type logging_config: oci.opensearch.models.LoggingConfig
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this UpdateOpensearchClusterPipelineDetails.
         :type freeform_tags: dict(str, str)
@@ -96,6 +100,7 @@ class UpdateOpensearchClusterPipelineDetails(object):
             'subnet_compartment_id': 'str',
             'nsg_id': 'str',
             'reverse_connection_endpoints': 'list[OpensearchPipelineReverseConnectionEndpoint]',
+            'logging_config': 'LoggingConfig',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -113,6 +118,7 @@ class UpdateOpensearchClusterPipelineDetails(object):
             'subnet_compartment_id': 'subnetCompartmentId',
             'nsg_id': 'nsgId',
             'reverse_connection_endpoints': 'reverseConnectionEndpoints',
+            'logging_config': 'loggingConfig',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
@@ -129,6 +135,7 @@ class UpdateOpensearchClusterPipelineDetails(object):
         self._subnet_compartment_id = None
         self._nsg_id = None
         self._reverse_connection_endpoints = None
+        self._logging_config = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -443,6 +450,26 @@ class UpdateOpensearchClusterPipelineDetails(object):
         :type: list[oci.opensearch.models.OpensearchPipelineReverseConnectionEndpoint]
         """
         self._reverse_connection_endpoints = reverse_connection_endpoints
+
+    @property
+    def logging_config(self):
+        """
+        Gets the logging_config of this UpdateOpensearchClusterPipelineDetails.
+
+        :return: The logging_config of this UpdateOpensearchClusterPipelineDetails.
+        :rtype: oci.opensearch.models.LoggingConfig
+        """
+        return self._logging_config
+
+    @logging_config.setter
+    def logging_config(self, logging_config):
+        """
+        Sets the logging_config of this UpdateOpensearchClusterPipelineDetails.
+
+        :param logging_config: The logging_config of this UpdateOpensearchClusterPipelineDetails.
+        :type: oci.opensearch.models.LoggingConfig
+        """
+        self._logging_config = logging_config
 
     @property
     def freeform_tags(self):

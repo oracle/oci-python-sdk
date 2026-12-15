@@ -1,4 +1,4 @@
-KubernetesNetworkConfig
+﻿KubernetesNetworkConfig
 =======================
 
 .. currentmodule:: oci.container_engine.models

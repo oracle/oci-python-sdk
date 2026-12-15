@@ -1,4 +1,4 @@
-ScanJavaServerUsageDetails
+﻿ScanJavaServerUsageDetails
 ==========================
 
 .. currentmodule:: oci.jms.models

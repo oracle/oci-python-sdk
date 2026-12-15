@@ -1,4 +1,4 @@
-JavaMigrationTaskDetails
+﻿JavaMigrationTaskDetails
 ========================
 
 .. currentmodule:: oci.jms.models

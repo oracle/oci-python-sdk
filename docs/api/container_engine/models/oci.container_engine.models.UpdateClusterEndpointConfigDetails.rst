@@ -1,4 +1,4 @@
-UpdateClusterEndpointConfigDetails
+﻿UpdateClusterEndpointConfigDetails
 ==================================
 
 .. currentmodule:: oci.container_engine.models

@@ -16,9 +16,11 @@ from .announcement_collection import AnnouncementCollection
 from .announcement_summary import AnnouncementSummary
 from .application_installation_usage_summary import ApplicationInstallationUsageSummary
 from .application_installation_usage_summary_collection import ApplicationInstallationUsageSummaryCollection
+from .application_label import ApplicationLabel
 from .application_usage import ApplicationUsage
 from .application_usage_collection import ApplicationUsageCollection
 from .application_work_item_details import ApplicationWorkItemDetails
+from .assign_label_details import AssignLabelDetails
 from .basic_work_item_details import BasicWorkItemDetails
 from .blocklist import Blocklist
 from .blocklist_collection import BlocklistCollection
@@ -32,6 +34,7 @@ from .create_blocklist_details import CreateBlocklistDetails
 from .create_drs_file_details import CreateDrsFileDetails
 from .create_fleet_details import CreateFleetDetails
 from .create_jms_plugin_details import CreateJmsPluginDetails
+from .create_label_details import CreateLabelDetails
 from .create_task_schedule_details import CreateTaskScheduleDetails
 from .crypto_analysis_result import CryptoAnalysisResult
 from .crypto_analysis_result_collection import CryptoAnalysisResultCollection
@@ -53,7 +56,10 @@ from .drs_file_summary import DrsFileSummary
 from .drs_target import DrsTarget
 from .enable_drs_details import EnableDrsDetails
 from .existing_installation_site_id import ExistingInstallationSiteId
+from .export_data_details import ExportDataDetails
 from .export_data_filters import ExportDataFilters
+from .export_data_task_details import ExportDataTaskDetails
+from .export_labels_details import ExportLabelsDetails
 from .export_setting import ExportSetting
 from .export_status import ExportStatus
 from .fleet import Fleet
@@ -73,6 +79,7 @@ from .fleet_summary import FleetSummary
 from .generate_agent_deploy_script_details import GenerateAgentDeployScriptDetails
 from .generate_agent_installer_configuration_details import GenerateAgentInstallerConfigurationDetails
 from .generate_load_pipeline_script_details import GenerateLoadPipelineScriptDetails
+from .import_labels_details import ImportLabelsDetails
 from .installation_site import InstallationSite
 from .installation_site_collection import InstallationSiteCollection
 from .installation_site_summary import InstallationSiteSummary
@@ -108,6 +115,11 @@ from .jms_plugin_summary import JmsPluginSummary
 from .jre_usage import JreUsage
 from .jre_usage_collection import JreUsageCollection
 from .key_size_algorithm import KeySizeAlgorithm
+from .label import Label
+from .label_collection import LabelCollection
+from .label_rule import LabelRule
+from .label_rule_set import LabelRuleSet
+from .label_summary import LabelSummary
 from .lcm import Lcm
 from .lcm_work_item_details import LcmWorkItemDetails
 from .library_application_usage_collection import LibraryApplicationUsageCollection
@@ -157,6 +169,7 @@ from .task_details import TaskDetails
 from .task_schedule import TaskSchedule
 from .task_schedule_collection import TaskScheduleCollection
 from .task_schedule_summary import TaskScheduleSummary
+from .unassign_label_details import UnassignLabelDetails
 from .uncorrelated_package_application_usage_collection import UncorrelatedPackageApplicationUsageCollection
 from .uncorrelated_package_application_usage_summary import UncorrelatedPackageApplicationUsageSummary
 from .uncorrelated_package_managed_instance_usage_collection import UncorrelatedPackageManagedInstanceUsageCollection
@@ -169,6 +182,7 @@ from .update_fleet_advanced_feature_configuration_details import UpdateFleetAdva
 from .update_fleet_agent_configuration_details import UpdateFleetAgentConfigurationDetails
 from .update_fleet_details import UpdateFleetDetails
 from .update_jms_plugin_details import UpdateJmsPluginDetails
+from .update_label_details import UpdateLabelDetails
 from .update_task_schedule_details import UpdateTaskScheduleDetails
 from .work_item_collection import WorkItemCollection
 from .work_item_details import WorkItemDetails
@@ -193,9 +207,11 @@ jms_type_mapping = {
     "AnnouncementSummary": AnnouncementSummary,
     "ApplicationInstallationUsageSummary": ApplicationInstallationUsageSummary,
     "ApplicationInstallationUsageSummaryCollection": ApplicationInstallationUsageSummaryCollection,
+    "ApplicationLabel": ApplicationLabel,
     "ApplicationUsage": ApplicationUsage,
     "ApplicationUsageCollection": ApplicationUsageCollection,
     "ApplicationWorkItemDetails": ApplicationWorkItemDetails,
+    "AssignLabelDetails": AssignLabelDetails,
     "BasicWorkItemDetails": BasicWorkItemDetails,
     "Blocklist": Blocklist,
     "BlocklistCollection": BlocklistCollection,
@@ -209,6 +225,7 @@ jms_type_mapping = {
     "CreateDrsFileDetails": CreateDrsFileDetails,
     "CreateFleetDetails": CreateFleetDetails,
     "CreateJmsPluginDetails": CreateJmsPluginDetails,
+    "CreateLabelDetails": CreateLabelDetails,
     "CreateTaskScheduleDetails": CreateTaskScheduleDetails,
     "CryptoAnalysisResult": CryptoAnalysisResult,
     "CryptoAnalysisResultCollection": CryptoAnalysisResultCollection,
@@ -230,7 +247,10 @@ jms_type_mapping = {
     "DrsTarget": DrsTarget,
     "EnableDrsDetails": EnableDrsDetails,
     "ExistingInstallationSiteId": ExistingInstallationSiteId,
+    "ExportDataDetails": ExportDataDetails,
     "ExportDataFilters": ExportDataFilters,
+    "ExportDataTaskDetails": ExportDataTaskDetails,
+    "ExportLabelsDetails": ExportLabelsDetails,
     "ExportSetting": ExportSetting,
     "ExportStatus": ExportStatus,
     "Fleet": Fleet,
@@ -250,6 +270,7 @@ jms_type_mapping = {
     "GenerateAgentDeployScriptDetails": GenerateAgentDeployScriptDetails,
     "GenerateAgentInstallerConfigurationDetails": GenerateAgentInstallerConfigurationDetails,
     "GenerateLoadPipelineScriptDetails": GenerateLoadPipelineScriptDetails,
+    "ImportLabelsDetails": ImportLabelsDetails,
     "InstallationSite": InstallationSite,
     "InstallationSiteCollection": InstallationSiteCollection,
     "InstallationSiteSummary": InstallationSiteSummary,
@@ -285,6 +306,11 @@ jms_type_mapping = {
     "JreUsage": JreUsage,
     "JreUsageCollection": JreUsageCollection,
     "KeySizeAlgorithm": KeySizeAlgorithm,
+    "Label": Label,
+    "LabelCollection": LabelCollection,
+    "LabelRule": LabelRule,
+    "LabelRuleSet": LabelRuleSet,
+    "LabelSummary": LabelSummary,
     "Lcm": Lcm,
     "LcmWorkItemDetails": LcmWorkItemDetails,
     "LibraryApplicationUsageCollection": LibraryApplicationUsageCollection,
@@ -334,6 +360,7 @@ jms_type_mapping = {
     "TaskSchedule": TaskSchedule,
     "TaskScheduleCollection": TaskScheduleCollection,
     "TaskScheduleSummary": TaskScheduleSummary,
+    "UnassignLabelDetails": UnassignLabelDetails,
     "UncorrelatedPackageApplicationUsageCollection": UncorrelatedPackageApplicationUsageCollection,
     "UncorrelatedPackageApplicationUsageSummary": UncorrelatedPackageApplicationUsageSummary,
     "UncorrelatedPackageManagedInstanceUsageCollection": UncorrelatedPackageManagedInstanceUsageCollection,
@@ -346,6 +373,7 @@ jms_type_mapping = {
     "UpdateFleetAgentConfigurationDetails": UpdateFleetAgentConfigurationDetails,
     "UpdateFleetDetails": UpdateFleetDetails,
     "UpdateJmsPluginDetails": UpdateJmsPluginDetails,
+    "UpdateLabelDetails": UpdateLabelDetails,
     "UpdateTaskScheduleDetails": UpdateTaskScheduleDetails,
     "WorkItemCollection": WorkItemCollection,
     "WorkItemDetails": WorkItemDetails,

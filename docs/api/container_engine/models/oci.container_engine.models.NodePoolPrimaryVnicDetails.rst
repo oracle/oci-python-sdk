@@ -1,4 +1,4 @@
-NodePoolPrimaryVnicDetails
+﻿NodePoolPrimaryVnicDetails
 ==========================
 
 .. currentmodule:: oci.container_engine.models

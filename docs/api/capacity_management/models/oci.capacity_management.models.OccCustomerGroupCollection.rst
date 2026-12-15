@@ -1,4 +1,4 @@
-OccCustomerGroupCollection
+﻿OccCustomerGroupCollection
 ==========================
 
 .. currentmodule:: oci.capacity_management.models

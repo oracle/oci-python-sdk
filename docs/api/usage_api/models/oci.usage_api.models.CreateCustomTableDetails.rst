@@ -1,4 +1,4 @@
-CreateCustomTableDetails
+﻿CreateCustomTableDetails
 ========================
 
 .. currentmodule:: oci.usage_api.models

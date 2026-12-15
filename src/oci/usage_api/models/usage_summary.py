@@ -20,6 +20,10 @@ class UsageSummary(object):
         Initializes a new UsageSummary object with values from keyword arguments.
         The following keyword arguments are supported (corresponding to the getters/setters of this class):
 
+        :param invoice_id:
+            The value to assign to the invoice_id property of this UsageSummary.
+        :type invoice_id: str
+
         :param tenant_id:
             The value to assign to the tenant_id property of this UsageSummary.
         :type tenant_id: str
@@ -146,6 +150,7 @@ class UsageSummary(object):
 
         """
         self.swagger_types = {
+            'invoice_id': 'str',
             'tenant_id': 'str',
             'tenant_name': 'str',
             'compartment_id': 'str',
@@ -179,6 +184,7 @@ class UsageSummary(object):
             'tags': 'list[Tag]'
         }
         self.attribute_map = {
+            'invoice_id': 'invoiceId',
             'tenant_id': 'tenantId',
             'tenant_name': 'tenantName',
             'compartment_id': 'compartmentId',
@@ -211,6 +217,7 @@ class UsageSummary(object):
             'is_forecast': 'isForecast',
             'tags': 'tags'
         }
+        self._invoice_id = None
         self._tenant_id = None
         self._tenant_name = None
         self._compartment_id = None
@@ -242,6 +249,30 @@ class UsageSummary(object):
         self._overage = None
         self._is_forecast = None
         self._tags = None
+
+    @property
+    def invoice_id(self):
+        """
+        Gets the invoice_id of this UsageSummary.
+        The OCID of the billing invoice when the usage is associated with an invoice.
+
+
+        :return: The invoice_id of this UsageSummary.
+        :rtype: str
+        """
+        return self._invoice_id
+
+    @invoice_id.setter
+    def invoice_id(self, invoice_id):
+        """
+        Sets the invoice_id of this UsageSummary.
+        The OCID of the billing invoice when the usage is associated with an invoice.
+
+
+        :param invoice_id: The invoice_id of this UsageSummary.
+        :type: str
+        """
+        self._invoice_id = invoice_id
 
     @property
     def tenant_id(self):

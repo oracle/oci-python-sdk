@@ -1,4 +1,4 @@
-ClusterDetails
+﻿ClusterDetails
 ==============
 
 .. currentmodule:: oci.jms.models

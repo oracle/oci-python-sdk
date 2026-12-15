@@ -1,4 +1,4 @@
-CreateClusterEndpointConfigDetails
+﻿CreateClusterEndpointConfigDetails
 ==================================
 
 .. currentmodule:: oci.container_engine.models

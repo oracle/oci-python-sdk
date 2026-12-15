@@ -61,6 +61,7 @@ Container Engine
     oci.container_engine.models.KeyValue
     oci.container_engine.models.KubernetesNetworkConfig
     oci.container_engine.models.KubernetesVersionsFilters
+    oci.container_engine.models.LoadBalancerSubnetSetDetails
     oci.container_engine.models.Node
     oci.container_engine.models.NodeError
     oci.container_engine.models.NodeEvictionNodePoolSettings

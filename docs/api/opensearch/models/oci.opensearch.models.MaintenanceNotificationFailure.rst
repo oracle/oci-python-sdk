@@ -1,4 +1,4 @@
-MaintenanceNotificationFailure
+﻿MaintenanceNotificationFailure
 ==============================
 
 .. currentmodule:: oci.opensearch.models

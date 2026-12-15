@@ -1,4 +1,4 @@
-JavaArtifact
+﻿JavaArtifact
 ============
 
 .. currentmodule:: oci.jms.models

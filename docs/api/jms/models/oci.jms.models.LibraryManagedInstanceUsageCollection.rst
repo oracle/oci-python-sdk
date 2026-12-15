@@ -1,4 +1,4 @@
-LibraryManagedInstanceUsageCollection
+﻿LibraryManagedInstanceUsageCollection
 =====================================
 
 .. currentmodule:: oci.jms.models

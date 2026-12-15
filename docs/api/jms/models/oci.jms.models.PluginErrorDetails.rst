@@ -1,4 +1,4 @@
-PluginErrorDetails
+﻿PluginErrorDetails
 ==================
 
 .. currentmodule:: oci.jms.models

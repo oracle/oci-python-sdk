@@ -1,4 +1,4 @@
-Query
+﻿Query
 =====
 
 .. currentmodule:: oci.usage_api.models

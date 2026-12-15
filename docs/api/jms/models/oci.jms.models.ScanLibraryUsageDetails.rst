@@ -1,4 +1,4 @@
-ScanLibraryUsageDetails
+﻿ScanLibraryUsageDetails
 =======================
 
 .. currentmodule:: oci.jms.models

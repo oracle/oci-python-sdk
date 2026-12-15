@@ -32,20 +32,27 @@ class ServiceLbConfigDetails(object):
             The value to assign to the backend_nsg_ids property of this ServiceLbConfigDetails.
         :type backend_nsg_ids: list[str]
 
+        :param load_balancer_subnet_sets:
+            The value to assign to the load_balancer_subnet_sets property of this ServiceLbConfigDetails.
+        :type load_balancer_subnet_sets: list[oci.container_engine.models.LoadBalancerSubnetSetDetails]
+
         """
         self.swagger_types = {
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
-            'backend_nsg_ids': 'list[str]'
+            'backend_nsg_ids': 'list[str]',
+            'load_balancer_subnet_sets': 'list[LoadBalancerSubnetSetDetails]'
         }
         self.attribute_map = {
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
-            'backend_nsg_ids': 'backendNsgIds'
+            'backend_nsg_ids': 'backendNsgIds',
+            'load_balancer_subnet_sets': 'loadBalancerSubnetSets'
         }
         self._freeform_tags = None
         self._defined_tags = None
         self._backend_nsg_ids = None
+        self._load_balancer_subnet_sets = None
 
     @property
     def freeform_tags(self):
@@ -134,6 +141,36 @@ class ServiceLbConfigDetails(object):
         :type: list[str]
         """
         self._backend_nsg_ids = backend_nsg_ids
+
+    @property
+    def load_balancer_subnet_sets(self):
+        """
+        Gets the load_balancer_subnet_sets of this ServiceLbConfigDetails.
+        Ordered default subnet selections for Kubernetes Service load balancers.
+        Allows at most one `PUBLIC` item and one `PRIVATE` item. Each
+        item contains one regional subnet or an ordered pair of AD-local subnets;
+        the first subnet is used by Network Load Balancers.
+
+
+        :return: The load_balancer_subnet_sets of this ServiceLbConfigDetails.
+        :rtype: list[oci.container_engine.models.LoadBalancerSubnetSetDetails]
+        """
+        return self._load_balancer_subnet_sets
+
+    @load_balancer_subnet_sets.setter
+    def load_balancer_subnet_sets(self, load_balancer_subnet_sets):
+        """
+        Sets the load_balancer_subnet_sets of this ServiceLbConfigDetails.
+        Ordered default subnet selections for Kubernetes Service load balancers.
+        Allows at most one `PUBLIC` item and one `PRIVATE` item. Each
+        item contains one regional subnet or an ordered pair of AD-local subnets;
+        the first subnet is used by Network Load Balancers.
+
+
+        :param load_balancer_subnet_sets: The load_balancer_subnet_sets of this ServiceLbConfigDetails.
+        :type: list[oci.container_engine.models.LoadBalancerSubnetSetDetails]
+        """
+        self._load_balancer_subnet_sets = load_balancer_subnet_sets
 
     def __repr__(self):
         return formatted_flat_dict(self)

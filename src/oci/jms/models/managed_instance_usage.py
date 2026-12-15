@@ -439,7 +439,7 @@ class ManagedInstanceUsage(object):
     def approximate_application_count(self):
         """
         Gets the approximate_application_count of this ManagedInstanceUsage.
-        The approximate count of applications reported by this managed instance.
+        The approximate count of applications reported by this managed instance in the last 24 hours.
 
 
         :return: The approximate_application_count of this ManagedInstanceUsage.
@@ -451,7 +451,7 @@ class ManagedInstanceUsage(object):
     def approximate_application_count(self, approximate_application_count):
         """
         Sets the approximate_application_count of this ManagedInstanceUsage.
-        The approximate count of applications reported by this managed instance.
+        The approximate count of applications reported by this managed instance in the last 24 hours.
 
 
         :param approximate_application_count: The approximate_application_count of this ManagedInstanceUsage.
@@ -463,7 +463,7 @@ class ManagedInstanceUsage(object):
     def approximate_installation_count(self):
         """
         Gets the approximate_installation_count of this ManagedInstanceUsage.
-        The approximate count of installations reported by this managed instance.
+        The approximate count of installations reported by this managed instance in the last 24 hours.
 
 
         :return: The approximate_installation_count of this ManagedInstanceUsage.
@@ -475,7 +475,7 @@ class ManagedInstanceUsage(object):
     def approximate_installation_count(self, approximate_installation_count):
         """
         Sets the approximate_installation_count of this ManagedInstanceUsage.
-        The approximate count of installations reported by this managed instance.
+        The approximate count of installations reported by this managed instance in the last 24 hours.
 
 
         :param approximate_installation_count: The approximate_installation_count of this ManagedInstanceUsage.
@@ -487,7 +487,7 @@ class ManagedInstanceUsage(object):
     def approximate_jre_count(self):
         """
         Gets the approximate_jre_count of this ManagedInstanceUsage.
-        The approximate count of Java Runtimes reported by this managed instance.
+        The approximate count of Java Runtimes reported by this managed instance in the last 24 hours.
 
 
         :return: The approximate_jre_count of this ManagedInstanceUsage.
@@ -499,7 +499,7 @@ class ManagedInstanceUsage(object):
     def approximate_jre_count(self, approximate_jre_count):
         """
         Sets the approximate_jre_count of this ManagedInstanceUsage.
-        The approximate count of Java Runtimes reported by this managed instance.
+        The approximate count of Java Runtimes reported by this managed instance in the last 24 hours.
 
 
         :param approximate_jre_count: The approximate_jre_count of this ManagedInstanceUsage.

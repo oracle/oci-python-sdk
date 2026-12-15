@@ -1,4 +1,4 @@
-ServiceLbConfigDetails
+﻿ServiceLbConfigDetails
 ======================
 
 .. currentmodule:: oci.container_engine.models

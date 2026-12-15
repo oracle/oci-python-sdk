@@ -1,4 +1,4 @@
-OccOverviewSummary
+﻿OccOverviewSummary
 ==================
 
 .. currentmodule:: oci.capacity_management.models

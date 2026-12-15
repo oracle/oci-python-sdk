@@ -28,6 +28,7 @@ Usage Api
     oci.usage_api.models.CreateQueryDetails
     oci.usage_api.models.CreateScheduleDetails
     oci.usage_api.models.CreateUsageCarbonEmissionsQueryDetails
+    oci.usage_api.models.CsvOutputOptions
     oci.usage_api.models.CustomTable
     oci.usage_api.models.CustomTableCollection
     oci.usage_api.models.CustomTableSummary
@@ -41,11 +42,13 @@ Usage Api
     oci.usage_api.models.Filter
     oci.usage_api.models.Forecast
     oci.usage_api.models.ObjectStorageLocation
+    oci.usage_api.models.OutputOptions
     oci.usage_api.models.Query
     oci.usage_api.models.QueryCollection
     oci.usage_api.models.QueryDefinition
     oci.usage_api.models.QueryProperties
     oci.usage_api.models.QuerySummary
+    oci.usage_api.models.ReportGenerationSummary
     oci.usage_api.models.ReportQuery
     oci.usage_api.models.RequestSummarizedUsagesDetails
     oci.usage_api.models.RequestUsageCarbonEmissionsDetails

@@ -1,4 +1,4 @@
-BenchmarkDetails
+﻿BenchmarkDetails
 ================
 
 .. currentmodule:: oci.opensearch.models

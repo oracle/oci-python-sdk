@@ -1,4 +1,4 @@
-UpdateNodeShapeConfigDetails
+﻿UpdateNodeShapeConfigDetails
 ============================
 
 .. currentmodule:: oci.container_engine.models

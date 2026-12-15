@@ -1,4 +1,4 @@
-OpensearchClusterPipelineCollection
+﻿OpensearchClusterPipelineCollection
 ===================================
 
 .. currentmodule:: oci.opensearch.models

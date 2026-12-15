@@ -1,4 +1,4 @@
-OccAvailabilityCatalog
+﻿OccAvailabilityCatalog
 ======================
 
 .. currentmodule:: oci.capacity_management.models

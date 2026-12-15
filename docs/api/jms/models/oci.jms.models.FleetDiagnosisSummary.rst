@@ -1,4 +1,4 @@
-FleetDiagnosisSummary
+﻿FleetDiagnosisSummary
 =====================
 
 .. currentmodule:: oci.jms.models

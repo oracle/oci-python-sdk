@@ -1,4 +1,4 @@
-UsageCarbonEmissionAggregation
+﻿UsageCarbonEmissionAggregation
 ==============================
 
 .. currentmodule:: oci.usage_api.models

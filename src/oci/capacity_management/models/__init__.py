@@ -10,24 +10,13 @@ from .associated_capacity_request_details import AssociatedCapacityRequestDetail
 from .associated_occ_handover_resource_block import AssociatedOccHandoverResourceBlock
 from .bulk_create_occm_demand_signal_item import BulkCreateOccmDemandSignalItem
 from .bulk_create_occm_demand_signal_item_details import BulkCreateOccmDemandSignalItemDetails
-from .create_internal_occm_demand_signal_delivery_details import CreateInternalOccmDemandSignalDeliveryDetails
 from .create_occ_availability_catalog_details import CreateOccAvailabilityCatalogDetails
 from .create_occ_capacity_request_details import CreateOccCapacityRequestDetails
 from .create_occ_customer_details import CreateOccCustomerDetails
 from .create_occ_customer_group_details import CreateOccCustomerGroupDetails
 from .create_occm_demand_signal_details import CreateOccmDemandSignalDetails
 from .create_occm_demand_signal_item_details import CreateOccmDemandSignalItemDetails
-from .internal_occm_demand_signal import InternalOccmDemandSignal
-from .internal_occm_demand_signal_catalog_resource import InternalOccmDemandSignalCatalogResource
-from .internal_occm_demand_signal_catalog_resource_collection import InternalOccmDemandSignalCatalogResourceCollection
-from .internal_occm_demand_signal_catalog_resource_summary import InternalOccmDemandSignalCatalogResourceSummary
-from .internal_occm_demand_signal_collection import InternalOccmDemandSignalCollection
-from .internal_occm_demand_signal_delivery import InternalOccmDemandSignalDelivery
-from .internal_occm_demand_signal_delivery_collection import InternalOccmDemandSignalDeliveryCollection
-from .internal_occm_demand_signal_delivery_summary import InternalOccmDemandSignalDeliverySummary
-from .internal_occm_demand_signal_item_collection import InternalOccmDemandSignalItemCollection
-from .internal_occm_demand_signal_item_summary import InternalOccmDemandSignalItemSummary
-from .internal_occm_demand_signal_summary import InternalOccmDemandSignalSummary
+from .create_occm_demand_signal_notification_conf_details import CreateOccmDemandSignalNotificationConfDetails
 from .metadata_details import MetadataDetails
 from .occ_availability_catalog import OccAvailabilityCatalog
 from .occ_availability_catalog_collection import OccAvailabilityCatalogCollection
@@ -48,19 +37,37 @@ from .occ_handover_resource_block_detail_summary import OccHandoverResourceBlock
 from .occ_handover_resource_block_summary import OccHandoverResourceBlockSummary
 from .occ_overview_collection import OccOverviewCollection
 from .occ_overview_summary import OccOverviewSummary
+from .occm_capacity_move_request import OccmCapacityMoveRequest
+from .occm_capacity_move_request_collection import OccmCapacityMoveRequestCollection
+from .occm_capacity_move_request_summary import OccmCapacityMoveRequestSummary
+from .occm_committed_capacity_context import OccmCommittedCapacityContext
+from .occm_committed_capacity_location import OccmCommittedCapacityLocation
+from .occm_customer_group_config import OccmCustomerGroupConfig
+from .occm_customer_group_config_collection import OccmCustomerGroupConfigCollection
 from .occm_demand_signal import OccmDemandSignal
-from .occm_demand_signal_catalog import OccmDemandSignalCatalog
-from .occm_demand_signal_catalog_collection import OccmDemandSignalCatalogCollection
 from .occm_demand_signal_catalog_resource import OccmDemandSignalCatalogResource
 from .occm_demand_signal_catalog_resource_collection import OccmDemandSignalCatalogResourceCollection
 from .occm_demand_signal_catalog_resource_summary import OccmDemandSignalCatalogResourceSummary
-from .occm_demand_signal_catalog_summary import OccmDemandSignalCatalogSummary
 from .occm_demand_signal_collection import OccmDemandSignalCollection
 from .occm_demand_signal_delivery_collection import OccmDemandSignalDeliveryCollection
+from .occm_demand_signal_delivery_fulfillment import OccmDemandSignalDeliveryFulfillment
+from .occm_demand_signal_delivery_fulfillment_collection import OccmDemandSignalDeliveryFulfillmentCollection
+from .occm_demand_signal_delivery_fulfillment_summary import OccmDemandSignalDeliveryFulfillmentSummary
+from .occm_demand_signal_delivery_holding_availability_collection import OccmDemandSignalDeliveryHoldingAvailabilityCollection
+from .occm_demand_signal_delivery_holding_availability_summary import OccmDemandSignalDeliveryHoldingAvailabilitySummary
+from .occm_demand_signal_delivery_resource_collection import OccmDemandSignalDeliveryResourceCollection
+from .occm_demand_signal_delivery_resource_properties import OccmDemandSignalDeliveryResourceProperties
+from .occm_demand_signal_delivery_resource_summary import OccmDemandSignalDeliveryResourceSummary
 from .occm_demand_signal_delivery_summary import OccmDemandSignalDeliverySummary
 from .occm_demand_signal_item import OccmDemandSignalItem
 from .occm_demand_signal_item_collection import OccmDemandSignalItemCollection
+from .occm_demand_signal_item_fulfillment import OccmDemandSignalItemFulfillment
+from .occm_demand_signal_item_fulfillment_collection import OccmDemandSignalItemFulfillmentCollection
+from .occm_demand_signal_item_fulfillment_summary import OccmDemandSignalItemFulfillmentSummary
 from .occm_demand_signal_item_summary import OccmDemandSignalItemSummary
+from .occm_demand_signal_notification_conf import OccmDemandSignalNotificationConf
+from .occm_demand_signal_notification_conf_collection import OccmDemandSignalNotificationConfCollection
+from .occm_demand_signal_notification_conf_summary import OccmDemandSignalNotificationConfSummary
 from .occm_demand_signal_resource_properties_collection import OccmDemandSignalResourcePropertiesCollection
 from .occm_demand_signal_resource_properties_summary import OccmDemandSignalResourcePropertiesSummary
 from .occm_demand_signal_resource_property_constraints_collection import OccmDemandSignalResourcePropertyConstraintsCollection
@@ -78,15 +85,16 @@ from .patch_remove_instruction import PatchRemoveInstruction
 from .patch_replace_instruction import PatchReplaceInstruction
 from .patch_require_instruction import PatchRequireInstruction
 from .placement_details import PlacementDetails
-from .update_internal_occ_capacity_request_details import UpdateInternalOccCapacityRequestDetails
-from .update_internal_occm_demand_signal_delivery_details import UpdateInternalOccmDemandSignalDeliveryDetails
-from .update_internal_occm_demand_signal_details import UpdateInternalOccmDemandSignalDetails
+from .request_occm_capacity_move_details import RequestOccmCapacityMoveDetails
+from .send_test_notification_details import SendTestNotificationDetails
+from .test_notification import TestNotification
 from .update_occ_availability_catalog_details import UpdateOccAvailabilityCatalogDetails
 from .update_occ_capacity_request_details import UpdateOccCapacityRequestDetails
 from .update_occ_customer_details import UpdateOccCustomerDetails
 from .update_occ_customer_group_details import UpdateOccCustomerGroupDetails
 from .update_occm_demand_signal_details import UpdateOccmDemandSignalDetails
 from .update_occm_demand_signal_item_details import UpdateOccmDemandSignalItemDetails
+from .update_occm_demand_signal_notification_conf_details import UpdateOccmDemandSignalNotificationConfDetails
 
 # Maps type names to classes for capacity_management services.
 capacity_management_type_mapping = {
@@ -94,24 +102,13 @@ capacity_management_type_mapping = {
     "AssociatedOccHandoverResourceBlock": AssociatedOccHandoverResourceBlock,
     "BulkCreateOccmDemandSignalItem": BulkCreateOccmDemandSignalItem,
     "BulkCreateOccmDemandSignalItemDetails": BulkCreateOccmDemandSignalItemDetails,
-    "CreateInternalOccmDemandSignalDeliveryDetails": CreateInternalOccmDemandSignalDeliveryDetails,
     "CreateOccAvailabilityCatalogDetails": CreateOccAvailabilityCatalogDetails,
     "CreateOccCapacityRequestDetails": CreateOccCapacityRequestDetails,
     "CreateOccCustomerDetails": CreateOccCustomerDetails,
     "CreateOccCustomerGroupDetails": CreateOccCustomerGroupDetails,
     "CreateOccmDemandSignalDetails": CreateOccmDemandSignalDetails,
     "CreateOccmDemandSignalItemDetails": CreateOccmDemandSignalItemDetails,
-    "InternalOccmDemandSignal": InternalOccmDemandSignal,
-    "InternalOccmDemandSignalCatalogResource": InternalOccmDemandSignalCatalogResource,
-    "InternalOccmDemandSignalCatalogResourceCollection": InternalOccmDemandSignalCatalogResourceCollection,
-    "InternalOccmDemandSignalCatalogResourceSummary": InternalOccmDemandSignalCatalogResourceSummary,
-    "InternalOccmDemandSignalCollection": InternalOccmDemandSignalCollection,
-    "InternalOccmDemandSignalDelivery": InternalOccmDemandSignalDelivery,
-    "InternalOccmDemandSignalDeliveryCollection": InternalOccmDemandSignalDeliveryCollection,
-    "InternalOccmDemandSignalDeliverySummary": InternalOccmDemandSignalDeliverySummary,
-    "InternalOccmDemandSignalItemCollection": InternalOccmDemandSignalItemCollection,
-    "InternalOccmDemandSignalItemSummary": InternalOccmDemandSignalItemSummary,
-    "InternalOccmDemandSignalSummary": InternalOccmDemandSignalSummary,
+    "CreateOccmDemandSignalNotificationConfDetails": CreateOccmDemandSignalNotificationConfDetails,
     "MetadataDetails": MetadataDetails,
     "OccAvailabilityCatalog": OccAvailabilityCatalog,
     "OccAvailabilityCatalogCollection": OccAvailabilityCatalogCollection,
@@ -132,19 +129,37 @@ capacity_management_type_mapping = {
     "OccHandoverResourceBlockSummary": OccHandoverResourceBlockSummary,
     "OccOverviewCollection": OccOverviewCollection,
     "OccOverviewSummary": OccOverviewSummary,
+    "OccmCapacityMoveRequest": OccmCapacityMoveRequest,
+    "OccmCapacityMoveRequestCollection": OccmCapacityMoveRequestCollection,
+    "OccmCapacityMoveRequestSummary": OccmCapacityMoveRequestSummary,
+    "OccmCommittedCapacityContext": OccmCommittedCapacityContext,
+    "OccmCommittedCapacityLocation": OccmCommittedCapacityLocation,
+    "OccmCustomerGroupConfig": OccmCustomerGroupConfig,
+    "OccmCustomerGroupConfigCollection": OccmCustomerGroupConfigCollection,
     "OccmDemandSignal": OccmDemandSignal,
-    "OccmDemandSignalCatalog": OccmDemandSignalCatalog,
-    "OccmDemandSignalCatalogCollection": OccmDemandSignalCatalogCollection,
     "OccmDemandSignalCatalogResource": OccmDemandSignalCatalogResource,
     "OccmDemandSignalCatalogResourceCollection": OccmDemandSignalCatalogResourceCollection,
     "OccmDemandSignalCatalogResourceSummary": OccmDemandSignalCatalogResourceSummary,
-    "OccmDemandSignalCatalogSummary": OccmDemandSignalCatalogSummary,
     "OccmDemandSignalCollection": OccmDemandSignalCollection,
     "OccmDemandSignalDeliveryCollection": OccmDemandSignalDeliveryCollection,
+    "OccmDemandSignalDeliveryFulfillment": OccmDemandSignalDeliveryFulfillment,
+    "OccmDemandSignalDeliveryFulfillmentCollection": OccmDemandSignalDeliveryFulfillmentCollection,
+    "OccmDemandSignalDeliveryFulfillmentSummary": OccmDemandSignalDeliveryFulfillmentSummary,
+    "OccmDemandSignalDeliveryHoldingAvailabilityCollection": OccmDemandSignalDeliveryHoldingAvailabilityCollection,
+    "OccmDemandSignalDeliveryHoldingAvailabilitySummary": OccmDemandSignalDeliveryHoldingAvailabilitySummary,
+    "OccmDemandSignalDeliveryResourceCollection": OccmDemandSignalDeliveryResourceCollection,
+    "OccmDemandSignalDeliveryResourceProperties": OccmDemandSignalDeliveryResourceProperties,
+    "OccmDemandSignalDeliveryResourceSummary": OccmDemandSignalDeliveryResourceSummary,
     "OccmDemandSignalDeliverySummary": OccmDemandSignalDeliverySummary,
     "OccmDemandSignalItem": OccmDemandSignalItem,
     "OccmDemandSignalItemCollection": OccmDemandSignalItemCollection,
+    "OccmDemandSignalItemFulfillment": OccmDemandSignalItemFulfillment,
+    "OccmDemandSignalItemFulfillmentCollection": OccmDemandSignalItemFulfillmentCollection,
+    "OccmDemandSignalItemFulfillmentSummary": OccmDemandSignalItemFulfillmentSummary,
     "OccmDemandSignalItemSummary": OccmDemandSignalItemSummary,
+    "OccmDemandSignalNotificationConf": OccmDemandSignalNotificationConf,
+    "OccmDemandSignalNotificationConfCollection": OccmDemandSignalNotificationConfCollection,
+    "OccmDemandSignalNotificationConfSummary": OccmDemandSignalNotificationConfSummary,
     "OccmDemandSignalResourcePropertiesCollection": OccmDemandSignalResourcePropertiesCollection,
     "OccmDemandSignalResourcePropertiesSummary": OccmDemandSignalResourcePropertiesSummary,
     "OccmDemandSignalResourcePropertyConstraintsCollection": OccmDemandSignalResourcePropertyConstraintsCollection,
@@ -162,13 +177,14 @@ capacity_management_type_mapping = {
     "PatchReplaceInstruction": PatchReplaceInstruction,
     "PatchRequireInstruction": PatchRequireInstruction,
     "PlacementDetails": PlacementDetails,
-    "UpdateInternalOccCapacityRequestDetails": UpdateInternalOccCapacityRequestDetails,
-    "UpdateInternalOccmDemandSignalDeliveryDetails": UpdateInternalOccmDemandSignalDeliveryDetails,
-    "UpdateInternalOccmDemandSignalDetails": UpdateInternalOccmDemandSignalDetails,
+    "RequestOccmCapacityMoveDetails": RequestOccmCapacityMoveDetails,
+    "SendTestNotificationDetails": SendTestNotificationDetails,
+    "TestNotification": TestNotification,
     "UpdateOccAvailabilityCatalogDetails": UpdateOccAvailabilityCatalogDetails,
     "UpdateOccCapacityRequestDetails": UpdateOccCapacityRequestDetails,
     "UpdateOccCustomerDetails": UpdateOccCustomerDetails,
     "UpdateOccCustomerGroupDetails": UpdateOccCustomerGroupDetails,
     "UpdateOccmDemandSignalDetails": UpdateOccmDemandSignalDetails,
-    "UpdateOccmDemandSignalItemDetails": UpdateOccmDemandSignalItemDetails
+    "UpdateOccmDemandSignalItemDetails": UpdateOccmDemandSignalItemDetails,
+    "UpdateOccmDemandSignalNotificationConfDetails": UpdateOccmDemandSignalNotificationConfDetails
 }

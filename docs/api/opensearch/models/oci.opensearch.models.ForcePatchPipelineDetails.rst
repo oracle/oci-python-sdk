@@ -1,4 +1,4 @@
-ForcePatchPipelineDetails
+﻿ForcePatchPipelineDetails
 =========================
 
 .. currentmodule:: oci.opensearch.models

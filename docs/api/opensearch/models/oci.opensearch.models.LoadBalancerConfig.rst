@@ -1,4 +1,4 @@
-LoadBalancerConfig
+﻿LoadBalancerConfig
 ==================
 
 .. currentmodule:: oci.opensearch.models

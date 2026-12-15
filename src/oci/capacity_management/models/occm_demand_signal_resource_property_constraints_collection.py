@@ -37,7 +37,7 @@ class OccmDemandSignalResourcePropertyConstraintsCollection(object):
     def items(self):
         """
         **[Required]** Gets the items of this OccmDemandSignalResourcePropertyConstraintsCollection.
-        An array of items containing detailed information about a resource's property dependecies.
+        An array of items containing detailed information about a resource's property dependencies.
 
 
         :return: The items of this OccmDemandSignalResourcePropertyConstraintsCollection.
@@ -49,7 +49,7 @@ class OccmDemandSignalResourcePropertyConstraintsCollection(object):
     def items(self, items):
         """
         Sets the items of this OccmDemandSignalResourcePropertyConstraintsCollection.
-        An array of items containing detailed information about a resource's property dependecies.
+        An array of items containing detailed information about a resource's property dependencies.
 
 
         :param items: The items of this OccmDemandSignalResourcePropertyConstraintsCollection.

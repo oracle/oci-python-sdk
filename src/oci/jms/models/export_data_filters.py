@@ -60,11 +60,39 @@ class ExportDataFilters(object):
             The value to assign to the application_name_contains property of this ExportDataFilters.
         :type application_name_contains: list[str]
 
+        :param application_labels:
+            The value to assign to the application_labels property of this ExportDataFilters.
+        :type application_labels: list[str]
+
         :param security_statuses:
             The value to assign to the security_statuses property of this ExportDataFilters.
             Allowed values for items in this list are: "EARLY_ACCESS", "UNKNOWN", "UP_TO_DATE", "UPDATE_REQUIRED", "UPGRADE_REQUIRED", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type security_statuses: list[str]
+
+        :param library_name_equal_to:
+            The value to assign to the library_name_equal_to property of this ExportDataFilters.
+        :type library_name_equal_to: list[str]
+
+        :param library_name_contains:
+            The value to assign to the library_name_contains property of this ExportDataFilters.
+        :type library_name_contains: list[str]
+
+        :param vulnerability_key_equal_to:
+            The value to assign to the vulnerability_key_equal_to property of this ExportDataFilters.
+        :type vulnerability_key_equal_to: list[str]
+
+        :param vulnerability_key_contains:
+            The value to assign to the vulnerability_key_contains property of this ExportDataFilters.
+        :type vulnerability_key_contains: list[str]
+
+        :param cvss_score_greater_than:
+            The value to assign to the cvss_score_greater_than property of this ExportDataFilters.
+        :type cvss_score_greater_than: float
+
+        :param cvss_score_less_than:
+            The value to assign to the cvss_score_less_than property of this ExportDataFilters.
+        :type cvss_score_less_than: float
 
         """
         self.swagger_types = {
@@ -73,7 +101,14 @@ class ExportDataFilters(object):
             'java_vendors': 'list[str]',
             'application_name_equal_to': 'list[str]',
             'application_name_contains': 'list[str]',
-            'security_statuses': 'list[str]'
+            'application_labels': 'list[str]',
+            'security_statuses': 'list[str]',
+            'library_name_equal_to': 'list[str]',
+            'library_name_contains': 'list[str]',
+            'vulnerability_key_equal_to': 'list[str]',
+            'vulnerability_key_contains': 'list[str]',
+            'cvss_score_greater_than': 'float',
+            'cvss_score_less_than': 'float'
         }
         self.attribute_map = {
             'java_versions': 'javaVersions',
@@ -81,14 +116,28 @@ class ExportDataFilters(object):
             'java_vendors': 'javaVendors',
             'application_name_equal_to': 'applicationNameEqualTo',
             'application_name_contains': 'applicationNameContains',
-            'security_statuses': 'securityStatuses'
+            'application_labels': 'applicationLabels',
+            'security_statuses': 'securityStatuses',
+            'library_name_equal_to': 'libraryNameEqualTo',
+            'library_name_contains': 'libraryNameContains',
+            'vulnerability_key_equal_to': 'vulnerabilityKeyEqualTo',
+            'vulnerability_key_contains': 'vulnerabilityKeyContains',
+            'cvss_score_greater_than': 'cvssScoreGreaterThan',
+            'cvss_score_less_than': 'cvssScoreLessThan'
         }
         self._java_versions = None
         self._java_major_versions = None
         self._java_vendors = None
         self._application_name_equal_to = None
         self._application_name_contains = None
+        self._application_labels = None
         self._security_statuses = None
+        self._library_name_equal_to = None
+        self._library_name_contains = None
+        self._vulnerability_key_equal_to = None
+        self._vulnerability_key_contains = None
+        self._cvss_score_greater_than = None
+        self._cvss_score_less_than = None
 
     @property
     def java_versions(self):
@@ -211,6 +260,30 @@ class ExportDataFilters(object):
         self._application_name_contains = application_name_contains
 
     @property
+    def application_labels(self):
+        """
+        Gets the application_labels of this ExportDataFilters.
+        List of application labels to filter by exact match
+
+
+        :return: The application_labels of this ExportDataFilters.
+        :rtype: list[str]
+        """
+        return self._application_labels
+
+    @application_labels.setter
+    def application_labels(self, application_labels):
+        """
+        Sets the application_labels of this ExportDataFilters.
+        List of application labels to filter by exact match
+
+
+        :param application_labels: The application_labels of this ExportDataFilters.
+        :type: list[str]
+        """
+        self._application_labels = application_labels
+
+    @property
     def security_statuses(self):
         """
         Gets the security_statuses of this ExportDataFilters.
@@ -238,6 +311,150 @@ class ExportDataFilters(object):
         allowed_values = ["EARLY_ACCESS", "UNKNOWN", "UP_TO_DATE", "UPDATE_REQUIRED", "UPGRADE_REQUIRED"]
         security_statuses = (security_statuses if security_statuses is None or security_statuses is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in security_statuses])
         self._security_statuses = security_statuses
+
+    @property
+    def library_name_equal_to(self):
+        """
+        Gets the library_name_equal_to of this ExportDataFilters.
+        List of library names to filter by exact match
+
+
+        :return: The library_name_equal_to of this ExportDataFilters.
+        :rtype: list[str]
+        """
+        return self._library_name_equal_to
+
+    @library_name_equal_to.setter
+    def library_name_equal_to(self, library_name_equal_to):
+        """
+        Sets the library_name_equal_to of this ExportDataFilters.
+        List of library names to filter by exact match
+
+
+        :param library_name_equal_to: The library_name_equal_to of this ExportDataFilters.
+        :type: list[str]
+        """
+        self._library_name_equal_to = library_name_equal_to
+
+    @property
+    def library_name_contains(self):
+        """
+        Gets the library_name_contains of this ExportDataFilters.
+        List of library names to filter by partial match
+
+
+        :return: The library_name_contains of this ExportDataFilters.
+        :rtype: list[str]
+        """
+        return self._library_name_contains
+
+    @library_name_contains.setter
+    def library_name_contains(self, library_name_contains):
+        """
+        Sets the library_name_contains of this ExportDataFilters.
+        List of library names to filter by partial match
+
+
+        :param library_name_contains: The library_name_contains of this ExportDataFilters.
+        :type: list[str]
+        """
+        self._library_name_contains = library_name_contains
+
+    @property
+    def vulnerability_key_equal_to(self):
+        """
+        Gets the vulnerability_key_equal_to of this ExportDataFilters.
+        List of vulnerability keys to filter by exact match
+
+
+        :return: The vulnerability_key_equal_to of this ExportDataFilters.
+        :rtype: list[str]
+        """
+        return self._vulnerability_key_equal_to
+
+    @vulnerability_key_equal_to.setter
+    def vulnerability_key_equal_to(self, vulnerability_key_equal_to):
+        """
+        Sets the vulnerability_key_equal_to of this ExportDataFilters.
+        List of vulnerability keys to filter by exact match
+
+
+        :param vulnerability_key_equal_to: The vulnerability_key_equal_to of this ExportDataFilters.
+        :type: list[str]
+        """
+        self._vulnerability_key_equal_to = vulnerability_key_equal_to
+
+    @property
+    def vulnerability_key_contains(self):
+        """
+        Gets the vulnerability_key_contains of this ExportDataFilters.
+        List of vulnerability keys to filter by partial match
+
+
+        :return: The vulnerability_key_contains of this ExportDataFilters.
+        :rtype: list[str]
+        """
+        return self._vulnerability_key_contains
+
+    @vulnerability_key_contains.setter
+    def vulnerability_key_contains(self, vulnerability_key_contains):
+        """
+        Sets the vulnerability_key_contains of this ExportDataFilters.
+        List of vulnerability keys to filter by partial match
+
+
+        :param vulnerability_key_contains: The vulnerability_key_contains of this ExportDataFilters.
+        :type: list[str]
+        """
+        self._vulnerability_key_contains = vulnerability_key_contains
+
+    @property
+    def cvss_score_greater_than(self):
+        """
+        Gets the cvss_score_greater_than of this ExportDataFilters.
+        Common Vulnerability Scoring System (CVSS) Score reported by the analysis for each vulnerability per library.
+
+
+        :return: The cvss_score_greater_than of this ExportDataFilters.
+        :rtype: float
+        """
+        return self._cvss_score_greater_than
+
+    @cvss_score_greater_than.setter
+    def cvss_score_greater_than(self, cvss_score_greater_than):
+        """
+        Sets the cvss_score_greater_than of this ExportDataFilters.
+        Common Vulnerability Scoring System (CVSS) Score reported by the analysis for each vulnerability per library.
+
+
+        :param cvss_score_greater_than: The cvss_score_greater_than of this ExportDataFilters.
+        :type: float
+        """
+        self._cvss_score_greater_than = cvss_score_greater_than
+
+    @property
+    def cvss_score_less_than(self):
+        """
+        Gets the cvss_score_less_than of this ExportDataFilters.
+        Common Vulnerability Scoring System (CVSS) Score reported by the analysis for each vulnerability per library.
+
+
+        :return: The cvss_score_less_than of this ExportDataFilters.
+        :rtype: float
+        """
+        return self._cvss_score_less_than
+
+    @cvss_score_less_than.setter
+    def cvss_score_less_than(self, cvss_score_less_than):
+        """
+        Sets the cvss_score_less_than of this ExportDataFilters.
+        Common Vulnerability Scoring System (CVSS) Score reported by the analysis for each vulnerability per library.
+
+
+        :param cvss_score_less_than: The cvss_score_less_than of this ExportDataFilters.
+        :type: float
+        """
+        self._cvss_score_less_than = cvss_score_less_than
 
     def __repr__(self):
         return formatted_flat_dict(self)

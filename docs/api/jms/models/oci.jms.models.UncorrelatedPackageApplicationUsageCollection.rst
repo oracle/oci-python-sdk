@@ -1,4 +1,4 @@
-UncorrelatedPackageApplicationUsageCollection
+﻿UncorrelatedPackageApplicationUsageCollection
 =============================================
 
 .. currentmodule:: oci.jms.models

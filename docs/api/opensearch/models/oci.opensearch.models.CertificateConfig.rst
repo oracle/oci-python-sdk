@@ -1,4 +1,4 @@
-CertificateConfig
+﻿CertificateConfig
 =================
 
 .. currentmodule:: oci.opensearch.models

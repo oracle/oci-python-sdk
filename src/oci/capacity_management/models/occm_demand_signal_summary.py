@@ -42,11 +42,21 @@ class OccmDemandSignalSummary(object):
             The value to assign to the description property of this OccmDemandSignalSummary.
         :type description: str
 
+        :param serial_number:
+            The value to assign to the serial_number property of this OccmDemandSignalSummary.
+        :type serial_number: int
+
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccmDemandSignalSummary.
             Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_state: str
+
+        :param creation_source:
+            The value to assign to the creation_source property of this OccmDemandSignalSummary.
+            Allowed values for this property are: "CUSTOMER", "OBO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type creation_source: str
 
         :param freeform_tags:
             The value to assign to the freeform_tags property of this OccmDemandSignalSummary.
@@ -75,7 +85,9 @@ class OccmDemandSignalSummary(object):
             'display_name': 'str',
             'lifecycle_details': 'str',
             'description': 'str',
+            'serial_number': 'int',
             'lifecycle_state': 'str',
+            'creation_source': 'str',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'system_tags': 'dict(str, dict(str, object))',
@@ -88,7 +100,9 @@ class OccmDemandSignalSummary(object):
             'display_name': 'displayName',
             'lifecycle_details': 'lifecycleDetails',
             'description': 'description',
+            'serial_number': 'serialNumber',
             'lifecycle_state': 'lifecycleState',
+            'creation_source': 'creationSource',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'system_tags': 'systemTags',
@@ -100,7 +114,9 @@ class OccmDemandSignalSummary(object):
         self._display_name = None
         self._lifecycle_details = None
         self._description = None
+        self._serial_number = None
         self._lifecycle_state = None
+        self._creation_source = None
         self._freeform_tags = None
         self._defined_tags = None
         self._system_tags = None
@@ -248,6 +264,32 @@ class OccmDemandSignalSummary(object):
         self._description = description
 
     @property
+    def serial_number(self):
+        """
+        Gets the serial_number of this OccmDemandSignalSummary.
+        Unique serial number assigned to the demand signal.
+        Demand signals created for canary/demo customer groups always use serial number 0.
+
+
+        :return: The serial_number of this OccmDemandSignalSummary.
+        :rtype: int
+        """
+        return self._serial_number
+
+    @serial_number.setter
+    def serial_number(self, serial_number):
+        """
+        Sets the serial_number of this OccmDemandSignalSummary.
+        Unique serial number assigned to the demand signal.
+        Demand signals created for canary/demo customer groups always use serial number 0.
+
+
+        :param serial_number: The serial_number of this OccmDemandSignalSummary.
+        :type: int
+        """
+        self._serial_number = serial_number
+
+    @property
     def lifecycle_state(self):
         """
         **[Required]** Gets the lifecycle_state of this OccmDemandSignalSummary.
@@ -276,6 +318,36 @@ class OccmDemandSignalSummary(object):
         if not value_allowed_none_or_none_sentinel(lifecycle_state, allowed_values):
             lifecycle_state = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_state = lifecycle_state
+
+    @property
+    def creation_source(self):
+        """
+        Gets the creation_source of this OccmDemandSignalSummary.
+        The API used to create this demand signal, derived from its creation audit event. CUSTOMER means the customer API; OBO means the internal API. Absent when no creation audit event identifies the source.
+
+        Allowed values for this property are: "CUSTOMER", "OBO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The creation_source of this OccmDemandSignalSummary.
+        :rtype: str
+        """
+        return self._creation_source
+
+    @creation_source.setter
+    def creation_source(self, creation_source):
+        """
+        Sets the creation_source of this OccmDemandSignalSummary.
+        The API used to create this demand signal, derived from its creation audit event. CUSTOMER means the customer API; OBO means the internal API. Absent when no creation audit event identifies the source.
+
+
+        :param creation_source: The creation_source of this OccmDemandSignalSummary.
+        :type: str
+        """
+        allowed_values = ["CUSTOMER", "OBO"]
+        if not value_allowed_none_or_none_sentinel(creation_source, allowed_values):
+            creation_source = 'UNKNOWN_ENUM_VALUE'
+        self._creation_source = creation_source
 
     @property
     def freeform_tags(self):

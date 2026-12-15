@@ -1,4 +1,4 @@
-ChangeFleetCompartmentDetails
+﻿ChangeFleetCompartmentDetails
 =============================
 
 .. currentmodule:: oci.jms.models

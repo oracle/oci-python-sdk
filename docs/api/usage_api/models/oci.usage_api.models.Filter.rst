@@ -1,4 +1,4 @@
-Filter
+﻿Filter
 ======
 
 .. currentmodule:: oci.usage_api.models

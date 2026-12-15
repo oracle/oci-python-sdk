@@ -1,4 +1,4 @@
-ConfigurationAggregation
+﻿ConfigurationAggregation
 ========================
 
 .. currentmodule:: oci.usage_api.models

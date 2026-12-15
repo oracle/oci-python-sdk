@@ -1,4 +1,4 @@
-UpdateJmsPluginDetails
+﻿UpdateJmsPluginDetails
 ======================
 
 .. currentmodule:: oci.jms.models

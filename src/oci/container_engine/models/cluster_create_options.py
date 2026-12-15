@@ -103,7 +103,9 @@ class ClusterCreateOptions(object):
     def service_lb_subnet_ids(self):
         """
         Gets the service_lb_subnet_ids of this ClusterCreateOptions.
-        The OCIDs of the subnets used for Kubernetes services load balancers.
+        The OCIDs of the subnets used for Kubernetes services load balancers. This property is deprecated,
+        use `serviceLbConfig.loadBalancerSubnetSets` instead. Only one of the
+        serviceLbConfig.loadBalancerSubnetSets or serviceLbSubnetIds properties can be specified.
 
 
         :return: The service_lb_subnet_ids of this ClusterCreateOptions.
@@ -115,7 +117,9 @@ class ClusterCreateOptions(object):
     def service_lb_subnet_ids(self, service_lb_subnet_ids):
         """
         Sets the service_lb_subnet_ids of this ClusterCreateOptions.
-        The OCIDs of the subnets used for Kubernetes services load balancers.
+        The OCIDs of the subnets used for Kubernetes services load balancers. This property is deprecated,
+        use `serviceLbConfig.loadBalancerSubnetSets` instead. Only one of the
+        serviceLbConfig.loadBalancerSubnetSets or serviceLbSubnetIds properties can be specified.
 
 
         :param service_lb_subnet_ids: The service_lb_subnet_ids of this ClusterCreateOptions.

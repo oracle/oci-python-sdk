@@ -34,6 +34,14 @@ class ApplicationUsage(object):
             The value to assign to the application_type property of this ApplicationUsage.
         :type application_type: str
 
+        :param jms_assigned_name:
+            The value to assign to the jms_assigned_name property of this ApplicationUsage.
+        :type jms_assigned_name: str
+
+        :param labels:
+            The value to assign to the labels property of this ApplicationUsage.
+        :type labels: list[oci.jms.models.ApplicationLabel]
+
         :param operating_systems:
             The value to assign to the operating_systems property of this ApplicationUsage.
         :type operating_systems: list[oci.jms.models.OperatingSystem]
@@ -75,6 +83,8 @@ class ApplicationUsage(object):
             'application_id': 'str',
             'display_name': 'str',
             'application_type': 'str',
+            'jms_assigned_name': 'str',
+            'labels': 'list[ApplicationLabel]',
             'operating_systems': 'list[OperatingSystem]',
             'approximate_installation_count': 'int',
             'approximate_jre_count': 'int',
@@ -89,6 +99,8 @@ class ApplicationUsage(object):
             'application_id': 'applicationId',
             'display_name': 'displayName',
             'application_type': 'applicationType',
+            'jms_assigned_name': 'jmsAssignedName',
+            'labels': 'labels',
             'operating_systems': 'operatingSystems',
             'approximate_installation_count': 'approximateInstallationCount',
             'approximate_jre_count': 'approximateJreCount',
@@ -102,6 +114,8 @@ class ApplicationUsage(object):
         self._application_id = None
         self._display_name = None
         self._application_type = None
+        self._jms_assigned_name = None
+        self._labels = None
         self._operating_systems = None
         self._approximate_installation_count = None
         self._approximate_jre_count = None
@@ -185,6 +199,54 @@ class ApplicationUsage(object):
         self._application_type = application_type
 
     @property
+    def jms_assigned_name(self):
+        """
+        Gets the jms_assigned_name of this ApplicationUsage.
+        The JMS assigned name for a well-known application.
+
+
+        :return: The jms_assigned_name of this ApplicationUsage.
+        :rtype: str
+        """
+        return self._jms_assigned_name
+
+    @jms_assigned_name.setter
+    def jms_assigned_name(self, jms_assigned_name):
+        """
+        Sets the jms_assigned_name of this ApplicationUsage.
+        The JMS assigned name for a well-known application.
+
+
+        :param jms_assigned_name: The jms_assigned_name of this ApplicationUsage.
+        :type: str
+        """
+        self._jms_assigned_name = jms_assigned_name
+
+    @property
+    def labels(self):
+        """
+        Gets the labels of this ApplicationUsage.
+        The labels assigned to the application, ordered by name.
+
+
+        :return: The labels of this ApplicationUsage.
+        :rtype: list[oci.jms.models.ApplicationLabel]
+        """
+        return self._labels
+
+    @labels.setter
+    def labels(self, labels):
+        """
+        Sets the labels of this ApplicationUsage.
+        The labels assigned to the application, ordered by name.
+
+
+        :param labels: The labels of this ApplicationUsage.
+        :type: list[oci.jms.models.ApplicationLabel]
+        """
+        self._labels = labels
+
+    @property
     def operating_systems(self):
         """
         Gets the operating_systems of this ApplicationUsage.
@@ -212,7 +274,7 @@ class ApplicationUsage(object):
     def approximate_installation_count(self):
         """
         Gets the approximate_installation_count of this ApplicationUsage.
-        The approximate count of installations running this application.
+        The approximate count of installations running this application in the last 24 hours.
 
 
         :return: The approximate_installation_count of this ApplicationUsage.
@@ -224,7 +286,7 @@ class ApplicationUsage(object):
     def approximate_installation_count(self, approximate_installation_count):
         """
         Sets the approximate_installation_count of this ApplicationUsage.
-        The approximate count of installations running this application.
+        The approximate count of installations running this application in the last 24 hours.
 
 
         :param approximate_installation_count: The approximate_installation_count of this ApplicationUsage.
@@ -236,7 +298,7 @@ class ApplicationUsage(object):
     def approximate_jre_count(self):
         """
         Gets the approximate_jre_count of this ApplicationUsage.
-        The approximate count of Java Runtimes running this application.
+        The approximate count of Java Runtimes running this application in the last 24 hours.
 
 
         :return: The approximate_jre_count of this ApplicationUsage.
@@ -248,7 +310,7 @@ class ApplicationUsage(object):
     def approximate_jre_count(self, approximate_jre_count):
         """
         Sets the approximate_jre_count of this ApplicationUsage.
-        The approximate count of Java Runtimes running this application.
+        The approximate count of Java Runtimes running this application in the last 24 hours.
 
 
         :param approximate_jre_count: The approximate_jre_count of this ApplicationUsage.
@@ -260,7 +322,7 @@ class ApplicationUsage(object):
     def approximate_managed_instance_count(self):
         """
         Gets the approximate_managed_instance_count of this ApplicationUsage.
-        The approximate count of managed instances reporting this application.
+        The approximate count of managed instances reporting this application in the last 24 hours.
 
 
         :return: The approximate_managed_instance_count of this ApplicationUsage.
@@ -272,7 +334,7 @@ class ApplicationUsage(object):
     def approximate_managed_instance_count(self, approximate_managed_instance_count):
         """
         Sets the approximate_managed_instance_count of this ApplicationUsage.
-        The approximate count of managed instances reporting this application.
+        The approximate count of managed instances reporting this application in the last 24 hours.
 
 
         :param approximate_managed_instance_count: The approximate_managed_instance_count of this ApplicationUsage.
@@ -284,7 +346,7 @@ class ApplicationUsage(object):
     def approximate_library_count(self):
         """
         Gets the approximate_library_count of this ApplicationUsage.
-        The approximate count of libraries in this application.
+        The approximate count of libraries in this application in the last 24 hours.
 
 
         :return: The approximate_library_count of this ApplicationUsage.
@@ -296,7 +358,7 @@ class ApplicationUsage(object):
     def approximate_library_count(self, approximate_library_count):
         """
         Sets the approximate_library_count of this ApplicationUsage.
-        The approximate count of libraries in this application.
+        The approximate count of libraries in this application in the last 24 hours.
 
 
         :param approximate_library_count: The approximate_library_count of this ApplicationUsage.

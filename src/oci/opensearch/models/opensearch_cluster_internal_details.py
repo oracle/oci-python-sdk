@@ -32,6 +32,10 @@ class OpensearchClusterInternalDetails(object):
             The value to assign to the remote_load_balancer_ips property of this OpensearchClusterInternalDetails.
         :type remote_load_balancer_ips: list[str]
 
+        :param logging_config:
+            The value to assign to the logging_config property of this OpensearchClusterInternalDetails.
+        :type logging_config: oci.opensearch.models.LoggingConfig
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this OpensearchClusterInternalDetails.
         :type freeform_tags: dict(str, str)
@@ -49,6 +53,7 @@ class OpensearchClusterInternalDetails(object):
             'state': 'str',
             'elastic_load_balancer_ips': 'list[str]',
             'remote_load_balancer_ips': 'list[str]',
+            'logging_config': 'LoggingConfig',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'system_tags': 'dict(str, dict(str, object))'
@@ -57,6 +62,7 @@ class OpensearchClusterInternalDetails(object):
             'state': 'state',
             'elastic_load_balancer_ips': 'elasticLoadBalancerIps',
             'remote_load_balancer_ips': 'remoteLoadBalancerIps',
+            'logging_config': 'loggingConfig',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'system_tags': 'systemTags'
@@ -64,6 +70,7 @@ class OpensearchClusterInternalDetails(object):
         self._state = None
         self._elastic_load_balancer_ips = None
         self._remote_load_balancer_ips = None
+        self._logging_config = None
         self._freeform_tags = None
         self._defined_tags = None
         self._system_tags = None
@@ -139,6 +146,26 @@ class OpensearchClusterInternalDetails(object):
         :type: list[str]
         """
         self._remote_load_balancer_ips = remote_load_balancer_ips
+
+    @property
+    def logging_config(self):
+        """
+        Gets the logging_config of this OpensearchClusterInternalDetails.
+
+        :return: The logging_config of this OpensearchClusterInternalDetails.
+        :rtype: oci.opensearch.models.LoggingConfig
+        """
+        return self._logging_config
+
+    @logging_config.setter
+    def logging_config(self, logging_config):
+        """
+        Sets the logging_config of this OpensearchClusterInternalDetails.
+
+        :param logging_config: The logging_config of this OpensearchClusterInternalDetails.
+        :type: oci.opensearch.models.LoggingConfig
+        """
+        self._logging_config = logging_config
 
     @property
     def freeform_tags(self):

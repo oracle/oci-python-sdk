@@ -1,4 +1,4 @@
-DbDiscoveryResults
+﻿DbDiscoveryResults
 ==================
 
 .. currentmodule:: oci.fleet_software_update.models

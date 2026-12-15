@@ -1,4 +1,4 @@
-DynamicDateRange
+﻿DynamicDateRange
 ================
 
 .. currentmodule:: oci.usage_api.models

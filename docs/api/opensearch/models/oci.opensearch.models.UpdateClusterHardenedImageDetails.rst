@@ -1,4 +1,4 @@
-UpdateClusterHardenedImageDetails
+﻿UpdateClusterHardenedImageDetails
 =================================
 
 .. currentmodule:: oci.opensearch.models

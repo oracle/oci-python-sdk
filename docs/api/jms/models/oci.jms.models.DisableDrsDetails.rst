@@ -1,4 +1,4 @@
-DisableDrsDetails
+﻿DisableDrsDetails
 =================
 
 .. currentmodule:: oci.jms.models

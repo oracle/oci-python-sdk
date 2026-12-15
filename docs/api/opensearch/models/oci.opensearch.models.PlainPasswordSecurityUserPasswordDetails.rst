@@ -1,4 +1,4 @@
-PlainPasswordSecurityUserPasswordDetails
+﻿PlainPasswordSecurityUserPasswordDetails
 ========================================
 
 .. currentmodule:: oci.opensearch.models

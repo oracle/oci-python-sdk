@@ -1,4 +1,4 @@
-CreateBlocklistDetails
+﻿CreateBlocklistDetails
 ======================
 
 .. currentmodule:: oci.jms.models

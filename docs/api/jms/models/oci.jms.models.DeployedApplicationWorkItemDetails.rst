@@ -1,4 +1,4 @@
-DeployedApplicationWorkItemDetails
+﻿DeployedApplicationWorkItemDetails
 ==================================
 
 .. currentmodule:: oci.jms.models

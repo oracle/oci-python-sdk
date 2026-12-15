@@ -1,4 +1,4 @@
-VirtualNodePoolCyclingDetails
+﻿VirtualNodePoolCyclingDetails
 =============================
 
 .. currentmodule:: oci.container_engine.models

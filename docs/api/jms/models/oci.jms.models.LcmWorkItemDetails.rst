@@ -1,4 +1,4 @@
-LcmWorkItemDetails
+﻿LcmWorkItemDetails
 ==================
 
 .. currentmodule:: oci.jms.models

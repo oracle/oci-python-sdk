@@ -1,4 +1,4 @@
-ForcePatchClusterDetails
+﻿ForcePatchClusterDetails
 ========================
 
 .. currentmodule:: oci.opensearch.models

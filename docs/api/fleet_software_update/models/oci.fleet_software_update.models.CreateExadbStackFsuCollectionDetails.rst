@@ -1,4 +1,4 @@
-CreateExadbStackFsuCollectionDetails
+﻿CreateExadbStackFsuCollectionDetails
 ====================================
 
 .. currentmodule:: oci.fleet_software_update.models

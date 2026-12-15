@@ -1,4 +1,4 @@
-PodConfiguration
+﻿PodConfiguration
 ================
 
 .. currentmodule:: oci.container_engine.models

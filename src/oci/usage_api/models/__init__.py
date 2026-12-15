@@ -16,6 +16,7 @@ from .create_email_recipients_group_details import CreateEmailRecipientsGroupDet
 from .create_query_details import CreateQueryDetails
 from .create_schedule_details import CreateScheduleDetails
 from .create_usage_carbon_emissions_query_details import CreateUsageCarbonEmissionsQueryDetails
+from .csv_output_options import CsvOutputOptions
 from .custom_table import CustomTable
 from .custom_table_collection import CustomTableCollection
 from .custom_table_summary import CustomTableSummary
@@ -29,11 +30,13 @@ from .email_recipients_group_summary import EmailRecipientsGroupSummary
 from .filter import Filter
 from .forecast import Forecast
 from .object_storage_location import ObjectStorageLocation
+from .output_options import OutputOptions
 from .query import Query
 from .query_collection import QueryCollection
 from .query_definition import QueryDefinition
 from .query_properties import QueryProperties
 from .query_summary import QuerySummary
+from .report_generation_summary import ReportGenerationSummary
 from .report_query import ReportQuery
 from .request_summarized_usages_details import RequestSummarizedUsagesDetails
 from .request_usage_carbon_emissions_details import RequestUsageCarbonEmissionsDetails
@@ -74,6 +77,7 @@ usage_api_type_mapping = {
     "CreateQueryDetails": CreateQueryDetails,
     "CreateScheduleDetails": CreateScheduleDetails,
     "CreateUsageCarbonEmissionsQueryDetails": CreateUsageCarbonEmissionsQueryDetails,
+    "CsvOutputOptions": CsvOutputOptions,
     "CustomTable": CustomTable,
     "CustomTableCollection": CustomTableCollection,
     "CustomTableSummary": CustomTableSummary,
@@ -87,11 +91,13 @@ usage_api_type_mapping = {
     "Filter": Filter,
     "Forecast": Forecast,
     "ObjectStorageLocation": ObjectStorageLocation,
+    "OutputOptions": OutputOptions,
     "Query": Query,
     "QueryCollection": QueryCollection,
     "QueryDefinition": QueryDefinition,
     "QueryProperties": QueryProperties,
     "QuerySummary": QuerySummary,
+    "ReportGenerationSummary": ReportGenerationSummary,
     "ReportQuery": ReportQuery,
     "RequestSummarizedUsagesDetails": RequestSummarizedUsagesDetails,
     "RequestUsageCarbonEmissionsDetails": RequestUsageCarbonEmissionsDetails,

@@ -1,4 +1,4 @@
-RequestPerformanceTuningAnalysesDetails
+﻿RequestPerformanceTuningAnalysesDetails
 =======================================
 
 .. currentmodule:: oci.jms.models

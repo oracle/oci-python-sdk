@@ -299,7 +299,7 @@ class InstallationSiteSummary(object):
     def approximate_application_count(self):
         """
         Gets the approximate_application_count of this InstallationSiteSummary.
-        The approximate count of applications running on this installation
+        The approximate count of applications running on this installation in the last 24 hours.
 
 
         :return: The approximate_application_count of this InstallationSiteSummary.
@@ -311,7 +311,7 @@ class InstallationSiteSummary(object):
     def approximate_application_count(self, approximate_application_count):
         """
         Sets the approximate_application_count of this InstallationSiteSummary.
-        The approximate count of applications running on this installation
+        The approximate count of applications running on this installation in the last 24 hours.
 
 
         :param approximate_application_count: The approximate_application_count of this InstallationSiteSummary.

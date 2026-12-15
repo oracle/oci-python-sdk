@@ -1,4 +1,4 @@
-VmClusterTargetSummary
+﻿VmClusterTargetSummary
 ======================
 
 .. currentmodule:: oci.fleet_software_update.models

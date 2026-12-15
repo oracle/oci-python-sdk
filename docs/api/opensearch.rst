@@ -33,16 +33,20 @@ Opensearch
     oci.opensearch.models.CreateMaintenanceDetails
     oci.opensearch.models.CreateOpensearchClusterDetails
     oci.opensearch.models.CreateOpensearchClusterPipelineDetails
+    oci.opensearch.models.CustomerLoggingDetails
     oci.opensearch.models.DeleteBlockVolumesForNamespaceDetails
+    oci.opensearch.models.EnableCustomerLoggingDetails
     oci.opensearch.models.ExportOpensearchClusterBackupDetails
     oci.opensearch.models.ForcePatchClusterDetails
     oci.opensearch.models.ForcePatchPipelineDetails
     oci.opensearch.models.GetManifestResponse
     oci.opensearch.models.LoadBalancerConfig
+    oci.opensearch.models.LoggingConfig
     oci.opensearch.models.MaintenanceDetails
     oci.opensearch.models.MaintenanceNotificationDetails
     oci.opensearch.models.MaintenanceNotificationFailure
     oci.opensearch.models.MaintenanceNotificationResponse
+    oci.opensearch.models.OpenSearchLoggingConfig
     oci.opensearch.models.OpensearchCluster
     oci.opensearch.models.OpensearchClusterBackup
     oci.opensearch.models.OpensearchClusterBackupCollection

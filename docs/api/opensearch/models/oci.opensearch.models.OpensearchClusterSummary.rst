@@ -1,4 +1,4 @@
-OpensearchClusterSummary
+﻿OpensearchClusterSummary
 ========================
 
 .. currentmodule:: oci.opensearch.models

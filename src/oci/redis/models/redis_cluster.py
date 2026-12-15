@@ -120,6 +120,10 @@ class RedisCluster(object):
             The value to assign to the primary_endpoint_ip_address property of this RedisCluster.
         :type primary_endpoint_ip_address: str
 
+        :param primary_endpoint_ipv6_address:
+            The value to assign to the primary_endpoint_ipv6_address property of this RedisCluster.
+        :type primary_endpoint_ipv6_address: str
+
         :param replicas_fqdn:
             The value to assign to the replicas_fqdn property of this RedisCluster.
         :type replicas_fqdn: str
@@ -128,6 +132,10 @@ class RedisCluster(object):
             The value to assign to the replicas_endpoint_ip_address property of this RedisCluster.
         :type replicas_endpoint_ip_address: str
 
+        :param replicas_endpoint_ipv6_address:
+            The value to assign to the replicas_endpoint_ipv6_address property of this RedisCluster.
+        :type replicas_endpoint_ipv6_address: str
+
         :param discovery_fqdn:
             The value to assign to the discovery_fqdn property of this RedisCluster.
         :type discovery_fqdn: str
@@ -135,6 +143,10 @@ class RedisCluster(object):
         :param discovery_endpoint_ip_address:
             The value to assign to the discovery_endpoint_ip_address property of this RedisCluster.
         :type discovery_endpoint_ip_address: str
+
+        :param discovery_endpoint_ipv6_address:
+            The value to assign to the discovery_endpoint_ipv6_address property of this RedisCluster.
+        :type discovery_endpoint_ipv6_address: str
 
         :param software_version:
             The value to assign to the software_version property of this RedisCluster.
@@ -225,10 +237,13 @@ class RedisCluster(object):
             'node_memory_in_gbs': 'float',
             'primary_fqdn': 'str',
             'primary_endpoint_ip_address': 'str',
+            'primary_endpoint_ipv6_address': 'str',
             'replicas_fqdn': 'str',
             'replicas_endpoint_ip_address': 'str',
+            'replicas_endpoint_ipv6_address': 'str',
             'discovery_fqdn': 'str',
             'discovery_endpoint_ip_address': 'str',
+            'discovery_endpoint_ipv6_address': 'str',
             'software_version': 'str',
             'subnet_id': 'str',
             'time_created': 'datetime',
@@ -258,10 +273,13 @@ class RedisCluster(object):
             'node_memory_in_gbs': 'nodeMemoryInGBs',
             'primary_fqdn': 'primaryFqdn',
             'primary_endpoint_ip_address': 'primaryEndpointIpAddress',
+            'primary_endpoint_ipv6_address': 'primaryEndpointIpv6Address',
             'replicas_fqdn': 'replicasFqdn',
             'replicas_endpoint_ip_address': 'replicasEndpointIpAddress',
+            'replicas_endpoint_ipv6_address': 'replicasEndpointIpv6Address',
             'discovery_fqdn': 'discoveryFqdn',
             'discovery_endpoint_ip_address': 'discoveryEndpointIpAddress',
+            'discovery_endpoint_ipv6_address': 'discoveryEndpointIpv6Address',
             'software_version': 'softwareVersion',
             'subnet_id': 'subnetId',
             'time_created': 'timeCreated',
@@ -290,10 +308,13 @@ class RedisCluster(object):
         self._node_memory_in_gbs = None
         self._primary_fqdn = None
         self._primary_endpoint_ip_address = None
+        self._primary_endpoint_ipv6_address = None
         self._replicas_fqdn = None
         self._replicas_endpoint_ip_address = None
+        self._replicas_endpoint_ipv6_address = None
         self._discovery_fqdn = None
         self._discovery_endpoint_ip_address = None
+        self._discovery_endpoint_ipv6_address = None
         self._software_version = None
         self._subnet_id = None
         self._time_created = None
@@ -544,6 +565,30 @@ class RedisCluster(object):
         self._primary_endpoint_ip_address = primary_endpoint_ip_address
 
     @property
+    def primary_endpoint_ipv6_address(self):
+        """
+        Gets the primary_endpoint_ipv6_address of this RedisCluster.
+        The private IPv6 address of the API endpoint for the cluster's primary node.
+
+
+        :return: The primary_endpoint_ipv6_address of this RedisCluster.
+        :rtype: str
+        """
+        return self._primary_endpoint_ipv6_address
+
+    @primary_endpoint_ipv6_address.setter
+    def primary_endpoint_ipv6_address(self, primary_endpoint_ipv6_address):
+        """
+        Sets the primary_endpoint_ipv6_address of this RedisCluster.
+        The private IPv6 address of the API endpoint for the cluster's primary node.
+
+
+        :param primary_endpoint_ipv6_address: The primary_endpoint_ipv6_address of this RedisCluster.
+        :type: str
+        """
+        self._primary_endpoint_ipv6_address = primary_endpoint_ipv6_address
+
+    @property
     def replicas_fqdn(self):
         """
         **[Required]** Gets the replicas_fqdn of this RedisCluster.
@@ -592,6 +637,30 @@ class RedisCluster(object):
         self._replicas_endpoint_ip_address = replicas_endpoint_ip_address
 
     @property
+    def replicas_endpoint_ipv6_address(self):
+        """
+        Gets the replicas_endpoint_ipv6_address of this RedisCluster.
+        The private IPv6 address of the API endpoint for the cluster's replica nodes.
+
+
+        :return: The replicas_endpoint_ipv6_address of this RedisCluster.
+        :rtype: str
+        """
+        return self._replicas_endpoint_ipv6_address
+
+    @replicas_endpoint_ipv6_address.setter
+    def replicas_endpoint_ipv6_address(self, replicas_endpoint_ipv6_address):
+        """
+        Sets the replicas_endpoint_ipv6_address of this RedisCluster.
+        The private IPv6 address of the API endpoint for the cluster's replica nodes.
+
+
+        :param replicas_endpoint_ipv6_address: The replicas_endpoint_ipv6_address of this RedisCluster.
+        :type: str
+        """
+        self._replicas_endpoint_ipv6_address = replicas_endpoint_ipv6_address
+
+    @property
     def discovery_fqdn(self):
         """
         Gets the discovery_fqdn of this RedisCluster.
@@ -638,6 +707,30 @@ class RedisCluster(object):
         :type: str
         """
         self._discovery_endpoint_ip_address = discovery_endpoint_ip_address
+
+    @property
+    def discovery_endpoint_ipv6_address(self):
+        """
+        Gets the discovery_endpoint_ipv6_address of this RedisCluster.
+        The private IPv6 address of the API endpoint for sharded cluster discovery.
+
+
+        :return: The discovery_endpoint_ipv6_address of this RedisCluster.
+        :rtype: str
+        """
+        return self._discovery_endpoint_ipv6_address
+
+    @discovery_endpoint_ipv6_address.setter
+    def discovery_endpoint_ipv6_address(self, discovery_endpoint_ipv6_address):
+        """
+        Sets the discovery_endpoint_ipv6_address of this RedisCluster.
+        The private IPv6 address of the API endpoint for sharded cluster discovery.
+
+
+        :param discovery_endpoint_ipv6_address: The discovery_endpoint_ipv6_address of this RedisCluster.
+        :type: str
+        """
+        self._discovery_endpoint_ipv6_address = discovery_endpoint_ipv6_address
 
     @property
     def software_version(self):

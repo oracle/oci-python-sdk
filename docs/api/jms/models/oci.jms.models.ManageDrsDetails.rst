@@ -1,4 +1,4 @@
-ManageDrsDetails
+﻿ManageDrsDetails
 ================
 
 .. currentmodule:: oci.jms.models

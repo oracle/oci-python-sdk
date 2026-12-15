@@ -1,4 +1,4 @@
-UpdateVirtualNodePoolDetails
+﻿UpdateVirtualNodePoolDetails
 ============================
 
 .. currentmodule:: oci.container_engine.models

@@ -1,4 +1,4 @@
-VirtualNodePool
+﻿VirtualNodePool
 ===============
 
 .. currentmodule:: oci.container_engine.models

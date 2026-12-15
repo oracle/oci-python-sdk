@@ -1,4 +1,4 @@
-AnnouncementCollection
+﻿AnnouncementCollection
 ======================
 
 .. currentmodule:: oci.jms.models

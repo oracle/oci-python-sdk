@@ -1,4 +1,4 @@
-InstallAddonDetails
+﻿InstallAddonDetails
 ===================
 
 .. currentmodule:: oci.container_engine.models

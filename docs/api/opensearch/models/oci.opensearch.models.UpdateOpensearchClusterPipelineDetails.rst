@@ -1,4 +1,4 @@
-UpdateOpensearchClusterPipelineDetails
+﻿UpdateOpensearchClusterPipelineDetails
 ======================================
 
 .. currentmodule:: oci.opensearch.models

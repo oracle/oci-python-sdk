@@ -1,4 +1,4 @@
-JavaServerInstanceUsageCollection
+﻿JavaServerInstanceUsageCollection
 =================================
 
 .. currentmodule:: oci.jms.models

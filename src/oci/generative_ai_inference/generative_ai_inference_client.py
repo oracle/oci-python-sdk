@@ -167,6 +167,27 @@ class GenerativeAiInferenceClient(object):
         :param str opc_request_id: (optional)
             The client request ID for tracing.
 
+        :param str opc_genai_preferred_routing_regions: (optional)
+            A comma-separated, unordered set of OCI public region identifiers that restricts
+            model execution to the listed regions. Generative AI selects an eligible execution
+            region only from this set, and all retries remain within the set. List order and
+            duplicate identifiers do not specify priority, weight, or failover order.
+            If no listed region is eligible, the request returns HTTP 503 without falling back
+            to an unlisted region or implicitly adding the entry region. The entry region
+            receives, validates, and coordinates the request even when it is not listed, but
+            model inference executes only in an eligible listed region.
+            If the header is omitted, existing ordinary or routing-profile behavior applies.
+            Values are trimmed, compared case-insensitively, normalized to lowercase, and
+            de-duplicated. Each identifier must contain no more than 64 ASCII characters and
+            must belong to the same realm as the entry region. Invalid values or repeated
+            physical occurrences of the header return HTTP 400.
+            The complete raw header value must contain only ASCII characters and must not
+            exceed 4096 characters. Commas, duplicate identifiers, and whitespace count toward
+            this limit. The limit is checked before splitting, trimming, normalization, or
+            de-duplication. Values exceeding the limit return HTTP 400.
+            The header does not require additional signature coverage. Existing authentication
+            and authorization requirements continue to apply.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -202,7 +223,8 @@ class GenerativeAiInferenceClient(object):
             "enable_strict_url_encoding",
             "retry_strategy",
             "opc_retry_token",
-            "opc_request_id"
+            "opc_request_id",
+            "opc_genai_preferred_routing_regions"
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -213,7 +235,8 @@ class GenerativeAiInferenceClient(object):
             "accept": "application/json",
             "content-type": "application/json",
             "opc-retry-token": kwargs.get("opc_retry_token", missing),
-            "opc-request-id": kwargs.get("opc_request_id", missing)
+            "opc-request-id": kwargs.get("opc_request_id", missing),
+            "opc-genai-preferred-routing-regions": kwargs.get("opc_genai_preferred_routing_regions", missing)
         }
         header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
 
@@ -274,6 +297,27 @@ class GenerativeAiInferenceClient(object):
         :param str opc_guardrail_metadata: (optional)
             Optional JSON metadata used to select a Guardrails system version, for example `{\"guardrailVersion\":\"1.1.2\"}`.
 
+        :param str opc_genai_preferred_routing_regions: (optional)
+            A comma-separated, unordered set of OCI public region identifiers that restricts
+            model execution to the listed regions. Generative AI selects an eligible execution
+            region only from this set, and all retries remain within the set. List order and
+            duplicate identifiers do not specify priority, weight, or failover order.
+            If no listed region is eligible, the request returns HTTP 503 without falling back
+            to an unlisted region or implicitly adding the entry region. The entry region
+            receives, validates, and coordinates the request even when it is not listed, but
+            model inference executes only in an eligible listed region.
+            If the header is omitted, existing ordinary or routing-profile behavior applies.
+            Values are trimmed, compared case-insensitively, normalized to lowercase, and
+            de-duplicated. Each identifier must contain no more than 64 ASCII characters and
+            must belong to the same realm as the entry region. Invalid values or repeated
+            physical occurrences of the header return HTTP 400.
+            The complete raw header value must contain only ASCII characters and must not
+            exceed 4096 characters. Commas, duplicate identifiers, and whitespace count toward
+            this limit. The limit is checked before splitting, trimming, normalization, or
+            de-duplication. Values exceeding the limit return HTTP 400.
+            The header does not require additional signature coverage. Existing authentication
+            and authorization requirements continue to apply.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -310,7 +354,8 @@ class GenerativeAiInferenceClient(object):
             "retry_strategy",
             "opc_retry_token",
             "opc_request_id",
-            "opc_guardrail_metadata"
+            "opc_guardrail_metadata",
+            "opc_genai_preferred_routing_regions"
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -322,7 +367,8 @@ class GenerativeAiInferenceClient(object):
             "content-type": "application/json",
             "opc-retry-token": kwargs.get("opc_retry_token", missing),
             "opc-request-id": kwargs.get("opc_request_id", missing),
-            "opc-guardrail-metadata": kwargs.get("opc_guardrail_metadata", missing)
+            "opc-guardrail-metadata": kwargs.get("opc_guardrail_metadata", missing),
+            "opc-genai-preferred-routing-regions": kwargs.get("opc_genai_preferred_routing_regions", missing)
         }
         header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
 
@@ -382,6 +428,27 @@ class GenerativeAiInferenceClient(object):
         :param str opc_request_id: (optional)
             The client request ID for tracing.
 
+        :param str opc_genai_preferred_routing_regions: (optional)
+            A comma-separated, unordered set of OCI public region identifiers that restricts
+            model execution to the listed regions. Generative AI selects an eligible execution
+            region only from this set, and all retries remain within the set. List order and
+            duplicate identifiers do not specify priority, weight, or failover order.
+            If no listed region is eligible, the request returns HTTP 503 without falling back
+            to an unlisted region or implicitly adding the entry region. The entry region
+            receives, validates, and coordinates the request even when it is not listed, but
+            model inference executes only in an eligible listed region.
+            If the header is omitted, existing ordinary or routing-profile behavior applies.
+            Values are trimmed, compared case-insensitively, normalized to lowercase, and
+            de-duplicated. Each identifier must contain no more than 64 ASCII characters and
+            must belong to the same realm as the entry region. Invalid values or repeated
+            physical occurrences of the header return HTTP 400.
+            The complete raw header value must contain only ASCII characters and must not
+            exceed 4096 characters. Commas, duplicate identifiers, and whitespace count toward
+            this limit. The limit is checked before splitting, trimming, normalization, or
+            de-duplication. Values exceeding the limit return HTTP 400.
+            The header does not require additional signature coverage. Existing authentication
+            and authorization requirements continue to apply.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -417,7 +484,8 @@ class GenerativeAiInferenceClient(object):
             "enable_strict_url_encoding",
             "retry_strategy",
             "opc_retry_token",
-            "opc_request_id"
+            "opc_request_id",
+            "opc_genai_preferred_routing_regions"
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -428,7 +496,8 @@ class GenerativeAiInferenceClient(object):
             "accept": "application/json",
             "content-type": "application/json",
             "opc-retry-token": kwargs.get("opc_retry_token", missing),
-            "opc-request-id": kwargs.get("opc_request_id", missing)
+            "opc-request-id": kwargs.get("opc_request_id", missing),
+            "opc-genai-preferred-routing-regions": kwargs.get("opc_genai_preferred_routing_regions", missing)
         }
         header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
 
@@ -724,6 +793,27 @@ class GenerativeAiInferenceClient(object):
         :param str opc_request_id: (optional)
             The client request ID for tracing.
 
+        :param str opc_genai_preferred_routing_regions: (optional)
+            A comma-separated, unordered set of OCI public region identifiers that restricts
+            model execution to the listed regions. Generative AI selects an eligible execution
+            region only from this set, and all retries remain within the set. List order and
+            duplicate identifiers do not specify priority, weight, or failover order.
+            If no listed region is eligible, the request returns HTTP 503 without falling back
+            to an unlisted region or implicitly adding the entry region. The entry region
+            receives, validates, and coordinates the request even when it is not listed, but
+            model inference executes only in an eligible listed region.
+            If the header is omitted, existing ordinary or routing-profile behavior applies.
+            Values are trimmed, compared case-insensitively, normalized to lowercase, and
+            de-duplicated. Each identifier must contain no more than 64 ASCII characters and
+            must belong to the same realm as the entry region. Invalid values or repeated
+            physical occurrences of the header return HTTP 400.
+            The complete raw header value must contain only ASCII characters and must not
+            exceed 4096 characters. Commas, duplicate identifiers, and whitespace count toward
+            this limit. The limit is checked before splitting, trimming, normalization, or
+            de-duplication. Values exceeding the limit return HTTP 400.
+            The header does not require additional signature coverage. Existing authentication
+            and authorization requirements continue to apply.
+
         :param obj retry_strategy: (optional)
             A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
 
@@ -759,7 +849,8 @@ class GenerativeAiInferenceClient(object):
             "enable_strict_url_encoding",
             "retry_strategy",
             "opc_retry_token",
-            "opc_request_id"
+            "opc_request_id",
+            "opc_genai_preferred_routing_regions"
         ]
         extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
         if extra_kwargs:
@@ -770,7 +861,8 @@ class GenerativeAiInferenceClient(object):
             "accept": "application/json",
             "content-type": "application/json",
             "opc-retry-token": kwargs.get("opc_retry_token", missing),
-            "opc-request-id": kwargs.get("opc_request_id", missing)
+            "opc-request-id": kwargs.get("opc_request_id", missing),
+            "opc-genai-preferred-routing-regions": kwargs.get("opc_genai_preferred_routing_regions", missing)
         }
         header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
 

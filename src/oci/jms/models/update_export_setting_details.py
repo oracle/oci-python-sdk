@@ -39,6 +39,14 @@ class UpdateExportSettingDetails(object):
     #: This constant has a value of "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"
     EXPORT_RESOURCES_MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION = "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"
 
+    #: A constant which can be used with the export_resources property of a UpdateExportSettingDetails.
+    #: This constant has a value of "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY"
+    EXPORT_RESOURCES_MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY = "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY"
+
+    #: A constant which can be used with the export_resources property of a UpdateExportSettingDetails.
+    #: This constant has a value of "UNHEALTHY_MANAGED_INSTANCES"
+    EXPORT_RESOURCES_UNHEALTHY_MANAGED_INSTANCES = "UNHEALTHY_MANAGED_INSTANCES"
+
     #: A constant which can be used with the export_frequency property of a UpdateExportSettingDetails.
     #: This constant has a value of "DAILY"
     EXPORT_FREQUENCY_DAILY = "DAILY"
@@ -63,7 +71,7 @@ class UpdateExportSettingDetails(object):
 
         :param export_resources:
             The value to assign to the export_resources property of this UpdateExportSettingDetails.
-            Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"
+            Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY", "UNHEALTHY_MANAGED_INSTANCES"
         :type export_resources: str
 
         :param is_cross_region_acknowledged:
@@ -165,7 +173,7 @@ class UpdateExportSettingDetails(object):
         Gets the export_resources of this UpdateExportSettingDetails.
         Resource to export data associated from the fleets.
 
-        Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"
+        Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY", "UNHEALTHY_MANAGED_INSTANCES"
 
 
         :return: The export_resources of this UpdateExportSettingDetails.
@@ -183,7 +191,7 @@ class UpdateExportSettingDetails(object):
         :param export_resources: The export_resources of this UpdateExportSettingDetails.
         :type: str
         """
-        allowed_values = ["MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"]
+        allowed_values = ["MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY", "UNHEALTHY_MANAGED_INSTANCES"]
         if not value_allowed_none_or_none_sentinel(export_resources, allowed_values):
             raise ValueError(
                 f"Invalid value for `export_resources`, must be None or one of {allowed_values}"

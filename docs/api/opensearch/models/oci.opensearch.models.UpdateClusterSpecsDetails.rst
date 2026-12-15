@@ -1,4 +1,4 @@
-UpdateClusterSpecsDetails
+﻿UpdateClusterSpecsDetails
 =========================
 
 .. currentmodule:: oci.opensearch.models

@@ -1,4 +1,4 @@
-ConfigureOutboundClusterDetails
+﻿ConfigureOutboundClusterDetails
 ===============================
 
 .. currentmodule:: oci.opensearch.models

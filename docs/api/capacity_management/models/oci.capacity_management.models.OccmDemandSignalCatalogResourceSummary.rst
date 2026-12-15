@@ -1,4 +1,4 @@
-OccmDemandSignalCatalogResourceSummary
+﻿OccmDemandSignalCatalogResourceSummary
 ======================================
 
 .. currentmodule:: oci.capacity_management.models

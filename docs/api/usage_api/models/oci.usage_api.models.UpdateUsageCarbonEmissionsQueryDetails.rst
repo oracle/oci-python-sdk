@@ -1,4 +1,4 @@
-UpdateUsageCarbonEmissionsQueryDetails
+﻿UpdateUsageCarbonEmissionsQueryDetails
 ======================================
 
 .. currentmodule:: oci.usage_api.models

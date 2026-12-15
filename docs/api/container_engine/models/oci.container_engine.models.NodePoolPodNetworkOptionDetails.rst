@@ -1,4 +1,4 @@
-NodePoolPodNetworkOptionDetails
+﻿NodePoolPodNetworkOptionDetails
 ===============================
 
 .. currentmodule:: oci.container_engine.models
