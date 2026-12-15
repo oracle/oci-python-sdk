@@ -1,4 +1,4 @@
-CryptoAnalysisResult
+﻿CryptoAnalysisResult
 ====================
 
 .. currentmodule:: oci.jms.models

@@ -1,4 +1,4 @@
-PostInstallationActionSettings
+﻿PostInstallationActionSettings
 ==============================
 
 .. currentmodule:: oci.jms.models

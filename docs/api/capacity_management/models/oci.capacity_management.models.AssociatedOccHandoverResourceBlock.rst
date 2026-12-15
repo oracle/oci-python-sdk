@@ -1,4 +1,4 @@
-AssociatedOccHandoverResourceBlock
+﻿AssociatedOccHandoverResourceBlock
 ==================================
 
 .. currentmodule:: oci.capacity_management.models

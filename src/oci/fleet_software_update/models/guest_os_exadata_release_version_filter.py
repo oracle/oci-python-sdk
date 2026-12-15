@@ -76,6 +76,10 @@ class GuestOsExadataReleaseVersionFilter(GuestOsFleetDiscoveryFilter):
     #: This constant has a value of "EXA_OL_8_25_2"
     EXADATA_RELEASES_EXA_OL_8_25_2 = "EXA_OL_8_25_2"
 
+    #: A constant which can be used with the exadata_releases property of a GuestOsExadataReleaseVersionFilter.
+    #: This constant has a value of "CUSTOM"
+    EXADATA_RELEASES_CUSTOM = "CUSTOM"
+
     def __init__(self, **kwargs):
         """
         Initializes a new GuestOsExadataReleaseVersionFilter object with values from keyword arguments. The default value of the :py:attr:`~oci.fleet_software_update.models.GuestOsExadataReleaseVersionFilter.type` attribute
@@ -96,24 +100,31 @@ class GuestOsExadataReleaseVersionFilter(GuestOsFleetDiscoveryFilter):
 
         :param exadata_releases:
             The value to assign to the exadata_releases property of this GuestOsExadataReleaseVersionFilter.
-            Allowed values for items in this list are: "EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for items in this list are: "EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type exadata_releases: list[str]
+
+        :param custom_exadata_releases:
+            The value to assign to the custom_exadata_releases property of this GuestOsExadataReleaseVersionFilter.
+        :type custom_exadata_releases: list[str]
 
         """
         self.swagger_types = {
             'type': 'str',
             'mode': 'str',
-            'exadata_releases': 'list[str]'
+            'exadata_releases': 'list[str]',
+            'custom_exadata_releases': 'list[str]'
         }
         self.attribute_map = {
             'type': 'type',
             'mode': 'mode',
-            'exadata_releases': 'exadataReleases'
+            'exadata_releases': 'exadataReleases',
+            'custom_exadata_releases': 'customExadataReleases'
         }
         self._type = None
         self._mode = None
         self._exadata_releases = None
+        self._custom_exadata_releases = None
         self._type = 'EXADATA_RELEASE_VERSION'
 
     @property
@@ -122,7 +133,7 @@ class GuestOsExadataReleaseVersionFilter(GuestOsFleetDiscoveryFilter):
         **[Required]** Gets the exadata_releases of this GuestOsExadataReleaseVersionFilter.
         List of Exadata Release versions to include when discovering Exadata VM Cluster targets for a 'GUEST_OS' collection.
 
-        Allowed values for items in this list are: "EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for items in this list are: "EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2", "CUSTOM", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -141,9 +152,39 @@ class GuestOsExadataReleaseVersionFilter(GuestOsFleetDiscoveryFilter):
         :param exadata_releases: The exadata_releases of this GuestOsExadataReleaseVersionFilter.
         :type: list[str]
         """
-        allowed_values = ["EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2"]
+        allowed_values = ["EXA_OL_5_11_1", "EXA_OL_5_11_2", "EXA_OL_5_12_1", "EXA_OL_6_12_2", "EXA_OL_6_18_1", "EXA_OL_7_19_1", "EXA_OL_7_19_2", "EXA_OL_7_19_3", "EXA_OL_7_20_1", "EXA_OL_7_21_2", "EXA_OL_7_22_1", "EXA_OL_8_23_1", "EXA_OL_8_24_1", "EXA_OL_8_25_1", "EXA_OL_8_25_2", "CUSTOM"]
         exadata_releases = (exadata_releases if exadata_releases is None or exadata_releases is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in exadata_releases])
         self._exadata_releases = exadata_releases
+
+    @property
+    def custom_exadata_releases(self):
+        """
+        Gets the custom_exadata_releases of this GuestOsExadataReleaseVersionFilter.
+        Forward-compatible Exadata release versions to include when discovering Exadata VM Cluster targets for Guest OS updates.
+        Applicable only when 'exadataReleases' contains CUSTOM.
+        Specify values in the format EXA_OL_<OracleLinux majorVersion>_<Exadata major release version>_<Exadata patch release version>, for example EXA_OL_8_26_1.
+        Supported values can be obtained by calling the ListReleaseVersions API with versionType EXADATA_RELEASE_VERSION.
+
+
+        :return: The custom_exadata_releases of this GuestOsExadataReleaseVersionFilter.
+        :rtype: list[str]
+        """
+        return self._custom_exadata_releases
+
+    @custom_exadata_releases.setter
+    def custom_exadata_releases(self, custom_exadata_releases):
+        """
+        Sets the custom_exadata_releases of this GuestOsExadataReleaseVersionFilter.
+        Forward-compatible Exadata release versions to include when discovering Exadata VM Cluster targets for Guest OS updates.
+        Applicable only when 'exadataReleases' contains CUSTOM.
+        Specify values in the format EXA_OL_<OracleLinux majorVersion>_<Exadata major release version>_<Exadata patch release version>, for example EXA_OL_8_26_1.
+        Supported values can be obtained by calling the ListReleaseVersions API with versionType EXADATA_RELEASE_VERSION.
+
+
+        :param custom_exadata_releases: The custom_exadata_releases of this GuestOsExadataReleaseVersionFilter.
+        :type: list[str]
+        """
+        self._custom_exadata_releases = custom_exadata_releases
 
     def __repr__(self):
         return formatted_flat_dict(self)

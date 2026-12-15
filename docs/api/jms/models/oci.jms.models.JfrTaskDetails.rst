@@ -1,4 +1,4 @@
-JfrTaskDetails
+﻿JfrTaskDetails
 ==============
 
 .. currentmodule:: oci.jms.models

@@ -37,6 +37,10 @@ class OccCustomerGroupSummary(object):
             The value to assign to the description property of this OccCustomerGroupSummary.
         :type description: str
 
+        :param config:
+            The value to assign to the config property of this OccCustomerGroupSummary.
+        :type config: dict(str, object)
+
         :param time_created:
             The value to assign to the time_created property of this OccCustomerGroupSummary.
         :type time_created: datetime
@@ -79,6 +83,7 @@ class OccCustomerGroupSummary(object):
             'compartment_id': 'str',
             'display_name': 'str',
             'description': 'str',
+            'config': 'dict(str, object)',
             'time_created': 'datetime',
             'time_updated': 'datetime',
             'status': 'str',
@@ -93,6 +98,7 @@ class OccCustomerGroupSummary(object):
             'compartment_id': 'compartmentId',
             'display_name': 'displayName',
             'description': 'description',
+            'config': 'config',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
             'status': 'status',
@@ -106,6 +112,7 @@ class OccCustomerGroupSummary(object):
         self._compartment_id = None
         self._display_name = None
         self._description = None
+        self._config = None
         self._time_created = None
         self._time_updated = None
         self._status = None
@@ -210,6 +217,30 @@ class OccCustomerGroupSummary(object):
         :type: str
         """
         self._description = description
+
+    @property
+    def config(self):
+        """
+        Gets the config of this OccCustomerGroupSummary.
+        Configuration values associated with the customer group.
+
+
+        :return: The config of this OccCustomerGroupSummary.
+        :rtype: dict(str, object)
+        """
+        return self._config
+
+    @config.setter
+    def config(self, config):
+        """
+        Sets the config of this OccCustomerGroupSummary.
+        Configuration values associated with the customer group.
+
+
+        :param config: The config of this OccCustomerGroupSummary.
+        :type: dict(str, object)
+        """
+        self._config = config
 
     @property
     def time_created(self):

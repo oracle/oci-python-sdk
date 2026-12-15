@@ -1,4 +1,4 @@
-PatchProhibitInstruction
+﻿PatchProhibitInstruction
 ========================
 
 .. currentmodule:: oci.capacity_management.models

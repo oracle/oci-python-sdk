@@ -1,4 +1,4 @@
-UpdatePipelineStatusDetails
+﻿UpdatePipelineStatusDetails
 ===========================
 
 .. currentmodule:: oci.opensearch.models

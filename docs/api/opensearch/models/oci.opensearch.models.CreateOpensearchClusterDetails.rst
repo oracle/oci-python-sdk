@@ -1,4 +1,4 @@
-CreateOpensearchClusterDetails
+﻿CreateOpensearchClusterDetails
 ==============================
 
 .. currentmodule:: oci.opensearch.models

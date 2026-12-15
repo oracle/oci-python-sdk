@@ -1,4 +1,4 @@
-CreateFsuActionDetails
+﻿CreateFsuActionDetails
 ======================
 
 .. currentmodule:: oci.fleet_software_update.models

@@ -1,4 +1,4 @@
-RebootClusterNodeDetails
+﻿RebootClusterNodeDetails
 ========================
 
 .. currentmodule:: oci.container_engine.models

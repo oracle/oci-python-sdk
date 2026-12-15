@@ -1,4 +1,4 @@
-OccCapacityRequestSummary
+﻿OccCapacityRequestSummary
 =========================
 
 .. currentmodule:: oci.capacity_management.models

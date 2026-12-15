@@ -1,4 +1,4 @@
-RequestJfrRecordingsDetails
+﻿RequestJfrRecordingsDetails
 ===========================
 
 .. currentmodule:: oci.jms.models

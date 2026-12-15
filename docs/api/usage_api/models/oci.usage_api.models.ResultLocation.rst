@@ -1,4 +1,4 @@
-ResultLocation
+﻿ResultLocation
 ==============
 
 .. currentmodule:: oci.usage_api.models

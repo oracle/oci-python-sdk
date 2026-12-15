@@ -1,4 +1,4 @@
-OpensearchPipelineReverseConnectionEndpoint
+﻿OpensearchPipelineReverseConnectionEndpoint
 ===========================================
 
 .. currentmodule:: oci.opensearch.models

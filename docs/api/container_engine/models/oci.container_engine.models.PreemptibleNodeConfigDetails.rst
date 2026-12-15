@@ -1,4 +1,4 @@
-PreemptibleNodeConfigDetails
+﻿PreemptibleNodeConfigDetails
 ============================
 
 .. currentmodule:: oci.container_engine.models

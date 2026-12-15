@@ -1,4 +1,4 @@
-FleetDiagnosisCollection
+﻿FleetDiagnosisCollection
 ========================
 
 .. currentmodule:: oci.jms.models

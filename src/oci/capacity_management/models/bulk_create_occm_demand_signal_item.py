@@ -287,7 +287,10 @@ class BulkCreateOccmDemandSignalItem(object):
     def resource_properties(self):
         """
         **[Required]** Gets the resource_properties of this BulkCreateOccmDemandSignalItem.
-        A map of various properties associated with the OCI resource.
+        A map of properties associated with the OCI resource. Every item must include non-empty
+        \"pool\" and \"contractSigned\" values. Compute and GPU catalog resources whose names start
+        with \"VM.\" must also include \"ocpu\" and \"memory\" as finite numeric strings greater
+        than zero. These requirements apply to initial demand signals and subsequent versions.
 
 
         :return: The resource_properties of this BulkCreateOccmDemandSignalItem.
@@ -299,7 +302,10 @@ class BulkCreateOccmDemandSignalItem(object):
     def resource_properties(self, resource_properties):
         """
         Sets the resource_properties of this BulkCreateOccmDemandSignalItem.
-        A map of various properties associated with the OCI resource.
+        A map of properties associated with the OCI resource. Every item must include non-empty
+        \"pool\" and \"contractSigned\" values. Compute and GPU catalog resources whose names start
+        with \"VM.\" must also include \"ocpu\" and \"memory\" as finite numeric strings greater
+        than zero. These requirements apply to initial demand signals and subsequent versions.
 
 
         :param resource_properties: The resource_properties of this BulkCreateOccmDemandSignalItem.

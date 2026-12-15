@@ -1,4 +1,4 @@
-GenerateLoadPipelineScriptDetails
+﻿GenerateLoadPipelineScriptDetails
 =================================
 
 .. currentmodule:: oci.jms.models

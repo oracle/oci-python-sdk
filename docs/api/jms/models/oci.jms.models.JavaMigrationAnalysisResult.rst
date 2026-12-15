@@ -1,4 +1,4 @@
-JavaMigrationAnalysisResult
+﻿JavaMigrationAnalysisResult
 ===========================
 
 .. currentmodule:: oci.jms.models

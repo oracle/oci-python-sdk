@@ -1,4 +1,4 @@
-NodeEvictionSettings
+﻿NodeEvictionSettings
 ====================
 
 .. currentmodule:: oci.container_engine.models

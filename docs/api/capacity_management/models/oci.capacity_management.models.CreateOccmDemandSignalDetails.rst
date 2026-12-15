@@ -1,4 +1,4 @@
-CreateOccmDemandSignalDetails
+﻿CreateOccmDemandSignalDetails
 =============================
 
 .. currentmodule:: oci.capacity_management.models

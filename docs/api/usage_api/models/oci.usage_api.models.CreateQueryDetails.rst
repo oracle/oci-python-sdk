@@ -1,4 +1,4 @@
-CreateQueryDetails
+﻿CreateQueryDetails
 ==================
 
 .. currentmodule:: oci.usage_api.models

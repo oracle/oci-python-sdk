@@ -40,6 +40,10 @@ class CreateOccCustomerGroupDetails(object):
             The value to assign to the description property of this CreateOccCustomerGroupDetails.
         :type description: str
 
+        :param config:
+            The value to assign to the config property of this CreateOccCustomerGroupDetails.
+        :type config: dict(str, object)
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this CreateOccCustomerGroupDetails.
         :type freeform_tags: dict(str, str)
@@ -66,6 +70,7 @@ class CreateOccCustomerGroupDetails(object):
             'compartment_id': 'str',
             'display_name': 'str',
             'description': 'str',
+            'config': 'dict(str, object)',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'lifecycle_details': 'str',
@@ -76,6 +81,7 @@ class CreateOccCustomerGroupDetails(object):
             'compartment_id': 'compartmentId',
             'display_name': 'displayName',
             'description': 'description',
+            'config': 'config',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'lifecycle_details': 'lifecycleDetails',
@@ -85,6 +91,7 @@ class CreateOccCustomerGroupDetails(object):
         self._compartment_id = None
         self._display_name = None
         self._description = None
+        self._config = None
         self._freeform_tags = None
         self._defined_tags = None
         self._lifecycle_details = None
@@ -162,6 +169,30 @@ class CreateOccCustomerGroupDetails(object):
         :type: str
         """
         self._description = description
+
+    @property
+    def config(self):
+        """
+        Gets the config of this CreateOccCustomerGroupDetails.
+        Configuration values associated with the customer group.
+
+
+        :return: The config of this CreateOccCustomerGroupDetails.
+        :rtype: dict(str, object)
+        """
+        return self._config
+
+    @config.setter
+    def config(self, config):
+        """
+        Sets the config of this CreateOccCustomerGroupDetails.
+        Configuration values associated with the customer group.
+
+
+        :param config: The config of this CreateOccCustomerGroupDetails.
+        :type: dict(str, object)
+        """
+        self._config = config
 
     @property
     def freeform_tags(self):

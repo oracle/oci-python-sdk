@@ -1,4 +1,4 @@
-CreateOccAvailabilityCatalogDetails
+﻿CreateOccAvailabilityCatalogDetails
 ===================================
 
 .. currentmodule:: oci.capacity_management.models

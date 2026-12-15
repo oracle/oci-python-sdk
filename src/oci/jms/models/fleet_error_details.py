@@ -23,6 +23,10 @@ class FleetErrorDetails(object):
     #: This constant has a value of "INVENTORY_LOG"
     REASON_INVENTORY_LOG = "INVENTORY_LOG"
 
+    #: A constant which can be used with the reason property of a FleetErrorDetails.
+    #: This constant has a value of "GENERIC_ERROR"
+    REASON_GENERIC_ERROR = "GENERIC_ERROR"
+
     def __init__(self, **kwargs):
         """
         Initializes a new FleetErrorDetails object with values from keyword arguments.
@@ -30,7 +34,7 @@ class FleetErrorDetails(object):
 
         :param reason:
             The value to assign to the reason property of this FleetErrorDetails.
-            Allowed values for this property are: "NO_MANAGED_INSTANCES", "INVENTORY_LOG", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "NO_MANAGED_INSTANCES", "INVENTORY_LOG", "GENERIC_ERROR", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type reason: str
 
@@ -63,7 +67,7 @@ class FleetErrorDetails(object):
         **[Required]** Gets the reason of this FleetErrorDetails.
         The fleet error reason.
 
-        Allowed values for this property are: "NO_MANAGED_INSTANCES", "INVENTORY_LOG", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "NO_MANAGED_INSTANCES", "INVENTORY_LOG", "GENERIC_ERROR", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -82,7 +86,7 @@ class FleetErrorDetails(object):
         :param reason: The reason of this FleetErrorDetails.
         :type: str
         """
-        allowed_values = ["NO_MANAGED_INSTANCES", "INVENTORY_LOG"]
+        allowed_values = ["NO_MANAGED_INSTANCES", "INVENTORY_LOG", "GENERIC_ERROR"]
         if not value_allowed_none_or_none_sentinel(reason, allowed_values):
             reason = 'UNKNOWN_ENUM_VALUE'
         self._reason = reason

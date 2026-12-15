@@ -1,4 +1,4 @@
-AddonOptionSummary
+﻿AddonOptionSummary
 ==================
 
 .. currentmodule:: oci.container_engine.models

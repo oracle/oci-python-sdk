@@ -1,4 +1,4 @@
-MembershipSummary
+﻿MembershipSummary
 =================
 
 .. currentmodule:: oci.fleet_software_update.models

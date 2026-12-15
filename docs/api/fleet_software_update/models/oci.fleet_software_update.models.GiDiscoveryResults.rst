@@ -1,4 +1,4 @@
-GiDiscoveryResults
+﻿GiDiscoveryResults
 ==================
 
 .. currentmodule:: oci.fleet_software_update.models

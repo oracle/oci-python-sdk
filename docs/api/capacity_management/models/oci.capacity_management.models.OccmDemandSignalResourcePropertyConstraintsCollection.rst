@@ -1,4 +1,4 @@
-OccmDemandSignalResourcePropertyConstraintsCollection
+﻿OccmDemandSignalResourcePropertyConstraintsCollection
 =====================================================
 
 .. currentmodule:: oci.capacity_management.models

@@ -1,4 +1,4 @@
-TaskDetails
+﻿TaskDetails
 ===========
 
 .. currentmodule:: oci.jms.models

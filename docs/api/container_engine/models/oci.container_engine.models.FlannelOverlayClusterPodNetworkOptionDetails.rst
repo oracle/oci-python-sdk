@@ -1,4 +1,4 @@
-FlannelOverlayClusterPodNetworkOptionDetails
+﻿FlannelOverlayClusterPodNetworkOptionDetails
 ============================================
 
 .. currentmodule:: oci.container_engine.models

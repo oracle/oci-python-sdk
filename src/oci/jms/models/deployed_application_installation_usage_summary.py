@@ -40,6 +40,10 @@ class DeployedApplicationInstallationUsageSummary(object):
             The value to assign to the application_type property of this DeployedApplicationInstallationUsageSummary.
         :type application_type: str
 
+        :param labels:
+            The value to assign to the labels property of this DeployedApplicationInstallationUsageSummary.
+        :type labels: list[oci.jms.models.ApplicationLabel]
+
         :param application_source_path:
             The value to assign to the application_source_path property of this DeployedApplicationInstallationUsageSummary.
         :type application_source_path: str
@@ -79,6 +83,7 @@ class DeployedApplicationInstallationUsageSummary(object):
             'fleet_id': 'str',
             'application_name': 'str',
             'application_type': 'str',
+            'labels': 'list[ApplicationLabel]',
             'application_source_path': 'str',
             'is_clustered': 'bool',
             'approximate_java_server_instance_count': 'int',
@@ -94,6 +99,7 @@ class DeployedApplicationInstallationUsageSummary(object):
             'fleet_id': 'fleetId',
             'application_name': 'applicationName',
             'application_type': 'applicationType',
+            'labels': 'labels',
             'application_source_path': 'applicationSourcePath',
             'is_clustered': 'isClustered',
             'approximate_java_server_instance_count': 'approximateJavaServerInstanceCount',
@@ -108,6 +114,7 @@ class DeployedApplicationInstallationUsageSummary(object):
         self._fleet_id = None
         self._application_name = None
         self._application_type = None
+        self._labels = None
         self._application_source_path = None
         self._is_clustered = None
         self._approximate_java_server_instance_count = None
@@ -244,6 +251,30 @@ class DeployedApplicationInstallationUsageSummary(object):
         self._application_type = application_type
 
     @property
+    def labels(self):
+        """
+        Gets the labels of this DeployedApplicationInstallationUsageSummary.
+        The labels assigned to the deployed application installation, ordered by name.
+
+
+        :return: The labels of this DeployedApplicationInstallationUsageSummary.
+        :rtype: list[oci.jms.models.ApplicationLabel]
+        """
+        return self._labels
+
+    @labels.setter
+    def labels(self, labels):
+        """
+        Sets the labels of this DeployedApplicationInstallationUsageSummary.
+        The labels assigned to the deployed application installation, ordered by name.
+
+
+        :param labels: The labels of this DeployedApplicationInstallationUsageSummary.
+        :type: list[oci.jms.models.ApplicationLabel]
+        """
+        self._labels = labels
+
+    @property
     def application_source_path(self):
         """
         Gets the application_source_path of this DeployedApplicationInstallationUsageSummary.
@@ -295,7 +326,7 @@ class DeployedApplicationInstallationUsageSummary(object):
     def approximate_java_server_instance_count(self):
         """
         Gets the approximate_java_server_instance_count of this DeployedApplicationInstallationUsageSummary.
-        The approximate count of Java Server instances running the deployed application installations.
+        The approximate count of Java Server instances running the deployed application installations in the last 24 hours.
 
 
         :return: The approximate_java_server_instance_count of this DeployedApplicationInstallationUsageSummary.
@@ -307,7 +338,7 @@ class DeployedApplicationInstallationUsageSummary(object):
     def approximate_java_server_instance_count(self, approximate_java_server_instance_count):
         """
         Sets the approximate_java_server_instance_count of this DeployedApplicationInstallationUsageSummary.
-        The approximate count of Java Server instances running the deployed application installations.
+        The approximate count of Java Server instances running the deployed application installations in the last 24 hours.
 
 
         :param approximate_java_server_instance_count: The approximate_java_server_instance_count of this DeployedApplicationInstallationUsageSummary.
@@ -319,7 +350,7 @@ class DeployedApplicationInstallationUsageSummary(object):
     def approximate_library_count(self):
         """
         Gets the approximate_library_count of this DeployedApplicationInstallationUsageSummary.
-        The approximate count of libraries in the deployed application.
+        The approximate count of libraries in the deployed application in the last 24 hours.
 
 
         :return: The approximate_library_count of this DeployedApplicationInstallationUsageSummary.
@@ -331,7 +362,7 @@ class DeployedApplicationInstallationUsageSummary(object):
     def approximate_library_count(self, approximate_library_count):
         """
         Sets the approximate_library_count of this DeployedApplicationInstallationUsageSummary.
-        The approximate count of libraries in the deployed application.
+        The approximate count of libraries in the deployed application in the last 24 hours.
 
 
         :param approximate_library_count: The approximate_library_count of this DeployedApplicationInstallationUsageSummary.

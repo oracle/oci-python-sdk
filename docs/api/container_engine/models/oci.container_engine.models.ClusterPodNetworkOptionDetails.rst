@@ -1,4 +1,4 @@
-ClusterPodNetworkOptionDetails
+﻿ClusterPodNetworkOptionDetails
 ==============================
 
 .. currentmodule:: oci.container_engine.models

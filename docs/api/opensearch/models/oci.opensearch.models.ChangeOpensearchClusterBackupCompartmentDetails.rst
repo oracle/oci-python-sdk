@@ -1,4 +1,4 @@
-ChangeOpensearchClusterBackupCompartmentDetails
+﻿ChangeOpensearchClusterBackupCompartmentDetails
 ===============================================
 
 .. currentmodule:: oci.opensearch.models

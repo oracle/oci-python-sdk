@@ -164,6 +164,8 @@ from .precheck_action_summary import PrecheckActionSummary
 from .precheck_fsu_job import PrecheckFsuJob
 from .precheck_fsu_job_summary import PrecheckFsuJobSummary
 from .readiness_check_target_entry import ReadinessCheckTargetEntry
+from .release_version_collection import ReleaseVersionCollection
+from .release_version_summary import ReleaseVersionSummary
 from .remove_fsu_collection_targets_details import RemoveFsuCollectionTargetsDetails
 from .rollback_action import RollbackAction
 from .rollback_action_summary import RollbackActionSummary
@@ -388,6 +390,8 @@ fleet_software_update_type_mapping = {
     "PrecheckFsuJob": PrecheckFsuJob,
     "PrecheckFsuJobSummary": PrecheckFsuJobSummary,
     "ReadinessCheckTargetEntry": ReadinessCheckTargetEntry,
+    "ReleaseVersionCollection": ReleaseVersionCollection,
+    "ReleaseVersionSummary": ReleaseVersionSummary,
     "RemoveFsuCollectionTargetsDetails": RemoveFsuCollectionTargetsDetails,
     "RollbackAction": RollbackAction,
     "RollbackActionSummary": RollbackActionSummary,

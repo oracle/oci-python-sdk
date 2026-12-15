@@ -1,4 +1,4 @@
-ReportQuery
+﻿ReportQuery
 ===========
 
 .. currentmodule:: oci.usage_api.models

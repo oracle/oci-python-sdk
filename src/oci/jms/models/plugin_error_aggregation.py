@@ -27,6 +27,14 @@ class PluginErrorAggregation(object):
     #: This constant has a value of "NO_FLEET"
     REASON_NO_FLEET = "NO_FLEET"
 
+    #: A constant which can be used with the reason property of a PluginErrorAggregation.
+    #: This constant has a value of "UPDATE_PROBLEM"
+    REASON_UPDATE_PROBLEM = "UPDATE_PROBLEM"
+
+    #: A constant which can be used with the reason property of a PluginErrorAggregation.
+    #: This constant has a value of "GENERIC_ERROR"
+    REASON_GENERIC_ERROR = "GENERIC_ERROR"
+
     def __init__(self, **kwargs):
         """
         Initializes a new PluginErrorAggregation object with values from keyword arguments.
@@ -34,7 +42,7 @@ class PluginErrorAggregation(object):
 
         :param reason:
             The value to assign to the reason property of this PluginErrorAggregation.
-            Allowed values for this property are: "REGISTRATION_POLICY", "LOG_RESOURCE_POLICY", "NO_FLEET", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "REGISTRATION_POLICY", "LOG_RESOURCE_POLICY", "NO_FLEET", "UPDATE_PROBLEM", "GENERIC_ERROR", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type reason: str
 
@@ -60,7 +68,7 @@ class PluginErrorAggregation(object):
         **[Required]** Gets the reason of this PluginErrorAggregation.
         Enum that uniquely identifies the plugin error.
 
-        Allowed values for this property are: "REGISTRATION_POLICY", "LOG_RESOURCE_POLICY", "NO_FLEET", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "REGISTRATION_POLICY", "LOG_RESOURCE_POLICY", "NO_FLEET", "UPDATE_PROBLEM", "GENERIC_ERROR", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -79,7 +87,7 @@ class PluginErrorAggregation(object):
         :param reason: The reason of this PluginErrorAggregation.
         :type: str
         """
-        allowed_values = ["REGISTRATION_POLICY", "LOG_RESOURCE_POLICY", "NO_FLEET"]
+        allowed_values = ["REGISTRATION_POLICY", "LOG_RESOURCE_POLICY", "NO_FLEET", "UPDATE_PROBLEM", "GENERIC_ERROR"]
         if not value_allowed_none_or_none_sentinel(reason, allowed_values):
             reason = 'UNKNOWN_ENUM_VALUE'
         self._reason = reason

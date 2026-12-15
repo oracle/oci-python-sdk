@@ -1,4 +1,4 @@
-ExportOpensearchClusterBackupDetails
+﻿ExportOpensearchClusterBackupDetails
 ====================================
 
 .. currentmodule:: oci.opensearch.models

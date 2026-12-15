@@ -1,4 +1,4 @@
-OpenIdConnectDiscovery
+﻿OpenIdConnectDiscovery
 ======================
 
 .. currentmodule:: oci.container_engine.models

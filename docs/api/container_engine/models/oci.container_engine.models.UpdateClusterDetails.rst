@@ -1,4 +1,4 @@
-UpdateClusterDetails
+﻿UpdateClusterDetails
 ====================
 
 .. currentmodule:: oci.container_engine.models

@@ -1,4 +1,4 @@
-UpdateOccmDemandSignalItemDetails
+﻿UpdateOccmDemandSignalItemDetails
 =================================
 
 .. currentmodule:: oci.capacity_management.models

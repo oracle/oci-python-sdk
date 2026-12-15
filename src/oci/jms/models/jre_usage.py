@@ -471,7 +471,7 @@ class JreUsage(object):
     def approximate_installation_count(self):
         """
         Gets the approximate_installation_count of this JreUsage.
-        The approximate count of installations that are installations of this Java Runtime.
+        The approximate count of installations of this Java Runtime in the last 24 hours.
 
 
         :return: The approximate_installation_count of this JreUsage.
@@ -483,7 +483,7 @@ class JreUsage(object):
     def approximate_installation_count(self, approximate_installation_count):
         """
         Sets the approximate_installation_count of this JreUsage.
-        The approximate count of installations that are installations of this Java Runtime.
+        The approximate count of installations of this Java Runtime in the last 24 hours.
 
 
         :param approximate_installation_count: The approximate_installation_count of this JreUsage.
@@ -495,7 +495,7 @@ class JreUsage(object):
     def approximate_application_count(self):
         """
         Gets the approximate_application_count of this JreUsage.
-        The approximate count of the applications running on this Java Runtime.
+        The approximate count of applications running on this Java Runtime in the last 24 hours.
 
 
         :return: The approximate_application_count of this JreUsage.
@@ -507,7 +507,7 @@ class JreUsage(object):
     def approximate_application_count(self, approximate_application_count):
         """
         Sets the approximate_application_count of this JreUsage.
-        The approximate count of the applications running on this Java Runtime.
+        The approximate count of applications running on this Java Runtime in the last 24 hours.
 
 
         :param approximate_application_count: The approximate_application_count of this JreUsage.
@@ -519,7 +519,7 @@ class JreUsage(object):
     def approximate_managed_instance_count(self):
         """
         Gets the approximate_managed_instance_count of this JreUsage.
-        The approximate count of the managed instances that report this Java Runtime.
+        The approximate count of managed instances that report this Java Runtime in the last 24 hours.
 
 
         :return: The approximate_managed_instance_count of this JreUsage.
@@ -531,7 +531,7 @@ class JreUsage(object):
     def approximate_managed_instance_count(self, approximate_managed_instance_count):
         """
         Sets the approximate_managed_instance_count of this JreUsage.
-        The approximate count of the managed instances that report this Java Runtime.
+        The approximate count of managed instances that report this Java Runtime in the last 24 hours.
 
 
         :param approximate_managed_instance_count: The approximate_managed_instance_count of this JreUsage.

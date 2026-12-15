@@ -1,4 +1,4 @@
-NodeError
+﻿NodeError
 =========
 
 .. currentmodule:: oci.container_engine.models

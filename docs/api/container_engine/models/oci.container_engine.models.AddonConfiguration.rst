@@ -1,4 +1,4 @@
-AddonConfiguration
+﻿AddonConfiguration
 ==================
 
 .. currentmodule:: oci.container_engine.models

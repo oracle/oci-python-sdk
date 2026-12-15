@@ -28,9 +28,11 @@ Jms
     oci.jms.models.AnnouncementSummary
     oci.jms.models.ApplicationInstallationUsageSummary
     oci.jms.models.ApplicationInstallationUsageSummaryCollection
+    oci.jms.models.ApplicationLabel
     oci.jms.models.ApplicationUsage
     oci.jms.models.ApplicationUsageCollection
     oci.jms.models.ApplicationWorkItemDetails
+    oci.jms.models.AssignLabelDetails
     oci.jms.models.BasicWorkItemDetails
     oci.jms.models.Blocklist
     oci.jms.models.BlocklistCollection
@@ -44,6 +46,7 @@ Jms
     oci.jms.models.CreateDrsFileDetails
     oci.jms.models.CreateFleetDetails
     oci.jms.models.CreateJmsPluginDetails
+    oci.jms.models.CreateLabelDetails
     oci.jms.models.CreateTaskScheduleDetails
     oci.jms.models.CryptoAnalysisResult
     oci.jms.models.CryptoAnalysisResultCollection
@@ -65,7 +68,10 @@ Jms
     oci.jms.models.DrsTarget
     oci.jms.models.EnableDrsDetails
     oci.jms.models.ExistingInstallationSiteId
+    oci.jms.models.ExportDataDetails
     oci.jms.models.ExportDataFilters
+    oci.jms.models.ExportDataTaskDetails
+    oci.jms.models.ExportLabelsDetails
     oci.jms.models.ExportSetting
     oci.jms.models.ExportStatus
     oci.jms.models.Fleet
@@ -85,6 +91,7 @@ Jms
     oci.jms.models.GenerateAgentDeployScriptDetails
     oci.jms.models.GenerateAgentInstallerConfigurationDetails
     oci.jms.models.GenerateLoadPipelineScriptDetails
+    oci.jms.models.ImportLabelsDetails
     oci.jms.models.InstallationSite
     oci.jms.models.InstallationSiteCollection
     oci.jms.models.InstallationSiteSummary
@@ -120,6 +127,11 @@ Jms
     oci.jms.models.JreUsage
     oci.jms.models.JreUsageCollection
     oci.jms.models.KeySizeAlgorithm
+    oci.jms.models.Label
+    oci.jms.models.LabelCollection
+    oci.jms.models.LabelRule
+    oci.jms.models.LabelRuleSet
+    oci.jms.models.LabelSummary
     oci.jms.models.Lcm
     oci.jms.models.LcmWorkItemDetails
     oci.jms.models.LibraryApplicationUsageCollection
@@ -169,6 +181,7 @@ Jms
     oci.jms.models.TaskSchedule
     oci.jms.models.TaskScheduleCollection
     oci.jms.models.TaskScheduleSummary
+    oci.jms.models.UnassignLabelDetails
     oci.jms.models.UncorrelatedPackageApplicationUsageCollection
     oci.jms.models.UncorrelatedPackageApplicationUsageSummary
     oci.jms.models.UncorrelatedPackageManagedInstanceUsageCollection
@@ -181,6 +194,7 @@ Jms
     oci.jms.models.UpdateFleetAgentConfigurationDetails
     oci.jms.models.UpdateFleetDetails
     oci.jms.models.UpdateJmsPluginDetails
+    oci.jms.models.UpdateLabelDetails
     oci.jms.models.UpdateTaskScheduleDetails
     oci.jms.models.WorkItemCollection
     oci.jms.models.WorkItemDetails

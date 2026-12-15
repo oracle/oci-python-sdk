@@ -1,4 +1,4 @@
-CredentialRotationStatus
+﻿CredentialRotationStatus
 ========================
 
 .. currentmodule:: oci.container_engine.models

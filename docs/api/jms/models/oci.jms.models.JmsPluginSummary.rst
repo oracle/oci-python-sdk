@@ -1,4 +1,4 @@
-JmsPluginSummary
+﻿JmsPluginSummary
 ================
 
 .. currentmodule:: oci.jms.models

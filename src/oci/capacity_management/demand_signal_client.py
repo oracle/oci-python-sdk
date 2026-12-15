@@ -441,9 +441,118 @@ class DemandSignalClient(object):
                 api_reference_link=api_reference_link,
                 required_arguments=required_arguments)
 
+    def create_occm_demand_signal_notification_conf(self, create_occm_demand_signal_notification_conf_details, **kwargs):
+        """
+        This is a post API to create occm demand signal notification configuration.
+        compartmentId is the immutable owning compartment or tenancy and is used for authorization.
+        topicCompartmentId identifies the destination ONS topic's compartment and does not set ownership.
+
+
+        :param oci.capacity_management.models.CreateOccmDemandSignalNotificationConfDetails create_occm_demand_signal_notification_conf_details: (required)
+            The request details for creating occm demand signal notification configuration.
+
+        :param str opc_retry_token: (optional)
+            A token that uniquely identifies a request so it can be retried in case of a timeout or
+            server error without risk of executing that same action again. Retry tokens expire after 24
+            hours, but can be invalidated before then due to conflicting operations. For example, if a resource
+            has been deleted and purged from the system, then a retry of the original creation request
+            might be rejected.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalNotificationConf`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/create_occm_demand_signal_notification_conf.py.html>`__ to see an example of how to use create_occm_demand_signal_notification_conf API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = []
+        resource_path = "/occmDemandSignalNotificationConfs"
+        method = "POST"
+        operation_name = "create_occm_demand_signal_notification_conf"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalNotificationConf/CreateOccmDemandSignalNotificationConf"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_retry_token",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"create_occm_demand_signal_notification_conf got unknown kwargs: {extra_kwargs!r}")
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-retry-token": kwargs.get("opc_retry_token", missing),
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_retry_token_if_needed(header_params)
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                header_params=header_params,
+                body=create_occm_demand_signal_notification_conf_details,
+                response_type="OccmDemandSignalNotificationConf",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                header_params=header_params,
+                body=create_occm_demand_signal_notification_conf_details,
+                response_type="OccmDemandSignalNotificationConf",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
     def delete_occm_demand_signal(self, occm_demand_signal_id, **kwargs):
         """
-        This is a DELETE API which deletes a demand signal with the provided demand signal ocid.
+        Marks the latest demand signal version as deleted. The demand signal, its version history,
+        demand signal items, and delivery schedules are retained.
 
 
         :param str occm_demand_signal_id: (required)
@@ -667,6 +776,328 @@ class DemandSignalClient(object):
                 api_reference_link=api_reference_link,
                 required_arguments=required_arguments)
 
+    def delete_occm_demand_signal_notification_conf(self, occm_demand_signal_notification_conf_id, **kwargs):
+        """
+        Marks the demand signal notification configuration as deleted.
+
+
+        :param str occm_demand_signal_notification_conf_id: (required)
+            The OCID of the demand signal notification configuration.
+
+        :param str if_match: (optional)
+            For optimistic concurrency control. In the PUT or DELETE call
+            for a resource, set the `if-match` parameter to the value of the
+            etag from a previous GET or POST response for that resource.
+            The resource will be updated or deleted only if the etag you
+            provide matches the resource's current etag value.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type None
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/delete_occm_demand_signal_notification_conf.py.html>`__ to see an example of how to use delete_occm_demand_signal_notification_conf API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmDemandSignalNotificationConfId']
+        resource_path = "/occmDemandSignalNotificationConfs/{occmDemandSignalNotificationConfId}"
+        method = "DELETE"
+        operation_name = "delete_occm_demand_signal_notification_conf"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalNotificationConf/DeleteOccmDemandSignalNotificationConf"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "if_match",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"delete_occm_demand_signal_notification_conf got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmDemandSignalNotificationConfId": occm_demand_signal_notification_conf_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "if-match": kwargs.get("if_match", missing),
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def get_occm_capacity_move_request(self, occm_capacity_move_request_id, **kwargs):
+        """
+        Get a saved capacity movement instruction. Confirmed supplied resources are available through the delivery resource LIST filtered by capacityMoveRequestId. Resolve authorization from saved ownership. A missing or unauthorized resource returns NotAuthorizedOrNotFound.
+
+
+        :param str occm_capacity_move_request_id: (required)
+            The identifier of the saved capacity movement request.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmCapacityMoveRequest`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/get_occm_capacity_move_request.py.html>`__ to see an example of how to use get_occm_capacity_move_request API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmCapacityMoveRequestId']
+        resource_path = "/occmCapacityMoveRequests/{occmCapacityMoveRequestId}"
+        method = "GET"
+        operation_name = "get_occm_capacity_move_request"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmCapacityMoveRequest/GetOccmCapacityMoveRequest"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"get_occm_capacity_move_request got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmCapacityMoveRequestId": occm_capacity_move_request_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmCapacityMoveRequest",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmCapacityMoveRequest",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def get_occm_customer_group_config(self, compartment_id, **kwargs):
+        """
+        Gets all configuration entries for the customer group associated with the specified compartment.
+        Each top-level key in the stored configuration is returned as a separate item.
+        This is a read-only configuration endpoint; the configuration has no separate resource OCID.
+
+
+        :param str compartment_id: (required)
+            The ocid of the compartment or tenancy in which resources are to be listed. This will also be used for authorization purposes.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmCustomerGroupConfigCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/get_occm_customer_group_config.py.html>`__ to see an example of how to use get_occm_customer_group_config API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['compartmentId']
+        resource_path = "/occmCustomerGroupConfig"
+        method = "GET"
+        operation_name = "get_occm_customer_group_config"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmCustomerGroupConfigCollection/GetOccmCustomerGroupConfig"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"get_occm_customer_group_config got unknown kwargs: {extra_kwargs!r}")
+
+        query_params = {
+            "compartmentId": compartment_id
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmCustomerGroupConfigCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmCustomerGroupConfigCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
     def get_occm_demand_signal(self, occm_demand_signal_id, **kwargs):
         """
         This is a GET API which gets the detailed information about a specific demand signal.
@@ -773,6 +1204,118 @@ class DemandSignalClient(object):
                 api_reference_link=api_reference_link,
                 required_arguments=required_arguments)
 
+    def get_occm_demand_signal_delivery_fulfillment(self, occm_demand_signal_delivery_id, **kwargs):
+        """
+        Get the fulfillment summary attributed to this delivery schedule. Schedule quantities are informational; customers initiate movement only against an item.
+        Require CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_READ. Resolve compartment and customer ownership
+        from the saved resource identified by the path parameter, never from caller-supplied ownership claims.
+        Allow every existing authorized resource. Missing
+        and unauthorized resources receive NotAuthorizedOrNotFound. Existing item and delivery
+        API contracts are unchanged. Return every summary property with explicit null for an unknown value,
+        never N/A or an invented zero. This GET returns one summary; use the corresponding fulfillment LIST for a paginated collection. No resource history or date breakdown is returned.
+
+
+        :param str occm_demand_signal_delivery_id: (required)
+            The OCID of the demand signal delivery.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalDeliveryFulfillment`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/get_occm_demand_signal_delivery_fulfillment.py.html>`__ to see an example of how to use get_occm_demand_signal_delivery_fulfillment API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmDemandSignalDeliveryId']
+        resource_path = "/occmDemandSignalDeliveryFulfillments/{occmDemandSignalDeliveryId}"
+        method = "GET"
+        operation_name = "get_occm_demand_signal_delivery_fulfillment"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalDeliveryFulfillment/GetOccmDemandSignalDeliveryFulfillment"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"get_occm_demand_signal_delivery_fulfillment got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmDemandSignalDeliveryId": occm_demand_signal_delivery_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryFulfillment",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryFulfillment",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
     def get_occm_demand_signal_item(self, occm_demand_signal_item_id, **kwargs):
         """
         This is a GET API to get the details of a demand signal item resource representing the details of the resource demanded by you.
@@ -873,6 +1416,435 @@ class DemandSignalClient(object):
                 path_params=path_params,
                 header_params=header_params,
                 response_type="OccmDemandSignalItem",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def get_occm_demand_signal_item_fulfillment(self, occm_demand_signal_item_id, **kwargs):
+        """
+        Get the aggregate fulfillment summary for this exact demand signal item version.
+        Require CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_READ. Resolve compartment and customer ownership
+        from the saved resource identified by the path parameter, never from caller-supplied ownership claims.
+        Allow every existing authorized resource. Missing
+        and unauthorized resources receive NotAuthorizedOrNotFound. Existing item and delivery
+        API contracts are unchanged. Return every summary property with explicit null for an unknown value,
+        never N/A or an invented zero. This GET returns one summary; use the corresponding fulfillment LIST for a paginated collection. No resource history or date breakdown is returned.
+
+
+        :param str occm_demand_signal_item_id: (required)
+            The OCID of the demand signal item.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalItemFulfillment`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/get_occm_demand_signal_item_fulfillment.py.html>`__ to see an example of how to use get_occm_demand_signal_item_fulfillment API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmDemandSignalItemId']
+        resource_path = "/occmDemandSignalItemFulfillments/{occmDemandSignalItemId}"
+        method = "GET"
+        operation_name = "get_occm_demand_signal_item_fulfillment"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalItemFulfillment/GetOccmDemandSignalItemFulfillment"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"get_occm_demand_signal_item_fulfillment got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmDemandSignalItemId": occm_demand_signal_item_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalItemFulfillment",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalItemFulfillment",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def get_occm_demand_signal_notification_conf(self, occm_demand_signal_notification_conf_id, **kwargs):
+        """
+        This is a GET API which gets the detailed information about a specific demand signal notification configuration.
+
+
+        :param str occm_demand_signal_notification_conf_id: (required)
+            The OCID of the demand signal notification configuration.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalNotificationConf`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/get_occm_demand_signal_notification_conf.py.html>`__ to see an example of how to use get_occm_demand_signal_notification_conf API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmDemandSignalNotificationConfId']
+        resource_path = "/occmDemandSignalNotificationConfs/{occmDemandSignalNotificationConfId}"
+        method = "GET"
+        operation_name = "get_occm_demand_signal_notification_conf"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalNotificationConf/GetOccmDemandSignalNotificationConf"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"get_occm_demand_signal_notification_conf got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmDemandSignalNotificationConfId": occm_demand_signal_notification_conf_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalNotificationConf",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalNotificationConf",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def list_occm_capacity_move_requests(self, **kwargs):
+        """
+        List saved capacity movement instructions and their current progress. Supply compartmentId for collection
+        listing, or capacityMoveRequestId for an exact single-request lookup without requiring compartmentId.
+        Omitting both parameters returns MissingParameter. Other filters do not replace this scope requirement.
+        For collection listing, authorize CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_INSPECT against the requested
+        compartment. For an ID-only lookup, resolve the persisted owning compartment internally and authorize the
+        same INSPECT permission there; this ownership lookup does not require the caller's DELIVERY_READ permission.
+        Return only the inspect-safe summary collection, not the full GET representation.
+        All supplied filters apply together against persisted customer ownership and saved demand/item relationships.
+        When compartmentId is supplied, a request from another compartment does not match. Query filters never grant
+        access. Unauthorized scopes receive NotAuthorizedOrNotFound. For ID-only
+        lookup, a missing request or unresolvable saved owner also returns NotAuthorizedOrNotFound. Within an authorized
+        scope, no matching request returns 200 with an empty items array.
+        Apply exact capacityMoveRequestId filtering before pagination, so the first page contains at most one summary
+        and has no opc-next-page token. Page tokens bind the complete filter set, including capacityMoveRequestId,
+        compartment scope and sort order; reject reuse with changed filters. Page tokens do not reserve capacity.
+        Each entry represents one movement request with request-wide quantities, even when the request is fulfilled
+        across multiple delivery schedules.
+        Timestamp ranges are optional and inclusive. Supply complete RFC 3339 timestamps with a timezone;
+        date-only values are invalid. Either bound may be omitted; equal bounds are valid. Invalid timestamps
+        or a From bound after To return 400. Compare full instants, including offsets and fractional seconds.
+        Apply all filters before pagination and bind each supplied bound to continuation tokens. Unknown values
+        do not match an explicit bound; omitting a range preserves the existing view and does not set a default window.
+
+
+        :param str compartment_id: (optional)
+            The OCID of the compartment or tenancy in which movement requests are to be listed.
+            Required unless capacityMoveRequestId is supplied. For an ID-only lookup, authorization uses
+            the request's saved owning compartment. When both filters are supplied, the request must
+            belong to the specified compartment.
+
+        :param str capacity_move_request_id: (optional)
+            Filter by the saved capacity movement request identifier.
+
+        :param str occm_demand_signal_id: (optional)
+            Filter by the exact demand signal OCID.
+
+        :param str occm_demand_signal_item_id: (optional)
+            A query parameter to filter the list of demand signal items based on it's OCID.
+
+        :param str lifecycle_state: (optional)
+            Filter by the current capacity movement instruction lifecycle state. Values match OccmCapacityMoveRequestSummary.lifecycleState.
+
+            Allowed values are: "ACCEPTED", "IN_PROGRESS", "SUCCEEDED", "PARTIALLY_SUCCEEDED", "FAILED"
+
+        :param datetime time_created_from: (optional)
+            Inclusive lower bound on the original durable movement-request creation time; match timeCreated at or after this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            An unknown timeCreated does not match an explicit bound. Continuation tokens bind both bounds.
+
+        :param datetime time_created_to: (optional)
+            Inclusive upper bound on the original durable movement-request creation time; match timeCreated at or before this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            An unknown timeCreated does not match an explicit bound. Continuation tokens bind both bounds.
+
+        :param int limit: (optional)
+            The maximum number of items to return.
+
+        :param str page: (optional)
+            A token representing the position at which to start retrieving results. This must come from `opc-next-page` header field of a previous response.
+
+        :param str sort_order: (optional)
+            The sort order to use, either 'ASC' or 'DESC'.
+
+            Allowed values are: "ASC", "DESC"
+
+        :param str sort_by: (optional)
+            Sort by the original record creation time. Equal values use a stable record tie-breaker.
+
+            Allowed values are: "timeCreated"
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmCapacityMoveRequestCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/list_occm_capacity_move_requests.py.html>`__ to see an example of how to use list_occm_capacity_move_requests API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = []
+        resource_path = "/occmCapacityMoveRequests"
+        method = "GET"
+        operation_name = "list_occm_capacity_move_requests"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmCapacityMoveRequestCollection/ListOccmCapacityMoveRequests"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "compartment_id",
+            "capacity_move_request_id",
+            "occm_demand_signal_id",
+            "occm_demand_signal_item_id",
+            "lifecycle_state",
+            "time_created_from",
+            "time_created_to",
+            "limit",
+            "page",
+            "sort_order",
+            "sort_by",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_occm_capacity_move_requests got unknown kwargs: {extra_kwargs!r}")
+
+        if 'lifecycle_state' in kwargs:
+            lifecycle_state_allowed_values = ["ACCEPTED", "IN_PROGRESS", "SUCCEEDED", "PARTIALLY_SUCCEEDED", "FAILED"]
+            if kwargs['lifecycle_state'] not in lifecycle_state_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `lifecycle_state`, must be one of { lifecycle_state_allowed_values }"
+                )
+
+        if 'sort_order' in kwargs:
+            sort_order_allowed_values = ["ASC", "DESC"]
+            if kwargs['sort_order'] not in sort_order_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_order`, must be one of { sort_order_allowed_values }"
+                )
+
+        if 'sort_by' in kwargs:
+            sort_by_allowed_values = ["timeCreated"]
+            if kwargs['sort_by'] not in sort_by_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_by`, must be one of { sort_by_allowed_values }"
+                )
+
+        query_params = {
+            "compartmentId": kwargs.get("compartment_id", missing),
+            "capacityMoveRequestId": kwargs.get("capacity_move_request_id", missing),
+            "occmDemandSignalId": kwargs.get("occm_demand_signal_id", missing),
+            "occmDemandSignalItemId": kwargs.get("occm_demand_signal_item_id", missing),
+            "lifecycleState": kwargs.get("lifecycle_state", missing),
+            "timeCreatedFrom": kwargs.get("time_created_from", missing),
+            "timeCreatedTo": kwargs.get("time_created_to", missing),
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "sortOrder": kwargs.get("sort_order", missing),
+            "sortBy": kwargs.get("sort_by", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmCapacityMoveRequestCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmCapacityMoveRequestCollection",
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
                 operation_name=operation_name,
@@ -1186,6 +2158,873 @@ class DemandSignalClient(object):
                 api_reference_link=api_reference_link,
                 required_arguments=required_arguments)
 
+    def list_occm_demand_signal_delivery_fulfillments(self, **kwargs):
+        """
+        List one coherent current fulfillment summary per matching delivery. Supply compartmentId for
+        collection listing, or occmDemandSignalDeliveryId for an exact lookup without requiring compartmentId.
+        Omitting both returns MissingParameter; other filters do not replace this scope requirement.
+        For an ID-only lookup, resolve the persisted owning compartment internally and authorize
+        CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_INSPECT there. This ownership lookup does not require
+        the caller's DELIVERY_READ permission and returns only an inspect-safe summary collection.
+        With no demand, item or delivery ID filter, include only resources from the latest demand signal versions.
+        Each supplied ID selects that exact saved version, including historical versions; never substitute an ID
+        from a newer version. All filters intersect the saved compartment, customer ownership and relationships.
+        Mismatched relationships do not match. An item filter selects all that item's deliveries; an exact delivery filter returns at most one row.
+        Require CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_INSPECT.
+        Unauthorized scopes receive NotAuthorizedOrNotFound. An ID-only
+        lookup for a missing resource or unresolvable saved owner also returns NotAuthorizedOrNotFound.
+        When compartmentId is supplied, a resource from another compartment does not match.
+        Filters never grant access; an authorized scope with no matches returns 200 with an empty items array.
+        An exact delivery filter is applied before pagination and returns at most one summary without
+        an opc-next-page token. Continuation tokens bind the complete filter set, scope and sorting; reject
+        reuse with changed filters. Default to descending selected resource OCID order (demandSignalItemId for items,
+        demandSignalDeliveryId for deliveries). Each row
+        is coherent, but pages are not a frozen historical snapshot. Unknown status matches no explicit status
+        filter; omitting the filter includes it. Return unknown optional facts as JSON null and known empty
+        systemTags as {}. Quantities, attribution and status follow the corresponding exact-version GET.
+        Delivery quantities are informational; customers request movement only against an item.
+        For resource-ID sorting, each request examines at most 1000 candidates after the cursor
+        and stops when the requested limit is reached. A filtered ID-sorted page may contain fewer
+        results, including zero, and still include opc-next-page. Continue until that header is absent.
+        Quantity sorting calculates and sorts the complete matching result on every request, then
+        applies offset pagination. Unknown quantities sort last in both directions; equal quantities
+        use resource OCID ascending. This can increase latency for large collections. Pages reflect
+        current data rather than a frozen snapshot, so changing quantities may shift rows between pages.
+        Tokens bind the filters, sort field and direction; ID and quantity cursors are not interchangeable.
+        Optional ociCommittedDateFrom and ociCommittedDateTo select an inclusive YYYY-MM-DD range
+        against the latest saved commitment date; timestamps use their UTC calendar date. Either
+        bound may be supplied alone. Reject invalid dates or a from bound after the to bound.
+        Item lists match if any nondeleted delivery falls within the complete range, without
+        narrowing the item's returned quantities. Delivery lists match the selected delivery only.
+        Missing or invalid saved dates do not match an active date filter. Date bounds also bind
+        continuation tokens and intersect all existing filters.
+
+
+        :param str compartment_id: (optional)
+            The owning compartment or tenancy OCID. Required unless occmDemandSignalDeliveryId is supplied.
+            For an ID-only lookup, resolve and authorize the saved owning compartment internally using
+            DELIVERY_INSPECT; the caller does not need DELIVERY_READ. Other filters do not replace this
+            scope requirement. When both parameters are supplied, the resource must belong to this compartment.
+
+        :param str occm_demand_signal_id: (optional)
+            Filter by the exact saved demand signal version OCID.
+
+        :param str occm_demand_signal_item_id: (optional)
+            A query parameter to filter the list of demand signal items based on it's OCID.
+
+        :param str occm_demand_signal_delivery_id: (optional)
+            Filter by the exact saved demand signal delivery OCID.
+
+        :param str status: (optional)
+            Filter by the current fulfillment status. Unknown status matches only when this filter is omitted.
+
+            Allowed values are: "NOT_COMMITTED", "NOT_SUPPLIED", "PARTIALLY_SUPPLIED", "SUPPLIED"
+
+        :param str oci_committed_date_from: (optional)
+            Include commitments on or after this inclusive UTC calendar date (YYYY-MM-DD).
+            Compare against the latest saved delivery timeDelivered. Either bound may be omitted;
+            when both are supplied, ociCommittedDateFrom must not be after ociCommittedDateTo.
+            Item lists match when at least one nondeleted delivery is within the complete range;
+            returned item quantities still cover all deliveries. Unknown or invalid saved dates do not
+            match an active date filter. Delivery lists compare the selected delivery's date.
+
+        :param str oci_committed_date_to: (optional)
+            Include commitments on or before this inclusive UTC calendar date (YYYY-MM-DD).
+            Compare against the latest saved delivery timeDelivered. Either bound may be omitted;
+            when both are supplied, ociCommittedDateFrom must not be after ociCommittedDateTo.
+            Item lists match when at least one nondeleted delivery is within the complete range;
+            returned item quantities still cover all deliveries. Unknown or invalid saved dates do not
+            match an active date filter. Delivery lists compare the selected delivery's date.
+
+        :param int limit: (optional)
+            The maximum number of items to return.
+
+        :param str page: (optional)
+            A token representing the position at which to start retrieving results. This must come from `opc-next-page` header field of a previous response.
+
+        :param str sort_order: (optional)
+            The sort order to use, either 'ASC' or 'DESC'.
+
+            Allowed values are: "ASC", "DESC"
+
+        :param str sort_by: (optional)
+            Sort by the selected resource OCID or a fulfillment quantity. Quantity sorts use numeric
+            order, place unknown values last for ASC and DESC, and break ties by resource OCID ascending.
+            Quantity sorts calculate the full matching result on each page; prefer ID sorting for lower latency.
+            The default sort order is DESC.
+
+            Allowed values are: "demandSignalDeliveryId", "ociCommittedQuantity", "requestableQuantity", "pendingSupplyQuantity", "suppliedQuantity", "remainingQuantity", "delayedQuantity", "overdueQuantity"
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalDeliveryFulfillmentCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/list_occm_demand_signal_delivery_fulfillments.py.html>`__ to see an example of how to use list_occm_demand_signal_delivery_fulfillments API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = []
+        resource_path = "/occmDemandSignalDeliveryFulfillments"
+        method = "GET"
+        operation_name = "list_occm_demand_signal_delivery_fulfillments"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalDeliveryFulfillmentCollection/ListOccmDemandSignalDeliveryFulfillments"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "compartment_id",
+            "occm_demand_signal_id",
+            "occm_demand_signal_item_id",
+            "occm_demand_signal_delivery_id",
+            "status",
+            "oci_committed_date_from",
+            "oci_committed_date_to",
+            "limit",
+            "page",
+            "sort_order",
+            "sort_by",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_occm_demand_signal_delivery_fulfillments got unknown kwargs: {extra_kwargs!r}")
+
+        if 'status' in kwargs:
+            status_allowed_values = ["NOT_COMMITTED", "NOT_SUPPLIED", "PARTIALLY_SUPPLIED", "SUPPLIED"]
+            if kwargs['status'] not in status_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `status`, must be one of { status_allowed_values }"
+                )
+
+        if 'sort_order' in kwargs:
+            sort_order_allowed_values = ["ASC", "DESC"]
+            if kwargs['sort_order'] not in sort_order_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_order`, must be one of { sort_order_allowed_values }"
+                )
+
+        if 'sort_by' in kwargs:
+            sort_by_allowed_values = ["demandSignalDeliveryId", "ociCommittedQuantity", "requestableQuantity", "pendingSupplyQuantity", "suppliedQuantity", "remainingQuantity", "delayedQuantity", "overdueQuantity"]
+            if kwargs['sort_by'] not in sort_by_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_by`, must be one of { sort_by_allowed_values }"
+                )
+
+        query_params = {
+            "compartmentId": kwargs.get("compartment_id", missing),
+            "occmDemandSignalId": kwargs.get("occm_demand_signal_id", missing),
+            "occmDemandSignalItemId": kwargs.get("occm_demand_signal_item_id", missing),
+            "occmDemandSignalDeliveryId": kwargs.get("occm_demand_signal_delivery_id", missing),
+            "status": kwargs.get("status", missing),
+            "ociCommittedDateFrom": kwargs.get("oci_committed_date_from", missing),
+            "ociCommittedDateTo": kwargs.get("oci_committed_date_to", missing),
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "sortOrder": kwargs.get("sort_order", missing),
+            "sortBy": kwargs.get("sort_by", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryFulfillmentCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryFulfillmentCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def list_occm_demand_signal_delivery_holding_availabilities(self, compartment_id, **kwargs):
+        """
+        List physical holding entries with positive holdingQuantity, including expired entries that still
+        contain capacity. Pending and requestable balances are provided by fulfillment; customers request
+        movement against an item, not a holding entry.
+        Read current allocation quantity, physical arrival, source location, reported update time and stored
+        expiry from OCCM_PARTNER_ALLOCATION. Read commitment from the associated saved Kiev delivery
+        timeDelivered. Derive expiryIntervalInDays as complete elapsed days between the later of arrival
+        and commitment and the stored expiry, discarding partial days; missing inputs produce null.
+        Return stored expiry directly without applying a 30/45-day formula.
+        compartmentId is required. With no item or delivery filter, return all matching entries in that
+        compartment. An item filter includes entries across that item's deliveries; a delivery filter
+        selects entries for that delivery. Supplied demand, item and delivery filters all apply together
+        to the saved relationships and never grant access. Require CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_INSPECT
+        and enforce saved customer ownership and server-controlled feature entitlement. Never-enabled
+        customer groups receive NotAuthorizedOrNotFound.
+        All scopes use the same paginated response. Bind continuation tokens to the authorized scope,
+        filters and sort order; tokens do not reserve capacity. Default to timeExpires ASC (earliest expiration first), with
+        unknown sort values last and an internal stable tie-breaker. Return unknown optional facts as JSON null.
+        Timestamp ranges are optional and inclusive. Supply complete RFC 3339 timestamps with a timezone;
+        date-only values are invalid. Either bound may be omitted; equal bounds are valid. Invalid timestamps
+        or a From bound after To return 400. Compare full instants, including offsets and fractional seconds.
+        Apply all filters before pagination and bind each supplied bound to continuation tokens. Missing physical availability returns 500; unknown optional expiry does not match an explicit bound; omitting a range preserves the existing view and does not set a default window.
+
+
+        :param str compartment_id: (required)
+            The ocid of the compartment or tenancy in which resources are to be listed. This will also be used for authorization purposes.
+
+        :param str occm_demand_signal_id: (optional)
+            Filter by the exact saved demand signal OCID. Intersects every other filter.
+
+        :param str occm_demand_signal_item_id: (optional)
+            A query parameter to filter the list of demand signal items based on it's OCID.
+
+        :param str occm_demand_signal_delivery_id: (optional)
+            Filter by the exact saved delivery OCID. Intersects every other filter.
+
+        :param datetime time_available_from: (optional)
+            Inclusive lower bound on the actual physical holding arrival time; match timeAvailable at or after this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            A missing saved timeAvailable is an internal data error and returns 500. Continuation tokens bind both bounds.
+
+        :param datetime time_available_to: (optional)
+            Inclusive upper bound on the actual physical holding arrival time; match timeAvailable at or before this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            A missing saved timeAvailable is an internal data error and returns 500. Continuation tokens bind both bounds.
+
+        :param datetime time_expires_from: (optional)
+            Inclusive lower bound on the customer acceptance cutoff; match timeExpires at or after this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            An unknown timeExpires does not match an explicit bound. Continuation tokens bind both bounds.
+
+        :param datetime time_expires_to: (optional)
+            Inclusive upper bound on the customer acceptance cutoff; match timeExpires at or before this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            An unknown timeExpires does not match an explicit bound. Continuation tokens bind both bounds.
+
+        :param int limit: (optional)
+            The maximum number of items to return.
+
+        :param str page: (optional)
+            A token representing the position at which to start retrieving results. This must come from `opc-next-page` header field of a previous response.
+
+        :param str sort_order: (optional)
+            Sort direction. Defaults to ascending so the earliest expirations appear first. Unknown values sort last in both directions.
+
+            Allowed values are: "ASC", "DESC"
+
+        :param str sort_by: (optional)
+            Sort by a customer-visible holding timestamp or holdingQuantity. Defaults to earliest expiry first.
+            Unknown values sort last in either direction; equal values use a stable internal entry tie-breaker.
+
+            Allowed values are: "timeAvailable", "timeExpires", "timeUpdated", "timeOciCommitted", "holdingQuantity"
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalDeliveryHoldingAvailabilityCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/list_occm_demand_signal_delivery_holding_availabilities.py.html>`__ to see an example of how to use list_occm_demand_signal_delivery_holding_availabilities API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['compartmentId']
+        resource_path = "/occmDemandSignalDeliveryHoldingAvailabilities"
+        method = "GET"
+        operation_name = "list_occm_demand_signal_delivery_holding_availabilities"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalDeliveryHoldingAvailabilityCollection/ListOccmDemandSignalDeliveryHoldingAvailabilities"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "occm_demand_signal_id",
+            "occm_demand_signal_item_id",
+            "occm_demand_signal_delivery_id",
+            "time_available_from",
+            "time_available_to",
+            "time_expires_from",
+            "time_expires_to",
+            "limit",
+            "page",
+            "sort_order",
+            "sort_by",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_occm_demand_signal_delivery_holding_availabilities got unknown kwargs: {extra_kwargs!r}")
+
+        if 'sort_order' in kwargs:
+            sort_order_allowed_values = ["ASC", "DESC"]
+            if kwargs['sort_order'] not in sort_order_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_order`, must be one of { sort_order_allowed_values }"
+                )
+
+        if 'sort_by' in kwargs:
+            sort_by_allowed_values = ["timeAvailable", "timeExpires", "timeUpdated", "timeOciCommitted", "holdingQuantity"]
+            if kwargs['sort_by'] not in sort_by_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_by`, must be one of { sort_by_allowed_values }"
+                )
+
+        query_params = {
+            "compartmentId": compartment_id,
+            "occmDemandSignalId": kwargs.get("occm_demand_signal_id", missing),
+            "occmDemandSignalItemId": kwargs.get("occm_demand_signal_item_id", missing),
+            "occmDemandSignalDeliveryId": kwargs.get("occm_demand_signal_delivery_id", missing),
+            "timeAvailableFrom": kwargs.get("time_available_from", missing),
+            "timeAvailableTo": kwargs.get("time_available_to", missing),
+            "timeExpiresFrom": kwargs.get("time_expires_from", missing),
+            "timeExpiresTo": kwargs.get("time_expires_to", missing),
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "sortOrder": kwargs.get("sort_order", missing),
+            "sortBy": kwargs.get("sort_by", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryHoldingAvailabilityCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryHoldingAvailabilityCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def list_occm_demand_signal_delivery_resources(self, compartment_id, **kwargs):
+        """
+        List one historical entry per resource in each confirmed supply event. Resource IDs may repeat across events. Resource-specific details are returned in
+        resourceProperties; its keys vary by resource type and are not filterable. Returned resource and location
+        details are inspect-safe customer summaries. Filter by demand signal, item, delivery, movement request, region or availability
+        domain; all supplied filters apply together against saved ownership and attribution. Results are restricted to
+        persisted customer ownership. Query filters never grant access. Never-enabled customer groups receive
+        NotAuthorizedOrNotFound. Page tokens bind the query scope and sort order and do not reserve capacity.
+        Sort by actual timeSupplied, defaulting to DESC; equal values use a stable internal record tie-breaker.
+        Timestamp ranges are optional and inclusive. Supply complete RFC 3339 timestamps with a timezone;
+        date-only values are invalid. Either bound may be omitted; equal bounds are valid. Invalid timestamps
+        or a From bound after To return 400. Compare full instants, including offsets and fractional seconds.
+        Apply all filters before pagination and bind each supplied bound to continuation tokens. Missing saved supply times return 500; omitting a range preserves the existing view and does not set a default window.
+
+
+        :param str compartment_id: (required)
+            The ocid of the compartment or tenancy in which resources are to be listed. This will also be used for authorization purposes.
+
+        :param str occm_demand_signal_id: (optional)
+            Filter by the exact saved demand signal OCID, intersecting compartment and all other filters.
+
+        :param str occm_demand_signal_item_id: (optional)
+            A query parameter to filter the list of demand signal items based on it's OCID.
+
+        :param str occm_demand_signal_delivery_id: (optional)
+            Filter by the exact demand signal delivery OCID attributed to the supplied resource.
+
+        :param str capacity_move_request_id: (optional)
+            Filter by the saved capacity movement request identifier.
+
+        :param str region: (optional)
+            Filter by the exact region where the resource became available to the customer.
+
+        :param str availability_domain: (optional)
+            Filter by the exact customer-visible availability domain of the supplied resource.
+
+        :param datetime time_supplied_from: (optional)
+            Inclusive lower bound on the actual time a resource became available to the customer; match timeSupplied at or after this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            A missing saved timeSupplied is an internal data error and returns 500. Continuation tokens bind both bounds.
+
+        :param datetime time_supplied_to: (optional)
+            Inclusive upper bound on the actual time a resource became available to the customer; match timeSupplied at or before this instant.
+            Supply an RFC 3339 timestamp with a timezone. Date-only values are invalid. Either bound may be
+            omitted; equal bounds are valid. An invalid timestamp or a From bound after To returns 400.
+            Compare timestamp instants before pagination.
+            A missing saved timeSupplied is an internal data error and returns 500. Continuation tokens bind both bounds.
+
+        :param int limit: (optional)
+            The maximum number of items to return.
+
+        :param str page: (optional)
+            A token representing the position at which to start retrieving results. This must come from `opc-next-page` header field of a previous response.
+
+        :param str sort_order: (optional)
+            The sort order to use, either 'ASC' or 'DESC'.
+
+            Allowed values are: "ASC", "DESC"
+
+        :param str sort_by: (optional)
+            Sort by the actual time the resource became available to the customer. Equal values use a stable internal record tie-breaker.
+
+            Allowed values are: "timeSupplied"
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalDeliveryResourceCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/list_occm_demand_signal_delivery_resources.py.html>`__ to see an example of how to use list_occm_demand_signal_delivery_resources API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['compartmentId']
+        resource_path = "/occmDemandSignalDeliveryResources"
+        method = "GET"
+        operation_name = "list_occm_demand_signal_delivery_resources"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalDeliveryResourceCollection/ListOccmDemandSignalDeliveryResources"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "occm_demand_signal_id",
+            "occm_demand_signal_item_id",
+            "occm_demand_signal_delivery_id",
+            "capacity_move_request_id",
+            "region",
+            "availability_domain",
+            "time_supplied_from",
+            "time_supplied_to",
+            "limit",
+            "page",
+            "sort_order",
+            "sort_by",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_occm_demand_signal_delivery_resources got unknown kwargs: {extra_kwargs!r}")
+
+        if 'sort_order' in kwargs:
+            sort_order_allowed_values = ["ASC", "DESC"]
+            if kwargs['sort_order'] not in sort_order_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_order`, must be one of { sort_order_allowed_values }"
+                )
+
+        if 'sort_by' in kwargs:
+            sort_by_allowed_values = ["timeSupplied"]
+            if kwargs['sort_by'] not in sort_by_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_by`, must be one of { sort_by_allowed_values }"
+                )
+
+        query_params = {
+            "compartmentId": compartment_id,
+            "occmDemandSignalId": kwargs.get("occm_demand_signal_id", missing),
+            "occmDemandSignalItemId": kwargs.get("occm_demand_signal_item_id", missing),
+            "occmDemandSignalDeliveryId": kwargs.get("occm_demand_signal_delivery_id", missing),
+            "capacityMoveRequestId": kwargs.get("capacity_move_request_id", missing),
+            "region": kwargs.get("region", missing),
+            "availabilityDomain": kwargs.get("availability_domain", missing),
+            "timeSuppliedFrom": kwargs.get("time_supplied_from", missing),
+            "timeSuppliedTo": kwargs.get("time_supplied_to", missing),
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "sortOrder": kwargs.get("sort_order", missing),
+            "sortBy": kwargs.get("sort_by", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryResourceCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalDeliveryResourceCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def list_occm_demand_signal_item_fulfillments(self, **kwargs):
+        """
+        List one coherent current fulfillment summary per matching item. Supply compartmentId for
+        collection listing, or occmDemandSignalItemId for an exact lookup without requiring compartmentId.
+        Omitting both returns MissingParameter; other filters do not replace this scope requirement.
+        For an ID-only lookup, resolve the persisted owning compartment internally and authorize
+        CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_INSPECT there. This ownership lookup does not require
+        the caller's DELIVERY_READ permission and returns only an inspect-safe summary collection.
+        With no demand, item or delivery ID filter, include only resources from the latest demand signal versions.
+        Each supplied ID selects that exact saved version, including historical versions; never substitute an ID
+        from a newer version. All filters intersect the saved compartment, customer ownership and relationships.
+        Mismatched relationships do not match. An exact item filter returns at most one row.
+        Require CONTROL_CENTER_DEMAND_SIGNAL_DELIVERY_INSPECT.
+        Unauthorized scopes receive NotAuthorizedOrNotFound. An ID-only
+        lookup for a missing resource or unresolvable saved owner also returns NotAuthorizedOrNotFound.
+        When compartmentId is supplied, a resource from another compartment does not match.
+        Filters never grant access; an authorized scope with no matches returns 200 with an empty items array.
+        An exact item filter is applied before pagination and returns at most one summary without
+        an opc-next-page token. Continuation tokens bind the complete filter set, scope and sorting; reject
+        reuse with changed filters. Default to descending selected resource OCID order (demandSignalItemId for items,
+        demandSignalDeliveryId for deliveries). Each row
+        is coherent, but pages are not a frozen historical snapshot. Unknown status matches no explicit status
+        filter; omitting the filter includes it. Return unknown optional facts as JSON null and known empty
+        systemTags as {}. Quantities, attribution and status follow the corresponding exact-version GET.
+        Delivery quantities are informational; customers request movement only against an item.
+        For resource-ID sorting, each request examines at most 1000 candidates after the cursor
+        and stops when the requested limit is reached. A filtered ID-sorted page may contain fewer
+        results, including zero, and still include opc-next-page. Continue until that header is absent.
+        Quantity sorting calculates and sorts the complete matching result on every request, then
+        applies offset pagination. Unknown quantities sort last in both directions; equal quantities
+        use resource OCID ascending. This can increase latency for large collections. Pages reflect
+        current data rather than a frozen snapshot, so changing quantities may shift rows between pages.
+        Tokens bind the filters, sort field and direction; ID and quantity cursors are not interchangeable.
+        Optional ociCommittedDateFrom and ociCommittedDateTo select an inclusive YYYY-MM-DD range
+        against the latest saved commitment date; timestamps use their UTC calendar date. Either
+        bound may be supplied alone. Reject invalid dates or a from bound after the to bound.
+        Item lists match if any nondeleted delivery falls within the complete range, without
+        narrowing the item's returned quantities. Delivery lists match the selected delivery only.
+        Missing or invalid saved dates do not match an active date filter. Date bounds also bind
+        continuation tokens and intersect all existing filters.
+
+
+        :param str compartment_id: (optional)
+            The owning compartment or tenancy OCID. Required unless occmDemandSignalItemId is supplied.
+            For an ID-only lookup, resolve and authorize the saved owning compartment internally using
+            DELIVERY_INSPECT; the caller does not need DELIVERY_READ. Other filters do not replace this
+            scope requirement. When both parameters are supplied, the resource must belong to this compartment.
+
+        :param str occm_demand_signal_id: (optional)
+            Filter by the exact saved demand signal version OCID.
+
+        :param str occm_demand_signal_item_id: (optional)
+            A query parameter to filter the list of demand signal items based on it's OCID.
+
+        :param str status: (optional)
+            Filter by the current fulfillment status. Unknown status matches only when this filter is omitted.
+
+            Allowed values are: "NOT_COMMITTED", "NOT_SUPPLIED", "PARTIALLY_SUPPLIED", "SUPPLIED"
+
+        :param str oci_committed_date_from: (optional)
+            Include commitments on or after this inclusive UTC calendar date (YYYY-MM-DD).
+            Compare against the latest saved delivery timeDelivered. Either bound may be omitted;
+            when both are supplied, ociCommittedDateFrom must not be after ociCommittedDateTo.
+            Item lists match when at least one nondeleted delivery is within the complete range;
+            returned item quantities still cover all deliveries. Unknown or invalid saved dates do not
+            match an active date filter. Delivery lists compare the selected delivery's date.
+
+        :param str oci_committed_date_to: (optional)
+            Include commitments on or before this inclusive UTC calendar date (YYYY-MM-DD).
+            Compare against the latest saved delivery timeDelivered. Either bound may be omitted;
+            when both are supplied, ociCommittedDateFrom must not be after ociCommittedDateTo.
+            Item lists match when at least one nondeleted delivery is within the complete range;
+            returned item quantities still cover all deliveries. Unknown or invalid saved dates do not
+            match an active date filter. Delivery lists compare the selected delivery's date.
+
+        :param int limit: (optional)
+            The maximum number of items to return.
+
+        :param str page: (optional)
+            A token representing the position at which to start retrieving results. This must come from `opc-next-page` header field of a previous response.
+
+        :param str sort_order: (optional)
+            The sort order to use, either 'ASC' or 'DESC'.
+
+            Allowed values are: "ASC", "DESC"
+
+        :param str sort_by: (optional)
+            Sort by the selected resource OCID or a fulfillment quantity. Quantity sorts use numeric
+            order, place unknown values last for ASC and DESC, and break ties by resource OCID ascending.
+            Quantity sorts calculate the full matching result on each page; prefer ID sorting for lower latency.
+            The default sort order is DESC.
+
+            Allowed values are: "demandSignalItemId", "ociCommittedQuantity", "requestableQuantity", "pendingSupplyQuantity", "suppliedQuantity", "remainingQuantity", "delayedQuantity", "overdueQuantity"
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalItemFulfillmentCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/list_occm_demand_signal_item_fulfillments.py.html>`__ to see an example of how to use list_occm_demand_signal_item_fulfillments API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = []
+        resource_path = "/occmDemandSignalItemFulfillments"
+        method = "GET"
+        operation_name = "list_occm_demand_signal_item_fulfillments"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalItemFulfillmentCollection/ListOccmDemandSignalItemFulfillments"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "compartment_id",
+            "occm_demand_signal_id",
+            "occm_demand_signal_item_id",
+            "status",
+            "oci_committed_date_from",
+            "oci_committed_date_to",
+            "limit",
+            "page",
+            "sort_order",
+            "sort_by",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_occm_demand_signal_item_fulfillments got unknown kwargs: {extra_kwargs!r}")
+
+        if 'status' in kwargs:
+            status_allowed_values = ["NOT_COMMITTED", "NOT_SUPPLIED", "PARTIALLY_SUPPLIED", "SUPPLIED"]
+            if kwargs['status'] not in status_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `status`, must be one of { status_allowed_values }"
+                )
+
+        if 'sort_order' in kwargs:
+            sort_order_allowed_values = ["ASC", "DESC"]
+            if kwargs['sort_order'] not in sort_order_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_order`, must be one of { sort_order_allowed_values }"
+                )
+
+        if 'sort_by' in kwargs:
+            sort_by_allowed_values = ["demandSignalItemId", "ociCommittedQuantity", "requestableQuantity", "pendingSupplyQuantity", "suppliedQuantity", "remainingQuantity", "delayedQuantity", "overdueQuantity"]
+            if kwargs['sort_by'] not in sort_by_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_by`, must be one of { sort_by_allowed_values }"
+                )
+
+        query_params = {
+            "compartmentId": kwargs.get("compartment_id", missing),
+            "occmDemandSignalId": kwargs.get("occm_demand_signal_id", missing),
+            "occmDemandSignalItemId": kwargs.get("occm_demand_signal_item_id", missing),
+            "status": kwargs.get("status", missing),
+            "ociCommittedDateFrom": kwargs.get("oci_committed_date_from", missing),
+            "ociCommittedDateTo": kwargs.get("oci_committed_date_to", missing),
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "sortOrder": kwargs.get("sort_order", missing),
+            "sortBy": kwargs.get("sort_by", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalItemFulfillmentCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalItemFulfillmentCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
     def list_occm_demand_signal_items(self, compartment_id, **kwargs):
         """
         This API will list the detailed information about the resources demanded as part of the demand signal.
@@ -1349,6 +3188,187 @@ class DemandSignalClient(object):
                 api_reference_link=api_reference_link,
                 required_arguments=required_arguments)
 
+    def list_occm_demand_signal_notification_confs(self, compartment_id, **kwargs):
+        """
+        Lists notification configurations in the required owning compartment or tenancy, compartmentId.
+        Authorize INSPECT against compartmentId and return only configurations with that saved ownership.
+        Other filters, including topicId, intersect with this scope and do not grant access.
+        topicCompartmentId is the destination topic's compartment, not the configuration's ownership scope.
+        Configurations have no user-assigned name or displayName, so name-based filtering is not exposed.
+        Use the topicId filter to select configurations within the required owning compartment.
+        notificationType describes the events the configuration publishes.
+        Apply filters before pagination and bind continuation tokens to compartmentId and all supplied filters.
+
+
+        :param str compartment_id: (required)
+            The ocid of the compartment or tenancy in which resources are to be listed. This will also be used for authorization purposes.
+
+        :param str topic_id: (optional)
+            Filter notification configurations by the notification topic OCID.
+
+        :param str notification_type: (optional)
+            Filter notification configurations by the notification type.
+
+            Allowed values are: "CAPACITY_AVAILABLE", "DELIVERY_SCHEDULE_UPDATES", "DEMAND_SIGNAL_ITEM_UPDATES", "DEMAND_SIGNAL_UPDATES"
+
+        :param str lifecycle_state: (optional)
+            Filter notification configurations by lifecycle state.
+            When omitted, return configurations in all lifecycle states.
+
+            Allowed values are: "ACTIVE", "CREATING", "DELETED"
+
+        :param int limit: (optional)
+            The maximum number of items to return.
+
+        :param str page: (optional)
+            A token representing the position at which to start retrieving results. This must come from `opc-next-page` header field of a previous response.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param str sort_order: (optional)
+            The sort order to use, either 'ASC' or 'DESC'.
+
+            Allowed values are: "ASC", "DESC"
+
+        :param str sort_by: (optional)
+            The field to sort by. Defaults to timeCreated.
+            The default sort order for either timestamp is DESC, newest first.
+
+            Allowed values are: "timeCreated", "timeUpdated"
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalNotificationConfCollection`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/list_occm_demand_signal_notification_confs.py.html>`__ to see an example of how to use list_occm_demand_signal_notification_confs API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['compartmentId']
+        resource_path = "/occmDemandSignalNotificationConfs"
+        method = "GET"
+        operation_name = "list_occm_demand_signal_notification_confs"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalNotificationConf/ListOccmDemandSignalNotificationConfs"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "topic_id",
+            "notification_type",
+            "lifecycle_state",
+            "limit",
+            "page",
+            "opc_request_id",
+            "sort_order",
+            "sort_by"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"list_occm_demand_signal_notification_confs got unknown kwargs: {extra_kwargs!r}")
+
+        if 'notification_type' in kwargs:
+            notification_type_allowed_values = ["CAPACITY_AVAILABLE", "DELIVERY_SCHEDULE_UPDATES", "DEMAND_SIGNAL_ITEM_UPDATES", "DEMAND_SIGNAL_UPDATES"]
+            if kwargs['notification_type'] not in notification_type_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `notification_type`, must be one of { notification_type_allowed_values }"
+                )
+
+        if 'lifecycle_state' in kwargs:
+            lifecycle_state_allowed_values = ["ACTIVE", "CREATING", "DELETED"]
+            if kwargs['lifecycle_state'] not in lifecycle_state_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `lifecycle_state`, must be one of { lifecycle_state_allowed_values }"
+                )
+
+        if 'sort_order' in kwargs:
+            sort_order_allowed_values = ["ASC", "DESC"]
+            if kwargs['sort_order'] not in sort_order_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_order`, must be one of { sort_order_allowed_values }"
+                )
+
+        if 'sort_by' in kwargs:
+            sort_by_allowed_values = ["timeCreated", "timeUpdated"]
+            if kwargs['sort_by'] not in sort_by_allowed_values:
+                raise ValueError(
+                    f"Invalid value for `sort_by`, must be one of { sort_by_allowed_values }"
+                )
+
+        query_params = {
+            "compartmentId": compartment_id,
+            "topicId": kwargs.get("topic_id", missing),
+            "notificationType": kwargs.get("notification_type", missing),
+            "lifecycleState": kwargs.get("lifecycle_state", missing),
+            "limit": kwargs.get("limit", missing),
+            "page": kwargs.get("page", missing),
+            "sortOrder": kwargs.get("sort_order", missing),
+            "sortBy": kwargs.get("sort_by", missing)
+        }
+        query_params = {k: v for (k, v) in six.iteritems(query_params) if v is not missing and v is not None}
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalNotificationConfCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                query_params=query_params,
+                header_params=header_params,
+                response_type="OccmDemandSignalNotificationConfCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
     def list_occm_demand_signals(self, compartment_id, **kwargs):
         """
         This GET call is used to list all demand signals within the compartment passed as a query parameter.
@@ -1361,7 +3381,8 @@ class DemandSignalClient(object):
             A query parameter to filter the list of demand signals based on it's OCID.
 
         :param str lifecycle_details: (optional)
-            A query parameter to filter the list of demand signals based on its state.
+            Optional query parameter to filter the list of demand signals based on its state.
+            If not provided, list results are not filtered by lifecycleDetails.
 
         :param str display_name: (optional)
             A filter to return only the resources that match the entire display name. The match is not case sensitive.
@@ -1497,6 +3518,244 @@ class DemandSignalClient(object):
                 query_params=query_params,
                 header_params=header_params,
                 response_type="OccmDemandSignalCollection",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def request_occm_capacity_move(self, occm_demand_signal_item_id, request_occm_capacity_move_details, **kwargs):
+        """
+        Synchronously create a durable movement instruction for a positive quantity against one existing demand signal item. Atomically persist the immutable instruction, protected claim and recoverable dispatch intent before returning 201. Reconstruct the original creation response from immutable saved facts for equivalent retries. The instruction is fully created and immediately readable through GetOccmCapacityMoveRequest when the response is returned. Return its complete resource representation and absolute resource URI in Location and Content-Location. Creation does not wait for partner acceptance or physical movement, which are subsequent business lifecycle transitions. Use the handover SLA defined in the existing allocation tables. Track business progress using capacityMoveRequestId and the instruction GET API. At admission, recompute the authoritative item-level requestableQuantity using current eligibility, expiry and every saved outstanding claim, including claims awaiting CCMS attribution. Check requestedQuantity against that value and protect it in the same transaction as instruction creation. Raw holdingQuantity totals and only the known delivery requestable totals are not admission limits. Reject excessive requests in full without creating a request or clipping quantity. Saving the claim immediately contributes to the item's pendingSupplyQuantity and reduces its requestableQuantity, before partner acceptance. Other unclaimed item capacity remains requestable. Same-token equivalent retries return the original 201 response, resource representation, resource URI, ETag, ID and creation time; changed instructions conflict. Echo the current opc-request-id for each attempt. Never release protection on timeout or uncertain outcomes. Persisted ownership and the operation's authorization are required. Return every response field, using JSON null for unknown optional values. The client cannot choose schedules, PORs, destination overrides or dates.
+
+
+        :param str occm_demand_signal_item_id: (required)
+            The OCID of the demand signal item.
+
+        :param oci.capacity_management.models.RequestOccmCapacityMoveDetails request_occm_capacity_move_details: (required)
+            The positive quantity requested from this item.
+
+        :param str opc_retry_token: (optional)
+            A token that uniquely identifies a request so it can be retried in case of a timeout or
+            server error without risk of executing that same action again. Retry tokens expire after 24
+            hours, but can be invalidated before then due to conflicting operations. For example, if a resource
+            has been deleted and purged from the system, then a retry of the original creation request
+            might be rejected.
+
+        :param str if_match: (optional)
+            Optional strong ETag from GetOccmDemandSignalItem covering the unchanged demand signal item representation. This ETag does not represent fulfillment availability. A stale new submission fails with NoEtagMatch. Revalidate current eligible holding quantity and protected claims atomically at admission, whether or not this header is supplied. Resolve equivalent retry identity before applying a new admission precondition, with current authorization rechecked.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmCapacityMoveRequest`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/request_occm_capacity_move.py.html>`__ to see an example of how to use request_occm_capacity_move API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmDemandSignalItemId']
+        resource_path = "/occmDemandSignalItems/{occmDemandSignalItemId}/actions/requestCapacityMove"
+        method = "POST"
+        operation_name = "request_occm_capacity_move"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmCapacityMoveRequest/RequestOccmCapacityMove"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_retry_token",
+            "if_match",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"request_occm_capacity_move got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmDemandSignalItemId": occm_demand_signal_item_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-retry-token": kwargs.get("opc_retry_token", missing),
+            "if-match": kwargs.get("if_match", missing),
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_retry_token_if_needed(header_params)
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                body=request_occm_capacity_move_details,
+                response_type="OccmCapacityMoveRequest",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                body=request_occm_capacity_move_details,
+                response_type="OccmCapacityMoveRequest",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def send_test_notification(self, send_test_notification_details, **kwargs):
+        """
+        Sends a test notification to the destination topic saved in the specified notification configuration.
+        Requires CONTROL_CENTER_DEMAND_SIGNAL_NOTIFICATION_CONF_READ in the configuration's saved compartmentId.
+        Reads the saved configuration without modifying it; sending a test notification does not require UPDATE permission.
+        Resolve ownership internally and check READ against that saved owner.
+        Derive the target-tenancyId header from the same saved owner. Request-supplied compartment or topic values
+        do not change the authorization scope. A missing configuration or unresolvable owner returns NotAuthorizedOrNotFound.
+        Publishing to the configured ONS topic is a downstream service operation, not a cross-tenancy grant to the caller.
+
+
+        :param oci.capacity_management.models.SendTestNotificationDetails send_test_notification_details: (required)
+            Details of the test notification to send.
+
+        :param str opc_retry_token: (optional)
+            A token that uniquely identifies a request so it can be retried in case of a timeout or
+            server error without risk of executing that same action again. Retry tokens expire after 24
+            hours, but can be invalidated before then due to conflicting operations. For example, if a resource
+            has been deleted and purged from the system, then a retry of the original creation request
+            might be rejected.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.TestNotification`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/send_test_notification.py.html>`__ to see an example of how to use send_test_notification API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = []
+        resource_path = "/occmDemandSignalNotificationConfs/actions/sendTestNotification"
+        method = "POST"
+        operation_name = "send_test_notification"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/TestNotification/SendTestNotification"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "opc_retry_token",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"send_test_notification got unknown kwargs: {extra_kwargs!r}")
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "opc-retry-token": kwargs.get("opc_retry_token", missing),
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_retry_token_if_needed(header_params)
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                header_params=header_params,
+                body=send_test_notification_details,
+                response_type="TestNotification",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                header_params=header_params,
+                body=send_test_notification_details,
+                response_type="TestNotification",
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
                 operation_name=operation_name,
@@ -1737,6 +3996,128 @@ class DemandSignalClient(object):
                 header_params=header_params,
                 body=update_occm_demand_signal_item_details,
                 response_type="OccmDemandSignalItem",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+
+    def update_occm_demand_signal_notification_conf(self, update_occm_demand_signal_notification_conf_details, occm_demand_signal_notification_conf_id, **kwargs):
+        """
+        This is a PUT API which shall be used to update the metadata of the demand signal notification configuration.
+        Authorize against the saved compartmentId. The owning compartment or tenancy is immutable.
+        Updating the destination topic does not change ownership.
+
+
+        :param oci.capacity_management.models.UpdateOccmDemandSignalNotificationConfDetails update_occm_demand_signal_notification_conf_details: (required)
+            The request details for this PUT API to update the metadata for a given demand signal notification configuration.
+
+        :param str occm_demand_signal_notification_conf_id: (required)
+            The OCID of the demand signal notification configuration.
+
+        :param str if_match: (optional)
+            For optimistic concurrency control. In the PUT or DELETE call
+            for a resource, set the `if-match` parameter to the value of the
+            etag from a previous GET or POST response for that resource.
+            The resource will be updated or deleted only if the etag you
+            provide matches the resource's current etag value.
+
+        :param str opc_request_id: (optional)
+            The client request ID for tracing. The only valid characters for request IDs are letters, numbers,
+            underscore, and dash.
+
+        :param obj retry_strategy: (optional)
+            A retry strategy to apply to this specific operation/call. This will override any retry strategy set at the client-level.
+
+            This should be one of the strategies available in the :py:mod:`~oci.retry` module. This operation uses :py:data:`~oci.retry.DEFAULT_RETRY_STRATEGY` as default if no retry strategy is provided.
+            The specifics of the default retry strategy are described `here <https://docs.oracle.com/en-us/iaas/tools/python/latest/sdk_behaviors/retries.html>`__.
+
+            To have this operation explicitly not perform any retries, pass an instance of :py:class:`~oci.retry.NoneRetryStrategy`.
+
+        :param bool allow_control_chars: (optional)
+            allow_control_chars is a boolean to indicate whether or not this request should allow control characters in the response object.
+            By default, the response will not allow control characters in strings
+
+        :param bool enable_strict_url_encoding: (optional)
+            enable_strict_url_encoding is a boolean to indicate whether or not this request should enable strict url encoding for path params.
+            By default, strict url encoding for path params is disabled
+
+        :return: A :class:`~oci.response.Response` object with data of type :class:`~oci.capacity_management.models.OccmDemandSignalNotificationConf`
+        :rtype: :class:`~oci.response.Response`
+
+        :example:
+        Click `here <https://docs.oracle.com/en-us/iaas/tools/python-sdk-examples/latest/capacitymanagement/update_occm_demand_signal_notification_conf.py.html>`__ to see an example of how to use update_occm_demand_signal_notification_conf API.
+        """
+        # Required path and query arguments. These are in camelCase to replace values in service endpoints.
+        required_arguments = ['occmDemandSignalNotificationConfId']
+        resource_path = "/occmDemandSignalNotificationConfs/{occmDemandSignalNotificationConfId}"
+        method = "PUT"
+        operation_name = "update_occm_demand_signal_notification_conf"
+        api_reference_link = "https://docs.oracle.com/iaas/api/#/en/occm/20231107/OccmDemandSignalNotificationConf/UpdateOccmDemandSignalNotificationConf"
+
+        # Don't accept unknown kwargs
+        expected_kwargs = [
+            "allow_control_chars",
+            "enable_strict_url_encoding",
+            "retry_strategy",
+            "if_match",
+            "opc_request_id"
+        ]
+        extra_kwargs = [_key for _key in six.iterkeys(kwargs) if _key not in expected_kwargs]
+        if extra_kwargs:
+            raise ValueError(
+                f"update_occm_demand_signal_notification_conf got unknown kwargs: {extra_kwargs!r}")
+
+        path_params = {
+            "occmDemandSignalNotificationConfId": occm_demand_signal_notification_conf_id
+        }
+
+        path_params = {k: v for (k, v) in six.iteritems(path_params) if v is not missing}
+
+        for (k, v) in six.iteritems(path_params):
+            if v is None or (isinstance(v, six.string_types) and len(v.strip()) == 0):
+                raise ValueError(f'Parameter {k} cannot be None, whitespace or empty string')
+
+        header_params = {
+            "accept": "application/json",
+            "content-type": "application/json",
+            "if-match": kwargs.get("if_match", missing),
+            "opc-request-id": kwargs.get("opc_request_id", missing)
+        }
+        header_params = {k: v for (k, v) in six.iteritems(header_params) if v is not missing and v is not None}
+
+        retry_strategy = self.base_client.get_preferred_retry_strategy(
+            operation_retry_strategy=kwargs.get('retry_strategy'),
+            client_retry_strategy=self.retry_strategy
+        )
+        if retry_strategy is None:
+            retry_strategy = retry.DEFAULT_RETRY_STRATEGY
+
+        if retry_strategy:
+            if not isinstance(retry_strategy, retry.NoneRetryStrategy):
+                self.base_client.add_opc_client_retries_header(header_params)
+                retry_strategy.add_circuit_breaker_callback(self.circuit_breaker_callback)
+            return retry_strategy.make_retrying_call(
+                self.base_client.call_api,
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                body=update_occm_demand_signal_notification_conf_details,
+                response_type="OccmDemandSignalNotificationConf",
+                allow_control_chars=kwargs.get('allow_control_chars'),
+                enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
+                operation_name=operation_name,
+                api_reference_link=api_reference_link,
+                required_arguments=required_arguments)
+        else:
+            return self.base_client.call_api(
+                resource_path=resource_path,
+                method=method,
+                path_params=path_params,
+                header_params=header_params,
+                body=update_occm_demand_signal_notification_conf_details,
+                response_type="OccmDemandSignalNotificationConf",
                 allow_control_chars=kwargs.get('allow_control_chars'),
                 enable_strict_url_encoding=kwargs.get('enable_strict_url_encoding'),
                 operation_name=operation_name,

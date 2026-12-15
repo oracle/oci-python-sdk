@@ -1,4 +1,4 @@
-CreateOpensearchClusterPipelineDetails
+﻿CreateOpensearchClusterPipelineDetails
 ======================================
 
 .. currentmodule:: oci.opensearch.models

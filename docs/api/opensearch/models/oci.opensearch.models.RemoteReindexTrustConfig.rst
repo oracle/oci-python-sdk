@@ -1,4 +1,4 @@
-RemoteReindexTrustConfig
+﻿RemoteReindexTrustConfig
 ========================
 
 .. currentmodule:: oci.opensearch.models

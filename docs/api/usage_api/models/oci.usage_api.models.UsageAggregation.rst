@@ -1,4 +1,4 @@
-UsageAggregation
+﻿UsageAggregation
 ================
 
 .. currentmodule:: oci.usage_api.models

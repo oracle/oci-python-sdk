@@ -1,4 +1,4 @@
-WorkItemSummary
+﻿WorkItemSummary
 ===============
 
 .. currentmodule:: oci.jms.models

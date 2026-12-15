@@ -1,4 +1,4 @@
-StartCredentialRotationDetails
+﻿StartCredentialRotationDetails
 ==============================
 
 .. currentmodule:: oci.container_engine.models

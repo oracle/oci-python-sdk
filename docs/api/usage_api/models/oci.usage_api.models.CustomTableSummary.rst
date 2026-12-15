@@ -1,4 +1,4 @@
-CustomTableSummary
+﻿CustomTableSummary
 ==================
 
 .. currentmodule:: oci.usage_api.models

@@ -1,4 +1,4 @@
-CryptoTaskDetails
+﻿CryptoTaskDetails
 =================
 
 .. currentmodule:: oci.jms.models

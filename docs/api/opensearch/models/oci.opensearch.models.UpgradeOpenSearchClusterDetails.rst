@@ -1,4 +1,4 @@
-UpgradeOpenSearchClusterDetails
+﻿UpgradeOpenSearchClusterDetails
 ===============================
 
 .. currentmodule:: oci.opensearch.models

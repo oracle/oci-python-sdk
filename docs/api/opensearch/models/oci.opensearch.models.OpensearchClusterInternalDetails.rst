@@ -1,4 +1,4 @@
-OpensearchClusterInternalDetails
+﻿OpensearchClusterInternalDetails
 ================================
 
 .. currentmodule:: oci.opensearch.models

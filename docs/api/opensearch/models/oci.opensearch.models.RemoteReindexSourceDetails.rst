@@ -1,4 +1,4 @@
-RemoteReindexSourceDetails
+﻿RemoteReindexSourceDetails
 ==========================
 
 .. currentmodule:: oci.opensearch.models

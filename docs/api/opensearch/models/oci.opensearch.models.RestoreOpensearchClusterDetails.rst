@@ -1,4 +1,4 @@
-RestoreOpensearchClusterDetails
+﻿RestoreOpensearchClusterDetails
 ===============================
 
 .. currentmodule:: oci.opensearch.models

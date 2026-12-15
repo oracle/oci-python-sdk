@@ -1,4 +1,4 @@
-GenerateAgentInstallerConfigurationDetails
+﻿GenerateAgentInstallerConfigurationDetails
 ==========================================
 
 .. currentmodule:: oci.jms.models

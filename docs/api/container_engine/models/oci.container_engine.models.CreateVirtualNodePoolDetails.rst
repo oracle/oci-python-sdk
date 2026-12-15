@@ -1,4 +1,4 @@
-CreateVirtualNodePoolDetails
+﻿CreateVirtualNodePoolDetails
 ============================
 
 .. currentmodule:: oci.container_engine.models

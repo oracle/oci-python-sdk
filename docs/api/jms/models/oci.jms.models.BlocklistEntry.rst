@@ -1,4 +1,4 @@
-BlocklistEntry
+﻿BlocklistEntry
 ==============
 
 .. currentmodule:: oci.jms.models

@@ -1,4 +1,4 @@
-ApplicationInstallationUsageSummaryCollection
+﻿ApplicationInstallationUsageSummaryCollection
 =============================================
 
 .. currentmodule:: oci.jms.models

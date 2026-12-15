@@ -376,7 +376,7 @@ class InstallationUsage(object):
     def approximate_application_count(self):
         """
         Gets the approximate_application_count of this InstallationUsage.
-        The approximate count of applications running on this installation
+        The approximate count of applications running on this installation in the last 24 hours.
 
 
         :return: The approximate_application_count of this InstallationUsage.
@@ -388,7 +388,7 @@ class InstallationUsage(object):
     def approximate_application_count(self, approximate_application_count):
         """
         Sets the approximate_application_count of this InstallationUsage.
-        The approximate count of applications running on this installation
+        The approximate count of applications running on this installation in the last 24 hours.
 
 
         :param approximate_application_count: The approximate_application_count of this InstallationUsage.
@@ -400,7 +400,7 @@ class InstallationUsage(object):
     def approximate_managed_instance_count(self):
         """
         Gets the approximate_managed_instance_count of this InstallationUsage.
-        The approximate count of managed instances reporting this installation
+        The approximate count of managed instances reporting this installation in the last 24 hours.
 
 
         :return: The approximate_managed_instance_count of this InstallationUsage.
@@ -412,7 +412,7 @@ class InstallationUsage(object):
     def approximate_managed_instance_count(self, approximate_managed_instance_count):
         """
         Sets the approximate_managed_instance_count of this InstallationUsage.
-        The approximate count of managed instances reporting this installation
+        The approximate count of managed instances reporting this installation in the last 24 hours.
 
 
         :param approximate_managed_instance_count: The approximate_managed_instance_count of this InstallationUsage.

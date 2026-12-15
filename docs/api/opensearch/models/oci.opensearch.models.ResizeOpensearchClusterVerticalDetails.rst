@@ -1,4 +1,4 @@
-ResizeOpensearchClusterVerticalDetails
+﻿ResizeOpensearchClusterVerticalDetails
 ======================================
 
 .. currentmodule:: oci.opensearch.models

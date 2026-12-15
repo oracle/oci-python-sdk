@@ -12,7 +12,8 @@ from oci.decorators import init_model_state_from_kwargs
 @init_model_state_from_kwargs
 class MinimumKeySizeSettings(object):
     """
-    test
+    Minimum key size settings are validated by target JDK property bucket.
+    EC with key size 256 is supported in both `tls` and `certpath`; it is not supported in `jar`.
     """
 
     def __init__(self, **kwargs):
@@ -54,6 +55,7 @@ class MinimumKeySizeSettings(object):
         Updates the minimum key size for the specified encryption algorithm.
         The JDK property jdk.tls.disabledAlgorithms will be updated with the following supported actions:
         - Changing minimum key length for Diffie-Hellman
+        - Changing minimum key length for EC
 
 
         :return: The tls of this MinimumKeySizeSettings.
@@ -68,6 +70,7 @@ class MinimumKeySizeSettings(object):
         Updates the minimum key size for the specified encryption algorithm.
         The JDK property jdk.tls.disabledAlgorithms will be updated with the following supported actions:
         - Changing minimum key length for Diffie-Hellman
+        - Changing minimum key length for EC
 
 
         :param tls: The tls of this MinimumKeySizeSettings.
@@ -82,7 +85,6 @@ class MinimumKeySizeSettings(object):
         Updates the minimum key size for the specified encryption algorithm.
         The JDK property jdk.jar.disabledAlgorithms will be updated with the following supported actions:
         - Changing minimum key length for RSA signed jars
-        - Changing minimum key length for EC
         - Changing minimum key length for DSA
 
 
@@ -98,7 +100,6 @@ class MinimumKeySizeSettings(object):
         Updates the minimum key size for the specified encryption algorithm.
         The JDK property jdk.jar.disabledAlgorithms will be updated with the following supported actions:
         - Changing minimum key length for RSA signed jars
-        - Changing minimum key length for EC
         - Changing minimum key length for DSA
 
 

@@ -1,4 +1,4 @@
-SummarizedEventsLog
+﻿SummarizedEventsLog
 ===================
 
 .. currentmodule:: oci.jms.models

@@ -1,4 +1,4 @@
-EmailRecipient
+﻿EmailRecipient
 ==============
 
 .. currentmodule:: oci.usage_api.models

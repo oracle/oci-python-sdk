@@ -304,7 +304,7 @@ class Fleet(object):
     def approximate_jre_count(self):
         """
         **[Required]** Gets the approximate_jre_count of this Fleet.
-        The approximate count of all unique Java Runtimes in the Fleet in the past seven days.
+        The approximate count of all unique Java Runtimes in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -317,7 +317,7 @@ class Fleet(object):
     def approximate_jre_count(self, approximate_jre_count):
         """
         Sets the approximate_jre_count of this Fleet.
-        The approximate count of all unique Java Runtimes in the Fleet in the past seven days.
+        The approximate count of all unique Java Runtimes in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -330,7 +330,7 @@ class Fleet(object):
     def approximate_installation_count(self):
         """
         **[Required]** Gets the approximate_installation_count of this Fleet.
-        The approximate count of all unique Java installations in the Fleet in the past seven days.
+        The approximate count of all unique Java installations in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -343,7 +343,7 @@ class Fleet(object):
     def approximate_installation_count(self, approximate_installation_count):
         """
         Sets the approximate_installation_count of this Fleet.
-        The approximate count of all unique Java installations in the Fleet in the past seven days.
+        The approximate count of all unique Java installations in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -356,7 +356,7 @@ class Fleet(object):
     def approximate_application_count(self):
         """
         **[Required]** Gets the approximate_application_count of this Fleet.
-        The approximate count of all unique applications in the Fleet in the past seven days.
+        The approximate count of all unique applications in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -369,7 +369,7 @@ class Fleet(object):
     def approximate_application_count(self, approximate_application_count):
         """
         Sets the approximate_application_count of this Fleet.
-        The approximate count of all unique applications in the Fleet in the past seven days.
+        The approximate count of all unique applications in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -382,7 +382,7 @@ class Fleet(object):
     def approximate_managed_instance_count(self):
         """
         **[Required]** Gets the approximate_managed_instance_count of this Fleet.
-        The approximate count of all unique managed instances in the Fleet in the past seven days.
+        The approximate count of all unique managed instances in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -395,7 +395,7 @@ class Fleet(object):
     def approximate_managed_instance_count(self, approximate_managed_instance_count):
         """
         Sets the approximate_managed_instance_count of this Fleet.
-        The approximate count of all unique managed instances in the Fleet in the past seven days.
+        The approximate count of all unique managed instances in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -408,7 +408,7 @@ class Fleet(object):
     def approximate_java_server_count(self):
         """
         **[Required]** Gets the approximate_java_server_count of this Fleet.
-        The approximate count of all unique Java servers in the Fleet in the past seven days.
+        The approximate count of all unique Java servers in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -421,7 +421,7 @@ class Fleet(object):
     def approximate_java_server_count(self, approximate_java_server_count):
         """
         Sets the approximate_java_server_count of this Fleet.
-        The approximate count of all unique Java servers in the Fleet in the past seven days.
+        The approximate count of all unique Java servers in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -434,7 +434,7 @@ class Fleet(object):
     def approximate_library_count(self):
         """
         **[Required]** Gets the approximate_library_count of this Fleet.
-        The approximate count of all unique libraries in the Fleet in the past seven days.
+        The approximate count of all unique libraries in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -447,7 +447,7 @@ class Fleet(object):
     def approximate_library_count(self, approximate_library_count):
         """
         Sets the approximate_library_count of this Fleet.
-        The approximate count of all unique libraries in the Fleet in the past seven days.
+        The approximate count of all unique libraries in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -460,7 +460,7 @@ class Fleet(object):
     def approximate_library_vulnerability_count(self):
         """
         **[Required]** Gets the approximate_library_vulnerability_count of this Fleet.
-        The approximate count of all unique library vulnerabilities in the Fleet in the past seven days.
+        The approximate count of all unique library vulnerabilities in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -473,7 +473,7 @@ class Fleet(object):
     def approximate_library_vulnerability_count(self, approximate_library_vulnerability_count):
         """
         Sets the approximate_library_vulnerability_count of this Fleet.
-        The approximate count of all unique library vulnerabilities in the Fleet in the past seven days.
+        The approximate count of all unique library vulnerabilities in the Fleet in the last 24 hours.
         This metric is provided on a best-effort manner, and isn't taken into account when computing the resource ETag.
 
 
@@ -552,6 +552,7 @@ class Fleet(object):
     def is_export_setting_enabled(self):
         """
         Gets the is_export_setting_enabled of this Fleet.
+        Deprecated
         Whether or not export setting is enabled in this Fleet.
 
 
@@ -564,6 +565,7 @@ class Fleet(object):
     def is_export_setting_enabled(self, is_export_setting_enabled):
         """
         Sets the is_export_setting_enabled of this Fleet.
+        Deprecated
         Whether or not export setting is enabled in this Fleet.
 
 

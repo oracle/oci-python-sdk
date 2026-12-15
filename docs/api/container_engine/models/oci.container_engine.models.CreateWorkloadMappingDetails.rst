@@ -1,4 +1,4 @@
-CreateWorkloadMappingDetails
+﻿CreateWorkloadMappingDetails
 ============================
 
 .. currentmodule:: oci.container_engine.models

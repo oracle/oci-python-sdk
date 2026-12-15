@@ -1,4 +1,4 @@
-UpdateCustomTableDetails
+﻿UpdateCustomTableDetails
 ========================
 
 .. currentmodule:: oci.usage_api.models

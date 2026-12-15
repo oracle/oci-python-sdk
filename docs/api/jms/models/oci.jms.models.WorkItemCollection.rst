@@ -1,4 +1,4 @@
-WorkItemCollection
+﻿WorkItemCollection
 ==================
 
 .. currentmodule:: oci.jms.models

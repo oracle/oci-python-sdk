@@ -1,4 +1,4 @@
-ScheduleCollection
+﻿ScheduleCollection
 ==================
 
 .. currentmodule:: oci.usage_api.models

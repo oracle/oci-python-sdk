@@ -1,4 +1,4 @@
-OpensearchVersionsSummary
+﻿OpensearchVersionsSummary
 =========================
 
 .. currentmodule:: oci.opensearch.models

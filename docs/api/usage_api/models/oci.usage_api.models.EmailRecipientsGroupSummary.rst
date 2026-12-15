@@ -1,4 +1,4 @@
-EmailRecipientsGroupSummary
+﻿EmailRecipientsGroupSummary
 ===========================
 
 .. currentmodule:: oci.usage_api.models

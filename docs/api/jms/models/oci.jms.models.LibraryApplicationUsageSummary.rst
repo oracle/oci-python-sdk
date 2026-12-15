@@ -1,4 +1,4 @@
-LibraryApplicationUsageSummary
+﻿LibraryApplicationUsageSummary
 ==============================
 
 .. currentmodule:: oci.jms.models

@@ -1,4 +1,4 @@
-CreateBatchingStrategyDetails
+﻿CreateBatchingStrategyDetails
 =============================
 
 .. currentmodule:: oci.fleet_software_update.models

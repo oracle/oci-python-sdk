@@ -104,6 +104,10 @@ class UpdateClusterSpecsDetails(object):
             The value to assign to the cluster_private_endpoint property of this UpdateClusterSpecsDetails.
         :type cluster_private_endpoint: str
 
+        :param customer_logging_details:
+            The value to assign to the customer_logging_details property of this UpdateClusterSpecsDetails.
+        :type customer_logging_details: oci.opensearch.models.CustomerLoggingDetails
+
         """
         self.swagger_types = {
             'cluster_id': 'str',
@@ -126,7 +130,8 @@ class UpdateClusterSpecsDetails(object):
             'software_version': 'str',
             'dashboard_software_version': 'str',
             'opendashboard_node_host_shape': 'str',
-            'cluster_private_endpoint': 'str'
+            'cluster_private_endpoint': 'str',
+            'customer_logging_details': 'CustomerLoggingDetails'
         }
         self.attribute_map = {
             'cluster_id': 'clusterId',
@@ -149,7 +154,8 @@ class UpdateClusterSpecsDetails(object):
             'software_version': 'softwareVersion',
             'dashboard_software_version': 'dashboardSoftwareVersion',
             'opendashboard_node_host_shape': 'opendashboardNodeHostShape',
-            'cluster_private_endpoint': 'clusterPrivateEndpoint'
+            'cluster_private_endpoint': 'clusterPrivateEndpoint',
+            'customer_logging_details': 'customerLoggingDetails'
         }
         self._cluster_id = None
         self._master_node_host_ocpu_count = None
@@ -172,6 +178,7 @@ class UpdateClusterSpecsDetails(object):
         self._dashboard_software_version = None
         self._opendashboard_node_host_shape = None
         self._cluster_private_endpoint = None
+        self._customer_logging_details = None
 
     @property
     def cluster_id(self):
@@ -676,6 +683,26 @@ class UpdateClusterSpecsDetails(object):
         :type: str
         """
         self._cluster_private_endpoint = cluster_private_endpoint
+
+    @property
+    def customer_logging_details(self):
+        """
+        Gets the customer_logging_details of this UpdateClusterSpecsDetails.
+
+        :return: The customer_logging_details of this UpdateClusterSpecsDetails.
+        :rtype: oci.opensearch.models.CustomerLoggingDetails
+        """
+        return self._customer_logging_details
+
+    @customer_logging_details.setter
+    def customer_logging_details(self, customer_logging_details):
+        """
+        Sets the customer_logging_details of this UpdateClusterSpecsDetails.
+
+        :param customer_logging_details: The customer_logging_details of this UpdateClusterSpecsDetails.
+        :type: oci.opensearch.models.CustomerLoggingDetails
+        """
+        self._customer_logging_details = customer_logging_details
 
     def __repr__(self):
         return formatted_flat_dict(self)

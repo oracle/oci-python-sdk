@@ -1,4 +1,4 @@
-OutboundClusterSummary
+﻿OutboundClusterSummary
 ======================
 
 .. currentmodule:: oci.opensearch.models

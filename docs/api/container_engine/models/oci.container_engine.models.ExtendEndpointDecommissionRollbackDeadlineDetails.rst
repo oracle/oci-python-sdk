@@ -1,4 +1,4 @@
-ExtendEndpointDecommissionRollbackDeadlineDetails
+﻿ExtendEndpointDecommissionRollbackDeadlineDetails
 =================================================
 
 .. currentmodule:: oci.container_engine.models

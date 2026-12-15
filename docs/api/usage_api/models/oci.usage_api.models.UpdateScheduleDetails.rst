@@ -1,4 +1,4 @@
-UpdateScheduleDetails
+﻿UpdateScheduleDetails
 =====================
 
 .. currentmodule:: oci.usage_api.models

@@ -1,4 +1,4 @@
-VirtualNodeSummary
+﻿VirtualNodeSummary
 ==================
 
 .. currentmodule:: oci.container_engine.models

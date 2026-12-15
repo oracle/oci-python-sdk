@@ -332,7 +332,7 @@ class UsageCarbonEmissionsReportQuery(object):
         For example:
           `[\"tagNamespace\", \"tagKey\", \"tagValue\", \"service\", \"skuName\", \"skuPartNumber\", \"unit\",
             \"compartmentName\", \"compartmentPath\", \"compartmentId\", \"platform\", \"region\", \"logicalAd\",
-            \"resourceId\", \"tenantId\", \"tenantName\"]`
+            \"resourceId\", \"tenantId\", \"tenantName\", \"invoiceId\"]`
 
 
         :return: The group_by of this UsageCarbonEmissionsReportQuery.
@@ -348,7 +348,7 @@ class UsageCarbonEmissionsReportQuery(object):
         For example:
           `[\"tagNamespace\", \"tagKey\", \"tagValue\", \"service\", \"skuName\", \"skuPartNumber\", \"unit\",
             \"compartmentName\", \"compartmentPath\", \"compartmentId\", \"platform\", \"region\", \"logicalAd\",
-            \"resourceId\", \"tenantId\", \"tenantName\"]`
+            \"resourceId\", \"tenantId\", \"tenantName\", \"invoiceId\"]`
 
 
         :param group_by: The group_by of this UsageCarbonEmissionsReportQuery.

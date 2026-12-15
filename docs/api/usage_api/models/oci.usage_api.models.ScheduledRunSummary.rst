@@ -1,4 +1,4 @@
-ScheduledRunSummary
+﻿ScheduledRunSummary
 ===================
 
 .. currentmodule:: oci.usage_api.models

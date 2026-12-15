@@ -1,4 +1,4 @@
-ReverseConnectionEndpoint
+﻿ReverseConnectionEndpoint
 =========================
 
 .. currentmodule:: oci.opensearch.models

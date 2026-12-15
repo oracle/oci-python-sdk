@@ -1,4 +1,4 @@
-CreateOccCustomerGroupDetails
+﻿CreateOccCustomerGroupDetails
 =============================
 
 .. currentmodule:: oci.capacity_management.models

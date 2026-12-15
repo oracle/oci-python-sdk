@@ -1,4 +1,4 @@
-FsuReadinessCheckSummary
+﻿FsuReadinessCheckSummary
 ========================
 
 .. currentmodule:: oci.fleet_software_update.models

@@ -1,4 +1,4 @@
-ScheduleSummary
+﻿ScheduleSummary
 ===============
 
 .. currentmodule:: oci.usage_api.models

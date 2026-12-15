@@ -1,4 +1,4 @@
-NodePoolCyclingDetails
+﻿NodePoolCyclingDetails
 ======================
 
 .. currentmodule:: oci.container_engine.models

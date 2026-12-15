@@ -17,16 +17,20 @@ from .configure_outbound_cluster_details import ConfigureOutboundClusterDetails
 from .create_maintenance_details import CreateMaintenanceDetails
 from .create_opensearch_cluster_details import CreateOpensearchClusterDetails
 from .create_opensearch_cluster_pipeline_details import CreateOpensearchClusterPipelineDetails
+from .customer_logging_details import CustomerLoggingDetails
 from .delete_block_volumes_for_namespace_details import DeleteBlockVolumesForNamespaceDetails
+from .enable_customer_logging_details import EnableCustomerLoggingDetails
 from .export_opensearch_cluster_backup_details import ExportOpensearchClusterBackupDetails
 from .force_patch_cluster_details import ForcePatchClusterDetails
 from .force_patch_pipeline_details import ForcePatchPipelineDetails
 from .get_manifest_response import GetManifestResponse
 from .load_balancer_config import LoadBalancerConfig
+from .logging_config import LoggingConfig
 from .maintenance_details import MaintenanceDetails
 from .maintenance_notification_details import MaintenanceNotificationDetails
 from .maintenance_notification_failure import MaintenanceNotificationFailure
 from .maintenance_notification_response import MaintenanceNotificationResponse
+from .open_search_logging_config import OpenSearchLoggingConfig
 from .opensearch_cluster import OpensearchCluster
 from .opensearch_cluster_backup import OpensearchClusterBackup
 from .opensearch_cluster_backup_collection import OpensearchClusterBackupCollection
@@ -88,16 +92,20 @@ opensearch_type_mapping = {
     "CreateMaintenanceDetails": CreateMaintenanceDetails,
     "CreateOpensearchClusterDetails": CreateOpensearchClusterDetails,
     "CreateOpensearchClusterPipelineDetails": CreateOpensearchClusterPipelineDetails,
+    "CustomerLoggingDetails": CustomerLoggingDetails,
     "DeleteBlockVolumesForNamespaceDetails": DeleteBlockVolumesForNamespaceDetails,
+    "EnableCustomerLoggingDetails": EnableCustomerLoggingDetails,
     "ExportOpensearchClusterBackupDetails": ExportOpensearchClusterBackupDetails,
     "ForcePatchClusterDetails": ForcePatchClusterDetails,
     "ForcePatchPipelineDetails": ForcePatchPipelineDetails,
     "GetManifestResponse": GetManifestResponse,
     "LoadBalancerConfig": LoadBalancerConfig,
+    "LoggingConfig": LoggingConfig,
     "MaintenanceDetails": MaintenanceDetails,
     "MaintenanceNotificationDetails": MaintenanceNotificationDetails,
     "MaintenanceNotificationFailure": MaintenanceNotificationFailure,
     "MaintenanceNotificationResponse": MaintenanceNotificationResponse,
+    "OpenSearchLoggingConfig": OpenSearchLoggingConfig,
     "OpensearchCluster": OpensearchCluster,
     "OpensearchClusterBackup": OpensearchClusterBackup,
     "OpensearchClusterBackupCollection": OpensearchClusterBackupCollection,

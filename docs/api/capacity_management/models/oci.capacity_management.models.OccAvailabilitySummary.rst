@@ -1,4 +1,4 @@
-OccAvailabilitySummary
+﻿OccAvailabilitySummary
 ======================
 
 .. currentmodule:: oci.capacity_management.models

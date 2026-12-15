@@ -63,6 +63,14 @@ class OccmDemandSignal(object):
     #: This constant has a value of "FAILED"
     LIFECYCLE_STATE_FAILED = "FAILED"
 
+    #: A constant which can be used with the creation_source property of a OccmDemandSignal.
+    #: This constant has a value of "CUSTOMER"
+    CREATION_SOURCE_CUSTOMER = "CUSTOMER"
+
+    #: A constant which can be used with the creation_source property of a OccmDemandSignal.
+    #: This constant has a value of "OBO"
+    CREATION_SOURCE_OBO = "OBO"
+
     def __init__(self, **kwargs):
         """
         Initializes a new OccmDemandSignal object with values from keyword arguments.
@@ -90,6 +98,10 @@ class OccmDemandSignal(object):
             The value to assign to the description property of this OccmDemandSignal.
         :type description: str
 
+        :param serial_number:
+            The value to assign to the serial_number property of this OccmDemandSignal.
+        :type serial_number: int
+
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this OccmDemandSignal.
             Allowed values for this property are: "CREATING", "ACTIVE", "UPDATING", "DELETED", "DELETING", "FAILED", 'UNKNOWN_ENUM_VALUE'.
@@ -108,6 +120,12 @@ class OccmDemandSignal(object):
             The value to assign to the system_tags property of this OccmDemandSignal.
         :type system_tags: dict(str, dict(str, object))
 
+        :param creation_source:
+            The value to assign to the creation_source property of this OccmDemandSignal.
+            Allowed values for this property are: "CUSTOMER", "OBO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type creation_source: str
+
         :param time_created:
             The value to assign to the time_created property of this OccmDemandSignal.
         :type time_created: datetime
@@ -123,10 +141,12 @@ class OccmDemandSignal(object):
             'lifecycle_details': 'str',
             'display_name': 'str',
             'description': 'str',
+            'serial_number': 'int',
             'lifecycle_state': 'str',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'system_tags': 'dict(str, dict(str, object))',
+            'creation_source': 'str',
             'time_created': 'datetime',
             'time_updated': 'datetime'
         }
@@ -136,10 +156,12 @@ class OccmDemandSignal(object):
             'lifecycle_details': 'lifecycleDetails',
             'display_name': 'displayName',
             'description': 'description',
+            'serial_number': 'serialNumber',
             'lifecycle_state': 'lifecycleState',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'system_tags': 'systemTags',
+            'creation_source': 'creationSource',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated'
         }
@@ -148,10 +170,12 @@ class OccmDemandSignal(object):
         self._lifecycle_details = None
         self._display_name = None
         self._description = None
+        self._serial_number = None
         self._lifecycle_state = None
         self._freeform_tags = None
         self._defined_tags = None
         self._system_tags = None
+        self._creation_source = None
         self._time_created = None
         self._time_updated = None
 
@@ -296,6 +320,32 @@ class OccmDemandSignal(object):
         self._description = description
 
     @property
+    def serial_number(self):
+        """
+        Gets the serial_number of this OccmDemandSignal.
+        Unique serial number assigned to the demand signal.
+        Demand signals created for canary/demo customer groups always use serial number 0.
+
+
+        :return: The serial_number of this OccmDemandSignal.
+        :rtype: int
+        """
+        return self._serial_number
+
+    @serial_number.setter
+    def serial_number(self, serial_number):
+        """
+        Sets the serial_number of this OccmDemandSignal.
+        Unique serial number assigned to the demand signal.
+        Demand signals created for canary/demo customer groups always use serial number 0.
+
+
+        :param serial_number: The serial_number of this OccmDemandSignal.
+        :type: int
+        """
+        self._serial_number = serial_number
+
+    @property
     def lifecycle_state(self):
         """
         **[Required]** Gets the lifecycle_state of this OccmDemandSignal.
@@ -402,6 +452,36 @@ class OccmDemandSignal(object):
         :type: dict(str, dict(str, object))
         """
         self._system_tags = system_tags
+
+    @property
+    def creation_source(self):
+        """
+        Gets the creation_source of this OccmDemandSignal.
+        The API used to create this demand signal, derived from its creation audit event. CUSTOMER means the customer API; OBO means the internal API. Absent when no creation audit event identifies the source.
+
+        Allowed values for this property are: "CUSTOMER", "OBO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The creation_source of this OccmDemandSignal.
+        :rtype: str
+        """
+        return self._creation_source
+
+    @creation_source.setter
+    def creation_source(self, creation_source):
+        """
+        Sets the creation_source of this OccmDemandSignal.
+        The API used to create this demand signal, derived from its creation audit event. CUSTOMER means the customer API; OBO means the internal API. Absent when no creation audit event identifies the source.
+
+
+        :param creation_source: The creation_source of this OccmDemandSignal.
+        :type: str
+        """
+        allowed_values = ["CUSTOMER", "OBO"]
+        if not value_allowed_none_or_none_sentinel(creation_source, allowed_values):
+            creation_source = 'UNKNOWN_ENUM_VALUE'
+        self._creation_source = creation_source
 
     @property
     def time_created(self):

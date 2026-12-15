@@ -1,4 +1,4 @@
-ApplyFsuJob
+﻿ApplyFsuJob
 ===========
 
 .. currentmodule:: oci.fleet_software_update.models

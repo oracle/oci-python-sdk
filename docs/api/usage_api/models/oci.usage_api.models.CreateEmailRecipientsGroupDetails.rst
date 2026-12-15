@@ -1,4 +1,4 @@
-CreateEmailRecipientsGroupDetails
+﻿CreateEmailRecipientsGroupDetails
 =================================
 
 .. currentmodule:: oci.usage_api.models

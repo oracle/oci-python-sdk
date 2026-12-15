@@ -1,4 +1,4 @@
-RequestDeployedApplicationMigrationAnalysesDetails
+﻿RequestDeployedApplicationMigrationAnalysesDetails
 ==================================================
 
 .. currentmodule:: oci.jms.models

@@ -23,6 +23,10 @@ class CreateScheduleDetails(object):
     #: This constant has a value of "PDF"
     OUTPUT_FILE_FORMAT_PDF = "PDF"
 
+    #: A constant which can be used with the output_file_format property of a CreateScheduleDetails.
+    #: This constant has a value of "PARQUET"
+    OUTPUT_FILE_FORMAT_PARQUET = "PARQUET"
+
     def __init__(self, **kwargs):
         """
         Initializes a new CreateScheduleDetails object with values from keyword arguments.
@@ -40,14 +44,30 @@ class CreateScheduleDetails(object):
             The value to assign to the description property of this CreateScheduleDetails.
         :type description: str
 
+        :param report_type:
+            The value to assign to the report_type property of this CreateScheduleDetails.
+        :type report_type: str
+
+        :param time_schedule_ended:
+            The value to assign to the time_schedule_ended property of this CreateScheduleDetails.
+        :type time_schedule_ended: datetime
+
         :param output_file_format:
             The value to assign to the output_file_format property of this CreateScheduleDetails.
-            Allowed values for this property are: "CSV", "PDF"
+            Allowed values for this property are: "CSV", "PDF", "PARQUET"
         :type output_file_format: str
+
+        :param output_options:
+            The value to assign to the output_options property of this CreateScheduleDetails.
+        :type output_options: oci.usage_api.models.OutputOptions
 
         :param saved_report_id:
             The value to assign to the saved_report_id property of this CreateScheduleDetails.
         :type saved_report_id: str
+
+        :param invoice_id:
+            The value to assign to the invoice_id property of this CreateScheduleDetails.
+        :type invoice_id: str
 
         :param result_location:
             The value to assign to the result_location property of this CreateScheduleDetails.
@@ -78,8 +98,12 @@ class CreateScheduleDetails(object):
             'name': 'str',
             'compartment_id': 'str',
             'description': 'str',
+            'report_type': 'str',
+            'time_schedule_ended': 'datetime',
             'output_file_format': 'str',
+            'output_options': 'OutputOptions',
             'saved_report_id': 'str',
+            'invoice_id': 'str',
             'result_location': 'ResultLocation',
             'schedule_recurrences': 'str',
             'time_scheduled': 'datetime',
@@ -91,8 +115,12 @@ class CreateScheduleDetails(object):
             'name': 'name',
             'compartment_id': 'compartmentId',
             'description': 'description',
+            'report_type': 'reportType',
+            'time_schedule_ended': 'timeScheduleEnded',
             'output_file_format': 'outputFileFormat',
+            'output_options': 'outputOptions',
             'saved_report_id': 'savedReportId',
+            'invoice_id': 'invoiceId',
             'result_location': 'resultLocation',
             'schedule_recurrences': 'scheduleRecurrences',
             'time_scheduled': 'timeScheduled',
@@ -103,8 +131,12 @@ class CreateScheduleDetails(object):
         self._name = None
         self._compartment_id = None
         self._description = None
+        self._report_type = None
+        self._time_schedule_ended = None
         self._output_file_format = None
+        self._output_options = None
         self._saved_report_id = None
+        self._invoice_id = None
         self._result_location = None
         self._schedule_recurrences = None
         self._time_scheduled = None
@@ -185,12 +217,76 @@ class CreateScheduleDetails(object):
         self._description = description
 
     @property
+    def report_type(self):
+        """
+        Gets the report_type of this CreateScheduleDetails.
+        The scheduled report type. Defaults to COST_ANALYSIS when omitted.
+        COST_ANALYSIS supports ONETIME, DAILY, WEEKLY, and MONTHLY recurrences
+        and must not specify invoiceId.
+        INVOICE_RECONCILIATION supports ONETIME and EVERY_INVOICE recurrences.
+        For INVOICE_RECONCILIATION, invoiceId is required for ONETIME
+        and must not be specified for EVERY_INVOICE.
+        For COST_ANALYSIS, specify exactly one of savedReportId or queryProperties.
+        For INVOICE_RECONCILIATION, queryProperties and savedReportId must not
+        be specified. Requests containing either property are rejected.
+
+
+        :return: The report_type of this CreateScheduleDetails.
+        :rtype: str
+        """
+        return self._report_type
+
+    @report_type.setter
+    def report_type(self, report_type):
+        """
+        Sets the report_type of this CreateScheduleDetails.
+        The scheduled report type. Defaults to COST_ANALYSIS when omitted.
+        COST_ANALYSIS supports ONETIME, DAILY, WEEKLY, and MONTHLY recurrences
+        and must not specify invoiceId.
+        INVOICE_RECONCILIATION supports ONETIME and EVERY_INVOICE recurrences.
+        For INVOICE_RECONCILIATION, invoiceId is required for ONETIME
+        and must not be specified for EVERY_INVOICE.
+        For COST_ANALYSIS, specify exactly one of savedReportId or queryProperties.
+        For INVOICE_RECONCILIATION, queryProperties and savedReportId must not
+        be specified. Requests containing either property are rejected.
+
+
+        :param report_type: The report_type of this CreateScheduleDetails.
+        :type: str
+        """
+        self._report_type = report_type
+
+    @property
+    def time_schedule_ended(self):
+        """
+        Gets the time_schedule_ended of this CreateScheduleDetails.
+        The date and time after which no new scheduled runs are created.
+
+
+        :return: The time_schedule_ended of this CreateScheduleDetails.
+        :rtype: datetime
+        """
+        return self._time_schedule_ended
+
+    @time_schedule_ended.setter
+    def time_schedule_ended(self, time_schedule_ended):
+        """
+        Sets the time_schedule_ended of this CreateScheduleDetails.
+        The date and time after which no new scheduled runs are created.
+
+
+        :param time_schedule_ended: The time_schedule_ended of this CreateScheduleDetails.
+        :type: datetime
+        """
+        self._time_schedule_ended = time_schedule_ended
+
+    @property
     def output_file_format(self):
         """
         Gets the output_file_format of this CreateScheduleDetails.
         Specifies the supported output file format.
 
-        Allowed values for this property are: "CSV", "PDF"
+        Allowed values for this property are: "CSV", "PDF", "PARQUET"
 
 
         :return: The output_file_format of this CreateScheduleDetails.
@@ -208,7 +304,7 @@ class CreateScheduleDetails(object):
         :param output_file_format: The output_file_format of this CreateScheduleDetails.
         :type: str
         """
-        allowed_values = ["CSV", "PDF"]
+        allowed_values = ["CSV", "PDF", "PARQUET"]
         if not value_allowed_none_or_none_sentinel(output_file_format, allowed_values):
             raise ValueError(
                 f"Invalid value for `output_file_format`, must be None or one of {allowed_values}"
@@ -216,10 +312,32 @@ class CreateScheduleDetails(object):
         self._output_file_format = output_file_format
 
     @property
+    def output_options(self):
+        """
+        Gets the output_options of this CreateScheduleDetails.
+
+        :return: The output_options of this CreateScheduleDetails.
+        :rtype: oci.usage_api.models.OutputOptions
+        """
+        return self._output_options
+
+    @output_options.setter
+    def output_options(self, output_options):
+        """
+        Sets the output_options of this CreateScheduleDetails.
+
+        :param output_options: The output_options of this CreateScheduleDetails.
+        :type: oci.usage_api.models.OutputOptions
+        """
+        self._output_options = output_options
+
+    @property
     def saved_report_id(self):
         """
         Gets the saved_report_id of this CreateScheduleDetails.
-        The saved report ID which can also be used to generate a query.
+        The identifier of the saved Cost Analysis report used by this schedule.
+        For COST_ANALYSIS, specify exactly one of savedReportId or queryProperties.
+        Must not be specified for INVOICE_RECONCILIATION.
 
 
         :return: The saved_report_id of this CreateScheduleDetails.
@@ -231,13 +349,45 @@ class CreateScheduleDetails(object):
     def saved_report_id(self, saved_report_id):
         """
         Sets the saved_report_id of this CreateScheduleDetails.
-        The saved report ID which can also be used to generate a query.
+        The identifier of the saved Cost Analysis report used by this schedule.
+        For COST_ANALYSIS, specify exactly one of savedReportId or queryProperties.
+        Must not be specified for INVOICE_RECONCILIATION.
 
 
         :param saved_report_id: The saved_report_id of this CreateScheduleDetails.
         :type: str
         """
         self._saved_report_id = saved_report_id
+
+    @property
+    def invoice_id(self):
+        """
+        Gets the invoice_id of this CreateScheduleDetails.
+        The OCID of the billing invoice for which to generate the reconciliation report.
+        Required when reportType is INVOICE_RECONCILIATION and
+        scheduleRecurrences is ONETIME.
+        Must not be specified for EVERY_INVOICE or COST_ANALYSIS schedules.
+
+
+        :return: The invoice_id of this CreateScheduleDetails.
+        :rtype: str
+        """
+        return self._invoice_id
+
+    @invoice_id.setter
+    def invoice_id(self, invoice_id):
+        """
+        Sets the invoice_id of this CreateScheduleDetails.
+        The OCID of the billing invoice for which to generate the reconciliation report.
+        Required when reportType is INVOICE_RECONCILIATION and
+        scheduleRecurrences is ONETIME.
+        Must not be specified for EVERY_INVOICE or COST_ANALYSIS schedules.
+
+
+        :param invoice_id: The invoice_id of this CreateScheduleDetails.
+        :type: str
+        """
+        self._invoice_id = invoice_id
 
     @property
     def result_location(self):
@@ -265,7 +415,7 @@ class CreateScheduleDetails(object):
         **[Required]** Gets the schedule_recurrences of this CreateScheduleDetails.
         Specifies the frequency according to when the schedule will be run,
         in the x-obmcs-recurring-time format described in `RFC 5545 section 3.3.10`__.
-        Supported values are : ONE_TIME, DAILY, WEEKLY and MONTHLY.
+        Supported values are: ONETIME, DAILY, WEEKLY, MONTHLY for COST_ANALYSIS report type. ONETIME and EVERY_INVOICE for INVOICE_RECONCILIATION report type.
 
         __ https://datatracker.ietf.org/doc/html/rfc5545#section-3.3.10
 
@@ -281,7 +431,7 @@ class CreateScheduleDetails(object):
         Sets the schedule_recurrences of this CreateScheduleDetails.
         Specifies the frequency according to when the schedule will be run,
         in the x-obmcs-recurring-time format described in `RFC 5545 section 3.3.10`__.
-        Supported values are : ONE_TIME, DAILY, WEEKLY and MONTHLY.
+        Supported values are: ONETIME, DAILY, WEEKLY, MONTHLY for COST_ANALYSIS report type. ONETIME and EVERY_INVOICE for INVOICE_RECONCILIATION report type.
 
         __ https://datatracker.ietf.org/doc/html/rfc5545#section-3.3.10
 

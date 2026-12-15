@@ -1,4 +1,4 @@
-OccHandoverResourceBlockCollection
+﻿OccHandoverResourceBlockCollection
 ==================================
 
 .. currentmodule:: oci.capacity_management.models

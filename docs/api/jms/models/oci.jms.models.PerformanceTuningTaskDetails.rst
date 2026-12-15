@@ -1,4 +1,4 @@
-PerformanceTuningTaskDetails
+﻿PerformanceTuningTaskDetails
 ============================
 
 .. currentmodule:: oci.jms.models

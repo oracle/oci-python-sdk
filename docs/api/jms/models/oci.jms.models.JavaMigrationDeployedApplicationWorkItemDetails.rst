@@ -1,4 +1,4 @@
-JavaMigrationDeployedApplicationWorkItemDetails
+﻿JavaMigrationDeployedApplicationWorkItemDetails
 ===============================================
 
 .. currentmodule:: oci.jms.models

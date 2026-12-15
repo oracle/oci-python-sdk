@@ -1,4 +1,4 @@
-CreateScheduleDetails
+﻿CreateScheduleDetails
 =====================
 
 .. currentmodule:: oci.usage_api.models

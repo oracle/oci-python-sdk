@@ -51,6 +51,10 @@ class TaskDetails(object):
     #: This constant has a value of "REMOVE_INSTALLATION_SITE"
     TASK_TYPE_REMOVE_INSTALLATION_SITE = "REMOVE_INSTALLATION_SITE"
 
+    #: A constant which can be used with the task_type property of a TaskDetails.
+    #: This constant has a value of "EXPORT_DATA"
+    TASK_TYPE_EXPORT_DATA = "EXPORT_DATA"
+
     def __init__(self, **kwargs):
         """
         Initializes a new TaskDetails object with values from keyword arguments. This class has the following subclasses and if you are using this class as input
@@ -59,6 +63,7 @@ class TaskDetails(object):
         * :class:`~oci.jms.models.DeployedApplicationMigrationTaskDetails`
         * :class:`~oci.jms.models.RemoveInstallationSiteTaskDetails`
         * :class:`~oci.jms.models.CryptoTaskDetails`
+        * :class:`~oci.jms.models.ExportDataTaskDetails`
         * :class:`~oci.jms.models.JavaMigrationTaskDetails`
         * :class:`~oci.jms.models.ScanLibraryTaskDetails`
         * :class:`~oci.jms.models.PerformanceTuningTaskDetails`
@@ -70,7 +75,7 @@ class TaskDetails(object):
 
         :param task_type:
             The value to assign to the task_type property of this TaskDetails.
-            Allowed values for this property are: "CRYPTO", "JFR", "SCAN_LIBRARY", "SCAN_JAVA_SERVER", "JAVA_MIGRATION", "DEPLOYED_APPLICATION_MIGRATION", "PERFORMANCE_TUNING", "ADD_INSTALLATION_SITE", "REMOVE_INSTALLATION_SITE", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "CRYPTO", "JFR", "SCAN_LIBRARY", "SCAN_JAVA_SERVER", "JAVA_MIGRATION", "DEPLOYED_APPLICATION_MIGRATION", "PERFORMANCE_TUNING", "ADD_INSTALLATION_SITE", "REMOVE_INSTALLATION_SITE", "EXPORT_DATA", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type task_type: str
 
@@ -100,6 +105,9 @@ class TaskDetails(object):
         if type == 'CRYPTO':
             return 'CryptoTaskDetails'
 
+        if type == 'EXPORT_DATA':
+            return 'ExportDataTaskDetails'
+
         if type == 'JAVA_MIGRATION':
             return 'JavaMigrationTaskDetails'
 
@@ -126,7 +134,7 @@ class TaskDetails(object):
         **[Required]** Gets the task_type of this TaskDetails.
         Type of task.
 
-        Allowed values for this property are: "CRYPTO", "JFR", "SCAN_LIBRARY", "SCAN_JAVA_SERVER", "JAVA_MIGRATION", "DEPLOYED_APPLICATION_MIGRATION", "PERFORMANCE_TUNING", "ADD_INSTALLATION_SITE", "REMOVE_INSTALLATION_SITE", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "CRYPTO", "JFR", "SCAN_LIBRARY", "SCAN_JAVA_SERVER", "JAVA_MIGRATION", "DEPLOYED_APPLICATION_MIGRATION", "PERFORMANCE_TUNING", "ADD_INSTALLATION_SITE", "REMOVE_INSTALLATION_SITE", "EXPORT_DATA", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -145,7 +153,7 @@ class TaskDetails(object):
         :param task_type: The task_type of this TaskDetails.
         :type: str
         """
-        allowed_values = ["CRYPTO", "JFR", "SCAN_LIBRARY", "SCAN_JAVA_SERVER", "JAVA_MIGRATION", "DEPLOYED_APPLICATION_MIGRATION", "PERFORMANCE_TUNING", "ADD_INSTALLATION_SITE", "REMOVE_INSTALLATION_SITE"]
+        allowed_values = ["CRYPTO", "JFR", "SCAN_LIBRARY", "SCAN_JAVA_SERVER", "JAVA_MIGRATION", "DEPLOYED_APPLICATION_MIGRATION", "PERFORMANCE_TUNING", "ADD_INSTALLATION_SITE", "REMOVE_INSTALLATION_SITE", "EXPORT_DATA"]
         if not value_allowed_none_or_none_sentinel(task_type, allowed_values):
             task_type = 'UNKNOWN_ENUM_VALUE'
         self._task_type = task_type

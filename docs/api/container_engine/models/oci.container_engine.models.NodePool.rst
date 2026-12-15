@@ -1,4 +1,4 @@
-NodePool
+﻿NodePool
 ========
 
 .. currentmodule:: oci.container_engine.models

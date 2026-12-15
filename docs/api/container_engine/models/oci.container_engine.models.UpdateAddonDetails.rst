@@ -1,4 +1,4 @@
-UpdateAddonDetails
+﻿UpdateAddonDetails
 ==================
 
 .. currentmodule:: oci.container_engine.models

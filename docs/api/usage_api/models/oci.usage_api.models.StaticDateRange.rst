@@ -1,4 +1,4 @@
-StaticDateRange
+﻿StaticDateRange
 ===============
 
 .. currentmodule:: oci.usage_api.models

@@ -1,4 +1,4 @@
-JavaReleaseCollection
+﻿JavaReleaseCollection
 =====================
 
 .. currentmodule:: oci.jms.models

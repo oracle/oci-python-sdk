@@ -1,4 +1,4 @@
-DeleteBlockVolumesForNamespaceDetails
+﻿DeleteBlockVolumesForNamespaceDetails
 =====================================
 
 .. currentmodule:: oci.opensearch.models

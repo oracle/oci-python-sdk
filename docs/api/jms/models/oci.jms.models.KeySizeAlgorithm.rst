@@ -1,4 +1,4 @@
-KeySizeAlgorithm
+﻿KeySizeAlgorithm
 ================
 
 .. currentmodule:: oci.jms.models

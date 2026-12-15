@@ -1,4 +1,4 @@
-UpdateNodePoolDetails
+﻿UpdateNodePoolDetails
 =====================
 
 .. currentmodule:: oci.container_engine.models

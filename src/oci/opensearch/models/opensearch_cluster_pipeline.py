@@ -155,6 +155,10 @@ class OpensearchClusterPipeline(object):
             The value to assign to the system_tags property of this OpensearchClusterPipeline.
         :type system_tags: dict(str, dict(str, object))
 
+        :param logging_config:
+            The value to assign to the logging_config property of this OpensearchClusterPipeline.
+        :type logging_config: oci.opensearch.models.LoggingConfig
+
         """
         self.swagger_types = {
             'id': 'str',
@@ -180,7 +184,8 @@ class OpensearchClusterPipeline(object):
             'nsg_id': 'str',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
-            'system_tags': 'dict(str, dict(str, object))'
+            'system_tags': 'dict(str, dict(str, object))',
+            'logging_config': 'LoggingConfig'
         }
         self.attribute_map = {
             'id': 'id',
@@ -206,7 +211,8 @@ class OpensearchClusterPipeline(object):
             'nsg_id': 'nsgId',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
-            'system_tags': 'systemTags'
+            'system_tags': 'systemTags',
+            'logging_config': 'loggingConfig'
         }
         self._id = None
         self._display_name = None
@@ -232,6 +238,7 @@ class OpensearchClusterPipeline(object):
         self._freeform_tags = None
         self._defined_tags = None
         self._system_tags = None
+        self._logging_config = None
 
     @property
     def id(self):
@@ -830,6 +837,26 @@ class OpensearchClusterPipeline(object):
         :type: dict(str, dict(str, object))
         """
         self._system_tags = system_tags
+
+    @property
+    def logging_config(self):
+        """
+        Gets the logging_config of this OpensearchClusterPipeline.
+
+        :return: The logging_config of this OpensearchClusterPipeline.
+        :rtype: oci.opensearch.models.LoggingConfig
+        """
+        return self._logging_config
+
+    @logging_config.setter
+    def logging_config(self, logging_config):
+        """
+        Sets the logging_config of this OpensearchClusterPipeline.
+
+        :param logging_config: The logging_config of this OpensearchClusterPipeline.
+        :type: oci.opensearch.models.LoggingConfig
+        """
+        self._logging_config = logging_config
 
     def __repr__(self):
         return formatted_flat_dict(self)

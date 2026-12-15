@@ -1,4 +1,4 @@
-UpdateOccCustomerGroupDetails
+﻿UpdateOccCustomerGroupDetails
 =============================
 
 .. currentmodule:: oci.capacity_management.models

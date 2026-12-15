@@ -1,4 +1,4 @@
-PatchDetail
+﻿PatchDetail
 ===========
 
 .. currentmodule:: oci.jms.models

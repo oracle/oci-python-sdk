@@ -1,4 +1,4 @@
-UpdateCheckinDetails
+﻿UpdateCheckinDetails
 ====================
 
 .. currentmodule:: oci.opensearch.models

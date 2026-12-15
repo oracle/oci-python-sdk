@@ -1,4 +1,4 @@
-Schedule
+﻿Schedule
 ========
 
 .. currentmodule:: oci.usage_api.models

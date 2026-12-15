@@ -39,6 +39,14 @@ class ExportSetting(object):
     #: This constant has a value of "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"
     EXPORT_RESOURCES_MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION = "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"
 
+    #: A constant which can be used with the export_resources property of a ExportSetting.
+    #: This constant has a value of "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY"
+    EXPORT_RESOURCES_MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY = "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY"
+
+    #: A constant which can be used with the export_resources property of a ExportSetting.
+    #: This constant has a value of "UNHEALTHY_MANAGED_INSTANCES"
+    EXPORT_RESOURCES_UNHEALTHY_MANAGED_INSTANCES = "UNHEALTHY_MANAGED_INSTANCES"
+
     #: A constant which can be used with the export_frequency property of a ExportSetting.
     #: This constant has a value of "DAILY"
     EXPORT_FREQUENCY_DAILY = "DAILY"
@@ -72,7 +80,7 @@ class ExportSetting(object):
 
         :param export_resources:
             The value to assign to the export_resources property of this ExportSetting.
-            Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY", "UNHEALTHY_MANAGED_INSTANCES", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type export_resources: str
 
@@ -247,7 +255,7 @@ class ExportSetting(object):
         Gets the export_resources of this ExportSetting.
         Resource to export data associated from the fleets.
 
-        Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY", "UNHEALTHY_MANAGED_INSTANCES", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -266,7 +274,7 @@ class ExportSetting(object):
         :param export_resources: The export_resources of this ExportSetting.
         :type: str
         """
-        allowed_values = ["MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION"]
+        allowed_values = ["MANAGED_INSTANCE", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME", "MANAGED_INSTANCE_PLUS_JAVA_RUNTIME_PLUS_APPLICATION", "MANAGED_INSTANCE_JAVA_RUNTIME_APPLICATION_LIBRARY", "UNHEALTHY_MANAGED_INSTANCES"]
         if not value_allowed_none_or_none_sentinel(export_resources, allowed_values):
             export_resources = 'UNKNOWN_ENUM_VALUE'
         self._export_resources = export_resources

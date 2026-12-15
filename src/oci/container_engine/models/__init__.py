@@ -49,6 +49,7 @@ from .key_details import KeyDetails
 from .key_value import KeyValue
 from .kubernetes_network_config import KubernetesNetworkConfig
 from .kubernetes_versions_filters import KubernetesVersionsFilters
+from .load_balancer_subnet_set_details import LoadBalancerSubnetSetDetails
 from .node import Node
 from .node_error import NodeError
 from .node_eviction_node_pool_settings import NodeEvictionNodePoolSettings
@@ -157,6 +158,7 @@ container_engine_type_mapping = {
     "KeyValue": KeyValue,
     "KubernetesNetworkConfig": KubernetesNetworkConfig,
     "KubernetesVersionsFilters": KubernetesVersionsFilters,
+    "LoadBalancerSubnetSetDetails": LoadBalancerSubnetSetDetails,
     "Node": Node,
     "NodeError": NodeError,
     "NodeEvictionNodePoolSettings": NodeEvictionNodePoolSettings,

@@ -1,4 +1,4 @@
-GoalSoftwareComponentDetails
+﻿GoalSoftwareComponentDetails
 ============================
 
 .. currentmodule:: oci.fleet_software_update.models

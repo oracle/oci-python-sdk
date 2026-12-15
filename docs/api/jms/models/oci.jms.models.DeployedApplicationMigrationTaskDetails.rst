@@ -1,4 +1,4 @@
-DeployedApplicationMigrationTaskDetails
+﻿DeployedApplicationMigrationTaskDetails
 =======================================
 
 .. currentmodule:: oci.jms.models

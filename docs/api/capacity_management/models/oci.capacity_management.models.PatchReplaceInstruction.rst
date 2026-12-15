@@ -1,4 +1,4 @@
-PatchReplaceInstruction
+﻿PatchReplaceInstruction
 =======================
 
 .. currentmodule:: oci.capacity_management.models

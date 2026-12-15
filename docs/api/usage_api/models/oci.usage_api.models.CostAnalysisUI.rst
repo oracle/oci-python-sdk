@@ -1,4 +1,4 @@
-CostAnalysisUI
+﻿CostAnalysisUI
 ==============
 
 .. currentmodule:: oci.usage_api.models

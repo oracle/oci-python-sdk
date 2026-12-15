@@ -1,4 +1,4 @@
-CreateNodeShapeConfigDetails
+﻿CreateNodeShapeConfigDetails
 ============================
 
 .. currentmodule:: oci.container_engine.models

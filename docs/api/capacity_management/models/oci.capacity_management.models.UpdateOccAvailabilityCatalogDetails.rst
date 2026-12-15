@@ -1,4 +1,4 @@
-UpdateOccAvailabilityCatalogDetails
+﻿UpdateOccAvailabilityCatalogDetails
 ===================================
 
 .. currentmodule:: oci.capacity_management.models

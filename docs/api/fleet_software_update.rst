@@ -176,6 +176,8 @@ Fleet Software Update
     oci.fleet_software_update.models.PrecheckFsuJob
     oci.fleet_software_update.models.PrecheckFsuJobSummary
     oci.fleet_software_update.models.ReadinessCheckTargetEntry
+    oci.fleet_software_update.models.ReleaseVersionCollection
+    oci.fleet_software_update.models.ReleaseVersionSummary
     oci.fleet_software_update.models.RemoveFsuCollectionTargetsDetails
     oci.fleet_software_update.models.RollbackAction
     oci.fleet_software_update.models.RollbackActionSummary

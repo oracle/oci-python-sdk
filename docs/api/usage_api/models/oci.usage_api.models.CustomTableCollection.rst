@@ -1,4 +1,4 @@
-CustomTableCollection
+﻿CustomTableCollection
 =====================
 
 .. currentmodule:: oci.usage_api.models

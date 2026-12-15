@@ -1,4 +1,4 @@
-BackupEventDetails
+﻿BackupEventDetails
 ==================
 
 .. currentmodule:: oci.opensearch.models

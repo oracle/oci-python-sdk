@@ -44,6 +44,10 @@ class OccmDemandSignalDeliverySummary(object):
     LIFECYCLE_DETAILS_ACCEPTED = "ACCEPTED"
 
     #: A constant which can be used with the lifecycle_details property of a OccmDemandSignalDeliverySummary.
+    #: This constant has a value of "IN_REVIEW"
+    LIFECYCLE_DETAILS_IN_REVIEW = "IN_REVIEW"
+
+    #: A constant which can be used with the lifecycle_details property of a OccmDemandSignalDeliverySummary.
     #: This constant has a value of "DECLINED"
     LIFECYCLE_DETAILS_DECLINED = "DECLINED"
 
@@ -84,7 +88,7 @@ class OccmDemandSignalDeliverySummary(object):
 
         :param lifecycle_details:
             The value to assign to the lifecycle_details property of this OccmDemandSignalDeliverySummary.
-            Allowed values for this property are: "ACCEPTED", "DECLINED", "DELIVERED", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "ACCEPTED", "IN_REVIEW", "DECLINED", "DELIVERED", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type lifecycle_details: str
 
@@ -307,12 +311,13 @@ class OccmDemandSignalDeliverySummary(object):
         The enum values corresponding to the various states associated with the delivery resource.
 
         ACCEPTED -> OCI has accepted your resource request and will deliver the quantity as specified by acceptance quantity of this resource.
+        IN_REVIEW -> The operators are waiting on approvals from different teams/folks in this state.
         DECLINED -> OCI has declined you resource request.
         DELIVERED -> OCI has delivered the accepted quantity to the customers.
 
         Note: Under extreme rare scenarios the delivery state can toggle between ACCEPTED and DECLINED states
 
-        Allowed values for this property are: "ACCEPTED", "DECLINED", "DELIVERED", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "ACCEPTED", "IN_REVIEW", "DECLINED", "DELIVERED", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -328,6 +333,7 @@ class OccmDemandSignalDeliverySummary(object):
         The enum values corresponding to the various states associated with the delivery resource.
 
         ACCEPTED -> OCI has accepted your resource request and will deliver the quantity as specified by acceptance quantity of this resource.
+        IN_REVIEW -> The operators are waiting on approvals from different teams/folks in this state.
         DECLINED -> OCI has declined you resource request.
         DELIVERED -> OCI has delivered the accepted quantity to the customers.
 
@@ -337,7 +343,7 @@ class OccmDemandSignalDeliverySummary(object):
         :param lifecycle_details: The lifecycle_details of this OccmDemandSignalDeliverySummary.
         :type: str
         """
-        allowed_values = ["ACCEPTED", "DECLINED", "DELIVERED"]
+        allowed_values = ["ACCEPTED", "IN_REVIEW", "DECLINED", "DELIVERED"]
         if not value_allowed_none_or_none_sentinel(lifecycle_details, allowed_values):
             lifecycle_details = 'UNKNOWN_ENUM_VALUE'
         self._lifecycle_details = lifecycle_details

@@ -1,4 +1,4 @@
-ShapesDetails
+﻿ShapesDetails
 =============
 
 .. currentmodule:: oci.opensearch.models

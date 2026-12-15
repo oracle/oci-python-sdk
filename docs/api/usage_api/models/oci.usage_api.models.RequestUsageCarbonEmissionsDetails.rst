@@ -1,4 +1,4 @@
-RequestUsageCarbonEmissionsDetails
+﻿RequestUsageCarbonEmissionsDetails
 ==================================
 
 .. currentmodule:: oci.usage_api.models

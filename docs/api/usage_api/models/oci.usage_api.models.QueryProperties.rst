@@ -1,4 +1,4 @@
-QueryProperties
+﻿QueryProperties
 ===============
 
 .. currentmodule:: oci.usage_api.models

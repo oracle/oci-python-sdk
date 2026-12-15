@@ -1,4 +1,4 @@
-ApplicationWorkItemDetails
+﻿ApplicationWorkItemDetails
 ==========================
 
 .. currentmodule:: oci.jms.models

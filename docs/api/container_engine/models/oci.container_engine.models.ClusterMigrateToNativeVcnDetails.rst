@@ -1,4 +1,4 @@
-ClusterMigrateToNativeVcnDetails
+﻿ClusterMigrateToNativeVcnDetails
 ================================
 
 .. currentmodule:: oci.container_engine.models

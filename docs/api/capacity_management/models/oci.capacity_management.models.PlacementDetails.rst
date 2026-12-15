@@ -1,4 +1,4 @@
-PlacementDetails
+﻿PlacementDetails
 ================
 
 .. currentmodule:: oci.capacity_management.models

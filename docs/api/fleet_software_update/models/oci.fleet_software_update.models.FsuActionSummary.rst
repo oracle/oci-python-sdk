@@ -1,4 +1,4 @@
-FsuActionSummary
+﻿FsuActionSummary
 ================
 
 .. currentmodule:: oci.fleet_software_update.models
