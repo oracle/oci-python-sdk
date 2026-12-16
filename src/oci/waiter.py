@@ -112,7 +112,7 @@ def wait_until(client, response, property=None, state=None, max_interval_seconds
             if max_wait_seconds <= elapsed_seconds:
                 raise MaximumWaitTimeExceeded('Maximum wait time has been exceeded.')
 
-        time.sleep(sleep_interval_seconds)
+        time.sleep(min(sleep_interval_seconds, max_wait_seconds - elapsed_seconds))
 
         # Double the sleep each time up to the maximum.
         sleep_interval_seconds = min(sleep_interval_seconds * 2, max_interval_seconds)
