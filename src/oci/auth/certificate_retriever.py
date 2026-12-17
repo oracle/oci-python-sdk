@@ -152,9 +152,8 @@ class UrlBasedCertificateRetriever(AbstractCertificateRetriever):
         """
         Returns the certificate_and_private_key dictionary contained by this object
         """
-        self._refresh_lock.acquire()
-        ret_val = self.certificate_and_private_key.copy()
-        self._refresh_lock.release()
+        with self._refresh_lock:
+            ret_val = self.certificate_and_private_key.copy()
 
         return ret_val
 
@@ -172,9 +171,8 @@ class UrlBasedCertificateRetriever(AbstractCertificateRetriever):
         """
         Retrieves a string containing the certificate contents
         """
-        self._refresh_lock.acquire()
-        certificate = self.certificate_and_private_key.copy()['certificate']
-        self._refresh_lock.release()
+        with self._refresh_lock:
+            certificate = self.certificate_and_private_key.copy()['certificate']
 
         return certificate
 
@@ -182,9 +180,8 @@ class UrlBasedCertificateRetriever(AbstractCertificateRetriever):
         """
         Retrievea a string containing the PEM-encoded private key
         """
-        self._refresh_lock.acquire()
-        private_key = self.certificate_and_private_key.copy()['private_key_pem']
-        self._refresh_lock.release()
+        with self._refresh_lock:
+            private_key = self.certificate_and_private_key.copy()['private_key_pem']
 
         return private_key
 
@@ -192,9 +189,8 @@ class UrlBasedCertificateRetriever(AbstractCertificateRetriever):
         """
         Retrieves the private key as a cryptography private key
         """
-        self._refresh_lock.acquire()
-        private_key = self.certificate_and_private_key.copy()['private_key']
-        self._refresh_lock.release()
+        with self._refresh_lock:
+            private_key = self.certificate_and_private_key.copy()['private_key']
 
         return private_key
 
