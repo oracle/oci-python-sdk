@@ -7,6 +7,10 @@ from .. import retry
 from ..response import Response
 
 
+def _is_scim_list(data):
+    return all(hasattr(data, field) for field in ('resources', 'total_results', 'start_index', 'items_per_page'))
+
+
 def list_call_get_up_to_limit(list_func_ref, record_limit, page_size, *list_func_args, **list_func_kwargs):
     """
     Calls a list operation and automatically fetches more data from the service (automatically following pagination tokens) until
@@ -213,6 +217,8 @@ def list_call_get_all_results(list_func_ref, *list_func_args, **list_func_kwargs
             aggregated_results.extend(call_result.data.objects)
             if call_result.data.prefixes:
                 list_objects_prefixes.update(call_result.data.prefixes)
+        elif _is_scim_list(call_result.data):
+            aggregated_results.extend(call_result.data.resources or [])
         else:
             aggregated_results.extend(call_result.data) if isinstance(call_result.data, list) \
                 else aggregated_results.extend(call_result.data.items)
@@ -280,6 +286,8 @@ def list_call_get_all_results_generator(list_func_ref, yield_mode, *list_func_ar
                 items_to_yield = call_result.data.items
             elif isinstance(call_result.data, object_storage.models.ListObjects):
                 items_to_yield = call_result.data.objects
+            elif _is_scim_list(call_result.data):
+                items_to_yield = call_result.data.resources or []
             else:
                 items_to_yield = call_result.data if isinstance(call_result.data, list) else call_result.data.items
 
@@ -290,6 +298,21 @@ def list_call_get_all_results_generator(list_func_ref, yield_mode, *list_func_ar
             if call_result.data.next_start_with is not None:
                 list_func_kwargs['start'] = call_result.data.next_start_with
             keep_paginating = (call_result.data.next_start_with is not None)
+        elif _is_scim_list(call_result.data):
+            resources = call_result.data.resources or []
+            start_index = call_result.data.start_index
+            if start_index is None:
+                start_index = list_func_kwargs.get('start_index') or 1
+            items_per_page = call_result.data.items_per_page
+            if items_per_page is None:
+                items_per_page = len(resources)
+            next_index = start_index + items_per_page
+            total_results = call_result.data.total_results
+            # SCIM uses a 1-based body index, rather than an opaque page token.
+            keep_paginating = (bool(resources) and items_per_page > 0 and total_results is not None and
+                               next_index <= total_results)
+            if keep_paginating:
+                list_func_kwargs['start_index'] = next_index
         else:
             if call_result.next_page is not None:
                 list_func_kwargs['page'] = call_result.next_page
