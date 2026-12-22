@@ -1,4 +1,4 @@
-ArtifactImportDetailsObjectStorage
+﻿ArtifactImportDetailsObjectStorage
 ==================================
 
 .. currentmodule:: oci.data_science.models

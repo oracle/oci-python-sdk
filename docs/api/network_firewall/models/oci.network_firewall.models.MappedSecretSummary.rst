@@ -1,4 +1,4 @@
-MappedSecretSummary
+﻿MappedSecretSummary
 ===================
 
 .. currentmodule:: oci.network_firewall.models

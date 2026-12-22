@@ -1,4 +1,4 @@
-PipelineRunLogDetails
+﻿PipelineRunLogDetails
 =====================
 
 .. currentmodule:: oci.data_science.models

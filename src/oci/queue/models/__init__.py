@@ -19,6 +19,7 @@ from .delete_messages_details import DeleteMessagesDetails
 from .delete_messages_details_entry import DeleteMessagesDetailsEntry
 from .delete_messages_result import DeleteMessagesResult
 from .delete_messages_result_entry import DeleteMessagesResultEntry
+from .fifo_queue_config import FifoQueueConfig
 from .get_message import GetMessage
 from .get_messages import GetMessages
 from .large_messages_capability_details import LargeMessagesCapabilityDetails
@@ -65,6 +66,7 @@ queue_type_mapping = {
     "DeleteMessagesDetailsEntry": DeleteMessagesDetailsEntry,
     "DeleteMessagesResult": DeleteMessagesResult,
     "DeleteMessagesResultEntry": DeleteMessagesResultEntry,
+    "FifoQueueConfig": FifoQueueConfig,
     "GetMessage": GetMessage,
     "GetMessages": GetMessages,
     "LargeMessagesCapabilityDetails": LargeMessagesCapabilityDetails,

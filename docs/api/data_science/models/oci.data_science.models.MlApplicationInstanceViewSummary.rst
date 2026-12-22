@@ -1,4 +1,4 @@
-MlApplicationInstanceViewSummary
+﻿MlApplicationInstanceViewSummary
 ================================
 
 .. currentmodule:: oci.data_science.models

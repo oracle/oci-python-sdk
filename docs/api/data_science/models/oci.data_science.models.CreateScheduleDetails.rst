@@ -1,4 +1,4 @@
-CreateScheduleDetails
+﻿CreateScheduleDetails
 =====================
 
 .. currentmodule:: oci.data_science.models

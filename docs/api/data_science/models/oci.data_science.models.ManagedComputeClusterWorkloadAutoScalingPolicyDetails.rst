@@ -1,4 +1,4 @@
-ManagedComputeClusterWorkloadAutoScalingPolicyDetails
+﻿ManagedComputeClusterWorkloadAutoScalingPolicyDetails
 =====================================================
 
 .. currentmodule:: oci.data_science.models

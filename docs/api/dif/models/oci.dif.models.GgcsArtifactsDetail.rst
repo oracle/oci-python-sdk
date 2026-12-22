@@ -1,4 +1,4 @@
-GgcsArtifactsDetail
+﻿GgcsArtifactsDetail
 ===================
 
 .. currentmodule:: oci.dif.models

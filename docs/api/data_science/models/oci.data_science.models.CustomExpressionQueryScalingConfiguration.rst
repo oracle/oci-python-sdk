@@ -1,4 +1,4 @@
-CustomExpressionQueryScalingConfiguration
+﻿CustomExpressionQueryScalingConfiguration
 =========================================
 
 .. currentmodule:: oci.data_science.models

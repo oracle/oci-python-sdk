@@ -1,4 +1,4 @@
-OkeDetail
+﻿OkeDetail
 =========
 
 .. currentmodule:: oci.dif.models

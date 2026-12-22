@@ -1,4 +1,4 @@
-TunnelInspectionRule
+﻿TunnelInspectionRule
 ====================
 
 .. currentmodule:: oci.network_firewall.models

@@ -1,4 +1,4 @@
-ScheduleICalTrigger
+﻿ScheduleICalTrigger
 ===================
 
 .. currentmodule:: oci.data_science.models

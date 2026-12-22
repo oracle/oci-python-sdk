@@ -1,4 +1,4 @@
-NotebookSessionConfigDetails
+﻿NotebookSessionConfigDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-UpdateInfrastructureConfigurationDetails
+﻿UpdateInfrastructureConfigurationDetails
 ========================================
 
 .. currentmodule:: oci.data_science.models

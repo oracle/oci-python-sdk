@@ -1,4 +1,4 @@
-ConfigurationProperty
+﻿ConfigurationProperty
 =====================
 
 .. currentmodule:: oci.data_science.models

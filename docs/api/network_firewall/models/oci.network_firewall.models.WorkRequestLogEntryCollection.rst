@@ -1,4 +1,4 @@
-WorkRequestLogEntryCollection
+﻿WorkRequestLogEntryCollection
 =============================
 
 .. currentmodule:: oci.network_firewall.models

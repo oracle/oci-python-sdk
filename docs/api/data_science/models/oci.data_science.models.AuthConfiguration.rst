@@ -1,4 +1,4 @@
-AuthConfiguration
+﻿AuthConfiguration
 =================
 
 .. currentmodule:: oci.data_science.models

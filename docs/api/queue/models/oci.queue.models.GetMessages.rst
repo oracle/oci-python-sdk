@@ -1,4 +1,4 @@
-GetMessages
+﻿GetMessages
 ===========
 
 .. currentmodule:: oci.queue.models

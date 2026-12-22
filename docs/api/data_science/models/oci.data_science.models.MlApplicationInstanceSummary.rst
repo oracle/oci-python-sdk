@@ -1,4 +1,4 @@
-MlApplicationInstanceSummary
+﻿MlApplicationInstanceSummary
 ============================
 
 .. currentmodule:: oci.data_science.models

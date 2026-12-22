@@ -1,4 +1,4 @@
-PipelineJsonStepOutputParameterDetails
+﻿PipelineJsonStepOutputParameterDetails
 ======================================
 
 .. currentmodule:: oci.data_science.models

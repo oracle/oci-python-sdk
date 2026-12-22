@@ -15,6 +15,14 @@ class OkeArtifactsDetail(object):
     Detail to deploy artifacts for OKE service.
     """
 
+    #: A constant which can be used with the action property of a OkeArtifactsDetail.
+    #: This constant has a value of "CREATE"
+    ACTION_CREATE = "CREATE"
+
+    #: A constant which can be used with the action property of a OkeArtifactsDetail.
+    #: This constant has a value of "DELETE"
+    ACTION_DELETE = "DELETE"
+
     def __init__(self, **kwargs):
         """
         Initializes a new OkeArtifactsDetail object with values from keyword arguments.
@@ -32,6 +40,15 @@ class OkeArtifactsDetail(object):
             The value to assign to the manifest_object_storage_path property of this OkeArtifactsDetail.
         :type manifest_object_storage_path: str
 
+        :param action:
+            The value to assign to the action property of this OkeArtifactsDetail.
+            Allowed values for this property are: "CREATE", "DELETE"
+        :type action: str
+
+        :param helm_chart_details:
+            The value to assign to the helm_chart_details property of this OkeArtifactsDetail.
+        :type helm_chart_details: list[oci.dif.models.HelmChartDetails]
+
         :param component_value_overrides:
             The value to assign to the component_value_overrides property of this OkeArtifactsDetail.
         :type component_value_overrides: list[oci.dif.models.ComponentValueOverride]
@@ -41,17 +58,23 @@ class OkeArtifactsDetail(object):
             'instance_id': 'str',
             'secrets': 'list[SecretDetail]',
             'manifest_object_storage_path': 'str',
+            'action': 'str',
+            'helm_chart_details': 'list[HelmChartDetails]',
             'component_value_overrides': 'list[ComponentValueOverride]'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
             'secrets': 'secrets',
             'manifest_object_storage_path': 'manifestObjectStoragePath',
+            'action': 'action',
+            'helm_chart_details': 'helmChartDetails',
             'component_value_overrides': 'componentValueOverrides'
         }
         self._instance_id = None
         self._secrets = None
         self._manifest_object_storage_path = None
+        self._action = None
+        self._helm_chart_details = None
         self._component_value_overrides = None
 
     @property
@@ -125,6 +148,61 @@ class OkeArtifactsDetail(object):
         :type: str
         """
         self._manifest_object_storage_path = manifest_object_storage_path
+
+    @property
+    def action(self):
+        """
+        Gets the action of this OkeArtifactsDetail.
+        Helm chart action for this OKE artifact deployment. This field is required when helmChartDetails is provided, and helmChartDetails is required when this field is provided. Omit both fields for a non-Helm OKE artifact deployment.
+
+        Allowed values for this property are: "CREATE", "DELETE"
+
+
+        :return: The action of this OkeArtifactsDetail.
+        :rtype: str
+        """
+        return self._action
+
+    @action.setter
+    def action(self, action):
+        """
+        Sets the action of this OkeArtifactsDetail.
+        Helm chart action for this OKE artifact deployment. This field is required when helmChartDetails is provided, and helmChartDetails is required when this field is provided. Omit both fields for a non-Helm OKE artifact deployment.
+
+
+        :param action: The action of this OkeArtifactsDetail.
+        :type: str
+        """
+        allowed_values = ["CREATE", "DELETE"]
+        if not value_allowed_none_or_none_sentinel(action, allowed_values):
+            raise ValueError(
+                f"Invalid value for `action`, must be None or one of {allowed_values}"
+            )
+        self._action = action
+
+    @property
+    def helm_chart_details(self):
+        """
+        Gets the helm_chart_details of this OkeArtifactsDetail.
+        Helm charts to create or delete as independent Helm releases. This field is required when action is provided, and action is required when this field is provided. Omit both fields for a non-Helm OKE artifact deployment. Each releaseName must be unique within this list. The releaseName is used as the Helm release name. Helm charts may be deployed in parallel.
+
+
+        :return: The helm_chart_details of this OkeArtifactsDetail.
+        :rtype: list[oci.dif.models.HelmChartDetails]
+        """
+        return self._helm_chart_details
+
+    @helm_chart_details.setter
+    def helm_chart_details(self, helm_chart_details):
+        """
+        Sets the helm_chart_details of this OkeArtifactsDetail.
+        Helm charts to create or delete as independent Helm releases. This field is required when action is provided, and action is required when this field is provided. Omit both fields for a non-Helm OKE artifact deployment. Each releaseName must be unique within this list. The releaseName is used as the Helm release name. Helm charts may be deployed in parallel.
+
+
+        :param helm_chart_details: The helm_chart_details of this OkeArtifactsDetail.
+        :type: list[oci.dif.models.HelmChartDetails]
+        """
+        self._helm_chart_details = helm_chart_details
 
     @property
     def component_value_overrides(self):

@@ -1,4 +1,4 @@
-DeleteMessagesDetails
+﻿DeleteMessagesDetails
 =====================
 
 .. currentmodule:: oci.queue.models

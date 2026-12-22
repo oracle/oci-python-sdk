@@ -1,4 +1,4 @@
-DecryptionRuleSummaryCollection
+﻿DecryptionRuleSummaryCollection
 ===============================
 
 .. currentmodule:: oci.network_firewall.models

@@ -1,4 +1,4 @@
-PipelineMLJobStepUpdateDetails
+﻿PipelineMLJobStepUpdateDetails
 ==============================
 
 .. currentmodule:: oci.data_science.models

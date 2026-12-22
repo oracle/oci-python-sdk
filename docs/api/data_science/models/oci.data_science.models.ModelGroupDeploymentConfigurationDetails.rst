@@ -1,4 +1,4 @@
-ModelGroupDeploymentConfigurationDetails
+﻿ModelGroupDeploymentConfigurationDetails
 ========================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ModelDeploymentShapeSummary
+﻿ModelDeploymentShapeSummary
 ===========================
 
 .. currentmodule:: oci.data_science.models

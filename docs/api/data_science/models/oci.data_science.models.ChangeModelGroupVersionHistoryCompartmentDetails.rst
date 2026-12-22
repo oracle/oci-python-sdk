@@ -1,4 +1,4 @@
-ChangeModelGroupVersionHistoryCompartmentDetails
+﻿ChangeModelGroupVersionHistoryCompartmentDetails
 ================================================
 
 .. currentmodule:: oci.data_science.models

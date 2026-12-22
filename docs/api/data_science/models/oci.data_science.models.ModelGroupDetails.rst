@@ -1,4 +1,4 @@
-ModelGroupDetails
+﻿ModelGroupDetails
 =================
 
 .. currentmodule:: oci.data_science.models

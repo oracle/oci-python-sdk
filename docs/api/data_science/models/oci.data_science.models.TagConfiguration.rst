@@ -1,4 +1,4 @@
-TagConfiguration
+﻿TagConfiguration
 ================
 
 .. currentmodule:: oci.data_science.models

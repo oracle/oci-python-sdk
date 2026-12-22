@@ -1,4 +1,4 @@
-ChangeScheduleCompartmentDetails
+﻿ChangeScheduleCompartmentDetails
 ================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-JobLogConfigurationDetails
+﻿JobLogConfigurationDetails
 ==========================
 
 .. currentmodule:: oci.data_science.models

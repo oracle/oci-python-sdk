@@ -1,4 +1,4 @@
-EndpointAdditional
+﻿EndpointAdditional
 ==================
 
 .. currentmodule:: oci.dif.models

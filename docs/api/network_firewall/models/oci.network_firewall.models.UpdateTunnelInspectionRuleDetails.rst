@@ -1,4 +1,4 @@
-UpdateTunnelInspectionRuleDetails
+﻿UpdateTunnelInspectionRuleDetails
 =================================
 
 .. currentmodule:: oci.network_firewall.models

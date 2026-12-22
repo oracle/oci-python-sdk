@@ -1,4 +1,4 @@
-ObjectStorageDetail
+﻿ObjectStorageDetail
 ===================
 
 .. currentmodule:: oci.dif.models

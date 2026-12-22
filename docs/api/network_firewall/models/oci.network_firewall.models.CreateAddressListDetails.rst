@@ -1,4 +1,4 @@
-CreateAddressListDetails
+﻿CreateAddressListDetails
 ========================
 
 .. currentmodule:: oci.network_firewall.models

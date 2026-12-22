@@ -1,4 +1,4 @@
-CategoryLogDetails
+﻿CategoryLogDetails
 ==================
 
 .. currentmodule:: oci.data_science.models

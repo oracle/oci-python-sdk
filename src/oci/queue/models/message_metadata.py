@@ -45,6 +45,8 @@ class MessageMetadata(object):
         """
         **[Required]** Gets the channel_id of this MessageMetadata.
         The channel ID which specifies the channel to publish or retrieve messages.
+        For Standard queues, a channel is a fair subqueue.
+        For FIFO queues, this ID is the ordering key within the queue and must be supplied when publishing. All entries in a FIFO publish batch must use the same channel ID.
 
 
         :return: The channel_id of this MessageMetadata.
@@ -57,6 +59,8 @@ class MessageMetadata(object):
         """
         Sets the channel_id of this MessageMetadata.
         The channel ID which specifies the channel to publish or retrieve messages.
+        For Standard queues, a channel is a fair subqueue.
+        For FIFO queues, this ID is the ordering key within the queue and must be supplied when publishing. All entries in a FIFO publish batch must use the same channel ID.
 
 
         :param channel_id: The channel_id of this MessageMetadata.

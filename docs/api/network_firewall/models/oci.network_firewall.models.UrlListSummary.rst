@@ -1,4 +1,4 @@
-UrlListSummary
+﻿UrlListSummary
 ==============
 
 .. currentmodule:: oci.network_firewall.models

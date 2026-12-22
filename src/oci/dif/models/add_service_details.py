@@ -67,6 +67,30 @@ class AddServiceDetails(object):
     #: This constant has a value of "OKE"
     SERVICES_OKE = "OKE"
 
+    #: A constant which can be used with the services property of a AddServiceDetails.
+    #: This constant has a value of "MANAGEDKAFKA"
+    SERVICES_MANAGEDKAFKA = "MANAGEDKAFKA"
+
+    #: A constant which can be used with the services property of a AddServiceDetails.
+    #: This constant has a value of "CACHE"
+    SERVICES_CACHE = "CACHE"
+
+    #: A constant which can be used with the services property of a AddServiceDetails.
+    #: This constant has a value of "DATAINTEGRATION"
+    SERVICES_DATAINTEGRATION = "DATAINTEGRATION"
+
+    #: A constant which can be used with the services property of a AddServiceDetails.
+    #: This constant has a value of "ENTERPRISEAI"
+    SERVICES_ENTERPRISEAI = "ENTERPRISEAI"
+
+    #: A constant which can be used with the services property of a AddServiceDetails.
+    #: This constant has a value of "OPENSEARCH"
+    SERVICES_OPENSEARCH = "OPENSEARCH"
+
+    #: A constant which can be used with the services property of a AddServiceDetails.
+    #: This constant has a value of "POSTGRESQL"
+    SERVICES_POSTGRESQL = "POSTGRESQL"
+
     def __init__(self, **kwargs):
         """
         Initializes a new AddServiceDetails object with values from keyword arguments.
@@ -79,7 +103,7 @@ class AddServiceDetails(object):
 
         :param services:
             The value to assign to the services property of this AddServiceDetails.
-            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
         :type services: list[str]
 
         :param adb:
@@ -114,6 +138,30 @@ class AddServiceDetails(object):
             The value to assign to the oke property of this AddServiceDetails.
         :type oke: list[oci.dif.models.OkeDetail]
 
+        :param managedkafka:
+            The value to assign to the managedkafka property of this AddServiceDetails.
+        :type managedkafka: list[oci.dif.models.ManagedKafkaDetail]
+
+        :param dataintegration:
+            The value to assign to the dataintegration property of this AddServiceDetails.
+        :type dataintegration: list[oci.dif.models.DataIntegrationDetail]
+
+        :param enterpriseai:
+            The value to assign to the enterpriseai property of this AddServiceDetails.
+        :type enterpriseai: list[oci.dif.models.EnterpriseAiDetail]
+
+        :param opensearch:
+            The value to assign to the opensearch property of this AddServiceDetails.
+        :type opensearch: list[oci.dif.models.OpenSearchDetail]
+
+        :param postgresql:
+            The value to assign to the postgresql property of this AddServiceDetails.
+        :type postgresql: list[oci.dif.models.PostgreSqlDbSystemDetail]
+
+        :param cache:
+            The value to assign to the cache property of this AddServiceDetails.
+        :type cache: list[oci.dif.models.CacheServiceDetail]
+
         """
         self.swagger_types = {
             'stack_templates': 'list[str]',
@@ -125,7 +173,13 @@ class AddServiceDetails(object):
             'genai': 'list[GenAiDetail]',
             'aidataplatform': 'list[AiDataPlatformDetail]',
             'omk': 'list[OmkDetail]',
-            'oke': 'list[OkeDetail]'
+            'oke': 'list[OkeDetail]',
+            'managedkafka': 'list[ManagedKafkaDetail]',
+            'dataintegration': 'list[DataIntegrationDetail]',
+            'enterpriseai': 'list[EnterpriseAiDetail]',
+            'opensearch': 'list[OpenSearchDetail]',
+            'postgresql': 'list[PostgreSqlDbSystemDetail]',
+            'cache': 'list[CacheServiceDetail]'
         }
         self.attribute_map = {
             'stack_templates': 'stackTemplates',
@@ -137,7 +191,13 @@ class AddServiceDetails(object):
             'genai': 'genai',
             'aidataplatform': 'aidataplatform',
             'omk': 'omk',
-            'oke': 'oke'
+            'oke': 'oke',
+            'managedkafka': 'managedkafka',
+            'dataintegration': 'dataintegration',
+            'enterpriseai': 'enterpriseai',
+            'opensearch': 'opensearch',
+            'postgresql': 'postgresql',
+            'cache': 'cache'
         }
         self._stack_templates = None
         self._services = None
@@ -149,6 +209,12 @@ class AddServiceDetails(object):
         self._aidataplatform = None
         self._omk = None
         self._oke = None
+        self._managedkafka = None
+        self._dataintegration = None
+        self._enterpriseai = None
+        self._opensearch = None
+        self._postgresql = None
+        self._cache = None
 
     @property
     def stack_templates(self):
@@ -190,7 +256,7 @@ class AddServiceDetails(object):
         **[Required]** Gets the services of this AddServiceDetails.
         List of services to be added for the stack.
 
-        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
 
 
         :return: The services of this AddServiceDetails.
@@ -208,7 +274,7 @@ class AddServiceDetails(object):
         :param services: The services of this AddServiceDetails.
         :type: list[str]
         """
-        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"]
+        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"]
 
         if services and services is not NONE_SENTINEL:
             for value in services:
@@ -409,6 +475,150 @@ class AddServiceDetails(object):
         :type: list[oci.dif.models.OkeDetail]
         """
         self._oke = oke
+
+    @property
+    def managedkafka(self):
+        """
+        Gets the managedkafka of this AddServiceDetails.
+        Managed Kafka cluster details if managedkafka is included in the services to be added.
+
+
+        :return: The managedkafka of this AddServiceDetails.
+        :rtype: list[oci.dif.models.ManagedKafkaDetail]
+        """
+        return self._managedkafka
+
+    @managedkafka.setter
+    def managedkafka(self, managedkafka):
+        """
+        Sets the managedkafka of this AddServiceDetails.
+        Managed Kafka cluster details if managedkafka is included in the services to be added.
+
+
+        :param managedkafka: The managedkafka of this AddServiceDetails.
+        :type: list[oci.dif.models.ManagedKafkaDetail]
+        """
+        self._managedkafka = managedkafka
+
+    @property
+    def dataintegration(self):
+        """
+        Gets the dataintegration of this AddServiceDetails.
+        Data Integration Details if Data Integration is included in services to be added.
+
+
+        :return: The dataintegration of this AddServiceDetails.
+        :rtype: list[oci.dif.models.DataIntegrationDetail]
+        """
+        return self._dataintegration
+
+    @dataintegration.setter
+    def dataintegration(self, dataintegration):
+        """
+        Sets the dataintegration of this AddServiceDetails.
+        Data Integration Details if Data Integration is included in services to be added.
+
+
+        :param dataintegration: The dataintegration of this AddServiceDetails.
+        :type: list[oci.dif.models.DataIntegrationDetail]
+        """
+        self._dataintegration = dataintegration
+
+    @property
+    def enterpriseai(self):
+        """
+        Gets the enterpriseai of this AddServiceDetails.
+        Enterprise AI details if enterpriseai is included in services to be added.
+
+
+        :return: The enterpriseai of this AddServiceDetails.
+        :rtype: list[oci.dif.models.EnterpriseAiDetail]
+        """
+        return self._enterpriseai
+
+    @enterpriseai.setter
+    def enterpriseai(self, enterpriseai):
+        """
+        Sets the enterpriseai of this AddServiceDetails.
+        Enterprise AI details if enterpriseai is included in services to be added.
+
+
+        :param enterpriseai: The enterpriseai of this AddServiceDetails.
+        :type: list[oci.dif.models.EnterpriseAiDetail]
+        """
+        self._enterpriseai = enterpriseai
+
+    @property
+    def opensearch(self):
+        """
+        Gets the opensearch of this AddServiceDetails.
+        OpenSearch details if opensearch is included in services to be added.
+
+
+        :return: The opensearch of this AddServiceDetails.
+        :rtype: list[oci.dif.models.OpenSearchDetail]
+        """
+        return self._opensearch
+
+    @opensearch.setter
+    def opensearch(self, opensearch):
+        """
+        Sets the opensearch of this AddServiceDetails.
+        OpenSearch details if opensearch is included in services to be added.
+
+
+        :param opensearch: The opensearch of this AddServiceDetails.
+        :type: list[oci.dif.models.OpenSearchDetail]
+        """
+        self._opensearch = opensearch
+
+    @property
+    def postgresql(self):
+        """
+        Gets the postgresql of this AddServiceDetails.
+        PostgreSql DB System details if postgresql is included in the services to be added.
+
+
+        :return: The postgresql of this AddServiceDetails.
+        :rtype: list[oci.dif.models.PostgreSqlDbSystemDetail]
+        """
+        return self._postgresql
+
+    @postgresql.setter
+    def postgresql(self, postgresql):
+        """
+        Sets the postgresql of this AddServiceDetails.
+        PostgreSql DB System details if postgresql is included in the services to be added.
+
+
+        :param postgresql: The postgresql of this AddServiceDetails.
+        :type: list[oci.dif.models.PostgreSqlDbSystemDetail]
+        """
+        self._postgresql = postgresql
+
+    @property
+    def cache(self):
+        """
+        Gets the cache of this AddServiceDetails.
+        OCI Cache details if CACHE is included in services to be added.
+
+
+        :return: The cache of this AddServiceDetails.
+        :rtype: list[oci.dif.models.CacheServiceDetail]
+        """
+        return self._cache
+
+    @cache.setter
+    def cache(self, cache):
+        """
+        Sets the cache of this AddServiceDetails.
+        OCI Cache details if CACHE is included in services to be added.
+
+
+        :param cache: The cache of this AddServiceDetails.
+        :type: list[oci.dif.models.CacheServiceDetail]
+        """
+        self._cache = cache
 
     def __repr__(self):
         return formatted_flat_dict(self)

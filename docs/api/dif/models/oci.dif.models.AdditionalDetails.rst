@@ -1,4 +1,4 @@
-AdditionalDetails
+﻿AdditionalDetails
 =================
 
 .. currentmodule:: oci.dif.models

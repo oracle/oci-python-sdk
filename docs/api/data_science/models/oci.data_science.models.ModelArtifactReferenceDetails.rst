@@ -1,4 +1,4 @@
-ModelArtifactReferenceDetails
+﻿ModelArtifactReferenceDetails
 =============================
 
 .. currentmodule:: oci.data_science.models

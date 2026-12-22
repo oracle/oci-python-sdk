@@ -1,4 +1,4 @@
-UpdateJobDetails
+﻿UpdateJobDetails
 ================
 
 .. currentmodule:: oci.data_science.models

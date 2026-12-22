@@ -1,4 +1,4 @@
-ChangeModelGroupCompartmentDetails
+﻿ChangeModelGroupCompartmentDetails
 ==================================
 
 .. currentmodule:: oci.data_science.models

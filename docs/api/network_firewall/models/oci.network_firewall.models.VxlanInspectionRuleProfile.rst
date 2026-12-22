@@ -1,4 +1,4 @@
-VxlanInspectionRuleProfile
+﻿VxlanInspectionRuleProfile
 ==========================
 
 .. currentmodule:: oci.network_firewall.models

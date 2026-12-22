@@ -1,4 +1,4 @@
-CreateSecurityRuleDetails
+﻿CreateSecurityRuleDetails
 =========================
 
 .. currentmodule:: oci.network_firewall.models

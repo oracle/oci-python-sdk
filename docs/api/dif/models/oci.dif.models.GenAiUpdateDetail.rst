@@ -1,4 +1,4 @@
-GenAiUpdateDetail
+﻿GenAiUpdateDetail
 =================
 
 .. currentmodule:: oci.dif.models

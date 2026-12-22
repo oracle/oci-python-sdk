@@ -1,4 +1,4 @@
-StackSummary
+﻿StackSummary
 ============
 
 .. currentmodule:: oci.dif.models

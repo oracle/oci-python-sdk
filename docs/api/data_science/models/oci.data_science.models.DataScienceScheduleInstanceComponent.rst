@@ -1,4 +1,4 @@
-DataScienceScheduleInstanceComponent
+﻿DataScienceScheduleInstanceComponent
 ====================================
 
 .. currentmodule:: oci.data_science.models

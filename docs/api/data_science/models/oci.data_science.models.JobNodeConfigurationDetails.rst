@@ -1,4 +1,4 @@
-JobNodeConfigurationDetails
+﻿JobNodeConfigurationDetails
 ===========================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-CloneCreateFromModelGroupVersionHistoryDetails
+﻿CloneCreateFromModelGroupVersionHistoryDetails
 ==============================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ManagedComputeClusterInstanceShapeDetails
+﻿ManagedComputeClusterInstanceShapeDetails
 =========================================
 
 .. currentmodule:: oci.data_science.models

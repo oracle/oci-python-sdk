@@ -1,4 +1,4 @@
-PipelineContainerStepDetails
+﻿PipelineContainerStepDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

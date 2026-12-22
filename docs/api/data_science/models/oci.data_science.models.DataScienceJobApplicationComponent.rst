@@ -1,4 +1,4 @@
-DataScienceJobApplicationComponent
+﻿DataScienceJobApplicationComponent
 ==================================
 
 .. currentmodule:: oci.data_science.models

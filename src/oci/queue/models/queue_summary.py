@@ -15,6 +15,14 @@ class QueueSummary(object):
     Summary of the queue.
     """
 
+    #: A constant which can be used with the queue_type property of a QueueSummary.
+    #: This constant has a value of "STANDARD"
+    QUEUE_TYPE_STANDARD = "STANDARD"
+
+    #: A constant which can be used with the queue_type property of a QueueSummary.
+    #: This constant has a value of "FIFO"
+    QUEUE_TYPE_FIFO = "FIFO"
+
     #: A constant which can be used with the capabilities property of a QueueSummary.
     #: This constant has a value of "CONSUMER_GROUPS"
     CAPABILITIES_CONSUMER_GROUPS = "CONSUMER_GROUPS"
@@ -62,6 +70,16 @@ class QueueSummary(object):
             The value to assign to the messages_endpoint property of this QueueSummary.
         :type messages_endpoint: str
 
+        :param queue_type:
+            The value to assign to the queue_type property of this QueueSummary.
+            Allowed values for this property are: "STANDARD", "FIFO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type queue_type: str
+
+        :param fifo_config:
+            The value to assign to the fifo_config property of this QueueSummary.
+        :type fifo_config: oci.queue.models.FifoQueueConfig
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this QueueSummary.
         :type freeform_tags: dict(str, str)
@@ -90,6 +108,8 @@ class QueueSummary(object):
             'lifecycle_state': 'str',
             'lifecycle_details': 'str',
             'messages_endpoint': 'str',
+            'queue_type': 'str',
+            'fifo_config': 'FifoQueueConfig',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'system_tags': 'dict(str, dict(str, object))',
@@ -104,6 +124,8 @@ class QueueSummary(object):
             'lifecycle_state': 'lifecycleState',
             'lifecycle_details': 'lifecycleDetails',
             'messages_endpoint': 'messagesEndpoint',
+            'queue_type': 'queueType',
+            'fifo_config': 'fifoConfig',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'system_tags': 'systemTags',
@@ -117,6 +139,8 @@ class QueueSummary(object):
         self._lifecycle_state = None
         self._lifecycle_details = None
         self._messages_endpoint = None
+        self._queue_type = None
+        self._fifo_config = None
         self._freeform_tags = None
         self._defined_tags = None
         self._system_tags = None
@@ -341,6 +365,56 @@ class QueueSummary(object):
         self._messages_endpoint = messages_endpoint
 
     @property
+    def queue_type(self):
+        """
+        Gets the queue_type of this QueueSummary.
+        The queue type.
+
+        Allowed values for this property are: "STANDARD", "FIFO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The queue_type of this QueueSummary.
+        :rtype: str
+        """
+        return self._queue_type
+
+    @queue_type.setter
+    def queue_type(self, queue_type):
+        """
+        Sets the queue_type of this QueueSummary.
+        The queue type.
+
+
+        :param queue_type: The queue_type of this QueueSummary.
+        :type: str
+        """
+        allowed_values = ["STANDARD", "FIFO"]
+        if not value_allowed_none_or_none_sentinel(queue_type, allowed_values):
+            queue_type = 'UNKNOWN_ENUM_VALUE'
+        self._queue_type = queue_type
+
+    @property
+    def fifo_config(self):
+        """
+        Gets the fifo_config of this QueueSummary.
+
+        :return: The fifo_config of this QueueSummary.
+        :rtype: oci.queue.models.FifoQueueConfig
+        """
+        return self._fifo_config
+
+    @fifo_config.setter
+    def fifo_config(self, fifo_config):
+        """
+        Sets the fifo_config of this QueueSummary.
+
+        :param fifo_config: The fifo_config of this QueueSummary.
+        :type: oci.queue.models.FifoQueueConfig
+        """
+        self._fifo_config = fifo_config
+
+    @property
     def freeform_tags(self):
         """
         Gets the freeform_tags of this QueueSummary.
@@ -422,7 +496,8 @@ class QueueSummary(object):
     def capabilities(self):
         """
         Gets the capabilities of this QueueSummary.
-        The list of capabilities enabled on the queue
+        The list of capabilities enabled on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
         Allowed values for items in this list are: "CONSUMER_GROUPS", "LARGE_MESSAGES", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
@@ -437,7 +512,8 @@ class QueueSummary(object):
     def capabilities(self, capabilities):
         """
         Sets the capabilities of this QueueSummary.
-        The list of capabilities enabled on the queue
+        The list of capabilities enabled on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :param capabilities: The capabilities of this QueueSummary.

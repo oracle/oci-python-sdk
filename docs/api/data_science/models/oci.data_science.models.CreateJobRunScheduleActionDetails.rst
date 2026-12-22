@@ -1,4 +1,4 @@
-CreateJobRunScheduleActionDetails
+﻿CreateJobRunScheduleActionDetails
 =================================
 
 .. currentmodule:: oci.data_science.models

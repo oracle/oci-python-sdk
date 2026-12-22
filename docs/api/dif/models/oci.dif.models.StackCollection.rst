@@ -1,4 +1,4 @@
-StackCollection
+﻿StackCollection
 ===============
 
 .. currentmodule:: oci.dif.models

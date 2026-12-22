@@ -1,4 +1,4 @@
-InvokeMlApplicationProviderTriggerScheduleActionDetails
+﻿InvokeMlApplicationProviderTriggerScheduleActionDetails
 =======================================================
 
 .. currentmodule:: oci.data_science.models

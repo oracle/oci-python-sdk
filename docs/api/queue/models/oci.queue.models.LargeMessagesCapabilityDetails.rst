@@ -1,4 +1,4 @@
-LargeMessagesCapabilityDetails
+﻿LargeMessagesCapabilityDetails
 ==============================
 
 .. currentmodule:: oci.queue.models

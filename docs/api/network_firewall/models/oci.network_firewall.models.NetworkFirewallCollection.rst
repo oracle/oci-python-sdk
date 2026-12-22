@@ -1,4 +1,4 @@
-NetworkFirewallCollection
+﻿NetworkFirewallCollection
 =========================
 
 .. currentmodule:: oci.network_firewall.models

@@ -1,4 +1,4 @@
-UpdateMessagesResult
+﻿UpdateMessagesResult
 ====================
 
 .. currentmodule:: oci.queue.models

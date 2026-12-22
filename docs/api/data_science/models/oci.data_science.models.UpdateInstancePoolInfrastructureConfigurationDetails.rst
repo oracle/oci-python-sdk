@@ -1,4 +1,4 @@
-UpdateInstancePoolInfrastructureConfigurationDetails
+﻿UpdateInstancePoolInfrastructureConfigurationDetails
 ====================================================
 
 .. currentmodule:: oci.data_science.models

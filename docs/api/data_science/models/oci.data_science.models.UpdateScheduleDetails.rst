@@ -1,4 +1,4 @@
-UpdateScheduleDetails
+﻿UpdateScheduleDetails
 =====================
 
 .. currentmodule:: oci.data_science.models

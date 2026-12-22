@@ -1,4 +1,4 @@
-PipelineDataflowStepUpdateDetails
+﻿PipelineDataflowStepUpdateDetails
 =================================
 
 .. currentmodule:: oci.data_science.models

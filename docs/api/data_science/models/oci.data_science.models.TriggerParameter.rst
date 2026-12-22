@@ -1,4 +1,4 @@
-TriggerParameter
+﻿TriggerParameter
 ================
 
 .. currentmodule:: oci.data_science.models

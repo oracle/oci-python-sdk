@@ -1,4 +1,4 @@
-ScheduleSummary
+﻿ScheduleSummary
 ===============
 
 .. currentmodule:: oci.data_science.models

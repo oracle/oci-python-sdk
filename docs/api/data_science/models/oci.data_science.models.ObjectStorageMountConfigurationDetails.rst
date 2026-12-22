@@ -1,4 +1,4 @@
-ObjectStorageMountConfigurationDetails
+﻿ObjectStorageMountConfigurationDetails
 ======================================
 
 .. currentmodule:: oci.data_science.models

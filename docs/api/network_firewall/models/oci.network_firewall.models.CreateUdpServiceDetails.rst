@@ -1,4 +1,4 @@
-CreateUdpServiceDetails
+﻿CreateUdpServiceDetails
 =======================
 
 .. currentmodule:: oci.network_firewall.models

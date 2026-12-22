@@ -1,4 +1,4 @@
-ModelArtifactSignatureSummary
+﻿ModelArtifactSignatureSummary
 =============================
 
 .. currentmodule:: oci.data_science.models

@@ -32,6 +32,10 @@ class CreateSenderDetails(object):
             The value to assign to the email_ip_pool_id property of this CreateSenderDetails.
         :type email_ip_pool_id: str
 
+        :param email_domain_id:
+            The value to assign to the email_domain_id property of this CreateSenderDetails.
+        :type email_domain_id: str
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this CreateSenderDetails.
         :type freeform_tags: dict(str, str)
@@ -45,6 +49,7 @@ class CreateSenderDetails(object):
             'compartment_id': 'str',
             'email_address': 'str',
             'email_ip_pool_id': 'str',
+            'email_domain_id': 'str',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -52,12 +57,14 @@ class CreateSenderDetails(object):
             'compartment_id': 'compartmentId',
             'email_address': 'emailAddress',
             'email_ip_pool_id': 'emailIpPoolId',
+            'email_domain_id': 'emailDomainId',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
         self._compartment_id = None
         self._email_address = None
         self._email_ip_pool_id = None
+        self._email_domain_id = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -136,6 +143,34 @@ class CreateSenderDetails(object):
         :type: str
         """
         self._email_ip_pool_id = email_ip_pool_id
+
+    @property
+    def email_domain_id(self):
+        """
+        Gets the email_domain_id of this CreateSenderDetails.
+        The email domain `OCID`__.
+
+        __ https://docs.oracle.com/iaas/Content/General/Concepts/identifiers.htm
+
+
+        :return: The email_domain_id of this CreateSenderDetails.
+        :rtype: str
+        """
+        return self._email_domain_id
+
+    @email_domain_id.setter
+    def email_domain_id(self, email_domain_id):
+        """
+        Sets the email_domain_id of this CreateSenderDetails.
+        The email domain `OCID`__.
+
+        __ https://docs.oracle.com/iaas/Content/General/Concepts/identifiers.htm
+
+
+        :param email_domain_id: The email_domain_id of this CreateSenderDetails.
+        :type: str
+        """
+        self._email_domain_id = email_domain_id
 
     @property
     def freeform_tags(self):

@@ -1,4 +1,4 @@
-AdbArtifactsDetail
+﻿AdbArtifactsDetail
 ==================
 
 .. currentmodule:: oci.dif.models

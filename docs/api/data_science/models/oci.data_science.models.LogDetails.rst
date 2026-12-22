@@ -1,4 +1,4 @@
-LogDetails
+﻿LogDetails
 ==========
 
 .. currentmodule:: oci.data_science.models

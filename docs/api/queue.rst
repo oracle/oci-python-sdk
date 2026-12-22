@@ -33,6 +33,7 @@ Queue
     oci.queue.models.DeleteMessagesDetailsEntry
     oci.queue.models.DeleteMessagesResult
     oci.queue.models.DeleteMessagesResultEntry
+    oci.queue.models.FifoQueueConfig
     oci.queue.models.GetMessage
     oci.queue.models.GetMessages
     oci.queue.models.LargeMessagesCapabilityDetails

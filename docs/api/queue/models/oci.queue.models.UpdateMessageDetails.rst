@@ -1,4 +1,4 @@
-UpdateMessageDetails
+﻿UpdateMessageDetails
 ====================
 
 .. currentmodule:: oci.queue.models

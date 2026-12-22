@@ -1,4 +1,4 @@
-PipelineStepOutputParameterDetails
+﻿PipelineStepOutputParameterDetails
 ==================================
 
 .. currentmodule:: oci.data_science.models

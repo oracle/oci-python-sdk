@@ -1,4 +1,4 @@
-PipelineCustomScriptStepUpdateDetails
+﻿PipelineCustomScriptStepUpdateDetails
 =====================================
 
 .. currentmodule:: oci.data_science.models

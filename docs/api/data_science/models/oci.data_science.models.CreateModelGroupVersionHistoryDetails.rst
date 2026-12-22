@@ -1,4 +1,4 @@
-CreateModelGroupVersionHistoryDetails
+﻿CreateModelGroupVersionHistoryDetails
 =====================================
 
 .. currentmodule:: oci.data_science.models

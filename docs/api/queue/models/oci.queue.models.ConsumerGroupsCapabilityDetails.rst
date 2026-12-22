@@ -1,4 +1,4 @@
-ConsumerGroupsCapabilityDetails
+﻿ConsumerGroupsCapabilityDetails
 ===============================
 
 .. currentmodule:: oci.queue.models

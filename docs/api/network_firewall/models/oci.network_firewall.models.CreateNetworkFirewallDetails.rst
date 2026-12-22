@@ -1,4 +1,4 @@
-CreateNetworkFirewallDetails
+﻿CreateNetworkFirewallDetails
 ============================
 
 .. currentmodule:: oci.network_firewall.models

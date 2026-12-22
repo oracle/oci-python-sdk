@@ -49,6 +49,7 @@ REGIONS_SHORT_NAMES = {
     'nrq': 'eu-turin-1',
     'jbp': 'ap-kulai-2',
     'lej': 'af-casablanca-1',
+    'kxt': 'af-nairobi-1',
     'lfi': 'us-langley-1',
     'luf': 'us-luke-1',
     'ric': 'us-gov-ashburn-1',
@@ -136,6 +137,7 @@ REGION_REALMS = {
     'eu-turin-1': 'oc1',
     'ap-kulai-2': 'oc1',
     'af-casablanca-1': 'oc1',
+    'af-nairobi-1': 'oc1',
 
     'us-langley-1': 'oc2',
     'us-luke-1': 'oc2',
@@ -264,6 +266,7 @@ REGIONS = [
     'eu-turin-1',
     'ap-kulai-2',
     'af-casablanca-1',
+    'af-nairobi-1',
     'us-langley-1',
     'us-luke-1',
     'us-gov-ashburn-1',

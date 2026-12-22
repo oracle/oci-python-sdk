@@ -1,4 +1,4 @@
-AutoScalingPolicyDetails
+﻿AutoScalingPolicyDetails
 ========================
 
 .. currentmodule:: oci.data_science.models

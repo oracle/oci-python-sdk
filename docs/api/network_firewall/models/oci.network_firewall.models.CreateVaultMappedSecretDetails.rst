@@ -1,4 +1,4 @@
-CreateVaultMappedSecretDetails
+﻿CreateVaultMappedSecretDetails
 ==============================
 
 .. currentmodule:: oci.network_firewall.models

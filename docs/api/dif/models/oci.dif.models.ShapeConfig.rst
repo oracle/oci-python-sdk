@@ -1,4 +1,4 @@
-ShapeConfig
+﻿ShapeConfig
 ===========
 
 .. currentmodule:: oci.dif.models

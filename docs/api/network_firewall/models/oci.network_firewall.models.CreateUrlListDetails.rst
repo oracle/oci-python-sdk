@@ -1,4 +1,4 @@
-CreateUrlListDetails
+﻿CreateUrlListDetails
 ====================
 
 .. currentmodule:: oci.network_firewall.models

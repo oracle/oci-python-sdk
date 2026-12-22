@@ -1,4 +1,4 @@
-UpdateSecurityRuleDetails
+﻿UpdateSecurityRuleDetails
 =========================
 
 .. currentmodule:: oci.network_firewall.models

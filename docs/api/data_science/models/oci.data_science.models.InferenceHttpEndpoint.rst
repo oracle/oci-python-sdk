@@ -1,4 +1,4 @@
-InferenceHttpEndpoint
+﻿InferenceHttpEndpoint
 =====================
 
 .. currentmodule:: oci.data_science.models

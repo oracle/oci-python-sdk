@@ -43,6 +43,14 @@ class Queue(object):
     #: This constant has a value of "INACTIVE"
     LIFECYCLE_STATE_INACTIVE = "INACTIVE"
 
+    #: A constant which can be used with the queue_type property of a Queue.
+    #: This constant has a value of "STANDARD"
+    QUEUE_TYPE_STANDARD = "STANDARD"
+
+    #: A constant which can be used with the queue_type property of a Queue.
+    #: This constant has a value of "FIFO"
+    QUEUE_TYPE_FIFO = "FIFO"
+
     def __init__(self, **kwargs):
         """
         Initializes a new Queue object with values from keyword arguments.
@@ -98,6 +106,16 @@ class Queue(object):
             The value to assign to the dead_letter_queue_delivery_count property of this Queue.
         :type dead_letter_queue_delivery_count: int
 
+        :param queue_type:
+            The value to assign to the queue_type property of this Queue.
+            Allowed values for this property are: "STANDARD", "FIFO", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type queue_type: str
+
+        :param fifo_config:
+            The value to assign to the fifo_config property of this Queue.
+        :type fifo_config: oci.queue.models.FifoQueueConfig
+
         :param custom_encryption_key_id:
             The value to assign to the custom_encryption_key_id property of this Queue.
         :type custom_encryption_key_id: str
@@ -136,6 +154,8 @@ class Queue(object):
             'visibility_in_seconds': 'int',
             'timeout_in_seconds': 'int',
             'dead_letter_queue_delivery_count': 'int',
+            'queue_type': 'str',
+            'fifo_config': 'FifoQueueConfig',
             'custom_encryption_key_id': 'str',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
@@ -156,6 +176,8 @@ class Queue(object):
             'visibility_in_seconds': 'visibilityInSeconds',
             'timeout_in_seconds': 'timeoutInSeconds',
             'dead_letter_queue_delivery_count': 'deadLetterQueueDeliveryCount',
+            'queue_type': 'queueType',
+            'fifo_config': 'fifoConfig',
             'custom_encryption_key_id': 'customEncryptionKeyId',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
@@ -175,6 +197,8 @@ class Queue(object):
         self._visibility_in_seconds = None
         self._timeout_in_seconds = None
         self._dead_letter_queue_delivery_count = None
+        self._queue_type = None
+        self._fifo_config = None
         self._custom_encryption_key_id = None
         self._freeform_tags = None
         self._defined_tags = None
@@ -497,6 +521,56 @@ class Queue(object):
         self._dead_letter_queue_delivery_count = dead_letter_queue_delivery_count
 
     @property
+    def queue_type(self):
+        """
+        Gets the queue_type of this Queue.
+        The queue type. Queue type is immutable after creation.
+
+        Allowed values for this property are: "STANDARD", "FIFO", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The queue_type of this Queue.
+        :rtype: str
+        """
+        return self._queue_type
+
+    @queue_type.setter
+    def queue_type(self, queue_type):
+        """
+        Sets the queue_type of this Queue.
+        The queue type. Queue type is immutable after creation.
+
+
+        :param queue_type: The queue_type of this Queue.
+        :type: str
+        """
+        allowed_values = ["STANDARD", "FIFO"]
+        if not value_allowed_none_or_none_sentinel(queue_type, allowed_values):
+            queue_type = 'UNKNOWN_ENUM_VALUE'
+        self._queue_type = queue_type
+
+    @property
+    def fifo_config(self):
+        """
+        Gets the fifo_config of this Queue.
+
+        :return: The fifo_config of this Queue.
+        :rtype: oci.queue.models.FifoQueueConfig
+        """
+        return self._fifo_config
+
+    @fifo_config.setter
+    def fifo_config(self, fifo_config):
+        """
+        Sets the fifo_config of this Queue.
+
+        :param fifo_config: The fifo_config of this Queue.
+        :type: oci.queue.models.FifoQueueConfig
+        """
+        self._fifo_config = fifo_config
+
+    @property
     def custom_encryption_key_id(self):
         """
         Gets the custom_encryption_key_id of this Queue.
@@ -630,7 +704,8 @@ class Queue(object):
     def capabilities(self):
         """
         Gets the capabilities of this Queue.
-        The list of capabilities enabled on the queue
+        The list of capabilities enabled on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :return: The capabilities of this Queue.
@@ -642,7 +717,8 @@ class Queue(object):
     def capabilities(self, capabilities):
         """
         Sets the capabilities of this Queue.
-        The list of capabilities enabled on the queue
+        The list of capabilities enabled on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :param capabilities: The capabilities of this Queue.

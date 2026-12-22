@@ -67,6 +67,30 @@ class CreateStackDetails(object):
     #: This constant has a value of "OKE"
     SERVICES_OKE = "OKE"
 
+    #: A constant which can be used with the services property of a CreateStackDetails.
+    #: This constant has a value of "MANAGEDKAFKA"
+    SERVICES_MANAGEDKAFKA = "MANAGEDKAFKA"
+
+    #: A constant which can be used with the services property of a CreateStackDetails.
+    #: This constant has a value of "CACHE"
+    SERVICES_CACHE = "CACHE"
+
+    #: A constant which can be used with the services property of a CreateStackDetails.
+    #: This constant has a value of "DATAINTEGRATION"
+    SERVICES_DATAINTEGRATION = "DATAINTEGRATION"
+
+    #: A constant which can be used with the services property of a CreateStackDetails.
+    #: This constant has a value of "ENTERPRISEAI"
+    SERVICES_ENTERPRISEAI = "ENTERPRISEAI"
+
+    #: A constant which can be used with the services property of a CreateStackDetails.
+    #: This constant has a value of "OPENSEARCH"
+    SERVICES_OPENSEARCH = "OPENSEARCH"
+
+    #: A constant which can be used with the services property of a CreateStackDetails.
+    #: This constant has a value of "POSTGRESQL"
+    SERVICES_POSTGRESQL = "POSTGRESQL"
+
     def __init__(self, **kwargs):
         """
         Initializes a new CreateStackDetails object with values from keyword arguments.
@@ -91,7 +115,7 @@ class CreateStackDetails(object):
 
         :param services:
             The value to assign to the services property of this CreateStackDetails.
-            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
         :type services: list[str]
 
         :param adb:
@@ -126,6 +150,30 @@ class CreateStackDetails(object):
             The value to assign to the oke property of this CreateStackDetails.
         :type oke: list[oci.dif.models.OkeDetail]
 
+        :param managedkafka:
+            The value to assign to the managedkafka property of this CreateStackDetails.
+        :type managedkafka: list[oci.dif.models.ManagedKafkaDetail]
+
+        :param dataintegration:
+            The value to assign to the dataintegration property of this CreateStackDetails.
+        :type dataintegration: list[oci.dif.models.DataIntegrationDetail]
+
+        :param enterpriseai:
+            The value to assign to the enterpriseai property of this CreateStackDetails.
+        :type enterpriseai: list[oci.dif.models.EnterpriseAiDetail]
+
+        :param opensearch:
+            The value to assign to the opensearch property of this CreateStackDetails.
+        :type opensearch: list[oci.dif.models.OpenSearchDetail]
+
+        :param postgresql:
+            The value to assign to the postgresql property of this CreateStackDetails.
+        :type postgresql: list[oci.dif.models.PostgreSqlDbSystemDetail]
+
+        :param cache:
+            The value to assign to the cache property of this CreateStackDetails.
+        :type cache: list[oci.dif.models.CacheServiceDetail]
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this CreateStackDetails.
         :type freeform_tags: dict(str, str)
@@ -149,6 +197,12 @@ class CreateStackDetails(object):
             'aidataplatform': 'list[AiDataPlatformDetail]',
             'omk': 'list[OmkDetail]',
             'oke': 'list[OkeDetail]',
+            'managedkafka': 'list[ManagedKafkaDetail]',
+            'dataintegration': 'list[DataIntegrationDetail]',
+            'enterpriseai': 'list[EnterpriseAiDetail]',
+            'opensearch': 'list[OpenSearchDetail]',
+            'postgresql': 'list[PostgreSqlDbSystemDetail]',
+            'cache': 'list[CacheServiceDetail]',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -166,6 +220,12 @@ class CreateStackDetails(object):
             'aidataplatform': 'aidataplatform',
             'omk': 'omk',
             'oke': 'oke',
+            'managedkafka': 'managedkafka',
+            'dataintegration': 'dataintegration',
+            'enterpriseai': 'enterpriseai',
+            'opensearch': 'opensearch',
+            'postgresql': 'postgresql',
+            'cache': 'cache',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
@@ -182,6 +242,12 @@ class CreateStackDetails(object):
         self._aidataplatform = None
         self._omk = None
         self._oke = None
+        self._managedkafka = None
+        self._dataintegration = None
+        self._enterpriseai = None
+        self._opensearch = None
+        self._postgresql = None
+        self._cache = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -301,7 +367,7 @@ class CreateStackDetails(object):
         **[Required]** Gets the services of this CreateStackDetails.
         List of services to be onboarded for the stack.
 
-        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
 
 
         :return: The services of this CreateStackDetails.
@@ -319,7 +385,7 @@ class CreateStackDetails(object):
         :param services: The services of this CreateStackDetails.
         :type: list[str]
         """
-        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"]
+        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"]
 
         if services and services is not NONE_SENTINEL:
             for value in services:
@@ -520,6 +586,150 @@ class CreateStackDetails(object):
         :type: list[oci.dif.models.OkeDetail]
         """
         self._oke = oke
+
+    @property
+    def managedkafka(self):
+        """
+        Gets the managedkafka of this CreateStackDetails.
+        Managed Kafka cluster details if managedkafka is included in the services.
+
+
+        :return: The managedkafka of this CreateStackDetails.
+        :rtype: list[oci.dif.models.ManagedKafkaDetail]
+        """
+        return self._managedkafka
+
+    @managedkafka.setter
+    def managedkafka(self, managedkafka):
+        """
+        Sets the managedkafka of this CreateStackDetails.
+        Managed Kafka cluster details if managedkafka is included in the services.
+
+
+        :param managedkafka: The managedkafka of this CreateStackDetails.
+        :type: list[oci.dif.models.ManagedKafkaDetail]
+        """
+        self._managedkafka = managedkafka
+
+    @property
+    def dataintegration(self):
+        """
+        Gets the dataintegration of this CreateStackDetails.
+        DataIntegration Details if DataIntegration is included in services.
+
+
+        :return: The dataintegration of this CreateStackDetails.
+        :rtype: list[oci.dif.models.DataIntegrationDetail]
+        """
+        return self._dataintegration
+
+    @dataintegration.setter
+    def dataintegration(self, dataintegration):
+        """
+        Sets the dataintegration of this CreateStackDetails.
+        DataIntegration Details if DataIntegration is included in services.
+
+
+        :param dataintegration: The dataintegration of this CreateStackDetails.
+        :type: list[oci.dif.models.DataIntegrationDetail]
+        """
+        self._dataintegration = dataintegration
+
+    @property
+    def enterpriseai(self):
+        """
+        Gets the enterpriseai of this CreateStackDetails.
+        Enterprise AI details if enterpriseai is included in services.
+
+
+        :return: The enterpriseai of this CreateStackDetails.
+        :rtype: list[oci.dif.models.EnterpriseAiDetail]
+        """
+        return self._enterpriseai
+
+    @enterpriseai.setter
+    def enterpriseai(self, enterpriseai):
+        """
+        Sets the enterpriseai of this CreateStackDetails.
+        Enterprise AI details if enterpriseai is included in services.
+
+
+        :param enterpriseai: The enterpriseai of this CreateStackDetails.
+        :type: list[oci.dif.models.EnterpriseAiDetail]
+        """
+        self._enterpriseai = enterpriseai
+
+    @property
+    def opensearch(self):
+        """
+        Gets the opensearch of this CreateStackDetails.
+        OpenSearch details if opensearch is included in services.
+
+
+        :return: The opensearch of this CreateStackDetails.
+        :rtype: list[oci.dif.models.OpenSearchDetail]
+        """
+        return self._opensearch
+
+    @opensearch.setter
+    def opensearch(self, opensearch):
+        """
+        Sets the opensearch of this CreateStackDetails.
+        OpenSearch details if opensearch is included in services.
+
+
+        :param opensearch: The opensearch of this CreateStackDetails.
+        :type: list[oci.dif.models.OpenSearchDetail]
+        """
+        self._opensearch = opensearch
+
+    @property
+    def postgresql(self):
+        """
+        Gets the postgresql of this CreateStackDetails.
+        PostgreSql DB System details if postgresql is included in the services.
+
+
+        :return: The postgresql of this CreateStackDetails.
+        :rtype: list[oci.dif.models.PostgreSqlDbSystemDetail]
+        """
+        return self._postgresql
+
+    @postgresql.setter
+    def postgresql(self, postgresql):
+        """
+        Sets the postgresql of this CreateStackDetails.
+        PostgreSql DB System details if postgresql is included in the services.
+
+
+        :param postgresql: The postgresql of this CreateStackDetails.
+        :type: list[oci.dif.models.PostgreSqlDbSystemDetail]
+        """
+        self._postgresql = postgresql
+
+    @property
+    def cache(self):
+        """
+        Gets the cache of this CreateStackDetails.
+        OCI Cache details if CACHE is included in services.
+
+
+        :return: The cache of this CreateStackDetails.
+        :rtype: list[oci.dif.models.CacheServiceDetail]
+        """
+        return self._cache
+
+    @cache.setter
+    def cache(self, cache):
+        """
+        Sets the cache of this CreateStackDetails.
+        OCI Cache details if CACHE is included in services.
+
+
+        :param cache: The cache of this CreateStackDetails.
+        :type: list[oci.dif.models.CacheServiceDetail]
+        """
+        self._cache = cache
 
     @property
     def freeform_tags(self):

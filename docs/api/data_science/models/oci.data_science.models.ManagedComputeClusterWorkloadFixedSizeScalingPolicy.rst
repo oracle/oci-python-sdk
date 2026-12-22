@@ -1,4 +1,4 @@
-ManagedComputeClusterWorkloadFixedSizeScalingPolicy
+﻿ManagedComputeClusterWorkloadFixedSizeScalingPolicy
 ===================================================
 
 .. currentmodule:: oci.data_science.models

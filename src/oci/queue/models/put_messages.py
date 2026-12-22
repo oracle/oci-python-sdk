@@ -13,6 +13,7 @@ from oci.decorators import init_model_state_from_kwargs
 class PutMessages(object):
     """
     A list of the messages published to a queue.
+    For FIFO queues, a successful batch request can contain mixed per-message outcomes where some messages are newly inserted and others are deduplicated.
     """
 
     def __init__(self, **kwargs):

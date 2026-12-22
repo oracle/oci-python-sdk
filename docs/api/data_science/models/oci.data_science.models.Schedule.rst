@@ -1,4 +1,4 @@
-Schedule
+﻿Schedule
 ========
 
 .. currentmodule:: oci.data_science.models

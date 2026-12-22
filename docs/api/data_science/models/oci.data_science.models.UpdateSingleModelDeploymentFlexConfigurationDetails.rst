@@ -1,4 +1,4 @@
-UpdateSingleModelDeploymentFlexConfigurationDetails
+﻿UpdateSingleModelDeploymentFlexConfigurationDetails
 ===================================================
 
 .. currentmodule:: oci.data_science.models

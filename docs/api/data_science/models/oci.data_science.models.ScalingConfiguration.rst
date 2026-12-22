@@ -1,4 +1,4 @@
-ScalingConfiguration
+﻿ScalingConfiguration
 ====================
 
 .. currentmodule:: oci.data_science.models

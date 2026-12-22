@@ -1,4 +1,4 @@
-UpdateIcmpApplicationDetails
+﻿UpdateIcmpApplicationDetails
 ============================
 
 .. currentmodule:: oci.network_firewall.models

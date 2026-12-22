@@ -1,4 +1,4 @@
-CreateModelVersionSetDetails
+﻿CreateModelVersionSetDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

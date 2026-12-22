@@ -1,4 +1,4 @@
-OkeArtifactsDetail
+﻿OkeArtifactsDetail
 ==================
 
 .. currentmodule:: oci.dif.models

@@ -474,9 +474,10 @@ class AsyncBaseClient:
         # Handle OCI model objects with swagger_types and attribute_map
         if hasattr(obj, 'swagger_types') and hasattr(obj, 'attribute_map'):
             result = {}
+            json_value_nulls = getattr(obj, '__oci_json_value_nulls__', {})
             for attr in obj.swagger_types:
                 value = getattr(obj, attr, None)
-                if value is not None and value is not missing:
+                if value is not missing and (value is not None or json_value_nulls.get(attr)):
                     # Use attribute_map to get camelCase key
                     key = obj.attribute_map.get(attr, attr)
                     result[key] = self._sanitize_for_serialization(value)
@@ -587,12 +588,15 @@ class AsyncBaseClient:
     def _deserialize_model(self, data: Dict, cls: type) -> Any:
         """Deserialize dict to model instance."""
         instance = cls()
+        json_value_nulls = getattr(instance, '__oci_json_value_nulls__', {})
 
         for attr, attr_type in instance.swagger_types.items():
             prop = instance.attribute_map[attr]
             if prop in data:
                 value = data[prop]
                 setattr(instance, attr, self._deserialize(value, attr_type))
+                if value is None and attr in json_value_nulls:
+                    json_value_nulls[attr] = True
 
         return instance
 

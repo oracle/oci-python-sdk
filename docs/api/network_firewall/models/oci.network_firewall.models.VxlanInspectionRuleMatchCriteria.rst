@@ -1,4 +1,4 @@
-VxlanInspectionRuleMatchCriteria
+﻿VxlanInspectionRuleMatchCriteria
 ================================
 
 .. currentmodule:: oci.network_firewall.models

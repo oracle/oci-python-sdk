@@ -1,4 +1,4 @@
-ManagedComputeClusterJobInfrastructureConfigurationDetails
+﻿ManagedComputeClusterJobInfrastructureConfigurationDetails
 ==========================================================
 
 .. currentmodule:: oci.data_science.models

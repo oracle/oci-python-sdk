@@ -1,4 +1,4 @@
-DisableMlApplicationInstanceViewTriggerDetails
+﻿DisableMlApplicationInstanceViewTriggerDetails
 ==============================================
 
 .. currentmodule:: oci.data_science.models

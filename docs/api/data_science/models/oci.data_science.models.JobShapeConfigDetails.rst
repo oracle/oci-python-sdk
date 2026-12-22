@@ -1,4 +1,4 @@
-JobShapeConfigDetails
+﻿JobShapeConfigDetails
 =====================
 
 .. currentmodule:: oci.data_science.models

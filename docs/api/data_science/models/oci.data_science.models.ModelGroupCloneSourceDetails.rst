@@ -1,4 +1,4 @@
-ModelGroupCloneSourceDetails
+﻿ModelGroupCloneSourceDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-PipelineShapeConfigDetails
+﻿PipelineShapeConfigDetails
 ==========================
 
 .. currentmodule:: oci.data_science.models

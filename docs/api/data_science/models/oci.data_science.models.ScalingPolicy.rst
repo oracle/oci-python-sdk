@@ -1,4 +1,4 @@
-ScalingPolicy
+﻿ScalingPolicy
 =============
 
 .. currentmodule:: oci.data_science.models

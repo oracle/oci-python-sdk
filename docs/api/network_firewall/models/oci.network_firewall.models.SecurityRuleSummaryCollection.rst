@@ -1,4 +1,4 @@
-SecurityRuleSummaryCollection
+﻿SecurityRuleSummaryCollection
 =============================
 
 .. currentmodule:: oci.network_firewall.models

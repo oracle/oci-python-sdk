@@ -1,4 +1,4 @@
-ChangeQueueCompartmentDetails
+﻿ChangeQueueCompartmentDetails
 =============================
 
 .. currentmodule:: oci.queue.models

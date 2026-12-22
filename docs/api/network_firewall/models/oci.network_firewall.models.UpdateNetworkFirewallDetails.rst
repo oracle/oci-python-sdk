@@ -1,4 +1,4 @@
-UpdateNetworkFirewallDetails
+﻿UpdateNetworkFirewallDetails
 ============================
 
 .. currentmodule:: oci.network_firewall.models

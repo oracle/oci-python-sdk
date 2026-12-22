@@ -1,4 +1,4 @@
-ManagedComputeClusterPredefinedExpressionThresholdScalingConfiguration
+﻿ManagedComputeClusterPredefinedExpressionThresholdScalingConfiguration
 ======================================================================
 
 .. currentmodule:: oci.data_science.models

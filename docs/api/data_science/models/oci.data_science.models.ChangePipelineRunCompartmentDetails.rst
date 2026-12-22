@@ -1,4 +1,4 @@
-ChangePipelineRunCompartmentDetails
+﻿ChangePipelineRunCompartmentDetails
 ===================================
 
 .. currentmodule:: oci.data_science.models

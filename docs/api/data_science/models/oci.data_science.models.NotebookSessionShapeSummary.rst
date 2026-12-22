@@ -1,4 +1,4 @@
-NotebookSessionShapeSummary
+﻿NotebookSessionShapeSummary
 ===========================
 
 .. currentmodule:: oci.data_science.models

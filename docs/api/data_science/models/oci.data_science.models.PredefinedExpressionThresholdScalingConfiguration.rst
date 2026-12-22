@@ -1,4 +1,4 @@
-PredefinedExpressionThresholdScalingConfiguration
+﻿PredefinedExpressionThresholdScalingConfiguration
 =================================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ApplicationGroupSummaryCollection
+﻿ApplicationGroupSummaryCollection
 =================================
 
 .. currentmodule:: oci.network_firewall.models

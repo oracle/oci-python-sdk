@@ -1,4 +1,4 @@
-IamAuthConfiguration
+﻿IamAuthConfiguration
 ====================
 
 .. currentmodule:: oci.data_science.models

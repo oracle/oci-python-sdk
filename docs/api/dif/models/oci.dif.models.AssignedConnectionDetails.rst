@@ -1,4 +1,4 @@
-AssignedConnectionDetails
+﻿AssignedConnectionDetails
 =========================
 
 .. currentmodule:: oci.dif.models

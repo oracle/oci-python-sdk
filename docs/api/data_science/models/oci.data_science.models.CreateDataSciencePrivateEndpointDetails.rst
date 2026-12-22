@@ -1,4 +1,4 @@
-CreateDataSciencePrivateEndpointDetails
+﻿CreateDataSciencePrivateEndpointDetails
 =======================================
 
 .. currentmodule:: oci.data_science.models

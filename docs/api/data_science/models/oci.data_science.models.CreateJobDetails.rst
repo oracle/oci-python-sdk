@@ -1,4 +1,4 @@
-CreateJobDetails
+﻿CreateJobDetails
 ================
 
 .. currentmodule:: oci.data_science.models

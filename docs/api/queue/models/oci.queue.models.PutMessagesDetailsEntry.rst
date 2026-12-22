@@ -1,4 +1,4 @@
-PutMessagesDetailsEntry
+﻿PutMessagesDetailsEntry
 =======================
 
 .. currentmodule:: oci.queue.models

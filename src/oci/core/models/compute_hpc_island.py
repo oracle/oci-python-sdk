@@ -28,6 +28,10 @@ class ComputeHpcIsland(object):
         Initializes a new ComputeHpcIsland object with values from keyword arguments.
         The following keyword arguments are supported (corresponding to the getters/setters of this class):
 
+        :param fabric_details:
+            The value to assign to the fabric_details property of this ComputeHpcIsland.
+        :type fabric_details: oci.core.models.ComputeHpcIslandFabricDetails
+
         :param compute_capacity_topology_id:
             The value to assign to the compute_capacity_topology_id property of this ComputeHpcIsland.
         :type compute_capacity_topology_id: str
@@ -55,6 +59,7 @@ class ComputeHpcIsland(object):
 
         """
         self.swagger_types = {
+            'fabric_details': 'ComputeHpcIslandFabricDetails',
             'compute_capacity_topology_id': 'str',
             'id': 'str',
             'lifecycle_state': 'str',
@@ -63,6 +68,7 @@ class ComputeHpcIsland(object):
             'total_compute_bare_metal_host_count': 'int'
         }
         self.attribute_map = {
+            'fabric_details': 'fabricDetails',
             'compute_capacity_topology_id': 'computeCapacityTopologyId',
             'id': 'id',
             'lifecycle_state': 'lifecycleState',
@@ -70,12 +76,33 @@ class ComputeHpcIsland(object):
             'time_updated': 'timeUpdated',
             'total_compute_bare_metal_host_count': 'totalComputeBareMetalHostCount'
         }
+        self._fabric_details = None
         self._compute_capacity_topology_id = None
         self._id = None
         self._lifecycle_state = None
         self._time_created = None
         self._time_updated = None
         self._total_compute_bare_metal_host_count = None
+
+    @property
+    def fabric_details(self):
+        """
+        Gets the fabric_details of this ComputeHpcIsland.
+
+        :return: The fabric_details of this ComputeHpcIsland.
+        :rtype: oci.core.models.ComputeHpcIslandFabricDetails
+        """
+        return self._fabric_details
+
+    @fabric_details.setter
+    def fabric_details(self, fabric_details):
+        """
+        Sets the fabric_details of this ComputeHpcIsland.
+
+        :param fabric_details: The fabric_details of this ComputeHpcIsland.
+        :type: oci.core.models.ComputeHpcIslandFabricDetails
+        """
+        self._fabric_details = fabric_details
 
     @property
     def compute_capacity_topology_id(self):

@@ -1,4 +1,4 @@
-DifDependencyDetails
+﻿DifDependencyDetails
 ====================
 
 .. currentmodule:: oci.dif.models

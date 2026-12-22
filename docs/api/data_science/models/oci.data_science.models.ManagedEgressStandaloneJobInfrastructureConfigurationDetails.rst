@@ -1,4 +1,4 @@
-ManagedEgressStandaloneJobInfrastructureConfigurationDetails
+﻿ManagedEgressStandaloneJobInfrastructureConfigurationDetails
 ============================================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ChangeModelDeploymentCompartmentDetails
+﻿ChangeModelDeploymentCompartmentDetails
 =======================================
 
 .. currentmodule:: oci.data_science.models

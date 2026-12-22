@@ -1,4 +1,4 @@
-CreateStackDetails
+﻿CreateStackDetails
 ==================
 
 .. currentmodule:: oci.dif.models

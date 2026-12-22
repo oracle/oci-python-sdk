@@ -1,4 +1,4 @@
-UpdateFqdnAddressListDetails
+﻿UpdateFqdnAddressListDetails
 ============================
 
 .. currentmodule:: oci.network_firewall.models

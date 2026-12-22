@@ -1,4 +1,4 @@
-UpdateDecryptionProfileDetails
+﻿UpdateDecryptionProfileDetails
 ==============================
 
 .. currentmodule:: oci.network_firewall.models

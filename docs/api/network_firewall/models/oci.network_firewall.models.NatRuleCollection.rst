@@ -1,4 +1,4 @@
-NatRuleCollection
+﻿NatRuleCollection
 =================
 
 .. currentmodule:: oci.network_firewall.models

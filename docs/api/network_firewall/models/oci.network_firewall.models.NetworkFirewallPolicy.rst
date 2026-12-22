@@ -1,4 +1,4 @@
-NetworkFirewallPolicy
+﻿NetworkFirewallPolicy
 =====================
 
 .. currentmodule:: oci.network_firewall.models

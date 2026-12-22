@@ -1,4 +1,4 @@
-DeployArtifactsDetails
+﻿DeployArtifactsDetails
 ======================
 
 .. currentmodule:: oci.dif.models

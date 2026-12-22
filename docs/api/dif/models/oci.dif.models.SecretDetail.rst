@@ -1,4 +1,4 @@
-SecretDetail
+﻿SecretDetail
 ============
 
 .. currentmodule:: oci.dif.models

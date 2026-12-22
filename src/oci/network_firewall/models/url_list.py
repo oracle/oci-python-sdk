@@ -17,10 +17,24 @@ class UrlList(object):
     The associated key/name is the identifier by which the URL pattern list is referenced.
     """
 
+    #: A constant which can be used with the type property of a UrlList.
+    #: This constant has a value of "CUSTOM"
+    TYPE_CUSTOM = "CUSTOM"
+
+    #: A constant which can be used with the type property of a UrlList.
+    #: This constant has a value of "PREDEFINED"
+    TYPE_PREDEFINED = "PREDEFINED"
+
     def __init__(self, **kwargs):
         """
         Initializes a new UrlList object with values from keyword arguments.
         The following keyword arguments are supported (corresponding to the getters/setters of this class):
+
+        :param type:
+            The value to assign to the type property of this UrlList.
+            Allowed values for this property are: "CUSTOM", "PREDEFINED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type type: str
 
         :param name:
             The value to assign to the name property of this UrlList.
@@ -44,6 +58,7 @@ class UrlList(object):
 
         """
         self.swagger_types = {
+            'type': 'str',
             'name': 'str',
             'urls': 'list[UrlPattern]',
             'total_urls': 'int',
@@ -51,17 +66,49 @@ class UrlList(object):
             'description': 'str'
         }
         self.attribute_map = {
+            'type': 'type',
             'name': 'name',
             'urls': 'urls',
             'total_urls': 'totalUrls',
             'parent_resource_id': 'parentResourceId',
             'description': 'description'
         }
+        self._type = None
         self._name = None
         self._urls = None
         self._total_urls = None
         self._parent_resource_id = None
         self._description = None
+
+    @property
+    def type(self):
+        """
+        Gets the type of this UrlList.
+        Type of URL list. Individual URL list operations return CUSTOM; PREDEFINED entries are available only through ListUrlLists.
+
+        Allowed values for this property are: "CUSTOM", "PREDEFINED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The type of this UrlList.
+        :rtype: str
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        """
+        Sets the type of this UrlList.
+        Type of URL list. Individual URL list operations return CUSTOM; PREDEFINED entries are available only through ListUrlLists.
+
+
+        :param type: The type of this UrlList.
+        :type: str
+        """
+        allowed_values = ["CUSTOM", "PREDEFINED"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
+        self._type = type
 
     @property
     def name(self):

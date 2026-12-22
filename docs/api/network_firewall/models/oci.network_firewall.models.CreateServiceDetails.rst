@@ -1,4 +1,4 @@
-CreateServiceDetails
+﻿CreateServiceDetails
 ====================
 
 .. currentmodule:: oci.network_firewall.models

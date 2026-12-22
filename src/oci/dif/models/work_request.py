@@ -41,6 +41,22 @@ class WorkRequest(object):
     #: This constant has a value of "ADD_SERVICE_IN_STACK"
     OPERATION_TYPE_ADD_SERVICE_IN_STACK = "ADD_SERVICE_IN_STACK"
 
+    #: A constant which can be used with the operation_type property of a WorkRequest.
+    #: This constant has a value of "CREATE_ADD_RETRY_STACK"
+    OPERATION_TYPE_CREATE_ADD_RETRY_STACK = "CREATE_ADD_RETRY_STACK"
+
+    #: A constant which can be used with the operation_type property of a WorkRequest.
+    #: This constant has a value of "CP_HEALTH_WORKFLOW"
+    OPERATION_TYPE_CP_HEALTH_WORKFLOW = "CP_HEALTH_WORKFLOW"
+
+    #: A constant which can be used with the operation_type property of a WorkRequest.
+    #: This constant has a value of "AD_HEALTH_WORKFLOW"
+    OPERATION_TYPE_AD_HEALTH_WORKFLOW = "AD_HEALTH_WORKFLOW"
+
+    #: A constant which can be used with the operation_type property of a WorkRequest.
+    #: This constant has a value of "DELETE_HEALTH_WORKFLOW"
+    OPERATION_TYPE_DELETE_HEALTH_WORKFLOW = "DELETE_HEALTH_WORKFLOW"
+
     #: A constant which can be used with the status property of a WorkRequest.
     #: This constant has a value of "ACCEPTED"
     STATUS_ACCEPTED = "ACCEPTED"
@@ -80,7 +96,7 @@ class WorkRequest(object):
 
         :param operation_type:
             The value to assign to the operation_type property of this WorkRequest.
-            Allowed values for this property are: "CREATE_STACK", "UPDATE_STACK", "DELETE_STACK", "MOVE_STACK", "DEPLOY_ARTIFACTS", "ADD_SERVICE_IN_STACK", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "CREATE_STACK", "UPDATE_STACK", "DELETE_STACK", "MOVE_STACK", "DEPLOY_ARTIFACTS", "ADD_SERVICE_IN_STACK", "CREATE_ADD_RETRY_STACK", "CP_HEALTH_WORKFLOW", "AD_HEALTH_WORKFLOW", "DELETE_HEALTH_WORKFLOW", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type operation_type: str
 
@@ -164,7 +180,7 @@ class WorkRequest(object):
         **[Required]** Gets the operation_type of this WorkRequest.
         The asynchronous operation tracked by this work request.
 
-        Allowed values for this property are: "CREATE_STACK", "UPDATE_STACK", "DELETE_STACK", "MOVE_STACK", "DEPLOY_ARTIFACTS", "ADD_SERVICE_IN_STACK", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "CREATE_STACK", "UPDATE_STACK", "DELETE_STACK", "MOVE_STACK", "DEPLOY_ARTIFACTS", "ADD_SERVICE_IN_STACK", "CREATE_ADD_RETRY_STACK", "CP_HEALTH_WORKFLOW", "AD_HEALTH_WORKFLOW", "DELETE_HEALTH_WORKFLOW", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -183,7 +199,7 @@ class WorkRequest(object):
         :param operation_type: The operation_type of this WorkRequest.
         :type: str
         """
-        allowed_values = ["CREATE_STACK", "UPDATE_STACK", "DELETE_STACK", "MOVE_STACK", "DEPLOY_ARTIFACTS", "ADD_SERVICE_IN_STACK"]
+        allowed_values = ["CREATE_STACK", "UPDATE_STACK", "DELETE_STACK", "MOVE_STACK", "DEPLOY_ARTIFACTS", "ADD_SERVICE_IN_STACK", "CREATE_ADD_RETRY_STACK", "CP_HEALTH_WORKFLOW", "AD_HEALTH_WORKFLOW", "DELETE_HEALTH_WORKFLOW"]
         if not value_allowed_none_or_none_sentinel(operation_type, allowed_values):
             operation_type = 'UNKNOWN_ENUM_VALUE'
         self._operation_type = operation_type

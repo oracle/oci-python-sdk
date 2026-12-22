@@ -1,4 +1,4 @@
-ManagedComputeClusterCustomExpressionQueryScalingConfiguration
+﻿ManagedComputeClusterCustomExpressionQueryScalingConfiguration
 ==============================================================
 
 .. currentmodule:: oci.data_science.models

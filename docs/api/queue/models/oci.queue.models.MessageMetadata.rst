@@ -1,4 +1,4 @@
-MessageMetadata
+﻿MessageMetadata
 ===============
 
 .. currentmodule:: oci.queue.models

@@ -259,7 +259,7 @@ class OciCacheDefaultConfigSetClient(object):
         :param str software_version: (optional)
             A filter to return the OCI Cache Config Set resources, whose software version matches with the given software version.
 
-            Allowed values are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"
+            Allowed values are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", "VALKEY_9_2"
 
         :param str display_name: (optional)
             A filter to return only resources that match the entire display name given.
@@ -340,7 +340,7 @@ class OciCacheDefaultConfigSetClient(object):
                 )
 
         if 'software_version' in kwargs:
-            software_version_allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+            software_version_allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", "VALKEY_9_2"]
             if kwargs['software_version'] not in software_version_allowed_values:
                 raise ValueError(
                     f"Invalid value for `software_version`, must be one of { software_version_allowed_values }"

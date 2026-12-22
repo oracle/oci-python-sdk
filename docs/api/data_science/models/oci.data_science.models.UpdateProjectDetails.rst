@@ -1,4 +1,4 @@
-UpdateProjectDetails
+﻿UpdateProjectDetails
 ====================
 
 .. currentmodule:: oci.data_science.models

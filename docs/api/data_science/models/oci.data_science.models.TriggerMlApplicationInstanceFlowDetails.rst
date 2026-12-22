@@ -1,4 +1,4 @@
-TriggerMlApplicationInstanceFlowDetails
+﻿TriggerMlApplicationInstanceFlowDetails
 =======================================
 
 .. currentmodule:: oci.data_science.models

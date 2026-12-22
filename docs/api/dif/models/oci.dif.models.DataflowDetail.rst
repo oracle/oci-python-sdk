@@ -1,4 +1,4 @@
-DataflowDetail
+﻿DataflowDetail
 ==============
 
 .. currentmodule:: oci.dif.models

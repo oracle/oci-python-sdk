@@ -1,4 +1,4 @@
-CreateNotebookSessionDetails
+﻿CreateNotebookSessionDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

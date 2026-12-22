@@ -1,4 +1,4 @@
-UpdateCategoryLogDetails
+﻿UpdateCategoryLogDetails
 ========================
 
 .. currentmodule:: oci.data_science.models

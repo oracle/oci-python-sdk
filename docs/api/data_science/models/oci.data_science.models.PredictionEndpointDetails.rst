@@ -1,4 +1,4 @@
-PredictionEndpointDetails
+﻿PredictionEndpointDetails
 =========================
 
 .. currentmodule:: oci.data_science.models

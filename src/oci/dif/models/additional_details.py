@@ -44,6 +44,18 @@ class AdditionalDetails(object):
             The value to assign to the private_endpoint_id property of this AdditionalDetails.
         :type private_endpoint_id: str
 
+        :param enterprise_ai_private_endpoint_id:
+            The value to assign to the enterprise_ai_private_endpoint_id property of this AdditionalDetails.
+        :type enterprise_ai_private_endpoint_id: str
+
+        :param vector_store_id:
+            The value to assign to the vector_store_id property of this AdditionalDetails.
+        :type vector_store_id: str
+
+        :param project_id:
+            The value to assign to the project_id property of this AdditionalDetails.
+        :type project_id: str
+
         :param cluster_id:
             The value to assign to the cluster_id property of this AdditionalDetails.
         :type cluster_id: str
@@ -51,6 +63,30 @@ class AdditionalDetails(object):
         :param namespace_name:
             The value to assign to the namespace_name property of this AdditionalDetails.
         :type namespace_name: str
+
+        :param node_pools:
+            The value to assign to the node_pools property of this AdditionalDetails.
+        :type node_pools: list[oci.dif.models.OkeNodePoolAdditionalDetails]
+
+        :param helm_releases:
+            The value to assign to the helm_releases property of this AdditionalDetails.
+        :type helm_releases: list[oci.dif.models.HelmReleaseDetails]
+
+        :param kafka_cluster_config_id:
+            The value to assign to the kafka_cluster_config_id property of this AdditionalDetails.
+        :type kafka_cluster_config_id: str
+
+        :param managed_by:
+            The value to assign to the managed_by property of this AdditionalDetails.
+        :type managed_by: str
+
+        :param config_set:
+            The value to assign to the config_set property of this AdditionalDetails.
+        :type config_set: oci.dif.models.CacheConfigSetAdditionalDetails
+
+        :param users_attached:
+            The value to assign to the users_attached property of this AdditionalDetails.
+        :type users_attached: list[oci.dif.models.CacheUserAttachmentDetails]
 
         """
         self.swagger_types = {
@@ -60,8 +96,17 @@ class AdditionalDetails(object):
             'oci_region': 'str',
             'endpoint_details': 'list[EndpointAdditional]',
             'private_endpoint_id': 'str',
+            'enterprise_ai_private_endpoint_id': 'str',
+            'vector_store_id': 'str',
+            'project_id': 'str',
             'cluster_id': 'str',
-            'namespace_name': 'str'
+            'namespace_name': 'str',
+            'node_pools': 'list[OkeNodePoolAdditionalDetails]',
+            'helm_releases': 'list[HelmReleaseDetails]',
+            'kafka_cluster_config_id': 'str',
+            'managed_by': 'str',
+            'config_set': 'CacheConfigSetAdditionalDetails',
+            'users_attached': 'list[CacheUserAttachmentDetails]'
         }
         self.attribute_map = {
             'assigned_connections': 'assignedConnections',
@@ -70,8 +115,17 @@ class AdditionalDetails(object):
             'oci_region': 'ociRegion',
             'endpoint_details': 'endpointDetails',
             'private_endpoint_id': 'privateEndpointId',
+            'enterprise_ai_private_endpoint_id': 'enterpriseAiPrivateEndpointId',
+            'vector_store_id': 'vectorStoreId',
+            'project_id': 'projectId',
             'cluster_id': 'clusterId',
-            'namespace_name': 'namespaceName'
+            'namespace_name': 'namespaceName',
+            'node_pools': 'nodePools',
+            'helm_releases': 'helmReleases',
+            'kafka_cluster_config_id': 'kafkaClusterConfigId',
+            'managed_by': 'managedBy',
+            'config_set': 'configSet',
+            'users_attached': 'usersAttached'
         }
         self._assigned_connections = None
         self._model_id = None
@@ -79,8 +133,17 @@ class AdditionalDetails(object):
         self._oci_region = None
         self._endpoint_details = None
         self._private_endpoint_id = None
+        self._enterprise_ai_private_endpoint_id = None
+        self._vector_store_id = None
+        self._project_id = None
         self._cluster_id = None
         self._namespace_name = None
+        self._node_pools = None
+        self._helm_releases = None
+        self._kafka_cluster_config_id = None
+        self._managed_by = None
+        self._config_set = None
+        self._users_attached = None
 
     @property
     def assigned_connections(self):
@@ -227,6 +290,78 @@ class AdditionalDetails(object):
         self._private_endpoint_id = private_endpoint_id
 
     @property
+    def enterprise_ai_private_endpoint_id(self):
+        """
+        Gets the enterprise_ai_private_endpoint_id of this AdditionalDetails.
+        OCID of Enterprise AI private endpoint.
+
+
+        :return: The enterprise_ai_private_endpoint_id of this AdditionalDetails.
+        :rtype: str
+        """
+        return self._enterprise_ai_private_endpoint_id
+
+    @enterprise_ai_private_endpoint_id.setter
+    def enterprise_ai_private_endpoint_id(self, enterprise_ai_private_endpoint_id):
+        """
+        Sets the enterprise_ai_private_endpoint_id of this AdditionalDetails.
+        OCID of Enterprise AI private endpoint.
+
+
+        :param enterprise_ai_private_endpoint_id: The enterprise_ai_private_endpoint_id of this AdditionalDetails.
+        :type: str
+        """
+        self._enterprise_ai_private_endpoint_id = enterprise_ai_private_endpoint_id
+
+    @property
+    def vector_store_id(self):
+        """
+        Gets the vector_store_id of this AdditionalDetails.
+        Identifier of Enterprise AI vector store. Structured vector stores use OCIDs and unstructured vector stores use vs_* identifiers.
+
+
+        :return: The vector_store_id of this AdditionalDetails.
+        :rtype: str
+        """
+        return self._vector_store_id
+
+    @vector_store_id.setter
+    def vector_store_id(self, vector_store_id):
+        """
+        Sets the vector_store_id of this AdditionalDetails.
+        Identifier of Enterprise AI vector store. Structured vector stores use OCIDs and unstructured vector stores use vs_* identifiers.
+
+
+        :param vector_store_id: The vector_store_id of this AdditionalDetails.
+        :type: str
+        """
+        self._vector_store_id = vector_store_id
+
+    @property
+    def project_id(self):
+        """
+        Gets the project_id of this AdditionalDetails.
+        OCID of Enterprise AI project.
+
+
+        :return: The project_id of this AdditionalDetails.
+        :rtype: str
+        """
+        return self._project_id
+
+    @project_id.setter
+    def project_id(self, project_id):
+        """
+        Sets the project_id of this AdditionalDetails.
+        OCID of Enterprise AI project.
+
+
+        :param project_id: The project_id of this AdditionalDetails.
+        :type: str
+        """
+        self._project_id = project_id
+
+    @property
     def cluster_id(self):
         """
         Gets the cluster_id of this AdditionalDetails.
@@ -273,6 +408,146 @@ class AdditionalDetails(object):
         :type: str
         """
         self._namespace_name = namespace_name
+
+    @property
+    def node_pools(self):
+        """
+        Gets the node_pools of this AdditionalDetails.
+        OKE node pools created for the cluster.
+
+
+        :return: The node_pools of this AdditionalDetails.
+        :rtype: list[oci.dif.models.OkeNodePoolAdditionalDetails]
+        """
+        return self._node_pools
+
+    @node_pools.setter
+    def node_pools(self, node_pools):
+        """
+        Sets the node_pools of this AdditionalDetails.
+        OKE node pools created for the cluster.
+
+
+        :param node_pools: The node_pools of this AdditionalDetails.
+        :type: list[oci.dif.models.OkeNodePoolAdditionalDetails]
+        """
+        self._node_pools = node_pools
+
+    @property
+    def helm_releases(self):
+        """
+        Gets the helm_releases of this AdditionalDetails.
+        Helm releases deployed to the OKE cluster.
+
+
+        :return: The helm_releases of this AdditionalDetails.
+        :rtype: list[oci.dif.models.HelmReleaseDetails]
+        """
+        return self._helm_releases
+
+    @helm_releases.setter
+    def helm_releases(self, helm_releases):
+        """
+        Sets the helm_releases of this AdditionalDetails.
+        Helm releases deployed to the OKE cluster.
+
+
+        :param helm_releases: The helm_releases of this AdditionalDetails.
+        :type: list[oci.dif.models.HelmReleaseDetails]
+        """
+        self._helm_releases = helm_releases
+
+    @property
+    def kafka_cluster_config_id(self):
+        """
+        Gets the kafka_cluster_config_id of this AdditionalDetails.
+        OCID of Cluster Config for the Kafka Cluster
+
+
+        :return: The kafka_cluster_config_id of this AdditionalDetails.
+        :rtype: str
+        """
+        return self._kafka_cluster_config_id
+
+    @kafka_cluster_config_id.setter
+    def kafka_cluster_config_id(self, kafka_cluster_config_id):
+        """
+        Sets the kafka_cluster_config_id of this AdditionalDetails.
+        OCID of Cluster Config for the Kafka Cluster
+
+
+        :param kafka_cluster_config_id: The kafka_cluster_config_id of this AdditionalDetails.
+        :type: str
+        """
+        self._kafka_cluster_config_id = kafka_cluster_config_id
+
+    @property
+    def managed_by(self):
+        """
+        Gets the managed_by of this AdditionalDetails.
+        Owner of the lifecycle management.
+
+
+        :return: The managed_by of this AdditionalDetails.
+        :rtype: str
+        """
+        return self._managed_by
+
+    @managed_by.setter
+    def managed_by(self, managed_by):
+        """
+        Sets the managed_by of this AdditionalDetails.
+        Owner of the lifecycle management.
+
+
+        :param managed_by: The managed_by of this AdditionalDetails.
+        :type: str
+        """
+        self._managed_by = managed_by
+
+    @property
+    def config_set(self):
+        """
+        Gets the config_set of this AdditionalDetails.
+
+        :return: The config_set of this AdditionalDetails.
+        :rtype: oci.dif.models.CacheConfigSetAdditionalDetails
+        """
+        return self._config_set
+
+    @config_set.setter
+    def config_set(self, config_set):
+        """
+        Sets the config_set of this AdditionalDetails.
+
+        :param config_set: The config_set of this AdditionalDetails.
+        :type: oci.dif.models.CacheConfigSetAdditionalDetails
+        """
+        self._config_set = config_set
+
+    @property
+    def users_attached(self):
+        """
+        Gets the users_attached of this AdditionalDetails.
+        OCI Cache Users attached to the Cache Cluster.
+
+
+        :return: The users_attached of this AdditionalDetails.
+        :rtype: list[oci.dif.models.CacheUserAttachmentDetails]
+        """
+        return self._users_attached
+
+    @users_attached.setter
+    def users_attached(self, users_attached):
+        """
+        Sets the users_attached of this AdditionalDetails.
+        OCI Cache Users attached to the Cache Cluster.
+
+
+        :param users_attached: The users_attached of this AdditionalDetails.
+        :type: list[oci.dif.models.CacheUserAttachmentDetails]
+        """
+        self._users_attached = users_attached
 
     def __repr__(self):
         return formatted_flat_dict(self)

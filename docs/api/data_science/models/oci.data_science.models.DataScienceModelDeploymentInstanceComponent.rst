@@ -1,4 +1,4 @@
-DataScienceModelDeploymentInstanceComponent
+﻿DataScienceModelDeploymentInstanceComponent
 ===========================================
 
 .. currentmodule:: oci.data_science.models

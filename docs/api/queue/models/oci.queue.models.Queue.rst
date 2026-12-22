@@ -1,4 +1,4 @@
-Queue
+﻿Queue
 =====
 
 .. currentmodule:: oci.queue.models

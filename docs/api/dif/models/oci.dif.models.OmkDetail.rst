@@ -1,4 +1,4 @@
-OmkDetail
+﻿OmkDetail
 =========
 
 .. currentmodule:: oci.dif.models

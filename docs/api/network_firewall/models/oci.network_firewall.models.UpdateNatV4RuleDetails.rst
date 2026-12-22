@@ -1,4 +1,4 @@
-UpdateNatV4RuleDetails
+﻿UpdateNatV4RuleDetails
 ======================
 
 .. currentmodule:: oci.network_firewall.models

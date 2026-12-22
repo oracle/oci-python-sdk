@@ -1,4 +1,4 @@
-UpdateDefaultModelDeploymentEnvironmentConfigurationDetails
+﻿UpdateDefaultModelDeploymentEnvironmentConfigurationDetails
 ===========================================================
 
 .. currentmodule:: oci.data_science.models

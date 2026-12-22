@@ -1,4 +1,4 @@
-ModifyModelGroupDetails
+﻿ModifyModelGroupDetails
 =======================
 
 .. currentmodule:: oci.data_science.models

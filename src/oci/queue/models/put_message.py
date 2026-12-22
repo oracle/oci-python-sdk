@@ -24,6 +24,14 @@ class PutMessage(object):
             The value to assign to the id property of this PutMessage.
         :type id: int
 
+        :param sequence_number:
+            The value to assign to the sequence_number property of this PutMessage.
+        :type sequence_number: int
+
+        :param is_deduplicated:
+            The value to assign to the is_deduplicated property of this PutMessage.
+        :type is_deduplicated: bool
+
         :param expire_after:
             The value to assign to the expire_after property of this PutMessage.
         :type expire_after: datetime
@@ -31,13 +39,19 @@ class PutMessage(object):
         """
         self.swagger_types = {
             'id': 'int',
+            'sequence_number': 'int',
+            'is_deduplicated': 'bool',
             'expire_after': 'datetime'
         }
         self.attribute_map = {
             'id': 'id',
+            'sequence_number': 'sequenceNumber',
+            'is_deduplicated': 'isDeduplicated',
             'expire_after': 'expireAfter'
         }
         self._id = None
+        self._sequence_number = None
+        self._is_deduplicated = None
         self._expire_after = None
 
     @property
@@ -63,6 +77,62 @@ class PutMessage(object):
         :type: int
         """
         self._id = id
+
+    @property
+    def sequence_number(self):
+        """
+        Gets the sequence_number of this PutMessage.
+        For FIFO queues, the sequence number assigned to this message within its channel.
+        Sequence numbers increase for newly inserted messages in the same queue and channel and remain stable for the lifetime of each message. They do not define an order across channels.
+        Newly inserted FIFO messages consume new sequence numbers in request order.
+        Deduplicated FIFO messages return the existing sequence number of the matching message and do not consume a new sequence number.
+
+
+        :return: The sequence_number of this PutMessage.
+        :rtype: int
+        """
+        return self._sequence_number
+
+    @sequence_number.setter
+    def sequence_number(self, sequence_number):
+        """
+        Sets the sequence_number of this PutMessage.
+        For FIFO queues, the sequence number assigned to this message within its channel.
+        Sequence numbers increase for newly inserted messages in the same queue and channel and remain stable for the lifetime of each message. They do not define an order across channels.
+        Newly inserted FIFO messages consume new sequence numbers in request order.
+        Deduplicated FIFO messages return the existing sequence number of the matching message and do not consume a new sequence number.
+
+
+        :param sequence_number: The sequence_number of this PutMessage.
+        :type: int
+        """
+        self._sequence_number = sequence_number
+
+    @property
+    def is_deduplicated(self):
+        """
+        Gets the is_deduplicated of this PutMessage.
+        For FIFO queues, indicates whether this message entry was deduplicated against an existing message.
+        A deduplicated entry is not an error and returns the existing message identifier and sequence number.
+
+
+        :return: The is_deduplicated of this PutMessage.
+        :rtype: bool
+        """
+        return self._is_deduplicated
+
+    @is_deduplicated.setter
+    def is_deduplicated(self, is_deduplicated):
+        """
+        Sets the is_deduplicated of this PutMessage.
+        For FIFO queues, indicates whether this message entry was deduplicated against an existing message.
+        A deduplicated entry is not an error and returns the existing message identifier and sequence number.
+
+
+        :param is_deduplicated: The is_deduplicated of this PutMessage.
+        :type: bool
+        """
+        self._is_deduplicated = is_deduplicated
 
     @property
     def expire_after(self):

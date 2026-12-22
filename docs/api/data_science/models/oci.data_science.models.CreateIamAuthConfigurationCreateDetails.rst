@@ -1,4 +1,4 @@
-CreateIamAuthConfigurationCreateDetails
+﻿CreateIamAuthConfigurationCreateDetails
 =======================================
 
 .. currentmodule:: oci.data_science.models

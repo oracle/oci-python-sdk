@@ -1,4 +1,4 @@
-JobRunLogDetails
+﻿JobRunLogDetails
 ================
 
 .. currentmodule:: oci.data_science.models

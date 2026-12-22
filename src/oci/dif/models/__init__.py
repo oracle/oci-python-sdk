@@ -7,15 +7,46 @@
 from __future__ import absolute_import
 
 from .adb_artifacts_detail import AdbArtifactsDetail
+from .adb_connection_details import AdbConnectionDetails
 from .adb_detail import AdbDetail
+from .adb_reference import AdbReference
 from .adb_update_detail import AdbUpdateDetail
 from .add_service_details import AddServiceDetails
 from .additional_details import AdditionalDetails
 from .ai_data_platform_detail import AiDataPlatformDetail
+from .aidp_alh_configuration_details import AidpAlhConfigurationDetails
+from .aidp_artifacts_detail import AidpArtifactsDetail
+from .aidp_catalog_connection_detail import AidpCatalogConnectionDetail
+from .aidp_catalog_connection_properties import AidpCatalogConnectionProperties
+from .aidp_catalog_detail import AidpCatalogDetail
+from .aidp_workspace_config_detail import AidpWorkspaceConfigDetail
+from .aidp_workspace_detail import AidpWorkspaceDetail
+from .aidp_workspace_network_detail import AidpWorkspaceNetworkDetail
+from .aidp_workspace_scan_detail import AidpWorkspaceScanDetail
 from .assigned_connection_details import AssignedConnectionDetails
+from .bucket_reference import BucketReference
+from .cache_cluster_detail import CacheClusterDetail
+from .cache_cluster_update_detail import CacheClusterUpdateDetail
+from .cache_config_set_additional_details import CacheConfigSetAdditionalDetails
+from .cache_config_set_detail import CacheConfigSetDetail
+from .cache_service_detail import CacheServiceDetail
+from .cache_service_update_detail import CacheServiceUpdateDetail
+from .cache_user_attachment_details import CacheUserAttachmentDetails
+from .cache_user_authentication_mode import CacheUserAuthenticationMode
+from .cache_user_detail import CacheUserDetail
+from .cache_user_update_detail import CacheUserUpdateDetail
 from .change_stack_compartment_details import ChangeStackCompartmentDetails
 from .component_value_override import ComponentValueOverride
 from .create_stack_details import CreateStackDetails
+from .data_asset_adb_details import DataAssetAdbDetails
+from .data_asset_details import DataAssetDetails
+from .data_asset_object_storage_details import DataAssetObjectStorageDetails
+from .data_integration_artifacts_detail import DataIntegrationArtifactsDetail
+from .data_integration_detail import DataIntegrationDetail
+from .data_integration_import_conflict_resolution_detail import DataIntegrationImportConflictResolutionDetail
+from .data_integration_import_request_detail import DataIntegrationImportRequestDetail
+from .data_integration_update_task_schedule_detail import DataIntegrationUpdateTaskScheduleDetail
+from .data_integration_update_task_schedule_param_detail import DataIntegrationUpdateTaskScheduleParamDetail
 from .dataflow_artifacts_detail import DataflowArtifactsDetail
 from .dataflow_connection_details import DataflowConnectionDetails
 from .dataflow_connections import DataflowConnections
@@ -23,9 +54,38 @@ from .dataflow_detail import DataflowDetail
 from .dataflow_update_detail import DataflowUpdateDetail
 from .db_credentials_detail import DbCredentialsDetail
 from .deploy_artifacts_details import DeployArtifactsDetails
+from .di_dif_dependency_details import DiDifDependencyDetails
 from .dif_dependency_details import DifDependencyDetails
 from .endpoint_additional import EndpointAdditional
 from .endpoint_details import EndpointDetails
+from .enterprise_ai_application import EnterpriseAiApplication
+from .enterprise_ai_application_update_detail import EnterpriseAiApplicationUpdateDetail
+from .enterprise_ai_artifact_application_detail import EnterpriseAiArtifactApplicationDetail
+from .enterprise_ai_artifacts_detail import EnterpriseAiArtifactsDetail
+from .enterprise_ai_conversation_config import EnterpriseAiConversationConfig
+from .enterprise_ai_detail import EnterpriseAiDetail
+from .enterprise_ai_env_var import EnterpriseAiEnvVar
+from .enterprise_ai_env_var_update_detail import EnterpriseAiEnvVarUpdateDetail
+from .enterprise_ai_inbound_auth_config import EnterpriseAiInboundAuthConfig
+from .enterprise_ai_inbound_auth_config_update_detail import EnterpriseAiInboundAuthConfigUpdateDetail
+from .enterprise_ai_inbound_networking_config import EnterpriseAiInboundNetworkingConfig
+from .enterprise_ai_inbound_networking_config_update_detail import EnterpriseAiInboundNetworkingConfigUpdateDetail
+from .enterprise_ai_long_term_memory_config import EnterpriseAiLongTermMemoryConfig
+from .enterprise_ai_long_term_memory_config_update_detail import EnterpriseAiLongTermMemoryConfigUpdateDetail
+from .enterprise_ai_outbound_networking_config import EnterpriseAiOutboundNetworkingConfig
+from .enterprise_ai_outbound_networking_config_update_detail import EnterpriseAiOutboundNetworkingConfigUpdateDetail
+from .enterprise_ai_private_endpoint import EnterpriseAiPrivateEndpoint
+from .enterprise_ai_private_endpoint_update_detail import EnterpriseAiPrivateEndpointUpdateDetail
+from .enterprise_ai_project import EnterpriseAiProject
+from .enterprise_ai_project_update_detail import EnterpriseAiProjectUpdateDetail
+from .enterprise_ai_scaling_config import EnterpriseAiScalingConfig
+from .enterprise_ai_short_term_memory_optimization_config import EnterpriseAiShortTermMemoryOptimizationConfig
+from .enterprise_ai_short_term_memory_optimization_config_update_detail import EnterpriseAiShortTermMemoryOptimizationConfigUpdateDetail
+from .enterprise_ai_storage_config import EnterpriseAiStorageConfig
+from .enterprise_ai_storage_config_update_detail import EnterpriseAiStorageConfigUpdateDetail
+from .enterprise_ai_update_detail import EnterpriseAiUpdateDetail
+from .enterprise_ai_vector_store import EnterpriseAiVectorStore
+from .enterprise_ai_vector_store_update_detail import EnterpriseAiVectorStoreUpdateDetail
 from .gen_ai_detail import GenAiDetail
 from .gen_ai_update_detail import GenAiUpdateDetail
 from .ggcs_artifacts_detail import GgcsArtifactsDetail
@@ -35,12 +95,44 @@ from .ggcs_source_detail import GgcsSourceDetail
 from .ggcs_target_detail import GgcsTargetDetail
 from .ggcs_update_detail import GgcsUpdateDetail
 from .ggcs_user_detail import GgcsUserDetail
+from .helm_chart_details import HelmChartDetails
+from .helm_release_details import HelmReleaseDetails
+from .initial_virtual_node_labels import InitialVirtualNodeLabels
+from .kafka_broker_shape import KafkaBrokerShape
+from .managed_kafka_artifacts_detail import ManagedKafkaArtifactsDetail
+from .managed_kafka_detail import ManagedKafkaDetail
+from .managed_kafka_update_detail import ManagedKafkaUpdateDetail
+from .new_oke_details import NewOkeDetails
+from .new_omk_details import NewOmkDetails
 from .object_storage_detail import ObjectStorageDetail
 from .object_storage_update_detail import ObjectStorageUpdateDetail
 from .oke_artifacts_detail import OkeArtifactsDetail
 from .oke_detail import OkeDetail
+from .oke_node_pool_additional_details import OkeNodePoolAdditionalDetails
+from .oke_node_pool_details import OkeNodePoolDetails
+from .oke_node_pool_placement_config import OkeNodePoolPlacementConfig
+from .oke_node_pool_update_details import OkeNodePoolUpdateDetails
+from .oke_update_detail import OkeUpdateDetail
 from .omk_artifacts_detail import OmkArtifactsDetail
 from .omk_detail import OmkDetail
+from .omk_namespace_key_value import OmkNamespaceKeyValue
+from .omk_update_detail import OmkUpdateDetail
+from .omk_update_new_details import OmkUpdateNewDetails
+from .open_search_dashboard_node import OpenSearchDashboardNode
+from .open_search_data_node import OpenSearchDataNode
+from .open_search_detail import OpenSearchDetail
+from .open_search_master_node import OpenSearchMasterNode
+from .open_search_update_dashboard_node import OpenSearchUpdateDashboardNode
+from .open_search_update_data_node import OpenSearchUpdateDataNode
+from .open_search_update_detail import OpenSearchUpdateDetail
+from .open_search_update_master_node import OpenSearchUpdateMasterNode
+from .postgre_sql_credentials import PostgreSqlCredentials
+from .postgre_sql_db_system_detail import PostgreSqlDbSystemDetail
+from .postgre_sql_db_system_update_detail import PostgreSqlDbSystemUpdateDetail
+from .postgre_sql_network_details import PostgreSqlNetworkDetails
+from .postgre_sql_network_update_details import PostgreSqlNetworkUpdateDetails
+from .postgre_sql_node_detail import PostgreSqlNodeDetail
+from .postgresql_artifacts_detail import PostgresqlArtifactsDetail
 from .secret_data import SecretData
 from .secret_detail import SecretDetail
 from .service_detail_response import ServiceDetailResponse
@@ -48,7 +140,9 @@ from .shape_config import ShapeConfig
 from .stack import Stack
 from .stack_collection import StackCollection
 from .stack_summary import StackSummary
+from .taints import Taints
 from .update_dataflow_connections import UpdateDataflowConnections
+from .update_oke_details import UpdateOkeDetails
 from .update_stack_details import UpdateStackDetails
 from .work_request import WorkRequest
 from .work_request_error import WorkRequestError
@@ -62,15 +156,46 @@ from .work_request_summary_collection import WorkRequestSummaryCollection
 # Maps type names to classes for dif services.
 dif_type_mapping = {
     "AdbArtifactsDetail": AdbArtifactsDetail,
+    "AdbConnectionDetails": AdbConnectionDetails,
     "AdbDetail": AdbDetail,
+    "AdbReference": AdbReference,
     "AdbUpdateDetail": AdbUpdateDetail,
     "AddServiceDetails": AddServiceDetails,
     "AdditionalDetails": AdditionalDetails,
     "AiDataPlatformDetail": AiDataPlatformDetail,
+    "AidpAlhConfigurationDetails": AidpAlhConfigurationDetails,
+    "AidpArtifactsDetail": AidpArtifactsDetail,
+    "AidpCatalogConnectionDetail": AidpCatalogConnectionDetail,
+    "AidpCatalogConnectionProperties": AidpCatalogConnectionProperties,
+    "AidpCatalogDetail": AidpCatalogDetail,
+    "AidpWorkspaceConfigDetail": AidpWorkspaceConfigDetail,
+    "AidpWorkspaceDetail": AidpWorkspaceDetail,
+    "AidpWorkspaceNetworkDetail": AidpWorkspaceNetworkDetail,
+    "AidpWorkspaceScanDetail": AidpWorkspaceScanDetail,
     "AssignedConnectionDetails": AssignedConnectionDetails,
+    "BucketReference": BucketReference,
+    "CacheClusterDetail": CacheClusterDetail,
+    "CacheClusterUpdateDetail": CacheClusterUpdateDetail,
+    "CacheConfigSetAdditionalDetails": CacheConfigSetAdditionalDetails,
+    "CacheConfigSetDetail": CacheConfigSetDetail,
+    "CacheServiceDetail": CacheServiceDetail,
+    "CacheServiceUpdateDetail": CacheServiceUpdateDetail,
+    "CacheUserAttachmentDetails": CacheUserAttachmentDetails,
+    "CacheUserAuthenticationMode": CacheUserAuthenticationMode,
+    "CacheUserDetail": CacheUserDetail,
+    "CacheUserUpdateDetail": CacheUserUpdateDetail,
     "ChangeStackCompartmentDetails": ChangeStackCompartmentDetails,
     "ComponentValueOverride": ComponentValueOverride,
     "CreateStackDetails": CreateStackDetails,
+    "DataAssetAdbDetails": DataAssetAdbDetails,
+    "DataAssetDetails": DataAssetDetails,
+    "DataAssetObjectStorageDetails": DataAssetObjectStorageDetails,
+    "DataIntegrationArtifactsDetail": DataIntegrationArtifactsDetail,
+    "DataIntegrationDetail": DataIntegrationDetail,
+    "DataIntegrationImportConflictResolutionDetail": DataIntegrationImportConflictResolutionDetail,
+    "DataIntegrationImportRequestDetail": DataIntegrationImportRequestDetail,
+    "DataIntegrationUpdateTaskScheduleDetail": DataIntegrationUpdateTaskScheduleDetail,
+    "DataIntegrationUpdateTaskScheduleParamDetail": DataIntegrationUpdateTaskScheduleParamDetail,
     "DataflowArtifactsDetail": DataflowArtifactsDetail,
     "DataflowConnectionDetails": DataflowConnectionDetails,
     "DataflowConnections": DataflowConnections,
@@ -78,9 +203,38 @@ dif_type_mapping = {
     "DataflowUpdateDetail": DataflowUpdateDetail,
     "DbCredentialsDetail": DbCredentialsDetail,
     "DeployArtifactsDetails": DeployArtifactsDetails,
+    "DiDifDependencyDetails": DiDifDependencyDetails,
     "DifDependencyDetails": DifDependencyDetails,
     "EndpointAdditional": EndpointAdditional,
     "EndpointDetails": EndpointDetails,
+    "EnterpriseAiApplication": EnterpriseAiApplication,
+    "EnterpriseAiApplicationUpdateDetail": EnterpriseAiApplicationUpdateDetail,
+    "EnterpriseAiArtifactApplicationDetail": EnterpriseAiArtifactApplicationDetail,
+    "EnterpriseAiArtifactsDetail": EnterpriseAiArtifactsDetail,
+    "EnterpriseAiConversationConfig": EnterpriseAiConversationConfig,
+    "EnterpriseAiDetail": EnterpriseAiDetail,
+    "EnterpriseAiEnvVar": EnterpriseAiEnvVar,
+    "EnterpriseAiEnvVarUpdateDetail": EnterpriseAiEnvVarUpdateDetail,
+    "EnterpriseAiInboundAuthConfig": EnterpriseAiInboundAuthConfig,
+    "EnterpriseAiInboundAuthConfigUpdateDetail": EnterpriseAiInboundAuthConfigUpdateDetail,
+    "EnterpriseAiInboundNetworkingConfig": EnterpriseAiInboundNetworkingConfig,
+    "EnterpriseAiInboundNetworkingConfigUpdateDetail": EnterpriseAiInboundNetworkingConfigUpdateDetail,
+    "EnterpriseAiLongTermMemoryConfig": EnterpriseAiLongTermMemoryConfig,
+    "EnterpriseAiLongTermMemoryConfigUpdateDetail": EnterpriseAiLongTermMemoryConfigUpdateDetail,
+    "EnterpriseAiOutboundNetworkingConfig": EnterpriseAiOutboundNetworkingConfig,
+    "EnterpriseAiOutboundNetworkingConfigUpdateDetail": EnterpriseAiOutboundNetworkingConfigUpdateDetail,
+    "EnterpriseAiPrivateEndpoint": EnterpriseAiPrivateEndpoint,
+    "EnterpriseAiPrivateEndpointUpdateDetail": EnterpriseAiPrivateEndpointUpdateDetail,
+    "EnterpriseAiProject": EnterpriseAiProject,
+    "EnterpriseAiProjectUpdateDetail": EnterpriseAiProjectUpdateDetail,
+    "EnterpriseAiScalingConfig": EnterpriseAiScalingConfig,
+    "EnterpriseAiShortTermMemoryOptimizationConfig": EnterpriseAiShortTermMemoryOptimizationConfig,
+    "EnterpriseAiShortTermMemoryOptimizationConfigUpdateDetail": EnterpriseAiShortTermMemoryOptimizationConfigUpdateDetail,
+    "EnterpriseAiStorageConfig": EnterpriseAiStorageConfig,
+    "EnterpriseAiStorageConfigUpdateDetail": EnterpriseAiStorageConfigUpdateDetail,
+    "EnterpriseAiUpdateDetail": EnterpriseAiUpdateDetail,
+    "EnterpriseAiVectorStore": EnterpriseAiVectorStore,
+    "EnterpriseAiVectorStoreUpdateDetail": EnterpriseAiVectorStoreUpdateDetail,
     "GenAiDetail": GenAiDetail,
     "GenAiUpdateDetail": GenAiUpdateDetail,
     "GgcsArtifactsDetail": GgcsArtifactsDetail,
@@ -90,12 +244,44 @@ dif_type_mapping = {
     "GgcsTargetDetail": GgcsTargetDetail,
     "GgcsUpdateDetail": GgcsUpdateDetail,
     "GgcsUserDetail": GgcsUserDetail,
+    "HelmChartDetails": HelmChartDetails,
+    "HelmReleaseDetails": HelmReleaseDetails,
+    "InitialVirtualNodeLabels": InitialVirtualNodeLabels,
+    "KafkaBrokerShape": KafkaBrokerShape,
+    "ManagedKafkaArtifactsDetail": ManagedKafkaArtifactsDetail,
+    "ManagedKafkaDetail": ManagedKafkaDetail,
+    "ManagedKafkaUpdateDetail": ManagedKafkaUpdateDetail,
+    "NewOkeDetails": NewOkeDetails,
+    "NewOmkDetails": NewOmkDetails,
     "ObjectStorageDetail": ObjectStorageDetail,
     "ObjectStorageUpdateDetail": ObjectStorageUpdateDetail,
     "OkeArtifactsDetail": OkeArtifactsDetail,
     "OkeDetail": OkeDetail,
+    "OkeNodePoolAdditionalDetails": OkeNodePoolAdditionalDetails,
+    "OkeNodePoolDetails": OkeNodePoolDetails,
+    "OkeNodePoolPlacementConfig": OkeNodePoolPlacementConfig,
+    "OkeNodePoolUpdateDetails": OkeNodePoolUpdateDetails,
+    "OkeUpdateDetail": OkeUpdateDetail,
     "OmkArtifactsDetail": OmkArtifactsDetail,
     "OmkDetail": OmkDetail,
+    "OmkNamespaceKeyValue": OmkNamespaceKeyValue,
+    "OmkUpdateDetail": OmkUpdateDetail,
+    "OmkUpdateNewDetails": OmkUpdateNewDetails,
+    "OpenSearchDashboardNode": OpenSearchDashboardNode,
+    "OpenSearchDataNode": OpenSearchDataNode,
+    "OpenSearchDetail": OpenSearchDetail,
+    "OpenSearchMasterNode": OpenSearchMasterNode,
+    "OpenSearchUpdateDashboardNode": OpenSearchUpdateDashboardNode,
+    "OpenSearchUpdateDataNode": OpenSearchUpdateDataNode,
+    "OpenSearchUpdateDetail": OpenSearchUpdateDetail,
+    "OpenSearchUpdateMasterNode": OpenSearchUpdateMasterNode,
+    "PostgreSqlCredentials": PostgreSqlCredentials,
+    "PostgreSqlDbSystemDetail": PostgreSqlDbSystemDetail,
+    "PostgreSqlDbSystemUpdateDetail": PostgreSqlDbSystemUpdateDetail,
+    "PostgreSqlNetworkDetails": PostgreSqlNetworkDetails,
+    "PostgreSqlNetworkUpdateDetails": PostgreSqlNetworkUpdateDetails,
+    "PostgreSqlNodeDetail": PostgreSqlNodeDetail,
+    "PostgresqlArtifactsDetail": PostgresqlArtifactsDetail,
     "SecretData": SecretData,
     "SecretDetail": SecretDetail,
     "ServiceDetailResponse": ServiceDetailResponse,
@@ -103,7 +289,9 @@ dif_type_mapping = {
     "Stack": Stack,
     "StackCollection": StackCollection,
     "StackSummary": StackSummary,
+    "Taints": Taints,
     "UpdateDataflowConnections": UpdateDataflowConnections,
+    "UpdateOkeDetails": UpdateOkeDetails,
     "UpdateStackDetails": UpdateStackDetails,
     "WorkRequest": WorkRequest,
     "WorkRequestError": WorkRequestError,

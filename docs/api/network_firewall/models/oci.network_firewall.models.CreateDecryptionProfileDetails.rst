@@ -1,4 +1,4 @@
-CreateDecryptionProfileDetails
+﻿CreateDecryptionProfileDetails
 ==============================
 
 .. currentmodule:: oci.network_firewall.models

@@ -1,4 +1,4 @@
-DeleteMessagesResultEntry
+﻿DeleteMessagesResultEntry
 =========================
 
 .. currentmodule:: oci.queue.models

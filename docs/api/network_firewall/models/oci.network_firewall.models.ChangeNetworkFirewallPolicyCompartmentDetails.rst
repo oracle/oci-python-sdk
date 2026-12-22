@@ -1,4 +1,4 @@
-ChangeNetworkFirewallPolicyCompartmentDetails
+﻿ChangeNetworkFirewallPolicyCompartmentDetails
 =============================================
 
 .. currentmodule:: oci.network_firewall.models

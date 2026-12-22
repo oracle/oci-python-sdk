@@ -1,4 +1,4 @@
-RetentionOperationDetails
+﻿RetentionOperationDetails
 =========================
 
 .. currentmodule:: oci.data_science.models

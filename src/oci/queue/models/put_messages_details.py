@@ -13,6 +13,7 @@ from oci.decorators import init_model_state_from_kwargs
 class PutMessagesDetails(object):
     """
     The details of a PutMessages request.
+    For FIFO queues, batch publishing is supported and all message entries in a single request must specify the same metadata.channelId.
     """
 
     def __init__(self, **kwargs):
@@ -38,6 +39,7 @@ class PutMessagesDetails(object):
         """
         **[Required]** Gets the messages of this PutMessagesDetails.
         The array of messages to put into a queue.
+        For FIFO queues, every entry must include metadata.channelId, and all entries must use the same channel ID.
 
 
         :return: The messages of this PutMessagesDetails.
@@ -50,6 +52,7 @@ class PutMessagesDetails(object):
         """
         Sets the messages of this PutMessagesDetails.
         The array of messages to put into a queue.
+        For FIFO queues, every entry must include metadata.channelId, and all entries must use the same channel ID.
 
 
         :param messages: The messages of this PutMessagesDetails.

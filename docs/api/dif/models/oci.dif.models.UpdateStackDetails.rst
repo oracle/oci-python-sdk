@@ -1,4 +1,4 @@
-UpdateStackDetails
+﻿UpdateStackDetails
 ==================
 
 .. currentmodule:: oci.dif.models

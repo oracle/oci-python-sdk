@@ -1,4 +1,4 @@
-JobProbeDetails
+﻿JobProbeDetails
 ===============
 
 .. currentmodule:: oci.data_science.models
