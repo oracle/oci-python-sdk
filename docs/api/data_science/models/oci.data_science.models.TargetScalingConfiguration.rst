@@ -1,4 +1,4 @@
-TargetScalingConfiguration
+﻿TargetScalingConfiguration
 ==========================
 
 .. currentmodule:: oci.data_science.models

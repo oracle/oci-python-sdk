@@ -70,23 +70,30 @@ class ObjectStorageDetail(object):
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type auto_tiering: str
 
+        :param external_data_lake:
+            The value to assign to the external_data_lake property of this ObjectStorageDetail.
+        :type external_data_lake: oci.dif.models.BucketReference
+
         """
         self.swagger_types = {
             'instance_id': 'str',
             'object_versioning': 'str',
             'storage_tier': 'str',
-            'auto_tiering': 'str'
+            'auto_tiering': 'str',
+            'external_data_lake': 'BucketReference'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
             'object_versioning': 'objectVersioning',
             'storage_tier': 'storageTier',
-            'auto_tiering': 'autoTiering'
+            'auto_tiering': 'autoTiering',
+            'external_data_lake': 'externalDataLake'
         }
         self._instance_id = None
         self._object_versioning = None
         self._storage_tier = None
         self._auto_tiering = None
+        self._external_data_lake = None
 
     @property
     def instance_id(self):
@@ -201,6 +208,26 @@ class ObjectStorageDetail(object):
         if not value_allowed_none_or_none_sentinel(auto_tiering, allowed_values):
             auto_tiering = 'UNKNOWN_ENUM_VALUE'
         self._auto_tiering = auto_tiering
+
+    @property
+    def external_data_lake(self):
+        """
+        Gets the external_data_lake of this ObjectStorageDetail.
+
+        :return: The external_data_lake of this ObjectStorageDetail.
+        :rtype: oci.dif.models.BucketReference
+        """
+        return self._external_data_lake
+
+    @external_data_lake.setter
+    def external_data_lake(self, external_data_lake):
+        """
+        Sets the external_data_lake of this ObjectStorageDetail.
+
+        :param external_data_lake: The external_data_lake of this ObjectStorageDetail.
+        :type: oci.dif.models.BucketReference
+        """
+        self._external_data_lake = external_data_lake
 
     def __repr__(self):
         return formatted_flat_dict(self)

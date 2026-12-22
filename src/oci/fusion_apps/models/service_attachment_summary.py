@@ -30,7 +30,7 @@ class ServiceAttachmentSummary(object):
 
         :param service_instance_type:
             The value to assign to the service_instance_type property of this ServiceAttachmentSummary.
-            Allowed values for this property are: "DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "VBCS", "VISUAL_BUILDER_STUDIO", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "EPM", "EPM_APPMAN", "VBCS", "VISUAL_BUILDER_STUDIO", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type service_instance_type: str
 
@@ -168,7 +168,7 @@ class ServiceAttachmentSummary(object):
         **[Required]** Gets the service_instance_type of this ServiceAttachmentSummary.
         Type of the service.
 
-        Allowed values for this property are: "DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "VBCS", "VISUAL_BUILDER_STUDIO", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "EPM", "EPM_APPMAN", "VBCS", "VISUAL_BUILDER_STUDIO", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -187,7 +187,7 @@ class ServiceAttachmentSummary(object):
         :param service_instance_type: The service_instance_type of this ServiceAttachmentSummary.
         :type: str
         """
-        allowed_values = ["DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "VBCS", "VISUAL_BUILDER_STUDIO"]
+        allowed_values = ["DIGITAL_ASSISTANT", "INTEGRATION_CLOUD", "ANALYTICS_WAREHOUSE", "FUSION_DATA_INTELLIGENCE", "EPM", "EPM_APPMAN", "VBCS", "VISUAL_BUILDER_STUDIO"]
         if not value_allowed_none_or_none_sentinel(service_instance_type, allowed_values):
             service_instance_type = 'UNKNOWN_ENUM_VALUE'
         self._service_instance_type = service_instance_type

@@ -1,4 +1,4 @@
-UpdateTcpServiceDetails
+﻿UpdateTcpServiceDetails
 =======================
 
 .. currentmodule:: oci.network_firewall.models

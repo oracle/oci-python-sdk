@@ -1,4 +1,4 @@
-JobNetworkConfiguration
+﻿JobNetworkConfiguration
 =======================
 
 .. currentmodule:: oci.data_science.models

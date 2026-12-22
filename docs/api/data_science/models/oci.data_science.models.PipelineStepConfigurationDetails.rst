@@ -1,4 +1,4 @@
-PipelineStepConfigurationDetails
+﻿PipelineStepConfigurationDetails
 ================================
 
 .. currentmodule:: oci.data_science.models

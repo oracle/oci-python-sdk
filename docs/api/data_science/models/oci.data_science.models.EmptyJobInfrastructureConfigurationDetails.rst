@@ -1,4 +1,4 @@
-EmptyJobInfrastructureConfigurationDetails
+﻿EmptyJobInfrastructureConfigurationDetails
 ==========================================
 
 .. currentmodule:: oci.data_science.models

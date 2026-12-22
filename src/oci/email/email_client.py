@@ -4149,6 +4149,9 @@ class EmailClient(object):
         :param str opc_request_id: (optional)
             The request ID for tracing from the system
 
+        :param str email_domain_id: (optional)
+            A filter to only return resources that match the given email domain resource exactly.
+
         :param str lifecycle_state: (optional)
             The current state of a sender.
 
@@ -4225,6 +4228,7 @@ class EmailClient(object):
             "enable_strict_url_encoding",
             "retry_strategy",
             "opc_request_id",
+            "email_domain_id",
             "lifecycle_state",
             "domain",
             "email_address",
@@ -4262,6 +4266,7 @@ class EmailClient(object):
 
         query_params = {
             "compartmentId": compartment_id,
+            "emailDomainId": kwargs.get("email_domain_id", missing),
             "lifecycleState": kwargs.get("lifecycle_state", missing),
             "domain": kwargs.get("domain", missing),
             "emailAddress": kwargs.get("email_address", missing),

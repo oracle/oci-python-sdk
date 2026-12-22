@@ -1,4 +1,4 @@
-ChannelCollection
+﻿ChannelCollection
 =================
 
 .. currentmodule:: oci.queue.models

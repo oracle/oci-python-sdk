@@ -28,17 +28,38 @@ class DecryptionRuleMatchCriteria(object):
             The value to assign to the destination_address property of this DecryptionRuleMatchCriteria.
         :type destination_address: list[str]
 
+        :param services:
+            The value to assign to the services property of this DecryptionRuleMatchCriteria.
+        :type services: list[str]
+
+        :param url:
+            The value to assign to the url property of this DecryptionRuleMatchCriteria.
+        :type url: list[str]
+
+        :param predefined_url_category:
+            The value to assign to the predefined_url_category property of this DecryptionRuleMatchCriteria.
+        :type predefined_url_category: list[str]
+
         """
         self.swagger_types = {
             'source_address': 'list[str]',
-            'destination_address': 'list[str]'
+            'destination_address': 'list[str]',
+            'services': 'list[str]',
+            'url': 'list[str]',
+            'predefined_url_category': 'list[str]'
         }
         self.attribute_map = {
             'source_address': 'sourceAddress',
-            'destination_address': 'destinationAddress'
+            'destination_address': 'destinationAddress',
+            'services': 'services',
+            'url': 'url',
+            'predefined_url_category': 'predefinedUrlCategory'
         }
         self._source_address = None
         self._destination_address = None
+        self._services = None
+        self._url = None
+        self._predefined_url_category = None
 
     @property
     def source_address(self):
@@ -87,6 +108,78 @@ class DecryptionRuleMatchCriteria(object):
         :type: list[str]
         """
         self._destination_address = destination_address
+
+    @property
+    def services(self):
+        """
+        Gets the services of this DecryptionRuleMatchCriteria.
+        An array of Service List names in the same Network Firewall Policy to be evaluated against the traffic protocol and protocol-specific parameters.
+
+
+        :return: The services of this DecryptionRuleMatchCriteria.
+        :rtype: list[str]
+        """
+        return self._services
+
+    @services.setter
+    def services(self, services):
+        """
+        Sets the services of this DecryptionRuleMatchCriteria.
+        An array of Service List names in the same Network Firewall Policy to be evaluated against the traffic protocol and protocol-specific parameters.
+
+
+        :param services: The services of this DecryptionRuleMatchCriteria.
+        :type: list[str]
+        """
+        self._services = services
+
+    @property
+    def url(self):
+        """
+        Gets the url of this DecryptionRuleMatchCriteria.
+        An array of custom URL List names in the same Network Firewall Policy to be evaluated against the request URL. Predefined URL Lists are not supported and must be rejected during validation.
+
+
+        :return: The url of this DecryptionRuleMatchCriteria.
+        :rtype: list[str]
+        """
+        return self._url
+
+    @url.setter
+    def url(self, url):
+        """
+        Sets the url of this DecryptionRuleMatchCriteria.
+        An array of custom URL List names in the same Network Firewall Policy to be evaluated against the request URL. Predefined URL Lists are not supported and must be rejected during validation.
+
+
+        :param url: The url of this DecryptionRuleMatchCriteria.
+        :type: list[str]
+        """
+        self._url = url
+
+    @property
+    def predefined_url_category(self):
+        """
+        Gets the predefined_url_category of this DecryptionRuleMatchCriteria.
+        An array of predefined URL category names to be evaluated against the request URL.
+
+
+        :return: The predefined_url_category of this DecryptionRuleMatchCriteria.
+        :rtype: list[str]
+        """
+        return self._predefined_url_category
+
+    @predefined_url_category.setter
+    def predefined_url_category(self, predefined_url_category):
+        """
+        Sets the predefined_url_category of this DecryptionRuleMatchCriteria.
+        An array of predefined URL category names to be evaluated against the request URL.
+
+
+        :param predefined_url_category: The predefined_url_category of this DecryptionRuleMatchCriteria.
+        :type: list[str]
+        """
+        self._predefined_url_category = predefined_url_category
 
     def __repr__(self):
         return formatted_flat_dict(self)

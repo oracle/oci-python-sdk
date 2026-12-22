@@ -1,4 +1,4 @@
-ResourceLimitConfiguration
+﻿ResourceLimitConfiguration
 ==========================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ManagedComputeClusterThresholdBasedAutoScalingPolicyDetails
+﻿ManagedComputeClusterThresholdBasedAutoScalingPolicyDetails
 ===========================================================
 
 .. currentmodule:: oci.data_science.models

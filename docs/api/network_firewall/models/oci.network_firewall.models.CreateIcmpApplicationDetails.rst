@@ -1,4 +1,4 @@
-CreateIcmpApplicationDetails
+﻿CreateIcmpApplicationDetails
 ============================
 
 .. currentmodule:: oci.network_firewall.models

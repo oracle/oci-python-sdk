@@ -70,6 +70,10 @@ class AdbDetail(object):
             The value to assign to the is_public property of this AdbDetail.
         :type is_public: bool
 
+        :param external_data_lake:
+            The value to assign to the external_data_lake property of this AdbDetail.
+        :type external_data_lake: oci.dif.models.AdbReference
+
         """
         self.swagger_types = {
             'instance_id': 'str',
@@ -81,7 +85,8 @@ class AdbDetail(object):
             'subnet_id': 'str',
             'db_version': 'str',
             'tools_public_access': 'str',
-            'is_public': 'bool'
+            'is_public': 'bool',
+            'external_data_lake': 'AdbReference'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
@@ -93,7 +98,8 @@ class AdbDetail(object):
             'subnet_id': 'subnetId',
             'db_version': 'dbVersion',
             'tools_public_access': 'toolsPublicAccess',
-            'is_public': 'isPublic'
+            'is_public': 'isPublic',
+            'external_data_lake': 'externalDataLake'
         }
         self._instance_id = None
         self._db_workload = None
@@ -105,6 +111,7 @@ class AdbDetail(object):
         self._db_version = None
         self._tools_public_access = None
         self._is_public = None
+        self._external_data_lake = None
 
     @property
     def instance_id(self):
@@ -351,6 +358,26 @@ class AdbDetail(object):
         :type: bool
         """
         self._is_public = is_public
+
+    @property
+    def external_data_lake(self):
+        """
+        Gets the external_data_lake of this AdbDetail.
+
+        :return: The external_data_lake of this AdbDetail.
+        :rtype: oci.dif.models.AdbReference
+        """
+        return self._external_data_lake
+
+    @external_data_lake.setter
+    def external_data_lake(self, external_data_lake):
+        """
+        Sets the external_data_lake of this AdbDetail.
+
+        :param external_data_lake: The external_data_lake of this AdbDetail.
+        :type: oci.dif.models.AdbReference
+        """
+        self._external_data_lake = external_data_lake
 
     def __repr__(self):
         return formatted_flat_dict(self)

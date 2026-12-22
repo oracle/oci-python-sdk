@@ -1,4 +1,4 @@
-QueueStats
+﻿QueueStats
 ==========
 
 .. currentmodule:: oci.queue.models

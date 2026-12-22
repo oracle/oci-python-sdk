@@ -1,4 +1,4 @@
-DbCredentialsDetail
+﻿DbCredentialsDetail
 ===================
 
 .. currentmodule:: oci.dif.models

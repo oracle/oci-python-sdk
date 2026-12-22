@@ -1,4 +1,4 @@
-CreateSslForwardProxyProfileDetails
+﻿CreateSslForwardProxyProfileDetails
 ===================================
 
 .. currentmodule:: oci.network_firewall.models

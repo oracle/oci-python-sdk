@@ -1,4 +1,4 @@
-ChangeModelArtifactSignatureCompartmentDetails
+﻿ChangeModelArtifactSignatureCompartmentDetails
 ==============================================
 
 .. currentmodule:: oci.data_science.models

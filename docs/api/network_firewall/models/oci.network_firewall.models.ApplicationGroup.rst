@@ -1,4 +1,4 @@
-ApplicationGroup
+﻿ApplicationGroup
 ================
 
 .. currentmodule:: oci.network_firewall.models

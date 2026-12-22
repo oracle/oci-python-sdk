@@ -1,4 +1,4 @@
-ManagedComputeClusterCustomMetricExpressionRule
+﻿ManagedComputeClusterCustomMetricExpressionRule
 ===============================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ImportModelArtifactDetails
+﻿ImportModelArtifactDetails
 ==========================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-ServiceDetailResponse
+﻿ServiceDetailResponse
 =====================
 
 .. currentmodule:: oci.dif.models

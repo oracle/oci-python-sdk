@@ -13,6 +13,7 @@ from oci.decorators import init_model_state_from_kwargs
 class GetMessages(object):
     """
     A list of messages from a queue.
+    For FIFO queues, all messages in a response belong to one channel, identified by metadata.channelId, and are returned in channel order.
     """
 
     def __init__(self, **kwargs):

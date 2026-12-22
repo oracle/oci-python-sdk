@@ -1,4 +1,4 @@
-UpdateVaultMappedSecretDetails
+﻿UpdateVaultMappedSecretDetails
 ==============================
 
 .. currentmodule:: oci.network_firewall.models

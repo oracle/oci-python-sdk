@@ -1,4 +1,4 @@
-PurgeQueueDetails
+﻿PurgeQueueDetails
 =================
 
 .. currentmodule:: oci.queue.models

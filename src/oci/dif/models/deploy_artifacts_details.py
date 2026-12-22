@@ -67,6 +67,30 @@ class DeployArtifactsDetails(object):
     #: This constant has a value of "OKE"
     SERVICES_OKE = "OKE"
 
+    #: A constant which can be used with the services property of a DeployArtifactsDetails.
+    #: This constant has a value of "MANAGEDKAFKA"
+    SERVICES_MANAGEDKAFKA = "MANAGEDKAFKA"
+
+    #: A constant which can be used with the services property of a DeployArtifactsDetails.
+    #: This constant has a value of "CACHE"
+    SERVICES_CACHE = "CACHE"
+
+    #: A constant which can be used with the services property of a DeployArtifactsDetails.
+    #: This constant has a value of "DATAINTEGRATION"
+    SERVICES_DATAINTEGRATION = "DATAINTEGRATION"
+
+    #: A constant which can be used with the services property of a DeployArtifactsDetails.
+    #: This constant has a value of "ENTERPRISEAI"
+    SERVICES_ENTERPRISEAI = "ENTERPRISEAI"
+
+    #: A constant which can be used with the services property of a DeployArtifactsDetails.
+    #: This constant has a value of "OPENSEARCH"
+    SERVICES_OPENSEARCH = "OPENSEARCH"
+
+    #: A constant which can be used with the services property of a DeployArtifactsDetails.
+    #: This constant has a value of "POSTGRESQL"
+    SERVICES_POSTGRESQL = "POSTGRESQL"
+
     def __init__(self, **kwargs):
         """
         Initializes a new DeployArtifactsDetails object with values from keyword arguments.
@@ -79,16 +103,24 @@ class DeployArtifactsDetails(object):
 
         :param services:
             The value to assign to the services property of this DeployArtifactsDetails.
-            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
         :type services: list[str]
 
         :param subnet_id:
             The value to assign to the subnet_id property of this DeployArtifactsDetails.
         :type subnet_id: str
 
+        :param archive_bucket_instance_id:
+            The value to assign to the archive_bucket_instance_id property of this DeployArtifactsDetails.
+        :type archive_bucket_instance_id: str
+
         :param adb:
             The value to assign to the adb property of this DeployArtifactsDetails.
         :type adb: list[oci.dif.models.AdbArtifactsDetail]
+
+        :param postgresql:
+            The value to assign to the postgresql property of this DeployArtifactsDetails.
+        :type postgresql: list[oci.dif.models.PostgresqlArtifactsDetail]
 
         :param ggcs:
             The value to assign to the ggcs property of this DeployArtifactsDetails.
@@ -106,35 +138,69 @@ class DeployArtifactsDetails(object):
             The value to assign to the oke property of this DeployArtifactsDetails.
         :type oke: list[oci.dif.models.OkeArtifactsDetail]
 
+        :param managedkafka:
+            The value to assign to the managedkafka property of this DeployArtifactsDetails.
+        :type managedkafka: list[oci.dif.models.ManagedKafkaArtifactsDetail]
+
+        :param dataintegration:
+            The value to assign to the dataintegration property of this DeployArtifactsDetails.
+        :type dataintegration: list[oci.dif.models.DataIntegrationArtifactsDetail]
+
+        :param enterpriseai:
+            The value to assign to the enterpriseai property of this DeployArtifactsDetails.
+        :type enterpriseai: list[oci.dif.models.EnterpriseAiArtifactsDetail]
+
+        :param aidataplatform:
+            The value to assign to the aidataplatform property of this DeployArtifactsDetails.
+        :type aidataplatform: list[oci.dif.models.AidpArtifactsDetail]
+
         """
         self.swagger_types = {
             'stack_templates': 'list[str]',
             'services': 'list[str]',
             'subnet_id': 'str',
+            'archive_bucket_instance_id': 'str',
             'adb': 'list[AdbArtifactsDetail]',
+            'postgresql': 'list[PostgresqlArtifactsDetail]',
             'ggcs': 'list[GgcsArtifactsDetail]',
             'dataflow': 'list[DataflowArtifactsDetail]',
             'omk': 'list[OmkArtifactsDetail]',
-            'oke': 'list[OkeArtifactsDetail]'
+            'oke': 'list[OkeArtifactsDetail]',
+            'managedkafka': 'list[ManagedKafkaArtifactsDetail]',
+            'dataintegration': 'list[DataIntegrationArtifactsDetail]',
+            'enterpriseai': 'list[EnterpriseAiArtifactsDetail]',
+            'aidataplatform': 'list[AidpArtifactsDetail]'
         }
         self.attribute_map = {
             'stack_templates': 'stackTemplates',
             'services': 'services',
             'subnet_id': 'subnetId',
+            'archive_bucket_instance_id': 'archiveBucketInstanceId',
             'adb': 'adb',
+            'postgresql': 'postgresql',
             'ggcs': 'ggcs',
             'dataflow': 'dataflow',
             'omk': 'omk',
-            'oke': 'oke'
+            'oke': 'oke',
+            'managedkafka': 'managedkafka',
+            'dataintegration': 'dataintegration',
+            'enterpriseai': 'enterpriseai',
+            'aidataplatform': 'aidataplatform'
         }
         self._stack_templates = None
         self._services = None
         self._subnet_id = None
+        self._archive_bucket_instance_id = None
         self._adb = None
+        self._postgresql = None
         self._ggcs = None
         self._dataflow = None
         self._omk = None
         self._oke = None
+        self._managedkafka = None
+        self._dataintegration = None
+        self._enterpriseai = None
+        self._aidataplatform = None
 
     @property
     def stack_templates(self):
@@ -176,7 +242,7 @@ class DeployArtifactsDetails(object):
         **[Required]** Gets the services of this DeployArtifactsDetails.
         List of services to be onboarded for the stack.
 
-        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
 
 
         :return: The services of this DeployArtifactsDetails.
@@ -194,7 +260,7 @@ class DeployArtifactsDetails(object):
         :param services: The services of this DeployArtifactsDetails.
         :type: list[str]
         """
-        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"]
+        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"]
 
         if services and services is not NONE_SENTINEL:
             for value in services:
@@ -229,6 +295,30 @@ class DeployArtifactsDetails(object):
         self._subnet_id = subnet_id
 
     @property
+    def archive_bucket_instance_id(self):
+        """
+        Gets the archive_bucket_instance_id of this DeployArtifactsDetails.
+        Object Storage bucket instance id for archiving artifacts required for AIDP.
+
+
+        :return: The archive_bucket_instance_id of this DeployArtifactsDetails.
+        :rtype: str
+        """
+        return self._archive_bucket_instance_id
+
+    @archive_bucket_instance_id.setter
+    def archive_bucket_instance_id(self, archive_bucket_instance_id):
+        """
+        Sets the archive_bucket_instance_id of this DeployArtifactsDetails.
+        Object Storage bucket instance id for archiving artifacts required for AIDP.
+
+
+        :param archive_bucket_instance_id: The archive_bucket_instance_id of this DeployArtifactsDetails.
+        :type: str
+        """
+        self._archive_bucket_instance_id = archive_bucket_instance_id
+
+    @property
     def adb(self):
         """
         Gets the adb of this DeployArtifactsDetails.
@@ -251,6 +341,30 @@ class DeployArtifactsDetails(object):
         :type: list[oci.dif.models.AdbArtifactsDetail]
         """
         self._adb = adb
+
+    @property
+    def postgresql(self):
+        """
+        Gets the postgresql of this DeployArtifactsDetails.
+        PostgreSQL artifact details if postgresql is included in the services.
+
+
+        :return: The postgresql of this DeployArtifactsDetails.
+        :rtype: list[oci.dif.models.PostgresqlArtifactsDetail]
+        """
+        return self._postgresql
+
+    @postgresql.setter
+    def postgresql(self, postgresql):
+        """
+        Sets the postgresql of this DeployArtifactsDetails.
+        PostgreSQL artifact details if postgresql is included in the services.
+
+
+        :param postgresql: The postgresql of this DeployArtifactsDetails.
+        :type: list[oci.dif.models.PostgresqlArtifactsDetail]
+        """
+        self._postgresql = postgresql
 
     @property
     def ggcs(self):
@@ -347,6 +461,102 @@ class DeployArtifactsDetails(object):
         :type: list[oci.dif.models.OkeArtifactsDetail]
         """
         self._oke = oke
+
+    @property
+    def managedkafka(self):
+        """
+        Gets the managedkafka of this DeployArtifactsDetails.
+        Managed Kafka artifact details if managed kafka is included in the services.
+
+
+        :return: The managedkafka of this DeployArtifactsDetails.
+        :rtype: list[oci.dif.models.ManagedKafkaArtifactsDetail]
+        """
+        return self._managedkafka
+
+    @managedkafka.setter
+    def managedkafka(self, managedkafka):
+        """
+        Sets the managedkafka of this DeployArtifactsDetails.
+        Managed Kafka artifact details if managed kafka is included in the services.
+
+
+        :param managedkafka: The managedkafka of this DeployArtifactsDetails.
+        :type: list[oci.dif.models.ManagedKafkaArtifactsDetail]
+        """
+        self._managedkafka = managedkafka
+
+    @property
+    def dataintegration(self):
+        """
+        Gets the dataintegration of this DeployArtifactsDetails.
+        DataIntegration artifact details if DataIntegration is included in the services.
+
+
+        :return: The dataintegration of this DeployArtifactsDetails.
+        :rtype: list[oci.dif.models.DataIntegrationArtifactsDetail]
+        """
+        return self._dataintegration
+
+    @dataintegration.setter
+    def dataintegration(self, dataintegration):
+        """
+        Sets the dataintegration of this DeployArtifactsDetails.
+        DataIntegration artifact details if DataIntegration is included in the services.
+
+
+        :param dataintegration: The dataintegration of this DeployArtifactsDetails.
+        :type: list[oci.dif.models.DataIntegrationArtifactsDetail]
+        """
+        self._dataintegration = dataintegration
+
+    @property
+    def enterpriseai(self):
+        """
+        Gets the enterpriseai of this DeployArtifactsDetails.
+        Enterprise AI artifact details if enterpriseai is included in the services.
+
+
+        :return: The enterpriseai of this DeployArtifactsDetails.
+        :rtype: list[oci.dif.models.EnterpriseAiArtifactsDetail]
+        """
+        return self._enterpriseai
+
+    @enterpriseai.setter
+    def enterpriseai(self, enterpriseai):
+        """
+        Sets the enterpriseai of this DeployArtifactsDetails.
+        Enterprise AI artifact details if enterpriseai is included in the services.
+
+
+        :param enterpriseai: The enterpriseai of this DeployArtifactsDetails.
+        :type: list[oci.dif.models.EnterpriseAiArtifactsDetail]
+        """
+        self._enterpriseai = enterpriseai
+
+    @property
+    def aidataplatform(self):
+        """
+        Gets the aidataplatform of this DeployArtifactsDetails.
+        AIDP artifact details if aidataplatform is included in the services.
+
+
+        :return: The aidataplatform of this DeployArtifactsDetails.
+        :rtype: list[oci.dif.models.AidpArtifactsDetail]
+        """
+        return self._aidataplatform
+
+    @aidataplatform.setter
+    def aidataplatform(self, aidataplatform):
+        """
+        Sets the aidataplatform of this DeployArtifactsDetails.
+        AIDP artifact details if aidataplatform is included in the services.
+
+
+        :param aidataplatform: The aidataplatform of this DeployArtifactsDetails.
+        :type: list[oci.dif.models.AidpArtifactsDetail]
+        """
+        self._aidataplatform = aidataplatform
 
     def __repr__(self):
         return formatted_flat_dict(self)

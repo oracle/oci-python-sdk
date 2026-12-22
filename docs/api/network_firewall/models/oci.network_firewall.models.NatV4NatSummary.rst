@@ -1,4 +1,4 @@
-NatV4NatSummary
+﻿NatV4NatSummary
 ===============
 
 .. currentmodule:: oci.network_firewall.models

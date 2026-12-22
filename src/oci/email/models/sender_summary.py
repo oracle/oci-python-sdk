@@ -36,6 +36,10 @@ class SenderSummary(object):
             The value to assign to the email_ip_pool_id property of this SenderSummary.
         :type email_ip_pool_id: str
 
+        :param email_domain_id:
+            The value to assign to the email_domain_id property of this SenderSummary.
+        :type email_domain_id: str
+
         :param lifecycle_state:
             The value to assign to the lifecycle_state property of this SenderSummary.
             Allowed values for this property are: "CREATING", "ACTIVE", "NEEDS_ATTENTION", "INACTIVE", "FAILED", "DELETING", "DELETED", "UPDATING", 'UNKNOWN_ENUM_VALUE'.
@@ -68,6 +72,7 @@ class SenderSummary(object):
             'email_address': 'str',
             'id': 'str',
             'email_ip_pool_id': 'str',
+            'email_domain_id': 'str',
             'lifecycle_state': 'str',
             'time_created': 'datetime',
             'freeform_tags': 'dict(str, str)',
@@ -80,6 +85,7 @@ class SenderSummary(object):
             'email_address': 'emailAddress',
             'id': 'id',
             'email_ip_pool_id': 'emailIpPoolId',
+            'email_domain_id': 'emailDomainId',
             'lifecycle_state': 'lifecycleState',
             'time_created': 'timeCreated',
             'freeform_tags': 'freeformTags',
@@ -91,6 +97,7 @@ class SenderSummary(object):
         self._email_address = None
         self._id = None
         self._email_ip_pool_id = None
+        self._email_domain_id = None
         self._lifecycle_state = None
         self._time_created = None
         self._freeform_tags = None
@@ -197,6 +204,34 @@ class SenderSummary(object):
         :type: str
         """
         self._email_ip_pool_id = email_ip_pool_id
+
+    @property
+    def email_domain_id(self):
+        """
+        Gets the email_domain_id of this SenderSummary.
+        The email domain `OCID`__.
+
+        __ https://docs.oracle.com/iaas/Content/General/Concepts/identifiers.htm
+
+
+        :return: The email_domain_id of this SenderSummary.
+        :rtype: str
+        """
+        return self._email_domain_id
+
+    @email_domain_id.setter
+    def email_domain_id(self, email_domain_id):
+        """
+        Sets the email_domain_id of this SenderSummary.
+        The email domain `OCID`__.
+
+        __ https://docs.oracle.com/iaas/Content/General/Concepts/identifiers.htm
+
+
+        :param email_domain_id: The email_domain_id of this SenderSummary.
+        :type: str
+        """
+        self._email_domain_id = email_domain_id
 
     @property
     def lifecycle_state(self):

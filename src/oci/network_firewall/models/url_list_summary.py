@@ -15,10 +15,24 @@ class UrlListSummary(object):
     URL List Summary in the network firewall policy
     """
 
+    #: A constant which can be used with the type property of a UrlListSummary.
+    #: This constant has a value of "CUSTOM"
+    TYPE_CUSTOM = "CUSTOM"
+
+    #: A constant which can be used with the type property of a UrlListSummary.
+    #: This constant has a value of "PREDEFINED"
+    TYPE_PREDEFINED = "PREDEFINED"
+
     def __init__(self, **kwargs):
         """
         Initializes a new UrlListSummary object with values from keyword arguments.
         The following keyword arguments are supported (corresponding to the getters/setters of this class):
+
+        :param type:
+            The value to assign to the type property of this UrlListSummary.
+            Allowed values for this property are: "CUSTOM", "PREDEFINED", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type type: str
 
         :param name:
             The value to assign to the name property of this UrlListSummary.
@@ -38,27 +52,60 @@ class UrlListSummary(object):
 
         """
         self.swagger_types = {
+            'type': 'str',
             'name': 'str',
             'total_urls': 'int',
             'parent_resource_id': 'str',
             'description': 'str'
         }
         self.attribute_map = {
+            'type': 'type',
             'name': 'name',
             'total_urls': 'totalUrls',
             'parent_resource_id': 'parentResourceId',
             'description': 'description'
         }
+        self._type = None
         self._name = None
         self._total_urls = None
         self._parent_resource_id = None
         self._description = None
 
     @property
+    def type(self):
+        """
+        Gets the type of this UrlListSummary.
+        Identifies a customer-managed URL list (CUSTOM) or a read-only predefined URL category (PREDEFINED).
+
+        Allowed values for this property are: "CUSTOM", "PREDEFINED", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The type of this UrlListSummary.
+        :rtype: str
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        """
+        Sets the type of this UrlListSummary.
+        Identifies a customer-managed URL list (CUSTOM) or a read-only predefined URL category (PREDEFINED).
+
+
+        :param type: The type of this UrlListSummary.
+        :type: str
+        """
+        allowed_values = ["CUSTOM", "PREDEFINED"]
+        if not value_allowed_none_or_none_sentinel(type, allowed_values):
+            type = 'UNKNOWN_ENUM_VALUE'
+        self._type = type
+
+    @property
     def name(self):
         """
         **[Required]** Gets the name of this UrlListSummary.
-        Name of URL List
+        Name of the custom URL list (2 to 28 characters) or, only when urlListType is PREDEFINED, the predefined category (2 to 128 characters).
 
 
         :return: The name of this UrlListSummary.
@@ -70,7 +117,7 @@ class UrlListSummary(object):
     def name(self, name):
         """
         Sets the name of this UrlListSummary.
-        Name of URL List
+        Name of the custom URL list (2 to 28 characters) or, only when urlListType is PREDEFINED, the predefined category (2 to 128 characters).
 
 
         :param name: The name of this UrlListSummary.
@@ -81,8 +128,9 @@ class UrlListSummary(object):
     @property
     def total_urls(self):
         """
-        **[Required]** Gets the total_urls of this UrlListSummary.
-        Total count of URLs in the URL List
+        Gets the total_urls of this UrlListSummary.
+        Total count of URLs in the custom URL list. Always returned for CUSTOM, including when urlListType is omitted.
+        Omitted only for PREDEFINED catalog entries, whose URL pattern counts are not exposed.
 
 
         :return: The total_urls of this UrlListSummary.
@@ -94,7 +142,8 @@ class UrlListSummary(object):
     def total_urls(self, total_urls):
         """
         Sets the total_urls of this UrlListSummary.
-        Total count of URLs in the URL List
+        Total count of URLs in the custom URL list. Always returned for CUSTOM, including when urlListType is omitted.
+        Omitted only for PREDEFINED catalog entries, whose URL pattern counts are not exposed.
 
 
         :param total_urls: The total_urls of this UrlListSummary.
@@ -106,7 +155,7 @@ class UrlListSummary(object):
     def parent_resource_id(self):
         """
         **[Required]** Gets the parent_resource_id of this UrlListSummary.
-        OCID of the Network Firewall Policy this mapped secret belongs to.
+        OCID of the Network Firewall Policy used to list this entry.
 
 
         :return: The parent_resource_id of this UrlListSummary.
@@ -118,7 +167,7 @@ class UrlListSummary(object):
     def parent_resource_id(self, parent_resource_id):
         """
         Sets the parent_resource_id of this UrlListSummary.
-        OCID of the Network Firewall Policy this mapped secret belongs to.
+        OCID of the Network Firewall Policy used to list this entry.
 
 
         :param parent_resource_id: The parent_resource_id of this UrlListSummary.

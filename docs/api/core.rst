@@ -220,6 +220,7 @@ Core Services
     oci.core.models.ComputeHostSummary
     oci.core.models.ComputeHpcIsland
     oci.core.models.ComputeHpcIslandCollection
+    oci.core.models.ComputeHpcIslandFabricDetails
     oci.core.models.ComputeHpcIslandSummary
     oci.core.models.ComputeImageCapabilitySchema
     oci.core.models.ComputeImageCapabilitySchemaSummary

@@ -39,6 +39,7 @@ from .create_ssl_inbound_inspection_profile_details import CreateSslInboundInspe
 from .create_tcp_service_details import CreateTcpServiceDetails
 from .create_tunnel_inspection_rule_details import CreateTunnelInspectionRuleDetails
 from .create_udp_service_details import CreateUdpServiceDetails
+from .create_url_filtering_profile_details import CreateUrlFilteringProfileDetails
 from .create_url_list_details import CreateUrlListDetails
 from .create_vault_mapped_secret_details import CreateVaultMappedSecretDetails
 from .create_vxlan_inspection_rule_details import CreateVxlanInspectionRuleDetails
@@ -74,6 +75,7 @@ from .network_firewall_summary import NetworkFirewallSummary
 from .port_range import PortRange
 from .rule_position import RulePosition
 from .security_rule import SecurityRule
+from .security_rule_inspection_profiles import SecurityRuleInspectionProfiles
 from .security_rule_match_criteria import SecurityRuleMatchCriteria
 from .security_rule_summary import SecurityRuleSummary
 from .security_rule_summary_collection import SecurityRuleSummaryCollection
@@ -113,9 +115,14 @@ from .update_ssl_inbound_inspection_profile_details import UpdateSslInboundInspe
 from .update_tcp_service_details import UpdateTcpServiceDetails
 from .update_tunnel_inspection_rule_details import UpdateTunnelInspectionRuleDetails
 from .update_udp_service_details import UpdateUdpServiceDetails
+from .update_url_filtering_profile_details import UpdateUrlFilteringProfileDetails
 from .update_url_list_details import UpdateUrlListDetails
 from .update_vault_mapped_secret_details import UpdateVaultMappedSecretDetails
 from .update_vxlan_inspection_rule_details import UpdateVxlanInspectionRuleDetails
+from .url_category_action import UrlCategoryAction
+from .url_filtering_profile import UrlFilteringProfile
+from .url_filtering_profile_summary import UrlFilteringProfileSummary
+from .url_filtering_profile_summary_collection import UrlFilteringProfileSummaryCollection
 from .url_list import UrlList
 from .url_list_summary import UrlListSummary
 from .url_list_summary_collection import UrlListSummaryCollection
@@ -169,6 +176,7 @@ network_firewall_type_mapping = {
     "CreateTcpServiceDetails": CreateTcpServiceDetails,
     "CreateTunnelInspectionRuleDetails": CreateTunnelInspectionRuleDetails,
     "CreateUdpServiceDetails": CreateUdpServiceDetails,
+    "CreateUrlFilteringProfileDetails": CreateUrlFilteringProfileDetails,
     "CreateUrlListDetails": CreateUrlListDetails,
     "CreateVaultMappedSecretDetails": CreateVaultMappedSecretDetails,
     "CreateVxlanInspectionRuleDetails": CreateVxlanInspectionRuleDetails,
@@ -204,6 +212,7 @@ network_firewall_type_mapping = {
     "PortRange": PortRange,
     "RulePosition": RulePosition,
     "SecurityRule": SecurityRule,
+    "SecurityRuleInspectionProfiles": SecurityRuleInspectionProfiles,
     "SecurityRuleMatchCriteria": SecurityRuleMatchCriteria,
     "SecurityRuleSummary": SecurityRuleSummary,
     "SecurityRuleSummaryCollection": SecurityRuleSummaryCollection,
@@ -243,9 +252,14 @@ network_firewall_type_mapping = {
     "UpdateTcpServiceDetails": UpdateTcpServiceDetails,
     "UpdateTunnelInspectionRuleDetails": UpdateTunnelInspectionRuleDetails,
     "UpdateUdpServiceDetails": UpdateUdpServiceDetails,
+    "UpdateUrlFilteringProfileDetails": UpdateUrlFilteringProfileDetails,
     "UpdateUrlListDetails": UpdateUrlListDetails,
     "UpdateVaultMappedSecretDetails": UpdateVaultMappedSecretDetails,
     "UpdateVxlanInspectionRuleDetails": UpdateVxlanInspectionRuleDetails,
+    "UrlCategoryAction": UrlCategoryAction,
+    "UrlFilteringProfile": UrlFilteringProfile,
+    "UrlFilteringProfileSummary": UrlFilteringProfileSummary,
+    "UrlFilteringProfileSummaryCollection": UrlFilteringProfileSummaryCollection,
     "UrlList": UrlList,
     "UrlListSummary": UrlListSummary,
     "UrlListSummaryCollection": UrlListSummaryCollection,

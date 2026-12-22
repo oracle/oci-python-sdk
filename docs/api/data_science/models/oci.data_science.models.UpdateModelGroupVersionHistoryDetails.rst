@@ -1,4 +1,4 @@
-UpdateModelGroupVersionHistoryDetails
+﻿UpdateModelGroupVersionHistoryDetails
 =====================================
 
 .. currentmodule:: oci.data_science.models

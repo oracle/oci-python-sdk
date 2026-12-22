@@ -1,4 +1,4 @@
-UpdateOcirModelDeploymentEnvironmentConfigurationDetails
+﻿UpdateOcirModelDeploymentEnvironmentConfigurationDetails
 ========================================================
 
 .. currentmodule:: oci.data_science.models

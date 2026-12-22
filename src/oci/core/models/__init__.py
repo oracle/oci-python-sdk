@@ -202,6 +202,7 @@ from .compute_host_group_summary import ComputeHostGroupSummary
 from .compute_host_summary import ComputeHostSummary
 from .compute_hpc_island import ComputeHpcIsland
 from .compute_hpc_island_collection import ComputeHpcIslandCollection
+from .compute_hpc_island_fabric_details import ComputeHpcIslandFabricDetails
 from .compute_hpc_island_summary import ComputeHpcIslandSummary
 from .compute_image_capability_schema import ComputeImageCapabilitySchema
 from .compute_image_capability_schema_summary import ComputeImageCapabilitySchemaSummary
@@ -946,6 +947,7 @@ core_type_mapping = {
     "ComputeHostSummary": ComputeHostSummary,
     "ComputeHpcIsland": ComputeHpcIsland,
     "ComputeHpcIslandCollection": ComputeHpcIslandCollection,
+    "ComputeHpcIslandFabricDetails": ComputeHpcIslandFabricDetails,
     "ComputeHpcIslandSummary": ComputeHpcIslandSummary,
     "ComputeImageCapabilitySchema": ComputeImageCapabilitySchema,
     "ComputeImageCapabilitySchemaSummary": ComputeImageCapabilitySchemaSummary,

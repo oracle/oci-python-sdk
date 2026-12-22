@@ -13,6 +13,8 @@ from oci.decorators import init_model_state_from_kwargs
 class PutMessagesDetailsEntry(object):
     """
     Object that represents a message to publish into a queue.
+    For FIFO queues, metadata and metadata.channelId are required. The channel ID is the ordering key within the queue.
+    For Standard queues, channel metadata remains optional and identifies a fair subqueue.
     """
 
     def __init__(self, **kwargs):
@@ -24,6 +26,10 @@ class PutMessagesDetailsEntry(object):
             The value to assign to the content property of this PutMessagesDetailsEntry.
         :type content: str
 
+        :param message_deduplication_id:
+            The value to assign to the message_deduplication_id property of this PutMessagesDetailsEntry.
+        :type message_deduplication_id: str
+
         :param metadata:
             The value to assign to the metadata property of this PutMessagesDetailsEntry.
         :type metadata: oci.queue.models.MessageMetadata
@@ -31,13 +37,16 @@ class PutMessagesDetailsEntry(object):
         """
         self.swagger_types = {
             'content': 'str',
+            'message_deduplication_id': 'str',
             'metadata': 'MessageMetadata'
         }
         self.attribute_map = {
             'content': 'content',
+            'message_deduplication_id': 'messageDeduplicationId',
             'metadata': 'metadata'
         }
         self._content = None
+        self._message_deduplication_id = None
         self._metadata = None
 
     @property
@@ -63,6 +72,36 @@ class PutMessagesDetailsEntry(object):
         :type: str
         """
         self._content = content
+
+    @property
+    def message_deduplication_id(self):
+        """
+        Gets the message_deduplication_id of this PutMessagesDetailsEntry.
+        For FIFO queues, identifies a message for deduplication within the configured window.
+        Deduplication is scoped to the queue and channel; the same ID in different channels identifies independent messages.
+        Messages are evaluated in request order. Required when content-based deduplication is disabled.
+        When enabled, an omitted ID uses the message body; an explicit ID takes precedence.
+
+
+        :return: The message_deduplication_id of this PutMessagesDetailsEntry.
+        :rtype: str
+        """
+        return self._message_deduplication_id
+
+    @message_deduplication_id.setter
+    def message_deduplication_id(self, message_deduplication_id):
+        """
+        Sets the message_deduplication_id of this PutMessagesDetailsEntry.
+        For FIFO queues, identifies a message for deduplication within the configured window.
+        Deduplication is scoped to the queue and channel; the same ID in different channels identifies independent messages.
+        Messages are evaluated in request order. Required when content-based deduplication is disabled.
+        When enabled, an omitted ID uses the message body; an explicit ID takes precedence.
+
+
+        :param message_deduplication_id: The message_deduplication_id of this PutMessagesDetailsEntry.
+        :type: str
+        """
+        self._message_deduplication_id = message_deduplication_id
 
     @property
     def metadata(self):

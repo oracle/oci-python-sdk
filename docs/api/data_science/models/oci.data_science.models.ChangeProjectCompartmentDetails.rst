@@ -1,4 +1,4 @@
-ChangeProjectCompartmentDetails
+﻿ChangeProjectCompartmentDetails
 ===============================
 
 .. currentmodule:: oci.data_science.models

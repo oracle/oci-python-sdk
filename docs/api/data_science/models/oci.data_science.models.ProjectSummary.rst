@@ -1,4 +1,4 @@
-ProjectSummary
+﻿ProjectSummary
 ==============
 
 .. currentmodule:: oci.data_science.models

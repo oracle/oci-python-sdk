@@ -1,4 +1,4 @@
-ScheduleHttpActionDetails
+﻿ScheduleHttpActionDetails
 =========================
 
 .. currentmodule:: oci.data_science.models

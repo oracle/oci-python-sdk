@@ -60,6 +60,10 @@ class UpdateSecurityRuleDetails(object):
             Allowed values for this property are: "INTRUSION_DETECTION", "INTRUSION_PREVENTION"
         :type inspection: str
 
+        :param inspection_profiles:
+            The value to assign to the inspection_profiles property of this UpdateSecurityRuleDetails.
+        :type inspection_profiles: oci.network_firewall.models.SecurityRuleInspectionProfiles
+
         :param position:
             The value to assign to the position property of this UpdateSecurityRuleDetails.
         :type position: oci.network_firewall.models.RulePosition
@@ -73,6 +77,7 @@ class UpdateSecurityRuleDetails(object):
             'condition': 'SecurityRuleMatchCriteria',
             'action': 'str',
             'inspection': 'str',
+            'inspection_profiles': 'SecurityRuleInspectionProfiles',
             'position': 'RulePosition',
             'description': 'str'
         }
@@ -80,12 +85,14 @@ class UpdateSecurityRuleDetails(object):
             'condition': 'condition',
             'action': 'action',
             'inspection': 'inspection',
+            'inspection_profiles': 'inspectionProfiles',
             'position': 'position',
             'description': 'description'
         }
         self._condition = None
         self._action = None
         self._inspection = None
+        self._inspection_profiles = None
         self._position = None
         self._description = None
 
@@ -186,6 +193,26 @@ class UpdateSecurityRuleDetails(object):
                 f"Invalid value for `inspection`, must be None or one of {allowed_values}"
             )
         self._inspection = inspection
+
+    @property
+    def inspection_profiles(self):
+        """
+        Gets the inspection_profiles of this UpdateSecurityRuleDetails.
+
+        :return: The inspection_profiles of this UpdateSecurityRuleDetails.
+        :rtype: oci.network_firewall.models.SecurityRuleInspectionProfiles
+        """
+        return self._inspection_profiles
+
+    @inspection_profiles.setter
+    def inspection_profiles(self, inspection_profiles):
+        """
+        Sets the inspection_profiles of this UpdateSecurityRuleDetails.
+
+        :param inspection_profiles: The inspection_profiles of this UpdateSecurityRuleDetails.
+        :type: oci.network_firewall.models.SecurityRuleInspectionProfiles
+        """
+        self._inspection_profiles = inspection_profiles
 
     @property
     def position(self):

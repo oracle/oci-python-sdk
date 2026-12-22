@@ -1,4 +1,4 @@
-CreateConsumerGroupDetails
+﻿CreateConsumerGroupDetails
 ==========================
 
 .. currentmodule:: oci.queue.models

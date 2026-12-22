@@ -1,4 +1,4 @@
-SimpleUrlPattern
+﻿SimpleUrlPattern
 ================
 
 .. currentmodule:: oci.network_firewall.models

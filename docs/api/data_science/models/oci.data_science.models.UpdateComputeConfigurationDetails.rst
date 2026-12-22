@@ -1,4 +1,4 @@
-UpdateComputeConfigurationDetails
+﻿UpdateComputeConfigurationDetails
 =================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-MlApplicationInstanceInternalTrigger
+﻿MlApplicationInstanceInternalTrigger
 ====================================
 
 .. currentmodule:: oci.data_science.models

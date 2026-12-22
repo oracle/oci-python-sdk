@@ -1,4 +1,4 @@
-GenericOciResourceInstanceComponent
+﻿GenericOciResourceInstanceComponent
 ===================================
 
 .. currentmodule:: oci.data_science.models

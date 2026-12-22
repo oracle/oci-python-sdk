@@ -1,4 +1,4 @@
-PipelineContainerConfigurationDetails
+﻿PipelineContainerConfigurationDetails
 =====================================
 
 .. currentmodule:: oci.data_science.models

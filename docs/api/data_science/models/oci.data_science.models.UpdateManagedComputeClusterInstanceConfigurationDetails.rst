@@ -1,4 +1,4 @@
-UpdateManagedComputeClusterInstanceConfigurationDetails
+﻿UpdateManagedComputeClusterInstanceConfigurationDetails
 =======================================================
 
 .. currentmodule:: oci.data_science.models

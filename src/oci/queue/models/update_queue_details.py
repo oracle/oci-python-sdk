@@ -13,7 +13,16 @@ from oci.decorators import init_model_state_from_kwargs
 class UpdateQueueDetails(object):
     """
     The information to be updated.
+    FIFO configuration is immutable after creation. Supplied fields must match the existing values; identical partial or complete values are accepted without changing the policy.
     """
+
+    #: A constant which can be used with the queue_type property of a UpdateQueueDetails.
+    #: This constant has a value of "STANDARD"
+    QUEUE_TYPE_STANDARD = "STANDARD"
+
+    #: A constant which can be used with the queue_type property of a UpdateQueueDetails.
+    #: This constant has a value of "FIFO"
+    QUEUE_TYPE_FIFO = "FIFO"
 
     def __init__(self, **kwargs):
         """
@@ -23,6 +32,15 @@ class UpdateQueueDetails(object):
         :param display_name:
             The value to assign to the display_name property of this UpdateQueueDetails.
         :type display_name: str
+
+        :param queue_type:
+            The value to assign to the queue_type property of this UpdateQueueDetails.
+            Allowed values for this property are: "STANDARD", "FIFO"
+        :type queue_type: str
+
+        :param fifo_config:
+            The value to assign to the fifo_config property of this UpdateQueueDetails.
+        :type fifo_config: oci.queue.models.FifoQueueConfig
 
         :param visibility_in_seconds:
             The value to assign to the visibility_in_seconds property of this UpdateQueueDetails.
@@ -59,6 +77,8 @@ class UpdateQueueDetails(object):
         """
         self.swagger_types = {
             'display_name': 'str',
+            'queue_type': 'str',
+            'fifo_config': 'FifoQueueConfig',
             'visibility_in_seconds': 'int',
             'timeout_in_seconds': 'int',
             'channel_consumption_limit': 'int',
@@ -70,6 +90,8 @@ class UpdateQueueDetails(object):
         }
         self.attribute_map = {
             'display_name': 'displayName',
+            'queue_type': 'queueType',
+            'fifo_config': 'fifoConfig',
             'visibility_in_seconds': 'visibilityInSeconds',
             'timeout_in_seconds': 'timeoutInSeconds',
             'channel_consumption_limit': 'channelConsumptionLimit',
@@ -80,6 +102,8 @@ class UpdateQueueDetails(object):
             'defined_tags': 'definedTags'
         }
         self._display_name = None
+        self._queue_type = None
+        self._fifo_config = None
         self._visibility_in_seconds = None
         self._timeout_in_seconds = None
         self._channel_consumption_limit = None
@@ -116,6 +140,57 @@ class UpdateQueueDetails(object):
         :type: str
         """
         self._display_name = display_name
+
+    @property
+    def queue_type(self):
+        """
+        Gets the queue_type of this UpdateQueueDetails.
+        The queue type. Queue type is immutable after creation.
+
+        Allowed values for this property are: "STANDARD", "FIFO"
+
+
+        :return: The queue_type of this UpdateQueueDetails.
+        :rtype: str
+        """
+        return self._queue_type
+
+    @queue_type.setter
+    def queue_type(self, queue_type):
+        """
+        Sets the queue_type of this UpdateQueueDetails.
+        The queue type. Queue type is immutable after creation.
+
+
+        :param queue_type: The queue_type of this UpdateQueueDetails.
+        :type: str
+        """
+        allowed_values = ["STANDARD", "FIFO"]
+        if not value_allowed_none_or_none_sentinel(queue_type, allowed_values):
+            raise ValueError(
+                f"Invalid value for `queue_type`, must be None or one of {allowed_values}"
+            )
+        self._queue_type = queue_type
+
+    @property
+    def fifo_config(self):
+        """
+        Gets the fifo_config of this UpdateQueueDetails.
+
+        :return: The fifo_config of this UpdateQueueDetails.
+        :rtype: oci.queue.models.FifoQueueConfig
+        """
+        return self._fifo_config
+
+    @fifo_config.setter
+    def fifo_config(self, fifo_config):
+        """
+        Sets the fifo_config of this UpdateQueueDetails.
+
+        :param fifo_config: The fifo_config of this UpdateQueueDetails.
+        :type: oci.queue.models.FifoQueueConfig
+        """
+        self._fifo_config = fifo_config
 
     @property
     def visibility_in_seconds(self):
@@ -249,7 +324,8 @@ class UpdateQueueDetails(object):
     def capabilities(self):
         """
         Gets the capabilities of this UpdateQueueDetails.
-        The list of capabilities enabled on the queue
+        The list of capabilities enabled on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :return: The capabilities of this UpdateQueueDetails.
@@ -261,7 +337,8 @@ class UpdateQueueDetails(object):
     def capabilities(self, capabilities):
         """
         Sets the capabilities of this UpdateQueueDetails.
-        The list of capabilities enabled on the queue
+        The list of capabilities enabled on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :param capabilities: The capabilities of this UpdateQueueDetails.

@@ -1,4 +1,4 @@
-UpdatePipelineRunDetails
+﻿UpdatePipelineRunDetails
 ========================
 
 .. currentmodule:: oci.data_science.models

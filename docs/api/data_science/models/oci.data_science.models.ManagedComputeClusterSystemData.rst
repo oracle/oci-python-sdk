@@ -1,4 +1,4 @@
-ManagedComputeClusterSystemData
+﻿ManagedComputeClusterSystemData
 ===============================
 
 .. currentmodule:: oci.data_science.models

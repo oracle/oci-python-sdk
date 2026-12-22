@@ -683,12 +683,13 @@ class NetworkFirewall(object):
     def security_attributes(self):
         """
         Gets the security_attributes of this NetworkFirewall.
-        Security attributes for this resource. Each key is predefined and scoped to a namespace.
-        For more information, see `Resource Tags`__.
+        `Security attributes`__
+        are labels for a resource that can be referenced in a
+        `Zero Trust Packet Routing (ZPR)`__
+        policy to control access to ZPR-supported resources.
 
-        Example: {\"Oracle-ZPR\": {\"MaxEgressCount\": {\"value\": \"42\", \"mode\": \"enforce\"}}}
-
-        __ https://docs.oracle.com/iaas/Content/General/Concepts/resourcetags.htm
+        __ https://docs.oracle.com/en-us/iaas/Content/zero-trust-packet-routing/zpr-artifacts.htm#security-attributes
+        __ https://docs.oracle.com/en-us/iaas/Content/zero-trust-packet-routing/overview.htm
 
 
         :return: The security_attributes of this NetworkFirewall.
@@ -700,12 +701,13 @@ class NetworkFirewall(object):
     def security_attributes(self, security_attributes):
         """
         Sets the security_attributes of this NetworkFirewall.
-        Security attributes for this resource. Each key is predefined and scoped to a namespace.
-        For more information, see `Resource Tags`__.
+        `Security attributes`__
+        are labels for a resource that can be referenced in a
+        `Zero Trust Packet Routing (ZPR)`__
+        policy to control access to ZPR-supported resources.
 
-        Example: {\"Oracle-ZPR\": {\"MaxEgressCount\": {\"value\": \"42\", \"mode\": \"enforce\"}}}
-
-        __ https://docs.oracle.com/iaas/Content/General/Concepts/resourcetags.htm
+        __ https://docs.oracle.com/en-us/iaas/Content/zero-trust-packet-routing/zpr-artifacts.htm#security-attributes
+        __ https://docs.oracle.com/en-us/iaas/Content/zero-trust-packet-routing/overview.htm
 
 
         :param security_attributes: The security_attributes of this NetworkFirewall.

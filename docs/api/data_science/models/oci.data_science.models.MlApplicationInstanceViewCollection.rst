@@ -1,4 +1,4 @@
-MlApplicationInstanceViewCollection
+﻿MlApplicationInstanceViewCollection
 ===================================
 
 .. currentmodule:: oci.data_science.models

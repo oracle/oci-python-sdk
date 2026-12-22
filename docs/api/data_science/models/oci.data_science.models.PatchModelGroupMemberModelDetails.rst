@@ -1,4 +1,4 @@
-PatchModelGroupMemberModelDetails
+﻿PatchModelGroupMemberModelDetails
 =================================
 
 .. currentmodule:: oci.data_science.models

@@ -66,6 +66,10 @@ class SecurityRule(object):
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type inspection: str
 
+        :param inspection_profiles:
+            The value to assign to the inspection_profiles property of this SecurityRule.
+        :type inspection_profiles: oci.network_firewall.models.SecurityRuleInspectionProfiles
+
         :param position:
             The value to assign to the position property of this SecurityRule.
         :type position: oci.network_firewall.models.RulePosition
@@ -84,6 +88,7 @@ class SecurityRule(object):
             'condition': 'SecurityRuleMatchCriteria',
             'action': 'str',
             'inspection': 'str',
+            'inspection_profiles': 'SecurityRuleInspectionProfiles',
             'position': 'RulePosition',
             'parent_resource_id': 'str',
             'description': 'str'
@@ -93,6 +98,7 @@ class SecurityRule(object):
             'condition': 'condition',
             'action': 'action',
             'inspection': 'inspection',
+            'inspection_profiles': 'inspectionProfiles',
             'position': 'position',
             'parent_resource_id': 'parentResourceId',
             'description': 'description'
@@ -101,6 +107,7 @@ class SecurityRule(object):
         self._condition = None
         self._action = None
         self._inspection = None
+        self._inspection_profiles = None
         self._position = None
         self._parent_resource_id = None
         self._description = None
@@ -224,6 +231,26 @@ class SecurityRule(object):
         if not value_allowed_none_or_none_sentinel(inspection, allowed_values):
             inspection = 'UNKNOWN_ENUM_VALUE'
         self._inspection = inspection
+
+    @property
+    def inspection_profiles(self):
+        """
+        Gets the inspection_profiles of this SecurityRule.
+
+        :return: The inspection_profiles of this SecurityRule.
+        :rtype: oci.network_firewall.models.SecurityRuleInspectionProfiles
+        """
+        return self._inspection_profiles
+
+    @inspection_profiles.setter
+    def inspection_profiles(self, inspection_profiles):
+        """
+        Sets the inspection_profiles of this SecurityRule.
+
+        :param inspection_profiles: The inspection_profiles of this SecurityRule.
+        :type: oci.network_firewall.models.SecurityRuleInspectionProfiles
+        """
+        self._inspection_profiles = inspection_profiles
 
     @property
     def position(self):

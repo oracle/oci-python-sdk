@@ -1,4 +1,4 @@
-EndpointDetails
+﻿EndpointDetails
 ===============
 
 .. currentmodule:: oci.dif.models

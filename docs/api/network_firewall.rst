@@ -51,6 +51,7 @@ Network Firewall
     oci.network_firewall.models.CreateTcpServiceDetails
     oci.network_firewall.models.CreateTunnelInspectionRuleDetails
     oci.network_firewall.models.CreateUdpServiceDetails
+    oci.network_firewall.models.CreateUrlFilteringProfileDetails
     oci.network_firewall.models.CreateUrlListDetails
     oci.network_firewall.models.CreateVaultMappedSecretDetails
     oci.network_firewall.models.CreateVxlanInspectionRuleDetails
@@ -86,6 +87,7 @@ Network Firewall
     oci.network_firewall.models.PortRange
     oci.network_firewall.models.RulePosition
     oci.network_firewall.models.SecurityRule
+    oci.network_firewall.models.SecurityRuleInspectionProfiles
     oci.network_firewall.models.SecurityRuleMatchCriteria
     oci.network_firewall.models.SecurityRuleSummary
     oci.network_firewall.models.SecurityRuleSummaryCollection
@@ -125,9 +127,14 @@ Network Firewall
     oci.network_firewall.models.UpdateTcpServiceDetails
     oci.network_firewall.models.UpdateTunnelInspectionRuleDetails
     oci.network_firewall.models.UpdateUdpServiceDetails
+    oci.network_firewall.models.UpdateUrlFilteringProfileDetails
     oci.network_firewall.models.UpdateUrlListDetails
     oci.network_firewall.models.UpdateVaultMappedSecretDetails
     oci.network_firewall.models.UpdateVxlanInspectionRuleDetails
+    oci.network_firewall.models.UrlCategoryAction
+    oci.network_firewall.models.UrlFilteringProfile
+    oci.network_firewall.models.UrlFilteringProfileSummary
+    oci.network_firewall.models.UrlFilteringProfileSummaryCollection
     oci.network_firewall.models.UrlList
     oci.network_firewall.models.UrlListSummary
     oci.network_firewall.models.UrlListSummaryCollection

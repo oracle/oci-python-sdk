@@ -1,4 +1,4 @@
-UpdateDataSciencePrivateEndpointDetails
+﻿UpdateDataSciencePrivateEndpointDetails
 =======================================
 
 .. currentmodule:: oci.data_science.models

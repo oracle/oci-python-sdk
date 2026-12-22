@@ -1,4 +1,4 @@
-ServiceSummary
+﻿ServiceSummary
 ==============
 
 .. currentmodule:: oci.network_firewall.models

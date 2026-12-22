@@ -1,4 +1,4 @@
-CreateSslInboundInspectionProfileDetails
+﻿CreateSslInboundInspectionProfileDetails
 ========================================
 
 .. currentmodule:: oci.network_firewall.models

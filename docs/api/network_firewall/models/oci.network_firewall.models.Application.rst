@@ -1,4 +1,4 @@
-Application
+﻿Application
 ===========
 
 .. currentmodule:: oci.network_firewall.models

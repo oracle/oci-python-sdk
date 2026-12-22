@@ -1,4 +1,4 @@
-MemberModelEntries
+﻿MemberModelEntries
 ==================
 
 .. currentmodule:: oci.data_science.models

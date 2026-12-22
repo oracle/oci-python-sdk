@@ -1,4 +1,4 @@
-ChangeMlApplicationInstanceCompartmentDetails
+﻿ChangeMlApplicationInstanceCompartmentDetails
 =============================================
 
 .. currentmodule:: oci.data_science.models

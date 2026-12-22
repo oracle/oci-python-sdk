@@ -1,4 +1,4 @@
-NatConfigurationResponse
+﻿NatConfigurationResponse
 ========================
 
 .. currentmodule:: oci.network_firewall.models

@@ -1,4 +1,4 @@
-GgcsUserDetail
+﻿GgcsUserDetail
 ==============
 
 .. currentmodule:: oci.dif.models

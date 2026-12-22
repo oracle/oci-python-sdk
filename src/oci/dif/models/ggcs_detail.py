@@ -15,6 +15,14 @@ class GgcsDetail(object):
     GGCS details required to provision deployments and connections.
     """
 
+    #: A constant which can be used with the deployment_type property of a GgcsDetail.
+    #: This constant has a value of "DATABASE_ORACLE"
+    DEPLOYMENT_TYPE_DATABASE_ORACLE = "DATABASE_ORACLE"
+
+    #: A constant which can be used with the deployment_type property of a GgcsDetail.
+    #: This constant has a value of "BIGDATA"
+    DEPLOYMENT_TYPE_BIGDATA = "BIGDATA"
+
     def __init__(self, **kwargs):
         """
         Initializes a new GgcsDetail object with values from keyword arguments.
@@ -44,6 +52,12 @@ class GgcsDetail(object):
             The value to assign to the ogg_version property of this GgcsDetail.
         :type ogg_version: str
 
+        :param deployment_type:
+            The value to assign to the deployment_type property of this GgcsDetail.
+            Allowed values for this property are: "DATABASE_ORACLE", "BIGDATA", 'UNKNOWN_ENUM_VALUE'.
+            Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+        :type deployment_type: str
+
         :param connections:
             The value to assign to the connections property of this GgcsDetail.
         :type connections: list[oci.dif.models.GgcsConnectionDetails]
@@ -56,6 +70,7 @@ class GgcsDetail(object):
             'public_subnet_id': 'str',
             'password_secret_id': 'str',
             'ogg_version': 'str',
+            'deployment_type': 'str',
             'connections': 'list[GgcsConnectionDetails]'
         }
         self.attribute_map = {
@@ -65,6 +80,7 @@ class GgcsDetail(object):
             'public_subnet_id': 'publicSubnetId',
             'password_secret_id': 'passwordSecretId',
             'ogg_version': 'oggVersion',
+            'deployment_type': 'deploymentType',
             'connections': 'connections'
         }
         self._instance_id = None
@@ -73,6 +89,7 @@ class GgcsDetail(object):
         self._public_subnet_id = None
         self._password_secret_id = None
         self._ogg_version = None
+        self._deployment_type = None
         self._connections = None
 
     @property
@@ -218,6 +235,36 @@ class GgcsDetail(object):
         :type: str
         """
         self._ogg_version = ogg_version
+
+    @property
+    def deployment_type(self):
+        """
+        Gets the deployment_type of this GgcsDetail.
+        The type of GGCS Deployment.
+
+        Allowed values for this property are: "DATABASE_ORACLE", "BIGDATA", 'UNKNOWN_ENUM_VALUE'.
+        Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
+
+
+        :return: The deployment_type of this GgcsDetail.
+        :rtype: str
+        """
+        return self._deployment_type
+
+    @deployment_type.setter
+    def deployment_type(self, deployment_type):
+        """
+        Sets the deployment_type of this GgcsDetail.
+        The type of GGCS Deployment.
+
+
+        :param deployment_type: The deployment_type of this GgcsDetail.
+        :type: str
+        """
+        allowed_values = ["DATABASE_ORACLE", "BIGDATA"]
+        if not value_allowed_none_or_none_sentinel(deployment_type, allowed_values):
+            deployment_type = 'UNKNOWN_ENUM_VALUE'
+        self._deployment_type = deployment_type
 
     @property
     def connections(self):

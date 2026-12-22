@@ -1,4 +1,4 @@
-PipelineStepOverrideDetails
+﻿PipelineStepOverrideDetails
 ===========================
 
 .. currentmodule:: oci.data_science.models

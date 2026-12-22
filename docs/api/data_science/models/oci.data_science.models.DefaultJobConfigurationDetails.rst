@@ -1,4 +1,4 @@
-DefaultJobConfigurationDetails
+﻿DefaultJobConfigurationDetails
 ==============================
 
 .. currentmodule:: oci.data_science.models

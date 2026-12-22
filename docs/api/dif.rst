@@ -19,15 +19,46 @@ Dif
     :template: autosummary/model_class.rst
 
     oci.dif.models.AdbArtifactsDetail
+    oci.dif.models.AdbConnectionDetails
     oci.dif.models.AdbDetail
+    oci.dif.models.AdbReference
     oci.dif.models.AdbUpdateDetail
     oci.dif.models.AddServiceDetails
     oci.dif.models.AdditionalDetails
     oci.dif.models.AiDataPlatformDetail
+    oci.dif.models.AidpAlhConfigurationDetails
+    oci.dif.models.AidpArtifactsDetail
+    oci.dif.models.AidpCatalogConnectionDetail
+    oci.dif.models.AidpCatalogConnectionProperties
+    oci.dif.models.AidpCatalogDetail
+    oci.dif.models.AidpWorkspaceConfigDetail
+    oci.dif.models.AidpWorkspaceDetail
+    oci.dif.models.AidpWorkspaceNetworkDetail
+    oci.dif.models.AidpWorkspaceScanDetail
     oci.dif.models.AssignedConnectionDetails
+    oci.dif.models.BucketReference
+    oci.dif.models.CacheClusterDetail
+    oci.dif.models.CacheClusterUpdateDetail
+    oci.dif.models.CacheConfigSetAdditionalDetails
+    oci.dif.models.CacheConfigSetDetail
+    oci.dif.models.CacheServiceDetail
+    oci.dif.models.CacheServiceUpdateDetail
+    oci.dif.models.CacheUserAttachmentDetails
+    oci.dif.models.CacheUserAuthenticationMode
+    oci.dif.models.CacheUserDetail
+    oci.dif.models.CacheUserUpdateDetail
     oci.dif.models.ChangeStackCompartmentDetails
     oci.dif.models.ComponentValueOverride
     oci.dif.models.CreateStackDetails
+    oci.dif.models.DataAssetAdbDetails
+    oci.dif.models.DataAssetDetails
+    oci.dif.models.DataAssetObjectStorageDetails
+    oci.dif.models.DataIntegrationArtifactsDetail
+    oci.dif.models.DataIntegrationDetail
+    oci.dif.models.DataIntegrationImportConflictResolutionDetail
+    oci.dif.models.DataIntegrationImportRequestDetail
+    oci.dif.models.DataIntegrationUpdateTaskScheduleDetail
+    oci.dif.models.DataIntegrationUpdateTaskScheduleParamDetail
     oci.dif.models.DataflowArtifactsDetail
     oci.dif.models.DataflowConnectionDetails
     oci.dif.models.DataflowConnections
@@ -35,9 +66,38 @@ Dif
     oci.dif.models.DataflowUpdateDetail
     oci.dif.models.DbCredentialsDetail
     oci.dif.models.DeployArtifactsDetails
+    oci.dif.models.DiDifDependencyDetails
     oci.dif.models.DifDependencyDetails
     oci.dif.models.EndpointAdditional
     oci.dif.models.EndpointDetails
+    oci.dif.models.EnterpriseAiApplication
+    oci.dif.models.EnterpriseAiApplicationUpdateDetail
+    oci.dif.models.EnterpriseAiArtifactApplicationDetail
+    oci.dif.models.EnterpriseAiArtifactsDetail
+    oci.dif.models.EnterpriseAiConversationConfig
+    oci.dif.models.EnterpriseAiDetail
+    oci.dif.models.EnterpriseAiEnvVar
+    oci.dif.models.EnterpriseAiEnvVarUpdateDetail
+    oci.dif.models.EnterpriseAiInboundAuthConfig
+    oci.dif.models.EnterpriseAiInboundAuthConfigUpdateDetail
+    oci.dif.models.EnterpriseAiInboundNetworkingConfig
+    oci.dif.models.EnterpriseAiInboundNetworkingConfigUpdateDetail
+    oci.dif.models.EnterpriseAiLongTermMemoryConfig
+    oci.dif.models.EnterpriseAiLongTermMemoryConfigUpdateDetail
+    oci.dif.models.EnterpriseAiOutboundNetworkingConfig
+    oci.dif.models.EnterpriseAiOutboundNetworkingConfigUpdateDetail
+    oci.dif.models.EnterpriseAiPrivateEndpoint
+    oci.dif.models.EnterpriseAiPrivateEndpointUpdateDetail
+    oci.dif.models.EnterpriseAiProject
+    oci.dif.models.EnterpriseAiProjectUpdateDetail
+    oci.dif.models.EnterpriseAiScalingConfig
+    oci.dif.models.EnterpriseAiShortTermMemoryOptimizationConfig
+    oci.dif.models.EnterpriseAiShortTermMemoryOptimizationConfigUpdateDetail
+    oci.dif.models.EnterpriseAiStorageConfig
+    oci.dif.models.EnterpriseAiStorageConfigUpdateDetail
+    oci.dif.models.EnterpriseAiUpdateDetail
+    oci.dif.models.EnterpriseAiVectorStore
+    oci.dif.models.EnterpriseAiVectorStoreUpdateDetail
     oci.dif.models.GenAiDetail
     oci.dif.models.GenAiUpdateDetail
     oci.dif.models.GgcsArtifactsDetail
@@ -47,12 +107,44 @@ Dif
     oci.dif.models.GgcsTargetDetail
     oci.dif.models.GgcsUpdateDetail
     oci.dif.models.GgcsUserDetail
+    oci.dif.models.HelmChartDetails
+    oci.dif.models.HelmReleaseDetails
+    oci.dif.models.InitialVirtualNodeLabels
+    oci.dif.models.KafkaBrokerShape
+    oci.dif.models.ManagedKafkaArtifactsDetail
+    oci.dif.models.ManagedKafkaDetail
+    oci.dif.models.ManagedKafkaUpdateDetail
+    oci.dif.models.NewOkeDetails
+    oci.dif.models.NewOmkDetails
     oci.dif.models.ObjectStorageDetail
     oci.dif.models.ObjectStorageUpdateDetail
     oci.dif.models.OkeArtifactsDetail
     oci.dif.models.OkeDetail
+    oci.dif.models.OkeNodePoolAdditionalDetails
+    oci.dif.models.OkeNodePoolDetails
+    oci.dif.models.OkeNodePoolPlacementConfig
+    oci.dif.models.OkeNodePoolUpdateDetails
+    oci.dif.models.OkeUpdateDetail
     oci.dif.models.OmkArtifactsDetail
     oci.dif.models.OmkDetail
+    oci.dif.models.OmkNamespaceKeyValue
+    oci.dif.models.OmkUpdateDetail
+    oci.dif.models.OmkUpdateNewDetails
+    oci.dif.models.OpenSearchDashboardNode
+    oci.dif.models.OpenSearchDataNode
+    oci.dif.models.OpenSearchDetail
+    oci.dif.models.OpenSearchMasterNode
+    oci.dif.models.OpenSearchUpdateDashboardNode
+    oci.dif.models.OpenSearchUpdateDataNode
+    oci.dif.models.OpenSearchUpdateDetail
+    oci.dif.models.OpenSearchUpdateMasterNode
+    oci.dif.models.PostgreSqlCredentials
+    oci.dif.models.PostgreSqlDbSystemDetail
+    oci.dif.models.PostgreSqlDbSystemUpdateDetail
+    oci.dif.models.PostgreSqlNetworkDetails
+    oci.dif.models.PostgreSqlNetworkUpdateDetails
+    oci.dif.models.PostgreSqlNodeDetail
+    oci.dif.models.PostgresqlArtifactsDetail
     oci.dif.models.SecretData
     oci.dif.models.SecretDetail
     oci.dif.models.ServiceDetailResponse
@@ -60,7 +152,9 @@ Dif
     oci.dif.models.Stack
     oci.dif.models.StackCollection
     oci.dif.models.StackSummary
+    oci.dif.models.Taints
     oci.dif.models.UpdateDataflowConnections
+    oci.dif.models.UpdateOkeDetails
     oci.dif.models.UpdateStackDetails
     oci.dif.models.WorkRequest
     oci.dif.models.WorkRequestError

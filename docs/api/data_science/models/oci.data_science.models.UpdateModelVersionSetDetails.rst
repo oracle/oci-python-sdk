@@ -1,4 +1,4 @@
-UpdateModelVersionSetDetails
+﻿UpdateModelVersionSetDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

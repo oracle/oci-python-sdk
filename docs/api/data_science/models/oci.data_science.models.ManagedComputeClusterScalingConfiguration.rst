@@ -1,4 +1,4 @@
-ManagedComputeClusterScalingConfiguration
+﻿ManagedComputeClusterScalingConfiguration
 =========================================
 
 .. currentmodule:: oci.data_science.models

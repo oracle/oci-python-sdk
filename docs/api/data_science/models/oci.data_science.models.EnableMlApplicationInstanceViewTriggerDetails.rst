@@ -1,4 +1,4 @@
-EnableMlApplicationInstanceViewTriggerDetails
+﻿EnableMlApplicationInstanceViewTriggerDetails
 =============================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-AiDataPlatformDetail
+﻿AiDataPlatformDetail
 ====================
 
 .. currentmodule:: oci.dif.models

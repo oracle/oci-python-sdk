@@ -1,4 +1,4 @@
-CreateNatRuleDetails
+﻿CreateNatRuleDetails
 ====================
 
 .. currentmodule:: oci.network_firewall.models

@@ -225,6 +225,7 @@ from .notebook_session_config_details import NotebookSessionConfigDetails
 from .notebook_session_configuration_details import NotebookSessionConfigurationDetails
 from .notebook_session_git_config_details import NotebookSessionGitConfigDetails
 from .notebook_session_git_repo_config_details import NotebookSessionGitRepoConfigDetails
+from .notebook_session_ingress_config_details import NotebookSessionIngressConfigDetails
 from .notebook_session_runtime_config_details import NotebookSessionRuntimeConfigDetails
 from .notebook_session_shape_config_details import NotebookSessionShapeConfigDetails
 from .notebook_session_shape_summary import NotebookSessionShapeSummary
@@ -273,6 +274,7 @@ from .pipeline_step_parameter_details import PipelineStepParameterDetails
 from .pipeline_step_run import PipelineStepRun
 from .pipeline_step_update_details import PipelineStepUpdateDetails
 from .pipeline_summary import PipelineSummary
+from .port_mapping import PortMapping
 from .predefined_expression_threshold_scaling_configuration import PredefinedExpressionThresholdScalingConfiguration
 from .predefined_metric_expression_rule import PredefinedMetricExpressionRule
 from .prediction_endpoint_details import PredictionEndpointDetails
@@ -299,6 +301,7 @@ from .schedule_trigger import ScheduleTrigger
 from .single_model_configuration_details import SingleModelConfigurationDetails
 from .single_model_deployment_configuration_details import SingleModelDeploymentConfigurationDetails
 from .single_model_deployment_flex_configuration_details import SingleModelDeploymentFlexConfigurationDetails
+from .ssh_user import SshUser
 from .stacked_model_group_details import StackedModelGroupDetails
 from .standalone_job_infrastructure_configuration_details import StandaloneJobInfrastructureConfigurationDetails
 from .storage_mount_configuration_details import StorageMountConfigurationDetails
@@ -579,6 +582,7 @@ data_science_type_mapping = {
     "NotebookSessionConfigurationDetails": NotebookSessionConfigurationDetails,
     "NotebookSessionGitConfigDetails": NotebookSessionGitConfigDetails,
     "NotebookSessionGitRepoConfigDetails": NotebookSessionGitRepoConfigDetails,
+    "NotebookSessionIngressConfigDetails": NotebookSessionIngressConfigDetails,
     "NotebookSessionRuntimeConfigDetails": NotebookSessionRuntimeConfigDetails,
     "NotebookSessionShapeConfigDetails": NotebookSessionShapeConfigDetails,
     "NotebookSessionShapeSummary": NotebookSessionShapeSummary,
@@ -627,6 +631,7 @@ data_science_type_mapping = {
     "PipelineStepRun": PipelineStepRun,
     "PipelineStepUpdateDetails": PipelineStepUpdateDetails,
     "PipelineSummary": PipelineSummary,
+    "PortMapping": PortMapping,
     "PredefinedExpressionThresholdScalingConfiguration": PredefinedExpressionThresholdScalingConfiguration,
     "PredefinedMetricExpressionRule": PredefinedMetricExpressionRule,
     "PredictionEndpointDetails": PredictionEndpointDetails,
@@ -653,6 +658,7 @@ data_science_type_mapping = {
     "SingleModelConfigurationDetails": SingleModelConfigurationDetails,
     "SingleModelDeploymentConfigurationDetails": SingleModelDeploymentConfigurationDetails,
     "SingleModelDeploymentFlexConfigurationDetails": SingleModelDeploymentFlexConfigurationDetails,
+    "SshUser": SshUser,
     "StackedModelGroupDetails": StackedModelGroupDetails,
     "StandaloneJobInfrastructureConfigurationDetails": StandaloneJobInfrastructureConfigurationDetails,
     "StorageMountConfigurationDetails": StorageMountConfigurationDetails,

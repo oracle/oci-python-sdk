@@ -73,6 +73,30 @@ class Stack(object):
     #: This constant has a value of "OKE"
     SERVICES_OKE = "OKE"
 
+    #: A constant which can be used with the services property of a Stack.
+    #: This constant has a value of "MANAGEDKAFKA"
+    SERVICES_MANAGEDKAFKA = "MANAGEDKAFKA"
+
+    #: A constant which can be used with the services property of a Stack.
+    #: This constant has a value of "CACHE"
+    SERVICES_CACHE = "CACHE"
+
+    #: A constant which can be used with the services property of a Stack.
+    #: This constant has a value of "DATAINTEGRATION"
+    SERVICES_DATAINTEGRATION = "DATAINTEGRATION"
+
+    #: A constant which can be used with the services property of a Stack.
+    #: This constant has a value of "ENTERPRISEAI"
+    SERVICES_ENTERPRISEAI = "ENTERPRISEAI"
+
+    #: A constant which can be used with the services property of a Stack.
+    #: This constant has a value of "OPENSEARCH"
+    SERVICES_OPENSEARCH = "OPENSEARCH"
+
+    #: A constant which can be used with the services property of a Stack.
+    #: This constant has a value of "POSTGRESQL"
+    SERVICES_POSTGRESQL = "POSTGRESQL"
+
     #: A constant which can be used with the lifecycle_state property of a Stack.
     #: This constant has a value of "CREATING"
     LIFECYCLE_STATE_CREATING = "CREATING"
@@ -130,7 +154,7 @@ class Stack(object):
 
         :param services:
             The value to assign to the services property of this Stack.
-            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type services: list[str]
 
@@ -150,6 +174,10 @@ class Stack(object):
             The value to assign to the objectstorage property of this Stack.
         :type objectstorage: list[oci.dif.models.ObjectStorageDetail]
 
+        :param dataintegration:
+            The value to assign to the dataintegration property of this Stack.
+        :type dataintegration: list[oci.dif.models.DataIntegrationDetail]
+
         :param genai:
             The value to assign to the genai property of this Stack.
         :type genai: list[oci.dif.models.GenAiDetail]
@@ -165,6 +193,26 @@ class Stack(object):
         :param oke:
             The value to assign to the oke property of this Stack.
         :type oke: list[oci.dif.models.OkeDetail]
+
+        :param managedkafka:
+            The value to assign to the managedkafka property of this Stack.
+        :type managedkafka: list[oci.dif.models.ManagedKafkaDetail]
+
+        :param enterpriseai:
+            The value to assign to the enterpriseai property of this Stack.
+        :type enterpriseai: list[oci.dif.models.EnterpriseAiDetail]
+
+        :param opensearch:
+            The value to assign to the opensearch property of this Stack.
+        :type opensearch: list[oci.dif.models.OpenSearchDetail]
+
+        :param postgresql:
+            The value to assign to the postgresql property of this Stack.
+        :type postgresql: list[oci.dif.models.PostgreSqlDbSystemDetail]
+
+        :param cache:
+            The value to assign to the cache property of this Stack.
+        :type cache: list[oci.dif.models.CacheServiceDetail]
 
         :param service_details:
             The value to assign to the service_details property of this Stack.
@@ -212,10 +260,16 @@ class Stack(object):
             'ggcs': 'list[GgcsDetail]',
             'dataflow': 'list[DataflowDetail]',
             'objectstorage': 'list[ObjectStorageDetail]',
+            'dataintegration': 'list[DataIntegrationDetail]',
             'genai': 'list[GenAiDetail]',
             'aidataplatform': 'list[AiDataPlatformDetail]',
             'omk': 'list[OmkDetail]',
             'oke': 'list[OkeDetail]',
+            'managedkafka': 'list[ManagedKafkaDetail]',
+            'enterpriseai': 'list[EnterpriseAiDetail]',
+            'opensearch': 'list[OpenSearchDetail]',
+            'postgresql': 'list[PostgreSqlDbSystemDetail]',
+            'cache': 'list[CacheServiceDetail]',
             'service_details': 'list[ServiceDetailResponse]',
             'time_created': 'datetime',
             'time_updated': 'datetime',
@@ -236,10 +290,16 @@ class Stack(object):
             'ggcs': 'ggcs',
             'dataflow': 'dataflow',
             'objectstorage': 'objectstorage',
+            'dataintegration': 'dataintegration',
             'genai': 'genai',
             'aidataplatform': 'aidataplatform',
             'omk': 'omk',
             'oke': 'oke',
+            'managedkafka': 'managedkafka',
+            'enterpriseai': 'enterpriseai',
+            'opensearch': 'opensearch',
+            'postgresql': 'postgresql',
+            'cache': 'cache',
             'service_details': 'serviceDetails',
             'time_created': 'timeCreated',
             'time_updated': 'timeUpdated',
@@ -259,10 +319,16 @@ class Stack(object):
         self._ggcs = None
         self._dataflow = None
         self._objectstorage = None
+        self._dataintegration = None
         self._genai = None
         self._aidataplatform = None
         self._omk = None
         self._oke = None
+        self._managedkafka = None
+        self._enterpriseai = None
+        self._opensearch = None
+        self._postgresql = None
+        self._cache = None
         self._service_details = None
         self._time_created = None
         self._time_updated = None
@@ -411,7 +477,7 @@ class Stack(object):
         **[Required]** Gets the services of this Stack.
         List of services to be onboarded for the stack.
 
-        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -430,7 +496,7 @@ class Stack(object):
         :param services: The services of this Stack.
         :type: list[str]
         """
-        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"]
+        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"]
         services = (services if services is None or services is NONE_SENTINEL else [(enum_value_0 if value_allowed_none_or_none_sentinel(enum_value_0, allowed_values) else 'UNKNOWN_ENUM_VALUE') for enum_value_0 in services])
         self._services = services
 
@@ -531,6 +597,30 @@ class Stack(object):
         self._objectstorage = objectstorage
 
     @property
+    def dataintegration(self):
+        """
+        Gets the dataintegration of this Stack.
+        DataIntegration Details if DataIntegration is included in services.
+
+
+        :return: The dataintegration of this Stack.
+        :rtype: list[oci.dif.models.DataIntegrationDetail]
+        """
+        return self._dataintegration
+
+    @dataintegration.setter
+    def dataintegration(self, dataintegration):
+        """
+        Sets the dataintegration of this Stack.
+        DataIntegration Details if DataIntegration is included in services.
+
+
+        :param dataintegration: The dataintegration of this Stack.
+        :type: list[oci.dif.models.DataIntegrationDetail]
+        """
+        self._dataintegration = dataintegration
+
+    @property
     def genai(self):
         """
         Gets the genai of this Stack.
@@ -625,6 +715,126 @@ class Stack(object):
         :type: list[oci.dif.models.OkeDetail]
         """
         self._oke = oke
+
+    @property
+    def managedkafka(self):
+        """
+        Gets the managedkafka of this Stack.
+        Managed Kafka cluster details if managedkafka is included in the services.
+
+
+        :return: The managedkafka of this Stack.
+        :rtype: list[oci.dif.models.ManagedKafkaDetail]
+        """
+        return self._managedkafka
+
+    @managedkafka.setter
+    def managedkafka(self, managedkafka):
+        """
+        Sets the managedkafka of this Stack.
+        Managed Kafka cluster details if managedkafka is included in the services.
+
+
+        :param managedkafka: The managedkafka of this Stack.
+        :type: list[oci.dif.models.ManagedKafkaDetail]
+        """
+        self._managedkafka = managedkafka
+
+    @property
+    def enterpriseai(self):
+        """
+        Gets the enterpriseai of this Stack.
+        Enterprise AI application details if enterpriseai is included in services.
+
+
+        :return: The enterpriseai of this Stack.
+        :rtype: list[oci.dif.models.EnterpriseAiDetail]
+        """
+        return self._enterpriseai
+
+    @enterpriseai.setter
+    def enterpriseai(self, enterpriseai):
+        """
+        Sets the enterpriseai of this Stack.
+        Enterprise AI application details if enterpriseai is included in services.
+
+
+        :param enterpriseai: The enterpriseai of this Stack.
+        :type: list[oci.dif.models.EnterpriseAiDetail]
+        """
+        self._enterpriseai = enterpriseai
+
+    @property
+    def opensearch(self):
+        """
+        Gets the opensearch of this Stack.
+        OpenSearch cluster details if opensearch is included in services.
+
+
+        :return: The opensearch of this Stack.
+        :rtype: list[oci.dif.models.OpenSearchDetail]
+        """
+        return self._opensearch
+
+    @opensearch.setter
+    def opensearch(self, opensearch):
+        """
+        Sets the opensearch of this Stack.
+        OpenSearch cluster details if opensearch is included in services.
+
+
+        :param opensearch: The opensearch of this Stack.
+        :type: list[oci.dif.models.OpenSearchDetail]
+        """
+        self._opensearch = opensearch
+
+    @property
+    def postgresql(self):
+        """
+        Gets the postgresql of this Stack.
+        PostgreSql DB System details if postgresql is included in the services.
+
+
+        :return: The postgresql of this Stack.
+        :rtype: list[oci.dif.models.PostgreSqlDbSystemDetail]
+        """
+        return self._postgresql
+
+    @postgresql.setter
+    def postgresql(self, postgresql):
+        """
+        Sets the postgresql of this Stack.
+        PostgreSql DB System details if postgresql is included in the services.
+
+
+        :param postgresql: The postgresql of this Stack.
+        :type: list[oci.dif.models.PostgreSqlDbSystemDetail]
+        """
+        self._postgresql = postgresql
+
+    @property
+    def cache(self):
+        """
+        Gets the cache of this Stack.
+        OCI Cache details if CACHE is included in services.
+
+
+        :return: The cache of this Stack.
+        :rtype: list[oci.dif.models.CacheServiceDetail]
+        """
+        return self._cache
+
+    @cache.setter
+    def cache(self, cache):
+        """
+        Sets the cache of this Stack.
+        OCI Cache details if CACHE is included in services.
+
+
+        :param cache: The cache of this Stack.
+        :type: list[oci.dif.models.CacheServiceDetail]
+        """
+        self._cache = cache
 
     @property
     def service_details(self):

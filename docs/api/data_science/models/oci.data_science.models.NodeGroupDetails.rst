@@ -1,4 +1,4 @@
-NodeGroupDetails
+﻿NodeGroupDetails
 ================
 
 .. currentmodule:: oci.data_science.models

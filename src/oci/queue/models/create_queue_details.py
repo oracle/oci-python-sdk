@@ -15,6 +15,14 @@ class CreateQueueDetails(object):
     The information about a new queue.
     """
 
+    #: A constant which can be used with the queue_type property of a CreateQueueDetails.
+    #: This constant has a value of "STANDARD"
+    QUEUE_TYPE_STANDARD = "STANDARD"
+
+    #: A constant which can be used with the queue_type property of a CreateQueueDetails.
+    #: This constant has a value of "FIFO"
+    QUEUE_TYPE_FIFO = "FIFO"
+
     def __init__(self, **kwargs):
         """
         Initializes a new CreateQueueDetails object with values from keyword arguments.
@@ -27,6 +35,15 @@ class CreateQueueDetails(object):
         :param compartment_id:
             The value to assign to the compartment_id property of this CreateQueueDetails.
         :type compartment_id: str
+
+        :param queue_type:
+            The value to assign to the queue_type property of this CreateQueueDetails.
+            Allowed values for this property are: "STANDARD", "FIFO"
+        :type queue_type: str
+
+        :param fifo_config:
+            The value to assign to the fifo_config property of this CreateQueueDetails.
+        :type fifo_config: oci.queue.models.FifoQueueConfig
 
         :param retention_in_seconds:
             The value to assign to the retention_in_seconds property of this CreateQueueDetails.
@@ -68,6 +85,8 @@ class CreateQueueDetails(object):
         self.swagger_types = {
             'display_name': 'str',
             'compartment_id': 'str',
+            'queue_type': 'str',
+            'fifo_config': 'FifoQueueConfig',
             'retention_in_seconds': 'int',
             'visibility_in_seconds': 'int',
             'timeout_in_seconds': 'int',
@@ -81,6 +100,8 @@ class CreateQueueDetails(object):
         self.attribute_map = {
             'display_name': 'displayName',
             'compartment_id': 'compartmentId',
+            'queue_type': 'queueType',
+            'fifo_config': 'fifoConfig',
             'retention_in_seconds': 'retentionInSeconds',
             'visibility_in_seconds': 'visibilityInSeconds',
             'timeout_in_seconds': 'timeoutInSeconds',
@@ -93,6 +114,8 @@ class CreateQueueDetails(object):
         }
         self._display_name = None
         self._compartment_id = None
+        self._queue_type = None
+        self._fifo_config = None
         self._retention_in_seconds = None
         self._visibility_in_seconds = None
         self._timeout_in_seconds = None
@@ -154,6 +177,57 @@ class CreateQueueDetails(object):
         :type: str
         """
         self._compartment_id = compartment_id
+
+    @property
+    def queue_type(self):
+        """
+        Gets the queue_type of this CreateQueueDetails.
+        The queue type. The default is `STANDARD`.
+
+        Allowed values for this property are: "STANDARD", "FIFO"
+
+
+        :return: The queue_type of this CreateQueueDetails.
+        :rtype: str
+        """
+        return self._queue_type
+
+    @queue_type.setter
+    def queue_type(self, queue_type):
+        """
+        Sets the queue_type of this CreateQueueDetails.
+        The queue type. The default is `STANDARD`.
+
+
+        :param queue_type: The queue_type of this CreateQueueDetails.
+        :type: str
+        """
+        allowed_values = ["STANDARD", "FIFO"]
+        if not value_allowed_none_or_none_sentinel(queue_type, allowed_values):
+            raise ValueError(
+                f"Invalid value for `queue_type`, must be None or one of {allowed_values}"
+            )
+        self._queue_type = queue_type
+
+    @property
+    def fifo_config(self):
+        """
+        Gets the fifo_config of this CreateQueueDetails.
+
+        :return: The fifo_config of this CreateQueueDetails.
+        :rtype: oci.queue.models.FifoQueueConfig
+        """
+        return self._fifo_config
+
+    @fifo_config.setter
+    def fifo_config(self, fifo_config):
+        """
+        Sets the fifo_config of this CreateQueueDetails.
+
+        :param fifo_config: The fifo_config of this CreateQueueDetails.
+        :type: oci.queue.models.FifoQueueConfig
+        """
+        self._fifo_config = fifo_config
 
     @property
     def retention_in_seconds(self):
@@ -307,7 +381,8 @@ class CreateQueueDetails(object):
     def capabilities(self):
         """
         Gets the capabilities of this CreateQueueDetails.
-        The capability to add on the queue
+        The capability to add on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :return: The capabilities of this CreateQueueDetails.
@@ -319,7 +394,8 @@ class CreateQueueDetails(object):
     def capabilities(self, capabilities):
         """
         Sets the capabilities of this CreateQueueDetails.
-        The capability to add on the queue
+        The capability to add on the queue.
+        FIFO queues do not support the CONSUMER_GROUPS capability.
 
 
         :param capabilities: The capabilities of this CreateQueueDetails.

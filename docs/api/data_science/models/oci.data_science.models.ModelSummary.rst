@@ -1,4 +1,4 @@
-ModelSummary
+﻿ModelSummary
 ============
 
 .. currentmodule:: oci.data_science.models

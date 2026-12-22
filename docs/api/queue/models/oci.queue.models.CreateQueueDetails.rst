@@ -1,4 +1,4 @@
-CreateQueueDetails
+﻿CreateQueueDetails
 ==================
 
 .. currentmodule:: oci.queue.models

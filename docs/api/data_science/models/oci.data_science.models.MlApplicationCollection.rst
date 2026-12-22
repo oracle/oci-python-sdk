@@ -1,4 +1,4 @@
-MlApplicationCollection
+﻿MlApplicationCollection
 =======================
 
 .. currentmodule:: oci.data_science.models

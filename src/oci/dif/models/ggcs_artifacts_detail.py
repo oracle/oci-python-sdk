@@ -65,7 +65,7 @@ class GgcsArtifactsDetail(object):
     def instance_id(self):
         """
         **[Required]** Gets the instance_id of this GgcsArtifactsDetail.
-        Instance id of the exisitng GGCS instance.
+        Instance id of the existing GGCS instance.
 
 
         :return: The instance_id of this GgcsArtifactsDetail.
@@ -77,7 +77,7 @@ class GgcsArtifactsDetail(object):
     def instance_id(self, instance_id):
         """
         Sets the instance_id of this GgcsArtifactsDetail.
-        Instance id of the exisitng GGCS instance.
+        Instance id of the existing GGCS instance.
 
 
         :param instance_id: The instance_id of this GgcsArtifactsDetail.

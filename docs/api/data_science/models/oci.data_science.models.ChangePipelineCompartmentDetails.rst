@@ -1,4 +1,4 @@
-ChangePipelineCompartmentDetails
+﻿ChangePipelineCompartmentDetails
 ================================
 
 .. currentmodule:: oci.data_science.models

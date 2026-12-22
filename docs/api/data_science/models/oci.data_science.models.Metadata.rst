@@ -1,4 +1,4 @@
-Metadata
+﻿Metadata
 ========
 
 .. currentmodule:: oci.data_science.models

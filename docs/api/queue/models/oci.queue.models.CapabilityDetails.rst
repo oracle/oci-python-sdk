@@ -1,4 +1,4 @@
-CapabilityDetails
+﻿CapabilityDetails
 =================
 
 .. currentmodule:: oci.queue.models

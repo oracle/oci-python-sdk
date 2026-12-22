@@ -48,6 +48,10 @@ class GetMessage(object):
             The value to assign to the created_at property of this GetMessage.
         :type created_at: datetime
 
+        :param sequence_number:
+            The value to assign to the sequence_number property of this GetMessage.
+        :type sequence_number: int
+
         :param metadata:
             The value to assign to the metadata property of this GetMessage.
         :type metadata: oci.queue.models.MessageMetadata
@@ -61,6 +65,7 @@ class GetMessage(object):
             'visible_after': 'datetime',
             'expire_after': 'datetime',
             'created_at': 'datetime',
+            'sequence_number': 'int',
             'metadata': 'MessageMetadata'
         }
         self.attribute_map = {
@@ -71,6 +76,7 @@ class GetMessage(object):
             'visible_after': 'visibleAfter',
             'expire_after': 'expireAfter',
             'created_at': 'createdAt',
+            'sequence_number': 'sequenceNumber',
             'metadata': 'metadata'
         }
         self._id = None
@@ -80,6 +86,7 @@ class GetMessage(object):
         self._visible_after = None
         self._expire_after = None
         self._created_at = None
+        self._sequence_number = None
         self._metadata = None
 
     @property
@@ -271,6 +278,32 @@ class GetMessage(object):
         :type: datetime
         """
         self._created_at = created_at
+
+    @property
+    def sequence_number(self):
+        """
+        Gets the sequence_number of this GetMessage.
+        For FIFO queues, the sequence number assigned to this message within its channel.
+        The sequence number is stable for the lifetime of the message. Sequence numbers can be compared only within the same queue and channel; they do not define an order across channels.
+
+
+        :return: The sequence_number of this GetMessage.
+        :rtype: int
+        """
+        return self._sequence_number
+
+    @sequence_number.setter
+    def sequence_number(self, sequence_number):
+        """
+        Sets the sequence_number of this GetMessage.
+        For FIFO queues, the sequence number assigned to this message within its channel.
+        The sequence number is stable for the lifetime of the message. Sequence numbers can be compared only within the same queue and channel; they do not define an order across channels.
+
+
+        :param sequence_number: The sequence_number of this GetMessage.
+        :type: int
+        """
+        self._sequence_number = sequence_number
 
     @property
     def metadata(self):

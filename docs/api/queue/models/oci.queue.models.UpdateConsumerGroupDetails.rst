@@ -1,4 +1,4 @@
-UpdateConsumerGroupDetails
+﻿UpdateConsumerGroupDetails
 ==========================
 
 .. currentmodule:: oci.queue.models

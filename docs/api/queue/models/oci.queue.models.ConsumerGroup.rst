@@ -1,4 +1,4 @@
-ConsumerGroup
+﻿ConsumerGroup
 =============
 
 .. currentmodule:: oci.queue.models

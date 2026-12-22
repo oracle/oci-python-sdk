@@ -1,4 +1,4 @@
-ImplementationLogDetails
+﻿ImplementationLogDetails
 ========================
 
 .. currentmodule:: oci.data_science.models

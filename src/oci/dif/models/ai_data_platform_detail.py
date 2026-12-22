@@ -28,17 +28,24 @@ class AiDataPlatformDetail(object):
             The value to assign to the default_workspace_name property of this AiDataPlatformDetail.
         :type default_workspace_name: str
 
+        :param alh_configuration:
+            The value to assign to the alh_configuration property of this AiDataPlatformDetail.
+        :type alh_configuration: oci.dif.models.AidpAlhConfigurationDetails
+
         """
         self.swagger_types = {
             'instance_id': 'str',
-            'default_workspace_name': 'str'
+            'default_workspace_name': 'str',
+            'alh_configuration': 'AidpAlhConfigurationDetails'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
-            'default_workspace_name': 'defaultWorkspaceName'
+            'default_workspace_name': 'defaultWorkspaceName',
+            'alh_configuration': 'alhConfiguration'
         }
         self._instance_id = None
         self._default_workspace_name = None
+        self._alh_configuration = None
 
     @property
     def instance_id(self):
@@ -87,6 +94,26 @@ class AiDataPlatformDetail(object):
         :type: str
         """
         self._default_workspace_name = default_workspace_name
+
+    @property
+    def alh_configuration(self):
+        """
+        Gets the alh_configuration of this AiDataPlatformDetail.
+
+        :return: The alh_configuration of this AiDataPlatformDetail.
+        :rtype: oci.dif.models.AidpAlhConfigurationDetails
+        """
+        return self._alh_configuration
+
+    @alh_configuration.setter
+    def alh_configuration(self, alh_configuration):
+        """
+        Sets the alh_configuration of this AiDataPlatformDetail.
+
+        :param alh_configuration: The alh_configuration of this AiDataPlatformDetail.
+        :type: oci.dif.models.AidpAlhConfigurationDetails
+        """
+        self._alh_configuration = alh_configuration
 
     def __repr__(self):
         return formatted_flat_dict(self)

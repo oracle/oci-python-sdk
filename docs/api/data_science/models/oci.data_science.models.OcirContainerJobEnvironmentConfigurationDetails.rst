@@ -1,4 +1,4 @@
-OcirContainerJobEnvironmentConfigurationDetails
+﻿OcirContainerJobEnvironmentConfigurationDetails
 ===============================================
 
 .. currentmodule:: oci.data_science.models

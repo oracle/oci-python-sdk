@@ -1,4 +1,4 @@
-JobCustomNetworkConfiguration
+﻿JobCustomNetworkConfiguration
 =============================
 
 .. currentmodule:: oci.data_science.models

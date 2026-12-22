@@ -1,4 +1,4 @@
-CreateModelDeploymentDetails
+﻿CreateModelDeploymentDetails
 ============================
 
 .. currentmodule:: oci.data_science.models

@@ -52,6 +52,10 @@ class CreateNotebookSessionDetails(object):
             The value to assign to the notebook_session_runtime_config_details property of this CreateNotebookSessionDetails.
         :type notebook_session_runtime_config_details: oci.data_science.models.NotebookSessionRuntimeConfigDetails
 
+        :param notebook_session_ingress_config_details:
+            The value to assign to the notebook_session_ingress_config_details property of this CreateNotebookSessionDetails.
+        :type notebook_session_ingress_config_details: oci.data_science.models.NotebookSessionIngressConfigDetails
+
         :param notebook_session_storage_mount_configuration_details_list:
             The value to assign to the notebook_session_storage_mount_configuration_details_list property of this CreateNotebookSessionDetails.
         :type notebook_session_storage_mount_configuration_details_list: list[oci.data_science.models.StorageMountConfigurationDetails]
@@ -66,6 +70,7 @@ class CreateNotebookSessionDetails(object):
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))',
             'notebook_session_runtime_config_details': 'NotebookSessionRuntimeConfigDetails',
+            'notebook_session_ingress_config_details': 'NotebookSessionIngressConfigDetails',
             'notebook_session_storage_mount_configuration_details_list': 'list[StorageMountConfigurationDetails]'
         }
         self.attribute_map = {
@@ -77,6 +82,7 @@ class CreateNotebookSessionDetails(object):
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags',
             'notebook_session_runtime_config_details': 'notebookSessionRuntimeConfigDetails',
+            'notebook_session_ingress_config_details': 'notebookSessionIngressConfigDetails',
             'notebook_session_storage_mount_configuration_details_list': 'notebookSessionStorageMountConfigurationDetailsList'
         }
         self._display_name = None
@@ -87,6 +93,7 @@ class CreateNotebookSessionDetails(object):
         self._freeform_tags = None
         self._defined_tags = None
         self._notebook_session_runtime_config_details = None
+        self._notebook_session_ingress_config_details = None
         self._notebook_session_storage_mount_configuration_details_list = None
 
     @property
@@ -290,6 +297,26 @@ class CreateNotebookSessionDetails(object):
         :type: oci.data_science.models.NotebookSessionRuntimeConfigDetails
         """
         self._notebook_session_runtime_config_details = notebook_session_runtime_config_details
+
+    @property
+    def notebook_session_ingress_config_details(self):
+        """
+        Gets the notebook_session_ingress_config_details of this CreateNotebookSessionDetails.
+
+        :return: The notebook_session_ingress_config_details of this CreateNotebookSessionDetails.
+        :rtype: oci.data_science.models.NotebookSessionIngressConfigDetails
+        """
+        return self._notebook_session_ingress_config_details
+
+    @notebook_session_ingress_config_details.setter
+    def notebook_session_ingress_config_details(self, notebook_session_ingress_config_details):
+        """
+        Sets the notebook_session_ingress_config_details of this CreateNotebookSessionDetails.
+
+        :param notebook_session_ingress_config_details: The notebook_session_ingress_config_details of this CreateNotebookSessionDetails.
+        :type: oci.data_science.models.NotebookSessionIngressConfigDetails
+        """
+        self._notebook_session_ingress_config_details = notebook_session_ingress_config_details
 
     @property
     def notebook_session_storage_mount_configuration_details_list(self):

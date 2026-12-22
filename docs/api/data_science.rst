@@ -237,6 +237,7 @@ Data Science
     oci.data_science.models.NotebookSessionConfigurationDetails
     oci.data_science.models.NotebookSessionGitConfigDetails
     oci.data_science.models.NotebookSessionGitRepoConfigDetails
+    oci.data_science.models.NotebookSessionIngressConfigDetails
     oci.data_science.models.NotebookSessionRuntimeConfigDetails
     oci.data_science.models.NotebookSessionShapeConfigDetails
     oci.data_science.models.NotebookSessionShapeSummary
@@ -285,6 +286,7 @@ Data Science
     oci.data_science.models.PipelineStepRun
     oci.data_science.models.PipelineStepUpdateDetails
     oci.data_science.models.PipelineSummary
+    oci.data_science.models.PortMapping
     oci.data_science.models.PredefinedExpressionThresholdScalingConfiguration
     oci.data_science.models.PredefinedMetricExpressionRule
     oci.data_science.models.PredictionEndpointDetails
@@ -311,6 +313,7 @@ Data Science
     oci.data_science.models.SingleModelConfigurationDetails
     oci.data_science.models.SingleModelDeploymentConfigurationDetails
     oci.data_science.models.SingleModelDeploymentFlexConfigurationDetails
+    oci.data_science.models.SshUser
     oci.data_science.models.StackedModelGroupDetails
     oci.data_science.models.StandaloneJobInfrastructureConfigurationDetails
     oci.data_science.models.StorageMountConfigurationDetails

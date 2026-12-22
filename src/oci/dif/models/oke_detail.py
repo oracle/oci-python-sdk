@@ -12,7 +12,7 @@ from oci.decorators import init_model_state_from_kwargs
 @init_model_state_from_kwargs
 class OkeDetail(object):
     """
-    Details to reference an existing Oracle Kubernetes Engine cluster.
+    Details to reference an existing Oracle Kubernetes Engine cluster or provide details to create a new OKE cluster.
     """
 
     def __init__(self, **kwargs):
@@ -32,26 +32,33 @@ class OkeDetail(object):
             The value to assign to the namespace_name property of this OkeDetail.
         :type namespace_name: str
 
+        :param new_oke_details:
+            The value to assign to the new_oke_details property of this OkeDetail.
+        :type new_oke_details: oci.dif.models.NewOkeDetails
+
         """
         self.swagger_types = {
             'instance_id': 'str',
             'cluster_id': 'str',
-            'namespace_name': 'str'
+            'namespace_name': 'str',
+            'new_oke_details': 'NewOkeDetails'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
             'cluster_id': 'clusterId',
-            'namespace_name': 'namespaceName'
+            'namespace_name': 'namespaceName',
+            'new_oke_details': 'newOkeDetails'
         }
         self._instance_id = None
         self._cluster_id = None
         self._namespace_name = None
+        self._new_oke_details = None
 
     @property
     def instance_id(self):
         """
         **[Required]** Gets the instance_id of this OkeDetail.
-        Unique identifier for an oke instance.
+        Unique identifier for an oke instance. Must not exceed 11 characters.
 
 
         :return: The instance_id of this OkeDetail.
@@ -63,7 +70,7 @@ class OkeDetail(object):
     def instance_id(self, instance_id):
         """
         Sets the instance_id of this OkeDetail.
-        Unique identifier for an oke instance.
+        Unique identifier for an oke instance. Must not exceed 11 characters.
 
 
         :param instance_id: The instance_id of this OkeDetail.
@@ -74,8 +81,8 @@ class OkeDetail(object):
     @property
     def cluster_id(self):
         """
-        **[Required]** Gets the cluster_id of this OkeDetail.
-        OCID of existing OKE cluster.
+        Gets the cluster_id of this OkeDetail.
+        OCID of existing OKE cluster. Required when newOkeDetails is not provided.
 
 
         :return: The cluster_id of this OkeDetail.
@@ -87,7 +94,7 @@ class OkeDetail(object):
     def cluster_id(self, cluster_id):
         """
         Sets the cluster_id of this OkeDetail.
-        OCID of existing OKE cluster.
+        OCID of existing OKE cluster. Required when newOkeDetails is not provided.
 
 
         :param cluster_id: The cluster_id of this OkeDetail.
@@ -118,6 +125,26 @@ class OkeDetail(object):
         :type: str
         """
         self._namespace_name = namespace_name
+
+    @property
+    def new_oke_details(self):
+        """
+        Gets the new_oke_details of this OkeDetail.
+
+        :return: The new_oke_details of this OkeDetail.
+        :rtype: oci.dif.models.NewOkeDetails
+        """
+        return self._new_oke_details
+
+    @new_oke_details.setter
+    def new_oke_details(self, new_oke_details):
+        """
+        Sets the new_oke_details of this OkeDetail.
+
+        :param new_oke_details: The new_oke_details of this OkeDetail.
+        :type: oci.dif.models.NewOkeDetails
+        """
+        self._new_oke_details = new_oke_details
 
     def __repr__(self):
         return formatted_flat_dict(self)

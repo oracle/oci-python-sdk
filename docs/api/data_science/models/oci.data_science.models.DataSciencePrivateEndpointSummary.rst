@@ -1,4 +1,4 @@
-DataSciencePrivateEndpointSummary
+﻿DataSciencePrivateEndpointSummary
 =================================
 
 .. currentmodule:: oci.data_science.models

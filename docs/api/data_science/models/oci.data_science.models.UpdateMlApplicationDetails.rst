@@ -1,4 +1,4 @@
-UpdateMlApplicationDetails
+﻿UpdateMlApplicationDetails
 ==========================
 
 .. currentmodule:: oci.data_science.models

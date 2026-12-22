@@ -1,4 +1,4 @@
-UpdatedMessage
+﻿UpdatedMessage
 ==============
 
 .. currentmodule:: oci.queue.models

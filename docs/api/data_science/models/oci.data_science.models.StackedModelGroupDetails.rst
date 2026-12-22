@@ -1,4 +1,4 @@
-StackedModelGroupDetails
+﻿StackedModelGroupDetails
 ========================
 
 .. currentmodule:: oci.data_science.models

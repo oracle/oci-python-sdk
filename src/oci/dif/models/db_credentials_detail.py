@@ -12,7 +12,7 @@ from oci.decorators import init_model_state_from_kwargs
 @init_model_state_from_kwargs
 class DbCredentialsDetail(object):
     """
-    DB credentials for ADB connection.
+    Database credentials for ADB and PostgreSQL artifact deployment connections.
     """
 
     def __init__(self, **kwargs):
@@ -51,7 +51,7 @@ class DbCredentialsDetail(object):
     def user_name(self):
         """
         **[Required]** Gets the user_name of this DbCredentialsDetail.
-        Username for ADB to be created or updated.
+        Database username associated with the Vault secret.
 
 
         :return: The user_name of this DbCredentialsDetail.
@@ -63,7 +63,7 @@ class DbCredentialsDetail(object):
     def user_name(self, user_name):
         """
         Sets the user_name of this DbCredentialsDetail.
-        Username for ADB to be created or updated.
+        Database username associated with the Vault secret.
 
 
         :param user_name: The user_name of this DbCredentialsDetail.

@@ -1,4 +1,4 @@
-UpdateVxlanInspectionRuleDetails
+﻿UpdateVxlanInspectionRuleDetails
 ================================
 
 .. currentmodule:: oci.network_firewall.models

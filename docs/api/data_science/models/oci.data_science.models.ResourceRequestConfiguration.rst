@@ -1,4 +1,4 @@
-ResourceRequestConfiguration
+﻿ResourceRequestConfiguration
 ============================
 
 .. currentmodule:: oci.data_science.models

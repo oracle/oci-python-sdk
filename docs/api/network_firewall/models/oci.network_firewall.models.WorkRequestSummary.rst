@@ -1,4 +1,4 @@
-WorkRequestSummary
+﻿WorkRequestSummary
 ==================
 
 .. currentmodule:: oci.network_firewall.models

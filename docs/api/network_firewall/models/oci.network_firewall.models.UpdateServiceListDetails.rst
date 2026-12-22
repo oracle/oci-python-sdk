@@ -1,4 +1,4 @@
-UpdateServiceListDetails
+﻿UpdateServiceListDetails
 ========================
 
 .. currentmodule:: oci.network_firewall.models

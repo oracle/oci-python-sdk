@@ -1,4 +1,4 @@
-DecryptionRuleMatchCriteria
+﻿DecryptionRuleMatchCriteria
 ===========================
 
 .. currentmodule:: oci.network_firewall.models

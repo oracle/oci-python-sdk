@@ -1,4 +1,4 @@
-OmkArtifactsDetail
+﻿OmkArtifactsDetail
 ==================
 
 .. currentmodule:: oci.dif.models

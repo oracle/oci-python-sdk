@@ -1,4 +1,4 @@
-ModelDeploymentInstanceShapeConfigDetails
+﻿ModelDeploymentInstanceShapeConfigDetails
 =========================================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-NotebookSessionGitConfigDetails
+﻿NotebookSessionGitConfigDetails
 ===============================
 
 .. currentmodule:: oci.data_science.models

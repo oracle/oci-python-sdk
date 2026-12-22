@@ -1,4 +1,4 @@
-JobRunUseCaseConfigurationDetails
+﻿JobRunUseCaseConfigurationDetails
 =================================
 
 .. currentmodule:: oci.data_science.models

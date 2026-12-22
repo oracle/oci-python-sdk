@@ -1,4 +1,4 @@
-PipelineDefaultStepParameterDetails
+﻿PipelineDefaultStepParameterDetails
 ===================================
 
 .. currentmodule:: oci.data_science.models

@@ -67,6 +67,30 @@ class UpdateStackDetails(object):
     #: This constant has a value of "OKE"
     SERVICES_OKE = "OKE"
 
+    #: A constant which can be used with the services property of a UpdateStackDetails.
+    #: This constant has a value of "MANAGEDKAFKA"
+    SERVICES_MANAGEDKAFKA = "MANAGEDKAFKA"
+
+    #: A constant which can be used with the services property of a UpdateStackDetails.
+    #: This constant has a value of "CACHE"
+    SERVICES_CACHE = "CACHE"
+
+    #: A constant which can be used with the services property of a UpdateStackDetails.
+    #: This constant has a value of "DATAINTEGRATION"
+    SERVICES_DATAINTEGRATION = "DATAINTEGRATION"
+
+    #: A constant which can be used with the services property of a UpdateStackDetails.
+    #: This constant has a value of "ENTERPRISEAI"
+    SERVICES_ENTERPRISEAI = "ENTERPRISEAI"
+
+    #: A constant which can be used with the services property of a UpdateStackDetails.
+    #: This constant has a value of "OPENSEARCH"
+    SERVICES_OPENSEARCH = "OPENSEARCH"
+
+    #: A constant which can be used with the services property of a UpdateStackDetails.
+    #: This constant has a value of "POSTGRESQL"
+    SERVICES_POSTGRESQL = "POSTGRESQL"
+
     def __init__(self, **kwargs):
         """
         Initializes a new UpdateStackDetails object with values from keyword arguments.
@@ -83,7 +107,7 @@ class UpdateStackDetails(object):
 
         :param services:
             The value to assign to the services property of this UpdateStackDetails.
-            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+            Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
         :type services: list[str]
 
         :param adb:
@@ -106,6 +130,34 @@ class UpdateStackDetails(object):
             The value to assign to the genai property of this UpdateStackDetails.
         :type genai: list[oci.dif.models.GenAiUpdateDetail]
 
+        :param managedkafka:
+            The value to assign to the managedkafka property of this UpdateStackDetails.
+        :type managedkafka: list[oci.dif.models.ManagedKafkaUpdateDetail]
+
+        :param opensearch:
+            The value to assign to the opensearch property of this UpdateStackDetails.
+        :type opensearch: list[oci.dif.models.OpenSearchUpdateDetail]
+
+        :param enterpriseai:
+            The value to assign to the enterpriseai property of this UpdateStackDetails.
+        :type enterpriseai: list[oci.dif.models.EnterpriseAiUpdateDetail]
+
+        :param postgresql:
+            The value to assign to the postgresql property of this UpdateStackDetails.
+        :type postgresql: list[oci.dif.models.PostgreSqlDbSystemUpdateDetail]
+
+        :param omk:
+            The value to assign to the omk property of this UpdateStackDetails.
+        :type omk: list[oci.dif.models.OmkUpdateDetail]
+
+        :param oke:
+            The value to assign to the oke property of this UpdateStackDetails.
+        :type oke: list[oci.dif.models.OkeUpdateDetail]
+
+        :param cache:
+            The value to assign to the cache property of this UpdateStackDetails.
+        :type cache: list[oci.dif.models.CacheServiceUpdateDetail]
+
         :param freeform_tags:
             The value to assign to the freeform_tags property of this UpdateStackDetails.
         :type freeform_tags: dict(str, str)
@@ -124,6 +176,13 @@ class UpdateStackDetails(object):
             'dataflow': 'list[DataflowUpdateDetail]',
             'objectstorage': 'list[ObjectStorageUpdateDetail]',
             'genai': 'list[GenAiUpdateDetail]',
+            'managedkafka': 'list[ManagedKafkaUpdateDetail]',
+            'opensearch': 'list[OpenSearchUpdateDetail]',
+            'enterpriseai': 'list[EnterpriseAiUpdateDetail]',
+            'postgresql': 'list[PostgreSqlDbSystemUpdateDetail]',
+            'omk': 'list[OmkUpdateDetail]',
+            'oke': 'list[OkeUpdateDetail]',
+            'cache': 'list[CacheServiceUpdateDetail]',
             'freeform_tags': 'dict(str, str)',
             'defined_tags': 'dict(str, dict(str, object))'
         }
@@ -136,6 +195,13 @@ class UpdateStackDetails(object):
             'dataflow': 'dataflow',
             'objectstorage': 'objectstorage',
             'genai': 'genai',
+            'managedkafka': 'managedkafka',
+            'opensearch': 'opensearch',
+            'enterpriseai': 'enterpriseai',
+            'postgresql': 'postgresql',
+            'omk': 'omk',
+            'oke': 'oke',
+            'cache': 'cache',
             'freeform_tags': 'freeformTags',
             'defined_tags': 'definedTags'
         }
@@ -147,6 +213,13 @@ class UpdateStackDetails(object):
         self._dataflow = None
         self._objectstorage = None
         self._genai = None
+        self._managedkafka = None
+        self._opensearch = None
+        self._enterpriseai = None
+        self._postgresql = None
+        self._omk = None
+        self._oke = None
+        self._cache = None
         self._freeform_tags = None
         self._defined_tags = None
 
@@ -214,7 +287,7 @@ class UpdateStackDetails(object):
         Gets the services of this UpdateStackDetails.
         List of services to be updated for the stack.
 
-        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"
+        Allowed values for items in this list are: "ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"
 
 
         :return: The services of this UpdateStackDetails.
@@ -232,7 +305,7 @@ class UpdateStackDetails(object):
         :param services: The services of this UpdateStackDetails.
         :type: list[str]
         """
-        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE"]
+        allowed_values = ["ADB", "GGCS", "OBJECTSTORAGE", "GENAI", "DATAFLOW", "AIDATAPLATFORM", "OMK", "OKE", "MANAGEDKAFKA", "CACHE", "DATAINTEGRATION", "ENTERPRISEAI", "OPENSEARCH", "POSTGRESQL"]
 
         if services and services is not NONE_SENTINEL:
             for value in services:
@@ -361,6 +434,174 @@ class UpdateStackDetails(object):
         :type: list[oci.dif.models.GenAiUpdateDetail]
         """
         self._genai = genai
+
+    @property
+    def managedkafka(self):
+        """
+        Gets the managedkafka of this UpdateStackDetails.
+        Managed Kafka cluster details if managedkafka is included in the services to be updated.
+
+
+        :return: The managedkafka of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.ManagedKafkaUpdateDetail]
+        """
+        return self._managedkafka
+
+    @managedkafka.setter
+    def managedkafka(self, managedkafka):
+        """
+        Sets the managedkafka of this UpdateStackDetails.
+        Managed Kafka cluster details if managedkafka is included in the services to be updated.
+
+
+        :param managedkafka: The managedkafka of this UpdateStackDetails.
+        :type: list[oci.dif.models.ManagedKafkaUpdateDetail]
+        """
+        self._managedkafka = managedkafka
+
+    @property
+    def opensearch(self):
+        """
+        Gets the opensearch of this UpdateStackDetails.
+        OpenSearch Details if opensearch is included in services to be updated.
+
+
+        :return: The opensearch of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.OpenSearchUpdateDetail]
+        """
+        return self._opensearch
+
+    @opensearch.setter
+    def opensearch(self, opensearch):
+        """
+        Sets the opensearch of this UpdateStackDetails.
+        OpenSearch Details if opensearch is included in services to be updated.
+
+
+        :param opensearch: The opensearch of this UpdateStackDetails.
+        :type: list[oci.dif.models.OpenSearchUpdateDetail]
+        """
+        self._opensearch = opensearch
+
+    @property
+    def enterpriseai(self):
+        """
+        Gets the enterpriseai of this UpdateStackDetails.
+        Enterprise AI details if enterpriseai is included in services to be updated.
+
+
+        :return: The enterpriseai of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.EnterpriseAiUpdateDetail]
+        """
+        return self._enterpriseai
+
+    @enterpriseai.setter
+    def enterpriseai(self, enterpriseai):
+        """
+        Sets the enterpriseai of this UpdateStackDetails.
+        Enterprise AI details if enterpriseai is included in services to be updated.
+
+
+        :param enterpriseai: The enterpriseai of this UpdateStackDetails.
+        :type: list[oci.dif.models.EnterpriseAiUpdateDetail]
+        """
+        self._enterpriseai = enterpriseai
+
+    @property
+    def postgresql(self):
+        """
+        Gets the postgresql of this UpdateStackDetails.
+        PostgreSql DB System details if postgresql is included in the services to be updated.
+
+
+        :return: The postgresql of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.PostgreSqlDbSystemUpdateDetail]
+        """
+        return self._postgresql
+
+    @postgresql.setter
+    def postgresql(self, postgresql):
+        """
+        Sets the postgresql of this UpdateStackDetails.
+        PostgreSql DB System details if postgresql is included in the services to be updated.
+
+
+        :param postgresql: The postgresql of this UpdateStackDetails.
+        :type: list[oci.dif.models.PostgreSqlDbSystemUpdateDetail]
+        """
+        self._postgresql = postgresql
+
+    @property
+    def omk(self):
+        """
+        Gets the omk of this UpdateStackDetails.
+        OMK details if omk is included in services to be updated.
+
+
+        :return: The omk of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.OmkUpdateDetail]
+        """
+        return self._omk
+
+    @omk.setter
+    def omk(self, omk):
+        """
+        Sets the omk of this UpdateStackDetails.
+        OMK details if omk is included in services to be updated.
+
+
+        :param omk: The omk of this UpdateStackDetails.
+        :type: list[oci.dif.models.OmkUpdateDetail]
+        """
+        self._omk = omk
+
+    @property
+    def oke(self):
+        """
+        Gets the oke of this UpdateStackDetails.
+        OKE details if oke is included in services to be updated.
+
+
+        :return: The oke of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.OkeUpdateDetail]
+        """
+        return self._oke
+
+    @oke.setter
+    def oke(self, oke):
+        """
+        Sets the oke of this UpdateStackDetails.
+        OKE details if oke is included in services to be updated.
+
+
+        :param oke: The oke of this UpdateStackDetails.
+        :type: list[oci.dif.models.OkeUpdateDetail]
+        """
+        self._oke = oke
+
+    @property
+    def cache(self):
+        """
+        Gets the cache of this UpdateStackDetails.
+        OCI Cache details if CACHE is included in services to be updated.
+
+
+        :return: The cache of this UpdateStackDetails.
+        :rtype: list[oci.dif.models.CacheServiceUpdateDetail]
+        """
+        return self._cache
+
+    @cache.setter
+    def cache(self, cache):
+        """
+        Sets the cache of this UpdateStackDetails.
+        OCI Cache details if CACHE is included in services to be updated.
+
+
+        :param cache: The cache of this UpdateStackDetails.
+        :type: list[oci.dif.models.CacheServiceUpdateDetail]
+        """
+        self._cache = cache
 
     @property
     def freeform_tags(self):

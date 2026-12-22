@@ -1,4 +1,4 @@
-MlApplicationPackageArguments
+﻿MlApplicationPackageArguments
 =============================
 
 .. currentmodule:: oci.data_science.models

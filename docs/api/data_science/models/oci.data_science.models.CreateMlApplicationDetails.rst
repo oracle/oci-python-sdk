@@ -1,4 +1,4 @@
-CreateMlApplicationDetails
+﻿CreateMlApplicationDetails
 ==========================
 
 .. currentmodule:: oci.data_science.models

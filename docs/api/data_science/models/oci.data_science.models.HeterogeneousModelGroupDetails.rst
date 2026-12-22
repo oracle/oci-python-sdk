@@ -1,4 +1,4 @@
-HeterogeneousModelGroupDetails
+﻿HeterogeneousModelGroupDetails
 ==============================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-AdbDetail
+﻿AdbDetail
 =========
 
 .. currentmodule:: oci.dif.models

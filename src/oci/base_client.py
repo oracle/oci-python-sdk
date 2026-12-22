@@ -1351,6 +1351,11 @@ class BaseClient(object):
             'float': (float, six.integer_types)
         }
 
+        # Empty generated models are used for unrestricted JSON values. Do not
+        # validate or recursively deserialize their contents as model fields.
+        if declared_type and self._is_opaque_json_model_type(declared_type):
+            declared_type = None
+
         # if there is a declared type for this obj, then validate that obj is of that type. None types (either None or the NONE_SENTINEL) are not validated but
         # instead passed through
         if declared_type and not self.is_none_or_none_sentinel(obj):
@@ -1397,9 +1402,10 @@ class BaseClient(object):
                 if not hasattr(obj, 'swagger_types'):
                     raise TypeError('Not able to serialize data: {} of type: {} in field: {}'.format(str(obj), type(obj).__name__, field_name))
 
+                json_value_nulls = getattr(obj, '__oci_json_value_nulls__', {})
                 obj_dict = {obj.attribute_map[attr]: getattr(obj, attr)
                             for attr, _ in obj.swagger_types.items()
-                            if getattr(obj, attr) is not None}
+                            if getattr(obj, attr) is not None or json_value_nulls.get(attr)}
 
                 keys_to_types_and_field_name = {obj.attribute_map[attr]: (swagger_type, attr) for attr, swagger_type in six.iteritems(obj.swagger_types)}
 
@@ -1418,6 +1424,13 @@ class BaseClient(object):
 
     def is_none_or_none_sentinel(self, obj):
         return (obj is None) or (obj is NONE_SENTINEL)
+
+    def _is_opaque_json_model_type(self, declared_type):
+        model = self.complex_type_mappings.get(declared_type)
+        if model is None:
+            return False
+        instance = model()
+        return not instance.swagger_types and not instance.attribute_map
 
     def raise_type_error_serializing_model(self, field_name, obj, declared_type):
         raise TypeError('Field {} with value {} was expected to be of type {} but was of type {}'.format(field_name, str(obj), declared_type, type(obj).__name__))
@@ -1638,12 +1651,17 @@ class BaseClient(object):
         :return: model object.
         """
         instance = cls()
+        if not instance.swagger_types and not instance.attribute_map:
+            return data
+        json_value_nulls = getattr(instance, '__oci_json_value_nulls__', {})
 
         for attr, attr_type in instance.swagger_types.items():
             property = instance.attribute_map[attr]
             if property in data:
                 value = data[property]
                 setattr(instance, attr, self.__deserialize(value, attr_type))
+                if value is None and attr in json_value_nulls:
+                    json_value_nulls[attr] = True
 
         return instance
 

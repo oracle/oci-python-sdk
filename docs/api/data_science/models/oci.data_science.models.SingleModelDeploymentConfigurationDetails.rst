@@ -1,4 +1,4 @@
-SingleModelDeploymentConfigurationDetails
+﻿SingleModelDeploymentConfigurationDetails
 =========================================
 
 .. currentmodule:: oci.data_science.models

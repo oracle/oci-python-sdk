@@ -1,4 +1,4 @@
-ScheduleLogDetails
+﻿ScheduleLogDetails
 ==================
 
 .. currentmodule:: oci.data_science.models

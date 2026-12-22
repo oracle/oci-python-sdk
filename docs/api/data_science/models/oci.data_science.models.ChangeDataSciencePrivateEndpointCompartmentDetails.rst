@@ -1,4 +1,4 @@
-ChangeDataSciencePrivateEndpointCompartmentDetails
+﻿ChangeDataSciencePrivateEndpointCompartmentDetails
 ==================================================
 
 .. currentmodule:: oci.data_science.models

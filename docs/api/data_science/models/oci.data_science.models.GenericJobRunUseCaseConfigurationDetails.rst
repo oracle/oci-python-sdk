@@ -1,4 +1,4 @@
-GenericJobRunUseCaseConfigurationDetails
+﻿GenericJobRunUseCaseConfigurationDetails
 ========================================
 
 .. currentmodule:: oci.data_science.models

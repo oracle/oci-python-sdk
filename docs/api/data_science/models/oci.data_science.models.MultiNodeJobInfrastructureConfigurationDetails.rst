@@ -1,4 +1,4 @@
-MultiNodeJobInfrastructureConfigurationDetails
+﻿MultiNodeJobInfrastructureConfigurationDetails
 ==============================================
 
 .. currentmodule:: oci.data_science.models

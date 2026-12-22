@@ -1,4 +1,4 @@
-CloneNetworkFirewallPolicyDetails
+﻿CloneNetworkFirewallPolicyDetails
 =================================
 
 .. currentmodule:: oci.network_firewall.models

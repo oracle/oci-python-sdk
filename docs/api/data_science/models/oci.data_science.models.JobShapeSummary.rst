@@ -1,4 +1,4 @@
-JobShapeSummary
+﻿JobShapeSummary
 ===============
 
 .. currentmodule:: oci.data_science.models

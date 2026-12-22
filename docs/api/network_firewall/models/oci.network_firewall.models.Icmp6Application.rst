@@ -1,4 +1,4 @@
-Icmp6Application
+﻿Icmp6Application
 ================
 
 .. currentmodule:: oci.network_firewall.models

@@ -1,4 +1,4 @@
-ChangeStackCompartmentDetails
+﻿ChangeStackCompartmentDetails
 =============================
 
 .. currentmodule:: oci.dif.models

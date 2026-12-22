@@ -1,4 +1,4 @@
-ManagedComputeClusterModelDeploymentNetworkConfiguration
+﻿ManagedComputeClusterModelDeploymentNetworkConfiguration
 ========================================================
 
 .. currentmodule:: oci.data_science.models

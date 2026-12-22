@@ -1,4 +1,4 @@
-PipelineDataflowConfigurationDetails
+﻿PipelineDataflowConfigurationDetails
 ====================================
 
 .. currentmodule:: oci.data_science.models

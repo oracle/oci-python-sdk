@@ -1,4 +1,4 @@
-FixedSizeScalingPolicy
+﻿FixedSizeScalingPolicy
 ======================
 
 .. currentmodule:: oci.data_science.models

@@ -1,4 +1,4 @@
-CreateApplicationGroupDetails
+﻿CreateApplicationGroupDetails
 =============================
 
 .. currentmodule:: oci.network_firewall.models

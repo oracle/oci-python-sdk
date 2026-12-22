@@ -12,7 +12,7 @@ from oci.decorators import init_model_state_from_kwargs
 @init_model_state_from_kwargs
 class OmkDetail(object):
     """
-    Details to reference an existing Oracle Managed Kubernetes environment.
+    Details to reference an existing Oracle Managed Kubernetes environment or provide details to create a new OMK cluster namespace.
     """
 
     def __init__(self, **kwargs):
@@ -36,23 +36,30 @@ class OmkDetail(object):
             The value to assign to the namespace_name property of this OmkDetail.
         :type namespace_name: str
 
+        :param new_omk_details:
+            The value to assign to the new_omk_details property of this OmkDetail.
+        :type new_omk_details: oci.dif.models.NewOmkDetails
+
         """
         self.swagger_types = {
             'instance_id': 'str',
             'cluster_namespace_id': 'str',
             'cluster_id': 'str',
-            'namespace_name': 'str'
+            'namespace_name': 'str',
+            'new_omk_details': 'NewOmkDetails'
         }
         self.attribute_map = {
             'instance_id': 'instanceId',
             'cluster_namespace_id': 'clusterNamespaceId',
             'cluster_id': 'clusterId',
-            'namespace_name': 'namespaceName'
+            'namespace_name': 'namespaceName',
+            'new_omk_details': 'newOmkDetails'
         }
         self._instance_id = None
         self._cluster_namespace_id = None
         self._cluster_id = None
         self._namespace_name = None
+        self._new_omk_details = None
 
     @property
     def instance_id(self):
@@ -81,8 +88,8 @@ class OmkDetail(object):
     @property
     def cluster_namespace_id(self):
         """
-        **[Required]** Gets the cluster_namespace_id of this OmkDetail.
-        OCID of existing OMK cluster-namespace.
+        Gets the cluster_namespace_id of this OmkDetail.
+        OCID of existing OMK cluster-namespace. Required when newOmkDetails is not provided.
 
 
         :return: The cluster_namespace_id of this OmkDetail.
@@ -94,7 +101,7 @@ class OmkDetail(object):
     def cluster_namespace_id(self, cluster_namespace_id):
         """
         Sets the cluster_namespace_id of this OmkDetail.
-        OCID of existing OMK cluster-namespace.
+        OCID of existing OMK cluster-namespace. Required when newOmkDetails is not provided.
 
 
         :param cluster_namespace_id: The cluster_namespace_id of this OmkDetail.
@@ -105,8 +112,8 @@ class OmkDetail(object):
     @property
     def cluster_id(self):
         """
-        **[Required]** Gets the cluster_id of this OmkDetail.
-        OCID of cluster assigned to OMK cluster-namespace.
+        Gets the cluster_id of this OmkDetail.
+        OCID of cluster assigned to OMK cluster-namespace. Required when newOmkDetails is not provided.
 
 
         :return: The cluster_id of this OmkDetail.
@@ -118,7 +125,7 @@ class OmkDetail(object):
     def cluster_id(self, cluster_id):
         """
         Sets the cluster_id of this OmkDetail.
-        OCID of cluster assigned to OMK cluster-namespace.
+        OCID of cluster assigned to OMK cluster-namespace. Required when newOmkDetails is not provided.
 
 
         :param cluster_id: The cluster_id of this OmkDetail.
@@ -129,8 +136,8 @@ class OmkDetail(object):
     @property
     def namespace_name(self):
         """
-        **[Required]** Gets the namespace_name of this OmkDetail.
-        Kubernetes namespace-name of OMK cluster-namespace.
+        Gets the namespace_name of this OmkDetail.
+        Kubernetes namespace-name of OMK cluster-namespace. Required when newOmkDetails is not provided.
 
 
         :return: The namespace_name of this OmkDetail.
@@ -142,13 +149,33 @@ class OmkDetail(object):
     def namespace_name(self, namespace_name):
         """
         Sets the namespace_name of this OmkDetail.
-        Kubernetes namespace-name of OMK cluster-namespace.
+        Kubernetes namespace-name of OMK cluster-namespace. Required when newOmkDetails is not provided.
 
 
         :param namespace_name: The namespace_name of this OmkDetail.
         :type: str
         """
         self._namespace_name = namespace_name
+
+    @property
+    def new_omk_details(self):
+        """
+        Gets the new_omk_details of this OmkDetail.
+
+        :return: The new_omk_details of this OmkDetail.
+        :rtype: oci.dif.models.NewOmkDetails
+        """
+        return self._new_omk_details
+
+    @new_omk_details.setter
+    def new_omk_details(self, new_omk_details):
+        """
+        Sets the new_omk_details of this OmkDetail.
+
+        :param new_omk_details: The new_omk_details of this OmkDetail.
+        :type: oci.dif.models.NewOmkDetails
+        """
+        self._new_omk_details = new_omk_details
 
     def __repr__(self):
         return formatted_flat_dict(self)

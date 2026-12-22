@@ -1,4 +1,4 @@
-ThresholdBasedAutoScalingPolicyDetails
+﻿ThresholdBasedAutoScalingPolicyDetails
 ======================================
 
 .. currentmodule:: oci.data_science.models

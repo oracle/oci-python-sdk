@@ -1,4 +1,4 @@
-ChangeJobCompartmentDetails
+﻿ChangeJobCompartmentDetails
 ===========================
 
 .. currentmodule:: oci.data_science.models

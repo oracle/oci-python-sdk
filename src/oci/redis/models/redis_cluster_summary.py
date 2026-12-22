@@ -90,7 +90,7 @@ class RedisClusterSummary(object):
 
         :param software_version:
             The value to assign to the software_version property of this RedisClusterSummary.
-            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+            Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", "VALKEY_9_2", 'UNKNOWN_ENUM_VALUE'.
             Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
         :type software_version: str
 
@@ -657,7 +657,7 @@ class RedisClusterSummary(object):
         **[Required]** Gets the software_version of this RedisClusterSummary.
         The OCI Cache engine version that the cluster is running.
 
-        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", 'UNKNOWN_ENUM_VALUE'.
+        Allowed values for this property are: "V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", "VALKEY_9_2", 'UNKNOWN_ENUM_VALUE'.
         Any unrecognized values returned by a service will be mapped to 'UNKNOWN_ENUM_VALUE'.
 
 
@@ -676,7 +676,7 @@ class RedisClusterSummary(object):
         :param software_version: The software_version of this RedisClusterSummary.
         :type: str
         """
-        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1"]
+        allowed_values = ["V7_0_5", "REDIS_7_0", "VALKEY_7_2", "VALKEY_8_1", "VALKEY_9_2"]
         if not value_allowed_none_or_none_sentinel(software_version, allowed_values):
             software_version = 'UNKNOWN_ENUM_VALUE'
         self._software_version = software_version

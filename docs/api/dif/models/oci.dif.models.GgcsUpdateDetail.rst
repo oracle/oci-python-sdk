@@ -1,4 +1,4 @@
-GgcsUpdateDetail
+﻿GgcsUpdateDetail
 ================
 
 .. currentmodule:: oci.dif.models
