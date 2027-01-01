@@ -111,6 +111,7 @@ class RetryStrategyBuilder(object):
         self.retry_exponential_growth_factor = kwargs.get('retry_exponential_growth_factor', 2)
         self.retry_max_wait_between_calls_seconds = kwargs.get('retry_max_wait_between_calls_seconds', 30)
         self.decorrelated_jitter = kwargs.get('decorrelated_jitter', 1)
+        retry_sleep_utils._validate_sleep_parameters(self.retry_base_sleep_time_seconds, self.retry_exponential_growth_factor, self.retry_max_wait_between_calls_seconds, 0, self.decorrelated_jitter)
 
         self.backoff_type = BACKOFF_DECORRELATED_JITTER_VALUE
         if 'backoff_type' in kwargs:
